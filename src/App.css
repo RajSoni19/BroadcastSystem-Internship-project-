@@ -10,6 +10,9 @@
     --color-tertiary: #2464E4;
     --color-black: #232323;
     --color-gray: #F5F5F5;
+    --color-lightGreen :#EDFFF1;
+    --color-green : #106F26;
+    
     /* ---------------------------------------------------------------- Custom Font Sizes ---------------------------------------------------------------- */
 
     --font-size-xs: 12px;

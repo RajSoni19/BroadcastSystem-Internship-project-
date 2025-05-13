@@ -1,5 +1,6 @@
 // ---------------------------------------------------------------- All Imports ----------------------------------------------------------------
 
+import { Link } from 'react-router-dom';
 import bellicon from '../../assets/icons/bellicon.png';
 import ProfileImage from '../../assets/images/profile.jpg';
 
@@ -8,11 +9,15 @@ import ProfileImage from '../../assets/images/profile.jpg';
 const TopBarComponent = () => {
     return (
         <div className="h-[100px] drop-shadow-xl w-full bg-white flex justify-center items-center">
-            <div className="w-[90%] flex justify-between items-center">
+            <div className="w-[95%] flex justify-between items-center">
 
                 {/* ---------------------------------------------------------------- Div for Total Balance & Add Balance ---------------------------------------------------------------- */}
 
-                <div></div>
+                <div className='bg-lightGreen flex font-family-montserrat font-semibold items-center text-base py-2 px-4 rounded-[50px]'>
+                    <div className='w-2 h-2 rounded-full bg-green mr-[5px]' />
+                    <p className='text-green'>Total Balance: $5.00</p>
+                    <Link to={"/"} className='ml-6 underline text-tertiary'>Add Balance</Link>
+                </div>
 
                 {/* ---------------------------------------------------------------- Center Logo ---------------------------------------------------------------- */}
 
