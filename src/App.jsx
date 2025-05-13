@@ -1,14 +1,16 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+// ---------------------------------------------------------------- All Imports ----------------------------------------------------------------
+
 import './App.css'
-import Navigation from './Components/Navigation/Navigation'
-import React from 'react'
+import AppRoutes from './routes/AppRoutes'
 
 function App() {
 
   return (
-    <Navigation/>
+
+    // ---------------------------------------------------------------- App routes ----------------------------------------------------------------
+
+    <AppRoutes />
+
   )
 }
 

@@ -1,1 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 @import "tailwindcss";
+
+@theme {
+
+    /* ---------------------------------------------------------------- Custom Colors ---------------------------------------------------------------- */
+
+    --color-primary: #3221A1;
+    --color-secondary: #00DCF0;
+    --color-tertiary: #2464E4;
+    --color-black: #232323;
+    --color-gray: #F5F5F5;
+    /* ---------------------------------------------------------------- Custom Font Sizes ---------------------------------------------------------------- */
+
+    --font-size-xs: 12px;
+    --font-size-sm: 14px;
+    --font-size-base: 16px;
+    --font-size-lg: 18px;
+    --font-size-xl: 20px;
+    --font-size-2xl: 24px;
+    --font-size-3xl: 30px;
+    --font-size-4xl: 36px;
+    --font-size-5xl: 48px;
+    --font-size-6xl: 60px;
+
+    /* ---------------------------------------------------------------- Custom Font Families ---------------------------------------------------------------- */
+
+    --font-family-montserrat: 'Montserrat';
+    --font-family-serif: 'Georgia', 'Cambria', 'Times New Roman', 'serif';
+    --font-family-mono: 'Courier', 'Courier New', 'monospace';
+
+    /* ---------------------------------------------------------------- Custom Font Weights ---------------------------------------------------------------- */
+
+    --font-weight-light: 300;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-bold: 700;
+    --font-weight-black: 900;
+}
