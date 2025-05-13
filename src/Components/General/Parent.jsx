@@ -1,42 +1,40 @@
-import React from 'react'
-import UChatGlobal from '../../assets/icons/UChatGlobal.png'
-import bellicon from '../../assets/icons/bellicon.png'
-import ProfileImage from '../../assets/icons/ProfileImage.png'
-import uchatLogo from '../../assets/icons/uchatLogo.png'
-function Parent() {
+// ---------------------------------------------------------------- Parent Component ----------------------------------------------------------------
+import React from 'react';
+import UChatGlobal from '../../assets/icons/UChatGlobal.png';
+import bellicon from '../../assets/icons/bellicon.png';
+import ProfileImage from '../../assets/images/profile.jpg';
+import SidebarComponent from './SidebarComponent';
+
+const Parent = () => {
   return (
-    <>
-    <div className='w-full flex h-[100vh]'>
-        <div className='w-[325px] flex flex-col items-center  bg-gradient-to-b from-[#00DCF0] to-[#3221A1]'>
-            <img src={uchatLogo} className='w-[91px] h-[98px]' />
-            <div>
-              <img  />
-              <p></p>
+    <div className="w-full flex h-[100vh]">
+      <SidebarComponent />
+
+      <div className="flex-1 flex flex-col">
+        {/* ---------------------- Top Bar ---------------------- */}
+        <div className="h-[100px] py-[18px] w-full bg-white flex justify-center items-center shadow">
+          <div className="w-[90%] flex justify-between items-center">
+            <div></div>
+            <div className="flex items-center">
+              <img src={UChatGlobal} alt="UChat Global" />
             </div>
-        </div>
-        <div className='flex-1 flex flex-col'>
-          <div className='h-[100px] py-[18px] w-full bg-white flex justify-center items-center'>
-            <div className='w-[90%] flex justify-between'>
-                <div></div>
-                <div className='flex items-center'>
-                  <img src={UChatGlobal} />
-                </div>
-                <div className='flex items-center'>
-                  <img src={bellicon} className='h-[30px] w-[30px]' />
-                  <img src={ProfileImage} />
-                  <div>
-                    <p>Tiana Levin</p>
-                    <p>Super Admin</p>
-                    <p>ID: 1234</p>
-                  </div>
-                </div>
-            </div>  
+            <div className="flex items-center gap-4">
+              <img src={bellicon} className="h-[30px] w-[30px]" alt="Notifications" />
+              <img src={ProfileImage} className="h-[60px] w-[60px] rounded-full object-cover" alt="Profile" />
+              <div className="text-left text-sm">
+                <p className="font-semibold">Tiana Levin</p>
+                <p className="text-gray-500">Super Admin</p>
+                <p className="text-gray-400 text-xs">ID: 1234</p>
+              </div>
+            </div>
           </div>
-            <div className='overflow-auto'></div>
         </div>
+
+        {/* ---------------------- Main Content ---------------------- */}
+        <div className="overflow-auto p-4 bg-gray-50 flex-1">Your Content Here</div>
+      </div>
     </div>
-    </>
-  )
+  );
 }
 
-export default Parent
+export default Parent;
