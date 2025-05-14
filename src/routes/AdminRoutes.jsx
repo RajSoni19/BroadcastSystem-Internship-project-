@@ -10,6 +10,7 @@ import AdminLayout from '../layouts/AdminLayout';
 
 import Dashboard from '../pages/admin/Dashboard';
 import NotFound from '../pages/NotFound/NotFound';
+import RaiseQuery from '../pages/admin/RaiseQuery';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -28,6 +29,7 @@ const AdminRoutes = () => {
                 {/* ---------------------------------------------------------------- Dashboard Route ---------------------------------------------------------------- */}
 
                 <Route path="dashboard" element={<Dashboard />} />
+                <Route path='raise-query' element={<RaiseQuery/>}/>
 
                 {/* ---------------------------------------------------------------- Catch-All / 404 Route ---------------------------------------------------------------- */}
 

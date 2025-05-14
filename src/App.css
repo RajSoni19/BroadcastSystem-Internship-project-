@@ -12,6 +12,9 @@
     --color-gray: #F5F5F5;
     --color-lightGreen :#EDFFF1;
     --color-green : #106F26;
+    --color-white: #FFFFFF;
+    --color-red:#FF0000;
+    --color-grey:#808080;
     
     /* ---------------------------------------------------------------- Custom Font Sizes ---------------------------------------------------------------- */
 
@@ -39,4 +42,9 @@
     --font-weight-medium: 500;
     --font-weight-bold: 700;
     --font-weight-black: 900;
+
+
+
+    --breakpoint-1024: 1024px;
+
 }
