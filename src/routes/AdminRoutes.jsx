@@ -11,6 +11,7 @@ import AdminLayout from '../layouts/AdminLayout';
 import Dashboard from '../pages/admin/Dashboard';
 import NotFound from '../pages/NotFound/NotFound';
 import ContactUs from '../pages/admin/ContactUs';
+import ManageUser from '../pages/admin/ManageUser';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -37,6 +38,10 @@ const AdminRoutes = () => {
                 {/* ---------------------------------------------------------------- Contact Us Route ---------------------------------------------------------------- */}
 
                 <Route path="contact-us" element={<ContactUs />} />
+
+                {/* ----------------------------------------------------------------Manage Users Route--------------------------------------------------------------------- */}
+                
+                <Route path="manage_users" element={<ManageUser/>}/>
 
             </Route>
         </Routes>
