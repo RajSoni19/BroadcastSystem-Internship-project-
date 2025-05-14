@@ -10,6 +10,7 @@ import AdminLayout from '../layouts/AdminLayout';
 
 import Dashboard from '../pages/admin/Dashboard';
 import NotFound from '../pages/NotFound/NotFound';
+import ContactUs from '../pages/admin/ContactUs';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -32,6 +33,10 @@ const AdminRoutes = () => {
                 {/* ---------------------------------------------------------------- Catch-All / 404 Route ---------------------------------------------------------------- */}
 
                 <Route path="*" element={<NotFound />} />
+
+                {/* ---------------------------------------------------------------- Contact Us Route ---------------------------------------------------------------- */}
+
+                <Route path="contact-us" element={<ContactUs />} />
 
             </Route>
         </Routes>
