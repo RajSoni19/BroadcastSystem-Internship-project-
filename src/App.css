@@ -10,17 +10,19 @@
     --color-tertiary: #2464E4;
     --color-black: #232323;
     --color-gray: #F5F5F5;
-    --color-lightGreen :#EDFFF1;
-    --color-green : #106F26;
-    --color-white : #FFFFFF;
+    --color-lightGreen: #EDFFF1;
+    --color-green: #106F26;
+    --color-white: #FFFFFF;
     --color-grey-400: #99a1af;
     --color-red-500: #EF4444;
     --color-grey-font: #767676;
     --color-container: #FFFFFF;
-    --color-tabrow:#F3FAFF;
-    --color-red:#FF0000;
-    --color-grey:#808080;
-    
+    --color-tabrow: #F3FAFF;
+    --color-red: #FF0000;
+    --color-grey: #808080;
+    --color-blue: #2464E4;
+    --color-graypagination: #2C2C2C;
+
     /* ---------------------------------------------------------------- Custom Font Sizes ---------------------------------------------------------------- */
 
     --font-size-xs: 12px;
@@ -49,9 +51,11 @@
     --font-weight-black: 900;
 
     /* ------------------------------------------------------------------Custom Border Radius Values--------------------------------------------------------- */
-    --rounded-s:5px;
+    --rounded-s: 5px;
 
 
     --breakpoint-1024: 1024px;
+
+    /*-----------------------------------------------------------------Pagination-------------------------------------------------------------------------------------*/
 
 }
