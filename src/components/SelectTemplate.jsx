@@ -7,7 +7,7 @@ const SelectTemplate = () => {
         {/* <label htmlFor="template" className="text-sm text-gray-500 mb-1">
           Template
         </label> */}
-        <fieldset>
+        <fieldset >
             <legend>Template</legend>
           </fieldset>
         <select
@@ -23,5 +23,4 @@ const SelectTemplate = () => {
     </div>
   )
 }
-
 export default SelectTemplate
