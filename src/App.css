@@ -12,6 +12,8 @@
     --color-gray: #F5F5F5;
     --color-lightGreen :#EDFFF1;
     --color-green : #106F26;
+    --color-container: #FFFFFF;
+    --color-tabrow:#F3FAFF
     
     /* ---------------------------------------------------------------- Custom Font Sizes ---------------------------------------------------------------- */
 
@@ -39,4 +41,7 @@
     --font-weight-medium: 500;
     --font-weight-bold: 700;
     --font-weight-black: 900;
+
+    /* ------------------------------------------------------------------Custom Border Radius Values--------------------------------------------------------- */
+    --rounded-s:5px;
 }

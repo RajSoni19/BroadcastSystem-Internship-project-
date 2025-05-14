@@ -10,6 +10,7 @@ import AdminLayout from '../layouts/AdminLayout';
 
 import Dashboard from '../pages/admin/Dashboard';
 import NotFound from '../pages/NotFound/NotFound';
+import ManageUser from '../pages/admin/ManageUser';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -32,6 +33,9 @@ const AdminRoutes = () => {
                 {/* ---------------------------------------------------------------- Catch-All / 404 Route ---------------------------------------------------------------- */}
 
                 <Route path="*" element={<NotFound />} />
+
+                {/* ----------------------------------------------------------------Manage Users Route--------------------------------------------------------------------- */}
+                <Route path="manage_users" element={<ManageUser/>}/>
 
             </Route>
         </Routes>
