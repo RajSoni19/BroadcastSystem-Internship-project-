@@ -15,6 +15,8 @@ import ManageUser from '../pages/admin/ManageUser';
 import RaiseQuery from '../pages/admin/RaiseQuery';
 import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
+import ManageAdmin from '../pages/admin/ManageAdmin';
+import ManageUserBroadcast from '../pages/admin/ManageUserBroadcast';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -57,6 +59,12 @@ const AdminRoutes = () => {
                 {/* ----------------------------------------------------------------Manage Users Route--------------------------------------------------------------------- */}
 
                 <Route path="manage_users" element={<ManageUser />} />
+                
+                {/* ----------------------------------------------------------------Manage Admin Route--------------------------------------------------------------------- */}
+                <Route path="manage_admin" element={<ManageAdmin/>}/>
+
+                {/* ----------------------------------------------------------------Manage User Broadcast--------------------------------------------------------------------- */}
+                <Route path="manage_userbroadcast" element={<ManageUserBroadcast/>}/>
 
             </Route>
         </Routes>

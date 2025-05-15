@@ -1,0 +1,192 @@
+import React, { useState } from 'react';
+import EntitySearch from '../../components/admin/EntitySearch';
+import arrow from '../../assets/icons/Vector.svg';
+import udarrow from '../../assets/icons/updown.svg';
+import smallarr from '../../assets/icons/rightarr.svg';
+import greatarr from '../../assets/icons/leftarr.svg';
+import dot from '../../assets/icons/threedots.svg';
+
+// This are the array of objects of users in the table 
+const users = [
+  {
+    Admin_Name : 'Jaydon Toriff',
+    Organization_Name: 'Param Healthcara',
+    Job_Title: 'Admin',
+   Organization_ID: '10001',
+   Balance: '$55.25',
+   No_of_Users:'50',
+    status: { label: 'Disable', color: 'bg-red', textColor: 'text-grey' },
+  },
+  {
+    Admin_Name : 'Ryan Culhane',
+    Organization_Name: 'Param Wellness',
+    Job_Title: 'Project Manager',
+   Organization_ID: '10002',
+   Balance: '$96.00',
+   No_of_Users:'150',
+    status: { label: 'Enable', color: 'bg-green', textColor: 'text-grey' },
+  },
+  {
+    Admin_Name : 'Talan Gouse',
+    Organization_Name : 'Param Consultancy',
+    Job_Title: 'HR Manager',
+   Organization_ID: '10003',
+   Balance: '$20.15',
+   No_of_Users:'1150',
+    status: { label: 'Enable', color: 'bg-green', textColor: 'text-grey' },
+  },
+  {
+     Admin_Name : 'Talan Botosh',
+    Organization_Name: 'Param Healthcare',
+    Job_Title: 'Desginer',
+   Organization_ID: '10004',
+   Balance: '$69.25',
+   No_of_Users:'500',
+     status: { label: 'Enable', color: 'bg-green', textColor: 'text-grey' },
+  },
+  {
+     Admin_Name : 'Nolan Franci',
+    Organization_Name: 'Param Swasthya',
+    Job_Title: 'Software Developer',
+   Organization_ID: '10005',
+   Balance: '$75.36',
+   No_of_Users:'650',
+    status: { label: 'Disable', color: 'bg-red', textColor: 'text-grey' },
+  },
+  {
+     Admin_Name : 'James Chulhane',
+    Organization_Name: 'Param Wellness',
+    Job_Title: 'CTO',
+   Organization_ID: '10006',
+   Balance: '$79.56',
+   No_of_Users:'423',
+   status: { label: 'Disable', color: 'bg-red', textColor: 'text-grey' },
+  },
+  
+];
+
+// here the function starts 
+
+const ManageUser = () => {
+  /*--------State to manage selected checkboxes-------*/
+  const [selected, setSelected] = useState([]);
+
+  /*-------Check if all are selected-------*/
+  const allSelected = selected.length === users.length;
+
+  /*------Handle select all-----------*/ 
+  const handleSelectAll = (e) => {
+    if (e.target.checked) {
+      setSelected(users.map((_, idx) => idx));
+    } else {
+      setSelected([]);
+    }
+  };
+
+  /*--------Handle individual select-------*/
+  const handleSelect = (idx) => {
+    setSelected((prev) =>
+      prev.includes(idx)
+        ? prev.filter((i) => i !== idx)
+        : [...prev, idx]
+    );
+  };
+
+  return (
+    /*-----This is the outer div the big one where the manage users and back button are there---*/
+    <div className="w-full bg-gray p-6 font-[Montserrat]">
+      <div className="flex items-center justify-between mb-4">
+        <h2 className="text-xl font-semibold text-gray-800">Manage Admin</h2>
+        
+      </div>
+
+      {/* This is the white container */}
+      <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
+       
+
+        {/* This is the entity dropdown and search component */}
+        <EntitySearch />
+
+        {/* This is the table div started */}
+        <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">
+          <table className="w-full text-sm text-left text-gray-700">
+            <thead className=" text-xs uppercase bg-gray text-gray-700 border-b">
+              <tr>
+                <th className="p-4">
+                  <input
+                    type="checkbox"
+                    className="accent-primary border-2 border-primary rounded focus:ring-primary"
+                    checked={allSelected}
+                    onChange={handleSelectAll}
+                  />
+                </th>
+                <th className="p-4 flex items-center gap-1">
+                  Admin Name <img src={udarrow} className="w-3 h-3" />
+                </th>
+                <th className="p-4">Organization Name </th>
+                <th className="p-4">Job Title</th>
+                <th className="p-4">Organization ID</th>
+                <th className="p-4 flex items-center gap-1">
+                  Balance <img src={udarrow} className="w-3 h-3" />
+                </th>
+                 <th className="p-4">No.of Users</th>
+                <th className="p-4">Status</th>
+                <th className="p-4 bg-gray">    </th>
+              </tr>
+            </thead>
+            <tbody>
+              {users.map((user, index) => (
+                <tr
+                  key={index}
+                   className="bg-white   text-sm even:bg-tabrow"
+                >
+                  <td className="p-4">
+                    <input
+                      type="checkbox"
+                      className="accent-primary border-2 border-primary rounded focus:ring-primary"
+                      checked={selected.includes(index)}
+                      onChange={() => handleSelect(index)}
+                    />
+                  </td>
+                  <td className="p-[10px]">{user.Admin_Name}</td>
+                  <td className="p-[10px]">{user.Organization_Name}</td>
+                  <td className="p-[10px]">{user.Job_Title}</td>
+                  <td className="p-[10px]">{user.Organization_ID}</td>
+                  <td className="p-[10px]">{user.Balance}</td>
+                  <td className="p-[10px]">{user.No_of_Users}</td>
+                  <td className="p-[10px]">
+                    <span className={`flex items-center gap-2 ${user.status.textColor}`}>
+                      <span className={`w-2 h-2 rounded-full ${user.status.color}`}></span>
+                      {user.status.label}
+                    </span>
+                  </td>
+                  <td className='p-4 '>
+                    <div>
+                    <img className="w-[20px] h-[20px]" src={dot} alt="dots" />
+                </div>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        
+        {/* This is the footer div */}
+        <div className="flex justify-between items-center mt-6 text-sm text-gray-600">
+          <div>Showing 1 to 5 of 5 entries</div>
+          <div className="flex items-center gap-2">
+            <img src={greatarr} className="w-4 h-4 cursor-pointer" />
+            <button className="w-6 h-6 rounded bg-primary text-white text-sm">1</button>
+            <button className="w-6 h-6 rounded hover:bg-gray text-sm">2</button>
+            <button className="w-6 h-6 rounded hover:bg-gray text-sm">3</button>
+            <span>...</span>
+            <button className="w-6 h-6 rounded hover:bg-gray text-sm">5</button>
+            <img src={smallarr} className="w-4 h-4 cursor-pointer" />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default ManageUser;

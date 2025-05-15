@@ -1,4 +1,4 @@
-/*********Initial values for Raise Query Form********** */
+/*-------------------Initial values for Raise Query Form---------------*/
 
 export const invalues = {
     name: '',
