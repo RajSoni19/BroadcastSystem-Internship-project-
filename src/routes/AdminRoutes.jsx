@@ -14,6 +14,7 @@ import ManageUser from '../pages/admin/ManageUser';
 import RaiseQuery from '../pages/admin/RaiseQuery';
 import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
+import BillingOverview from '../pages/admin/BillingOverview';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -35,6 +36,9 @@ const AdminRoutes = () => {
                 <Route path='raise-query' element={<RaiseQuery />} />
 
                 {/* ---------------------------------------------------------------- Catch-All / 404 Route ---------------------------------------------------------------- */}
+
+                {/* ---------------------------Billing-Overview Route-------------------------- */}
+                <Route path="billing" element={<BillingOverview/>} />
 
                 <Route path="*" element={<NotFound />} />
 
