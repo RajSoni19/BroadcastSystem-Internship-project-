@@ -35,8 +35,8 @@ const AddWhatsAppTemplate = ({ onClose }) => {
 
 
                 <div className="">
-                    <fieldset className="border-[1.5px] border-[#C4C4C4] rounded-lg p-2">
-                        <legend className="text-[13px] px-2">Approved Template Text</legend>
+                    <fieldset className="border-[1.5px] border-[#C4C4C4] rounded-lg p-2 outline-none">
+                        <legend className="text-[13px] px-2 ">Approved Template Text</legend>
                         <textarea
                             placeholder="Write template content"
                             className="w-full h-[150px] p-2 border border-white rounded-md resize-none "
