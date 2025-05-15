@@ -1,181 +1,143 @@
 import React from 'react';
 import EntitySearch from '../../components/admin/EntitySearch';
 import arrow from '../../assets/icons/Vector.svg';
-import udarrow from'../../assets/icons/updown.svg';
+import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 
+// This are the array of objects of users in the table 
+const users = [
+  {
+    name: 'Paityn Culhane',
+    title: 'Recruiter',
+    email: 'troff@gmail.com',
+    mobile: '+11234567890',
+    subscribe: 'Email',
+    status: { label: 'Disable', color: 'bg-orange-500', textColor: 'text-orange-500' },
+  },
+  {
+    name: 'Dulce George',
+    title: 'Project Manager',
+    email: 'ryan@yahoo.com',
+    mobile: '+11234567890',
+    subscribe: 'SMS, Email',
+    status: { label: 'Enable', color: 'bg-green-500', textColor: 'text-green-600' },
+  },
+  {
+    name: 'Tatiana Lubin',
+    title: 'HR Manager',
+    email: 'talan@gmail.com',
+    mobile: '+11234567890',
+    subscribe: 'WhatsApp',
+    status: { label: 'Enable', color: 'bg-green-500', textColor: 'text-green-600' },
+  },
+  {
+    name: 'Gretchen Dias',
+    title: 'Designer',
+    email: 'botosh@yahoo.com',
+    mobile: '+11234567890',
+    subscribe: 'WhatsApp',
+    status: { label: 'Pending Approval', color: 'bg-blue-500', textColor: 'text-blue-500' },
+  },
+  {
+    name: 'Kierra Dorwart',
+    title: 'Software Developer',
+    email: 'nolan@gmail.com',
+    mobile: '+11234567890',
+    subscribe: 'Email',
+    status: { label: 'Rejected', color: 'bg-red-500', textColor: 'text-red-600' },
+  },
+];
+
+// here the function starts 
+
 const ManageUser = () => {
   return (
-    <>
-    <div className="w-full  bg-gray-100 p-6">
-      
-      
-      <div className="flex items-center justify-between mb-4 ">
-        <div className="text-xl font-semibold font-family-montserrat text-gray-800">
-          Manage Users
-        </div>
+    // This is the outer div the big one where the manage users and back button are there 
+    <div className="w-full bg-gray-100 p-6 font-[Montserrat]">
+      <div className="flex items-center justify-between mb-4">
+        <h2 className="text-xl font-semibold text-gray-800">Manage Users</h2>
         <div className="flex items-center gap-2 cursor-pointer text-blue-600">
-          <img src={arrow} alt="Back"/>
+          <img src={arrow} alt="Back" />
           <p className="text-sm font-medium">Back</p>
         </div>
       </div>
 
-      
-      <div className="bg-white rounded-xl shadow-md w-full   h-[calc(100vh-140px)] overflow-auto p-6">
-        
-       
-        <div className="flex items-center justify-between mb-4">
-          <div className="text-base text-gray-700">
+      {/* This is the white container */}
+      <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
+        <div className="flex items-center justify-between mb-4"> {/* This is the div for titles of the container */}
+          <p className="text-base text-gray-700">
             Organization: Param Healthcare (10001)
-          </div>
-          <button className="text-sm font-medium bg-tertiary text-white py-2 px-4 rounded-[5px] cursor-pointer">
+          </p>
+          <button className="bg-blue-600 hover:bg-blue-700 text-white text-sm px-5 py-2 rounded-[5px] font-medium">
             + Add User
           </button>
         </div>
-        <EntitySearch/>
-        <div class="relative flex flex-col w-full h-auto overflow-auto text-gray-700 bg-white shadow-md rounded-lg bg-clip-border">
-  <table class="w-full text-slate-800">
-    <thead>
-      <tr class="text-slate-500 border-b border-slate-300 bg-slate-50">
-        <th className='p-4'>
-            <input type='checkbox'></input>
-        </th>
-        <th class="p-4 flex gap-1">
-          <p class="text-lg font-medium font-family-montserrat">
-            Name
-          </p>
-          <img src={udarrow}/>
-        </th>
-        <th class="p-4">
-          <p class="text-lg font-medium font-family-montserrat">
-            Job Title
-          </p>
-        </th>
-        <th class="p-4">
-          <p class="text-lg font-medium  font-family-montserrat">
-            Email
-          </p>
-        </th>
-        <th class="p-4">
-          <p class="text-lg font-medium  font-family-montserrat">
-            Mobile No
-          </p>
-        </th>
-        <th class="p-4 flex gap-2">
-          <p class="text-lg font-medium  font-family-montserrat">
-            Subscribe
-          </p>
-          <img src={udarrow}></img>
-        </th>
-        <th class="p-4">
-          <p class="text-lg font-medium  font-family-montserrat">Status</p>
-        </th>
-      </tr>
-    </thead>
-    <tbody>
-        <tr className='justify-items-center-safe'>
-            <td className='p-4'>
-                <input type='checkbox'></input>
-            </td>
-            <td>
-                Paityn Culhane
-            </td>
-            <td>
-                Recruiter
-            </td>
-            <td>
-                troff@gmail.com
-            </td>
-            <td>
-                +11234567890
-            </td>
-            <td>
-                Email
-            </td>
-        </tr>
-        <tr className='justify-items-center-safe'>
-            <td className='p-4'>
-                <input type='checkbox'></input>
-            </td>
-            <td>
-                Paityn Culhane
-            </td>
-            <td>
-                Recruiter
-            </td>
-            <td>
-                troff@gmail.com
-            </td>
-            <td>
-                +11234567890
-            </td>
-            <td>
-                Email
-            </td>
-        </tr>
-        <tr className='justify-items-center-safe'>
-            <td className='p-4'>
-                <input type='checkbox'></input>
-            </td>
-            <td>
-                Paityn Culhane
-            </td>
-            <td>
-                Recruiter
-            </td>
-            <td>
-                troff@gmail.com
-            </td>
-            <td>
-                +11234567890
-            </td>
-            <td>
-                Email
-            </td>
-        </tr>
-        <tr className='justify-items-center-safe'>
-            <td className='p-4'>
-                <input type='checkbox'></input>
-            </td>
-            <td>
-                Paityn Culhane
-            </td>
-            <td>
-                Recruiter
-            </td>
-            <td>
-                troff@gmail.com
-            </td>
-            <td>
-                +11234567890
-            </td>
-            <td>
-                Email
-            </td>
-        </tr>
-        
-    </tbody>
-  </table>
-</div>
-    <div className='flex justify-between mt-4'>
-        <div>Showing 1 to 5 entries</div>
-        <div className='flex gap-8'>
-            <img src={greatarr}/>
-            <p>1</p>
-            <p>2</p>
-            <p>3</p>
-            <p>...</p>
-            <p>5</p>
-            <img src={smallarr}/>
-        </div>
-    </div>
-      </div>
-      
-    </div>
 
-    
-    </>
+        {/* This is the entity dropdown and search component */}
+        <EntitySearch />
+
+        {/* This is the table div started */}
+        <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">
+          <table className="w-full text-sm text-left text-gray-700">
+            <thead className="text-xs uppercase bg-gray-100 text-gray-600 border-b">
+              <tr>
+                <th className="p-4">
+                  <input type="checkbox" />
+                </th>
+                <th className="p-4 flex items-center gap-1">
+                  Name <img src={udarrow} className="w-3 h-3" />
+                </th>
+                <th className="p-4">Job Title</th>
+                <th className="p-4">Email</th>
+                <th className="p-4">Mobile No.</th>
+                <th className="p-4 flex items-center gap-1">
+                  Subscribe <img src={udarrow} className="w-3 h-3" />
+                </th>
+                <th className="p-4">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              {users.map((user, index) => (
+                <tr
+                  key={index}
+                  className="bg-white border-b hover:bg-gray-50 text-sm"
+                >
+                  <td className="p-4">
+                    <input type="checkbox" />
+                  </td>
+                  <td className="p-[10px]">{user.name}</td>
+                  <td className="p-[10px]">{user.title}</td>
+                  <td className="p-[10px]">{user.email}</td>
+                  <td className="p-[10px]">{user.mobile}</td>
+                  <td className="p-[10px]">{user.subscribe}</td>
+                  <td className="p-[10px]">
+                    <span className={`flex items-center gap-2 ${user.status.textColor}`}>
+                      <span className={`w-2 h-2 rounded-full ${user.status.color}`}></span>
+                      {user.status.label}
+                    </span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        
+        {/* This is the footer div */}
+        <div className="flex justify-between items-center mt-6 text-sm text-gray-600">
+          <div>Showing 1 to 5 of 5 entries</div>
+          <div className="flex items-center gap-2">
+            <img src={greatarr} className="w-4 h-4 cursor-pointer" />
+            <button className="w-6 h-6 rounded bg-blue-600 text-white text-sm">1</button>
+            <button className="w-6 h-6 rounded hover:bg-gray-200 text-sm">2</button>
+            <button className="w-6 h-6 rounded hover:bg-gray-200 text-sm">3</button>
+            <span>...</span>
+            <button className="w-6 h-6 rounded hover:bg-gray-200 text-sm">5</button>
+            <img src={smallarr} className="w-4 h-4 cursor-pointer" />
+          </div>
+        </div>
+      </div>
+    </div>
   );
 };
 
