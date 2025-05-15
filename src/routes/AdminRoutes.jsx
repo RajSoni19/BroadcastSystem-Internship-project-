@@ -20,7 +20,8 @@ import NotFound from '../pages/NotFound/NotFound';
 import BillingUsageSummary from '../pages/admin/Billing/BillingUsageSummary';
 import AddUser from '../pages/admin/AddUsers';
 import UserGrantPermission from '../pages/admin/UserGrantPermission';
-
+import ManageAdmin from '../pages/admin/ManageAdmin';
+import ManageUserBroadcast from '../pages/admin/ManageUserBroadcast';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -72,6 +73,12 @@ const AdminRoutes = () => {
                 {/* ----------------------------------------------------------------Manage Users Route--------------------------------------------------------------------- */}
 
                 <Route path="manage_users" element={<ManageUser />} />
+                
+                {/* ----------------------------------------------------------------Manage Admin Route--------------------------------------------------------------------- */}
+                <Route path="manage_admin" element={<ManageAdmin/>}/>
+
+                {/* ----------------------------------------------------------------Manage User Broadcast--------------------------------------------------------------------- */}
+                <Route path="manage_userbroadcast" element={<ManageUserBroadcast/>}/>
 
                 {/* -----------------------------------------------------------------Add Users Route---------------------------------------------------------------------- */}
                 <Route path='add_users' element={<AddUser/>}/>
