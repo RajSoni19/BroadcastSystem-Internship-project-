@@ -4,7 +4,7 @@ import CryptoJS from 'crypto-js';
 import { encryptData, decryptData } from './crypto';  
 
 const axiosInstance = axios.create({
-    baseURL: 'https://your-api.com/api', 
+    baseURL: import.meta.env.API_BASE_URL, 
     headers: {
         'Content-Type': 'application/json',
     },
