@@ -1,7 +1,17 @@
 import { ErrorMessage, Field, Form, Formik } from "formik";
 import { initialValues } from "../../../Formik/intialValues/ContactUs.intialValues";
 import { validationSchema } from "../../../Formik/validationSchema/ContactUs.validation";
+import { useEffect, useRef, useState } from "react";
 
+const countries = [
+  { code: "+1", country: "United States", flag: "🇺🇸" },
+  { code: "+44", country: "United Kingdom", flag: "🇬🇧" },
+  { code: "+91", country: "India", flag: "🇮🇳" },
+  { code: "+1", country: "Canada", flag: "🇨🇦" }, 
+  { code: "+61", country: "Australia", flag: "🇦🇺" },
+  { code: "+49", country: "Germany", flag: "🇩🇪" },
+
+];
 const ContactUsForm = () => {
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 

@@ -16,6 +16,9 @@ import RaiseQuery from '../pages/admin/RaiseQuery';
 import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
 import BillingUsageSummary from '../pages/admin/Billing/BillingUsageSummary';
+import AddUser from '../pages/admin/AddUsers';
+import UserGrantPermission from '../pages/admin/UserGrantPermission';
+
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -59,6 +62,12 @@ const AdminRoutes = () => {
                 {/* ----------------------------------------------------------------Manage Users Route--------------------------------------------------------------------- */}
 
                 <Route path="manage_users" element={<ManageUser />} />
+
+                {/* -----------------------------------------------------------------Add Users Route---------------------------------------------------------------------- */}
+                <Route path='add_users' element={<AddUser/>}/>
+
+                {/*-------------------------------------------------------------------User Grant Permission Route------------------------------------------------------------*/}
+                <Route path='user_grant' element={<UserGrantPermission/>}/>
 
             </Route>
         </Routes>

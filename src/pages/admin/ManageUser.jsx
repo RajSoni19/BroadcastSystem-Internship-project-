@@ -48,6 +48,32 @@ const users = [
     subscribe: 'Email',
     status: { label: 'Rejected', color: 'bg-red-500', textColor: 'text-red-600' },
   },
+  {
+    name: 'Livia Philips',
+    title: 'CTO',
+    email: 'james@gmail.com',
+    mobile: '+11234567890',
+    subscribe: 'WhatsApp',
+    status: { label: 'Rejected', color: 'bg-red-500', textColor: 'text-red-600' },
+  },
+  {
+    name: 'Skylar Carder',
+    title: 'Nurse',
+    email: 'brandon@yahoo.com',
+    mobile: '+11234567890',
+    subscribe: 'SMS',
+    status: { label: 'Enable', color: 'bg-green-500', textColor: 'text-green-600' },
+  },
+  {
+    name: 'Paityn Gouse',
+    title: 'Accountant',
+    email: 'cooper@gmail.com',
+    mobile: '+11234567890',
+    subscribe: 'SMS',
+    status: { label: 'Enable', color: 'bg-green-500', textColor: 'text-green-600' },
+  },
+  
+  
 ];
 
 // here the function starts 
@@ -79,9 +105,9 @@ const ManageUser = () => {
         <EntitySearch />
 
         {/* This is the table div started */}
-        <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">
+        <div className="relative w-full h-auto overflow-auto mt-4">
           <table className="w-full text-sm text-left text-gray-700">
-            <thead className="text-xs uppercase bg-gray-100 text-gray-600 border-b">
+            <thead className="text-xs font-Montserrat font-light  bg-gray text-black">
               <tr>
                 <th className="p-4">
                   <input type="checkbox" />
@@ -95,14 +121,21 @@ const ManageUser = () => {
                 <th className="p-4 flex items-center gap-1">
                   Subscribe <img src={udarrow} className="w-3 h-3" />
                 </th>
-                <th className="p-4">Status</th>
+                <th className="p-4">Status
+                  <img src={udarrow} className="w-3 h-3" />
+                </th>
+                <th className='p-4'>
+                  <div className="w-[20px] h-[20px] rounded-full border border-gray-400 flex items-center justify-center">
+                    <img className="w-[20px] h-[20px]" src={cdot} alt="dots" />
+                  </div>
+                </th>
               </tr>
             </thead>
             <tbody>
               {users.map((user, index) => (
                 <tr
                   key={index}
-                  className="bg-white border-b hover:bg-gray-50 text-sm"
+                  className="bg-white   text-sm even:bg-tabrow"
                 >
                   <td className="p-4">
                     <input type="checkbox" />
@@ -117,6 +150,11 @@ const ManageUser = () => {
                       <span className={`w-2 h-2 rounded-full ${user.status.color}`}></span>
                       {user.status.label}
                     </span>
+                  </td>
+                  <td className='p-4'>
+                    <div className="w-[20px] h-[20px] rounded-full border border-gray-400 flex items-center justify-center">
+                    <img className="w-[20px] h-[20px]" src={cdot} alt="dots" />
+                  </div>
                   </td>
                 </tr>
               ))}
