@@ -1,6 +1,6 @@
 import React from "react";
-import BillDetails from "../../components/admin/BillingComponents/BillDetails";
-import OrderSummery from "../../components/admin/BillingComponents/OrderSummery";
+import BillDetails from "../../components/admin/billingComponents/BillDetails";
+import OrderSummery from "../../components/admin/billingComponents/OrderSummery";
 
 function BillingOverview() {
   return (

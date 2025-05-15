@@ -1,6 +1,17 @@
-import { ErrorMessage, Field, Form, Formik } from "formik";
-import { initialValues } from "../../../Formik/intialValues/ContactUs.intialValues";
-import { validationSchema } from "../../../Formik/validationSchema/ContactUs.validation";
+import React, { useState, useRef, useEffect } from "react";
+import { Formik, Form, Field, ErrorMessage } from "formik";
+import { initialValues } from "../../../Formik/initialValues/ContactUs.intialValues"; 
+import { validationSchema } from "../../../Formik/validationSchema/ContactUs.validation"; 
+
+const countries = [
+  { code: "+1", country: "United States", flag: "🇺🇸" },
+  { code: "+44", country: "United Kingdom", flag: "🇬🇧" },
+  { code: "+91", country: "India", flag: "🇮🇳" },
+  { code: "+1", country: "Canada", flag: "🇨🇦" }, 
+  { code: "+61", country: "Australia", flag: "🇦🇺" },
+  { code: "+49", country: "Germany", flag: "🇩🇪" },
+
+];
 
 const ContactUsForm = () => {
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
@@ -24,7 +35,7 @@ const ContactUsForm = () => {
 
   const handleSubmit = (values, { resetForm }) => {
     const fullPhoneNumber = `${selectedCountry.code}${values.number}`;
-    console.log("Form Submitted:", { ...values, number: fullPhoneNumber });
+
     resetForm();
     setSelectedCountry(countries.find(c => c.code === initialValues.countryCode) || countries[0]); 
   };
@@ -36,6 +47,7 @@ const ContactUsForm = () => {
   };
 
   return (
+    <>
     <div className="px-8 pt-6 pb-8 w-full max-w-xl mx-auto">
       <h1 className="text-2xl font-semibold mb-1 font-family-montserrat">Contact Us</h1>
       <h2 className="text-base font-normal text-gray-font mb-4 font-family-montserrat">
@@ -52,13 +64,13 @@ const ContactUsForm = () => {
             {/*--------------------Name----------------------------*/}
             <div className="flex flex-col">
               <label htmlFor="name" className="font-medium mb-1 font-family-montserrat">
-                Name <span className="text-red-500">*</span>
+                Name <span className="text-red-500 ">*</span>
               </label>
               <Field
                 type="text"
                 id="name"
                 name="name"
-                className="p-2 border border-gray-400 rounded bg-gray focus:outline-none focus:ring-2 focus:ring-blue-500 font-family-montserrat" 
+                className="p-2 border border-gray-400 rounded bg-gray focus:outline-none focus:ring-2 focus:ring-blue-500 font-family-montserrat " 
                 placeholder="Enter your name"
               />
               <ErrorMessage name="name" component="div" className="text-red-500 text-sm mt-1" />
@@ -154,6 +166,7 @@ const ContactUsForm = () => {
         
       </Formik>
     </div>
+    </>
   );
 };
 
