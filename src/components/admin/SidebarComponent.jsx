@@ -51,7 +51,7 @@ const SidebarComponent = () => {
 
                             {/*---------------------------------------------------------------- Label for the navigation item ----------------------------------------------------------------*/}
 
-                            <span className="text-xl font-family-montserrat">{item.label}</span>
+                            <span className="text-xl font-Montserrat">{item.label}</span>
                         </div>
                     );
                 })}

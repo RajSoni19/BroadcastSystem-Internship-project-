@@ -13,7 +13,7 @@ const TopBarComponent = () => {
 
                 {/* ---------------------------------------------------------------- Div for Total Balance & Add Balance ---------------------------------------------------------------- */}
 
-                <div className='bg-lightGreen flex font-family-montserrat font-semibold items-center text-base py-2 px-4 rounded-[50px]'>
+                <div className='bg-lightGreen flex font-Montserrat font-semibold items-center text-base py-2 px-4 rounded-[50px]'>
                     <div className='w-2 h-2 rounded-full bg-green mr-[5px]' />
                     <p className='text-green'>Total Balance: $5.00</p>
                     <Link to={"/"} className='ml-6 underline text-tertiary'>Add Balance</Link>
@@ -22,7 +22,7 @@ const TopBarComponent = () => {
                 {/* ---------------------------------------------------------------- Center Logo ---------------------------------------------------------------- */}
 
                 <div className="flex items-center">
-                    <p className='font-family-montserrat font-semibold text-4xl'>UChatGlobal</p>
+                    <p className='font-Montserrat font-semibold text-4xl'>UChatGlobal</p>
                 </div>
 
                 {/* ---------------------------------------------------------------- Right Profile Section ---------------------------------------------------------------- */}
@@ -40,9 +40,9 @@ const TopBarComponent = () => {
                     {/*---------------------------------------------------------------- User Info ----------------------------------------------------------------*/}
 
                     <div className="text-left flex flex-col gap-1">
-                        <p className="font-semibold font-family-montserrat text-lg">Tiana Levin</p>
-                        <p className="text-gray-500  font-family-montserrat text-sm">Super Admin</p>
-                        <p className="text-gray-400 font-family-montserrat text-sm">ID: 1234</p>
+                        <p className="font-semibold font-Montserrat text-lg">Tiana Levin</p>
+                        <p className="text-gray-500  font-Montserrat text-sm">Super Admin</p>
+                        <p className="text-gray-400 font-Montserrat text-sm">ID: 1234</p>
                     </div>
                 </div>
             </div>

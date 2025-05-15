@@ -6,7 +6,7 @@ function BillingOverview() {
   return (
     <>
       <div>
-        <div className="flex justify-start mt-6 ml-4 text-2xl font-family-montserrat font-medium">Billing</div>
+        <div className="flex justify-start mt-6 ml-4 text-2xl font-Montserrat font-medium">Billing</div>
         <div className="flex">
             <BillDetails />
             <OrderSummery />

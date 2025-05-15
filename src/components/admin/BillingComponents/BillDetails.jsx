@@ -27,8 +27,8 @@ function BillDetails() {
       
       {/* --------------------------------Current Balance Display------------------------------- */}
       <div className="">
-        <h2 className="text-2xl font-bold font-family-montserrat">Current Balance</h2>
-        <p className="text-4xl font-bold text-green font-family-montserrat">$ 5.00</p>
+        <h2 className="text-2xl font-bold font-Montserrat">Current Balance</h2>
+        <p className="text-4xl font-bold text-green font-Montserrat">$ 5.00</p>
       </div>
       
       {/* ------------------------------Add Account Balance Form--------------------------------- */}
@@ -41,18 +41,18 @@ function BillDetails() {
           {({ errors, touched }) => (
             <div>
               <div className="mb-1">
-                <label htmlFor="balance" className="block text-black font-medium  font-family-montserrat">
+                <label htmlFor="balance" className="block text-black font-medium  font-Montserrat">
                   Add Account Balance
                 </label>
                 <div className="relative">
-                  <span className="absolute left-3 top-3 text-black font-family-montserrat">$</span>
+                  <span className="absolute left-3 top-3 text-black font-Montserrat">$</span>
                   <Field
                     name="balance"
                     type="text"
                     className="w-full  border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-tertiary text-lg"
                   />
                 </div>
-                <p className="text-sm text-black font-family-montserrat">
+                <p className="text-sm text-black font-Montserrat">
                   Enter an amount between $20 and $2,000
                 </p>
                 <ErrorMessage
@@ -71,7 +71,7 @@ function BillDetails() {
         <div className="text-tertiary">
           <img src={i1} alt="" />
         </div>
-        <p className="text-black font-family-montserrat">
+        <p className="text-black font-Montserrat">
           You'll be charged $ 10.00 immediately. Afterwards, you'll be charged $ 10.00/month in addition to the usage of your account. 
           <a href="#" className="text-tertiary ml-1 hover:underline">Learn more</a>
         </p>
@@ -80,8 +80,8 @@ function BillDetails() {
       {/* -------------------------------Payment Buttons --------------------------------------*/}
       <div className="flex flex-col">
         <button className="flex items-center justify-center bg-tertiary text-white rounded hover:bg-tertiary transition">
-          <span className="text-xl font-bold font-family-montserrat">PayPal</span>
-          <span className="ml-2 text-lg font-family-montserrat">Subscribe</span>
+          <span className="text-xl font-bold font-Montserrat">PayPal</span>
+          <span className="ml-2 text-lg font-Montserrat">Subscribe</span>
         </button>
         <button className="flex items-center justify-center bg-gray-800 text-white py-3 rounded hover:bg-gray-900 transition">
           <img src={i1} alt="" />
@@ -90,7 +90,7 @@ function BillDetails() {
       </div>
       
       {/* -------------------------------Powered by PayPal Footer---------------------------------- */}
-      <div className="text-center text-black text-sm font-family-montserrat">
+      <div className="text-center text-black text-sm font-Montserrat">
         Powered by PayPal
       </div>
     </div>
@@ -131,8 +131,8 @@ export default BillDetails;
 
 //       {/* Current Balance */}
 //       <div className="mb-8">
-//         <h2 className="text-2xl font-bold mb-2 font-family-montserrat">Current Balance</h2>
-//         <p className="text-4xl font-bold text-green font-family-montserrat">$ 5.00</p>
+//         <h2 className="text-2xl font-bold mb-2 font-Montserrat">Current Balance</h2>
+//         <p className="text-4xl font-bold text-green font-Montserrat">$ 5.00</p>
 //       </div>
 
 //       {/* Add Account Balance */}
@@ -150,7 +150,7 @@ export default BillDetails;
 //         {/* Floating Label */}
 //         <label
 //           htmlFor="balance"
-//           className={`absolute left-3 transition-all duration-200 font-family-montserrat text-black bg-white z-10
+//           className={`absolute left-3 transition-all duration-200 font-Montserrat text-black bg-white z-10
 //             ${values.balance ? 'text-xs -top-2 px-1' : 'top-3.5 text-lg'}`}
 //         >
 //           Add Account Balance
@@ -169,11 +169,11 @@ export default BillDetails;
 //           value={values.balance}
 //           onChange={handleChange}
 //           onBlur={handleBlur}
-//           className="w-full h-[48px] pl-8 pr-3 pt-1 pb-1 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-tertiary text-lg font-family-montserrat"
+//           className="w-full h-[48px] pl-8 pr-3 pt-1 pb-1 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-tertiary text-lg font-Montserrat"
 //         />
 //       </div>
 
-//       <p className="text-sm text-black mt-1 font-family-montserrat">
+//       <p className="text-sm text-black mt-1 font-Montserrat">
 //         Enter an amount between $20 and $2,000
 //       </p>
 
@@ -192,7 +192,7 @@ export default BillDetails;
 //         <div className="text-tertiary mr-2 mt-1 shrink-0">
 //           <img src={i1} alt="info icon" className="w-5 h-5 mt-1" />
 //         </div>
-//         <p className="text-black font-family-montserrat">
+//         <p className="text-black font-Montserrat">
 //           You'll be charged $10.00 immediately. Afterwards, you'll be charged $10.00/month in addition to the usage of your account.
 //           <a href="#" className="text-tertiary ml-1 hover:underline">Learn more</a>
 //         </p>
@@ -201,19 +201,19 @@ export default BillDetails;
 //       {/* Payment Buttons */}
 //       <div className="flex flex-col gap-4 mb-6">
 //         <button className="flex items-center justify-center bg-tertiary text-white py-3 rounded hover:bg-tertiary-dark transition">
-//           <span className="text-xl font-bold font-family-montserrat">PayPal</span>
-//           <span className="ml-2 text-lg font-family-montserrat">Subscribe</span>
+//           <span className="text-xl font-bold font-Montserrat">PayPal</span>
+//           <span className="ml-2 text-lg font-Montserrat">Subscribe</span>
 //         </button>
 //         <button className="flex items-center justify-center gap-2 bg-gray-800 text-white py-3 rounded hover:bg-gray-900 transition">
 //           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-6 h-6 mr-2">
 //             <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 002.25-2.25V6.75A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25v10.5A2.25 2.25 0 004.5 19.5z" />
 //           </svg>
-//           <span className="text-lg font-family-montserrat">Debit or Credit Card</span>
+//           <span className="text-lg font-Montserrat">Debit or Credit Card</span>
 //         </button>
 //       </div>
 
 //       {/* Footer */}
-//       <div className="text-center text-black text-sm mb-8 font-family-montserrat">
+//       <div className="text-center text-black text-sm mb-8 font-Montserrat">
 //         Powered by PayPal
 //       </div>
 //     </div>

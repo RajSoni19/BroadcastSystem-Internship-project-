@@ -82,7 +82,7 @@ const RaiseQueryForm = () => {
             </div>
 
 
-            <div className="flex flex-col items-center justify-center font-family-montserrat font-normal border-2 border-dashed rounded text-center text-grey">
+            <div className="flex flex-col items-center justify-center font-Montserrat font-normal border-2 border-dashed rounded text-center text-grey">
              <img src={vector} alt="" />
               <span className="block text-xs mb-[calc(4px)]">jpg, .png, .bmp, .gif, .doc, .docx, .xls, .xlsx, .csv, .zip, .txt, .pdf, .mp3, .mp4</span>
               <span className="font-bold">Drag & Drop or <span className="text-primary cursor-pointer">Browse</span></span>
