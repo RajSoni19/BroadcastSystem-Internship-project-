@@ -7,7 +7,7 @@ import SelectTemplate from '../SelectTemplate'
 
 const TemplateTable = () => {
   return (
-    <div className='bg-white'>
+    <div className='bg-white p-[20px]'>
         <div className='flex flex-row place-content-between '>
             <SelectTemplate/>
             <AddTemplate/>  
