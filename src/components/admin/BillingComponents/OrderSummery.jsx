@@ -7,7 +7,7 @@ function OrderSummary() {
       <div className=" bg-liteblue relative w-full h-full  p-6 rounded-r-lg overflow-hidden">
         {/* Order Summary Header */}
         <div className="mb-6 mt-3">
-          <h2 className="text-3xl font-bold text-black font-family-montserrat">
+          <h2 className="text-3xl font-bold text-black font-Montserrat">
             Order Summary
           </h2>
         </div>
@@ -15,27 +15,27 @@ function OrderSummary() {
         {/* Account Balance & Recurring Charges */}
         <div className="space-y-3 mb-6">
           <div className="flex justify-between items-center">
-            <p className="text-lg text-gray-700 font-family-montserrat">
+            <p className="text-lg text-gray-700 font-Montserrat">
               Account Balance
             </p>
-            <p className="text-lg font-medium font-family-montserrat">
+            <p className="text-lg font-medium font-Montserrat">
               $ 20.00
             </p>
           </div>
 
           <div className="flex justify-between items-center">
             <div className="flex items-center">
-              <p className="text-lg text-gray-700 font-family-montserrat">
+              <p className="text-lg text-gray-700 font-Montserrat">
                 Recurring Charges
               </p>
               <a
                 href="#"
-                className="text-tertiary ml-2 text-sm font-family-montserrat"
+                className="text-tertiary ml-2 text-sm font-Montserrat"
               >
                 Learn More
               </a>
             </div>
-            <p className="text-lg font-medium font-family-montserrat">
+            <p className="text-lg font-medium font-Montserrat">
               $ 10.00
             </p>
           </div>
@@ -46,10 +46,10 @@ function OrderSummary() {
 
         {/* Total */}
         <div className="flex justify-between items-center mt-6">
-          <p className="text-2xl font-bold text-black font-family-montserrat">
+          <p className="text-2xl font-bold text-black font-Montserrat">
             Total
           </p>
-          <p className="text-2xl font-bold text-black font-family-montserrat">
+          <p className="text-2xl font-bold text-black font-Montserrat">
             $ 30.00
           </p>
         </div>

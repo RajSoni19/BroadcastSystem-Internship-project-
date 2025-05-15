@@ -49,8 +49,8 @@ const ContactUsForm = () => {
   return (
     <>
     <div className="px-8 pt-6 pb-8 w-full max-w-xl mx-auto">
-      <h1 className="text-2xl font-semibold mb-1 font-family-montserrat">Contact Us</h1>
-      <h2 className="text-base font-normal text-gray-font mb-4 font-family-montserrat">
+      <h1 className="text-2xl font-semibold mb-1 font-Montserrat">Contact Us</h1>
+      <h2 className="text-base font-normal text-gray-font mb-4 font-Montserrat">
         Any question or remark? Just write us a message!
       </h2>
 
@@ -78,14 +78,14 @@ const ContactUsForm = () => {
 
             {/*-----------------------------------Email-----------------------------------*/}
             <div className="flex flex-col">
-              <label htmlFor="email" className="text-sm font-medium mb-1 font-family-montserrat">
+              <label htmlFor="email" className="text-sm font-medium mb-1 font-Montserrat">
                 Email <span className="text-red-500">*</span>
               </label>
               <Field
                 type="email"
                 id="email"
                 name="email"
-                className="p-2 border border-gray-400 rounded bg-gray focus:outline-none focus:ring-2 focus:ring-blue-500 font-family-montserrat"
+                className="p-2 border border-gray-400 rounded bg-gray focus:outline-none focus:ring-2 focus:ring-blue-500 font-Montserrat"
                 placeholder="Enter your email"
               />
               <ErrorMessage name="email" component="div" className="text-red-500 text-sm mt-1" />
@@ -93,7 +93,7 @@ const ContactUsForm = () => {
 
             {/*-----------------------------------Contact Number-----------------------------------*/}
             <div className="flex flex-col">
-              <label htmlFor="number" className="text-sm font-medium mb-1 font-family-montserrat">
+              <label htmlFor="number" className="text-sm font-medium mb-1 font-Montserrat">
                 Contact No. <span className="text-red-500">*</span>
               </label>
               <div className="flex relative" ref={dropdownRef}> 
@@ -101,7 +101,7 @@ const ContactUsForm = () => {
                   className="flex items-center px-3 bg-gray border border-r-0 border-gray-400 rounded-l cursor-pointer min-w-[80px] justify-between" 
                   onClick={() => setIsDropdownOpen(!isDropdownOpen)}
                 >
-                  <span className="font-family-montserrat text-sm flex items-center">
+                  <span className="font-Montserrat text-sm flex items-center">
                     {selectedCountry.flag} {selectedCountry.code}
                   </span>
                   
@@ -133,7 +133,7 @@ const ContactUsForm = () => {
                   type="tel"
                   id="number"
                   name="number" 
-                  className="flex-1 p-2 border border-gray-400 rounded-r bg-gray focus:outline-none focus:ring-2 focus:ring-blue-500 font-family-montserrat"
+                  className="flex-1 p-2 border border-gray-400 rounded-r bg-gray focus:outline-none focus:ring-2 focus:ring-blue-500 font-Montserrat"
                 />
               </div>
               <ErrorMessage name="number" component="div" className="text-red-500 text-sm mt-1" />
@@ -141,7 +141,7 @@ const ContactUsForm = () => {
 
             {/*---------------------------------------Message----------------------------------------*/}
             <div className="flex flex-col mb-[5%]">
-              <label htmlFor="message" className="text-sm font-medium mb-1 font-family-montserrat">
+              <label htmlFor="message" className="text-sm font-medium mb-1 font-Montserrat">
                 Message <span className="text-red-500">*</span>
               </label>
               <Field
@@ -149,7 +149,7 @@ const ContactUsForm = () => {
                 id="message"
                 name="message"
                 rows="4"
-                className="p-2 border bg-gray border-gray-400 rounded resize-none font-family-montserrat focus:outline-none focus:ring-1 focus:tertiary"
+                className="p-2 border bg-gray border-gray-400 rounded resize-none font-Montserrat focus:outline-none focus:ring-1 focus:tertiary"
                 placeholder="Your message"
               />
               <ErrorMessage name="message" component="div" className="text-red-500 text-sm mt-1" />
@@ -158,7 +158,7 @@ const ContactUsForm = () => {
             {/*-----------------------------------Send-----------------------------------*/}
             <button
               type="submit"
-              className="bg-tertiary text-white font-semibold py-2 font-family-montserrat rounded transition-all"
+              className="bg-tertiary text-white font-semibold py-2 font-Montserrat rounded transition-all"
             >
               Send
             </button>

@@ -4,13 +4,13 @@ const Pagination = () => {
   return (
     <div className="flex items-center justify-between px-4 py-3">
       {/* -------------------------------------------Left Text-------------------------- */}
-      <div className="text-[16px] text-graypagination font-family-montserrat" >
+      <div className="text-[16px] text-graypagination font-Montserrat" >
 
         Showing 1 to 5 of 5 entries
       </div>
 
       {/* -------------------------------------------Pagination----------------------------- */}
-      <div className="flex items-center gap-[31.83px] font-family-montserrat">
+      <div className="flex items-center gap-[31.83px] font-Montserrat">
         <button className="text-blue  ">
             &lt;
         </button>
