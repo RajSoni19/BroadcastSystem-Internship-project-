@@ -1,6 +1,4 @@
-// export const RaiseQuery{
-//     initailVa
-// }
+/*********Initial values for Raise Query Form********** */
 
 export const invalues = {
     name: '',

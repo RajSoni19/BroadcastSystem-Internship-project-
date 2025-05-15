@@ -8,13 +8,13 @@ import AdminLayout from '../layouts/AdminLayout';
 
 // ---------------------------------------------------------------- Pages ----------------------------------------------------------------
 
+import BillingOverview from '../pages/admin/BillingOverview';
 import ContactUs from '../pages/admin/ContactUs';
 import Dashboard from '../pages/admin/Dashboard';
 import ManageUser from '../pages/admin/ManageUser';
 import RaiseQuery from '../pages/admin/RaiseQuery';
 import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
-import BillingOverview from '../pages/admin/BillingOverview';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -33,16 +33,21 @@ const AdminRoutes = () => {
                 {/* ---------------------------------------------------------------- Dashboard Route ---------------------------------------------------------------- */}
 
                 <Route path="dashboard" element={<Dashboard />} />
+
+                {/* ---------------------------------------------------------------- Raise Query  Route ---------------------------------------------------------------- */}
+
                 <Route path='raise-query' element={<RaiseQuery />} />
 
-                {/* ---------------------------------------------------------------- Catch-All / 404 Route ---------------------------------------------------------------- */}
-
                 {/* ---------------------------Billing-Overview Route-------------------------- */}
-                <Route path="billing" element={<BillingOverview/>} />
+
+                <Route path="billing" element={<BillingOverview />} />
+
+                {/* ---------------------------------------------------------------- Catch-All / 404 Route ---------------------------------------------------------------- */}
 
                 <Route path="*" element={<NotFound />} />
 
                 {/*---------------------------------------------------------------------Templates--------------------------------------------------------------------------------------*/}
+
                 <Route path="templates" element={<Templates />} />
 
                 {/* ---------------------------------------------------------------- Contact Us Route ---------------------------------------------------------------- */}

@@ -1,5 +1,7 @@
+/*******import yup library******** */
 import * as Yup from 'yup'
 
+/*******Code for Validation of Raise Query Form********* */
 export const validation = Yup.object({
     name: Yup.string().min(2, 'Name must be at least 2 characters').required('Enter your name'),
     email: Yup.string().email('Invalid email').required('Enter your email'),
