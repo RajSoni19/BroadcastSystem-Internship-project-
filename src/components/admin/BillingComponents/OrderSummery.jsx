@@ -1,10 +1,10 @@
 import React from "react";
-import i1 from "../../../assets/images/circle.png";
-
+import bigCircle from '../../../assets/images/bigCircle.png'
+import smallCircle from '../../../assets/images/smallCircle.png'
 function OrderSummary() {
   return (
     <>
-      <div className=" bg-liteblue p-6 rounded-lg  overflow-hidden">
+      <div className=" bg-liteblue relative w-full h-full  p-6 rounded-r-lg overflow-hidden">
         {/* Order Summary Header */}
         <div className="mb-6 mt-3">
           <h2 className="text-3xl font-bold text-black font-family-montserrat">
@@ -54,12 +54,17 @@ function OrderSummary() {
           </p>
         </div>
 
-        <div className="">
-          <img src={i1} alt="Abc" />
-        </div>
+        {/* <div className="flex flex-col justify-between">
+        </div> */}
+
+        <img src={bigCircle} alt="Abc" className="absolute -right-4 h-[60%] mt-10" />
+        <img src={smallCircle} alt="Abc" className="absolute bottom-0 -left-1" />
+
+
       </div>
     </>
   );
 }
 
 export default OrderSummary;
+

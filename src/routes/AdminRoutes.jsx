@@ -8,13 +8,14 @@ import AdminLayout from '../layouts/AdminLayout';
 
 // ---------------------------------------------------------------- Pages ----------------------------------------------------------------
 
-import BillingOverview from '../pages/admin/BillingOverview';
+import BillingOverview from '../../src/pages/admin/Billing/BillingOverview';
 import ContactUs from '../pages/admin/ContactUs';
 import Dashboard from '../pages/admin/Dashboard';
 import ManageUser from '../pages/admin/ManageUser';
 import RaiseQuery from '../pages/admin/RaiseQuery';
 import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
+import BillingUsageSummary from '../pages/admin/Billing/BillingUsageSummary';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -41,6 +42,7 @@ const AdminRoutes = () => {
                 {/* ---------------------------Billing-Overview Route-------------------------- */}
 
                 <Route path="billing" element={<BillingOverview />} />
+                <Route path="billing-usage-summary" element={<BillingUsageSummary />} />
 
                 {/* ---------------------------------------------------------------- Catch-All / 404 Route ---------------------------------------------------------------- */}
 
