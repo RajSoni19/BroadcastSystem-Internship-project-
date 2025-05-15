@@ -4,6 +4,7 @@ import arrow from '../../assets/icons/Vector.svg';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
+import cdot from '../../assets/icons/table_three_dot.svg';
 
 // This are the array of objects of users in the table 
 const users = [
