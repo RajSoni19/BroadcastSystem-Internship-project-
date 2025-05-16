@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import UpArrow from '../../../assets/icons/uparrow.png';
 import DownArrow from '../../../assets/icons/downarrow.png';
-import vector from '../../../assets/icons/vector.png';
+import VectorIcon from '../../../assets/icons/vector.png';
 
 function BillTable() {
   const [showChannels, setShowChannels] = useState(true);
@@ -9,86 +9,85 @@ function BillTable() {
   const [showEmail, setShowEmail] = useState(true);
 
   return (
-    <div className="border rounded-lg bg-white text-sm text-gray-800 overflow-hidden">
-      {/* Header */}
-      <div className="grid grid-cols-4 bg-gray-100 p-4 font-semibold border-b">
+    <div className="rounded-b-lg bg-white text-sm text-black overflow-hidden mt-8 font-family-Montserrat">
+      {/*--------------------------------------- Table Header -----------------------------------------*/}
+      <div className="grid grid-cols-4 bg-[#F5F5F5] px-4 py-3 font-semibold border-b items-center ">
         <div>Services</div>
         <div>Units</div>
         <div>Quantity</div>
         <div className="text-right">Cost</div>
       </div>
 
-      {/* All Services Total */}
-      <div className="grid grid-cols-4 p-4 font-bold border-b">
+      {/*--------------------------------------------------- All Services Total----------------------------------------- */}
+      <div className="grid grid-cols-4 px-4 py-3 font-bold border-b items-center">
         <div>All Services Total</div>
         <div></div>
         <div></div>
         <div className="text-right">$123.00</div>
       </div>
 
-      {/* Recurring Charges */}
-      <div className="grid grid-cols-4 p-4 border-b">
+      {/*--------------------------------------------- Recurring Charges------------------------------------------------- */}
+      <div className="grid grid-cols-4 px-4 py-3 border-b items-center">
         <div className="flex items-center gap-1">
           Recurring Charges
-          <img
-            src={vector}
-            alt="info"
-            className="h-4 w-4 object-contain text-blue-500"
-          />
+          <img src={VectorIcon} alt="info" className="h-4 w-4 object-contain" />
         </div>
         <div></div>
         <div></div>
         <div className="text-right">$10.00</div>
       </div>
 
-      {/* Channels */}
+      {/* ----------------------------------------------Channels Section------------------------------------------------ */}
       <div
-        className="flex justify-between items-center p-4 border-b cursor-pointer hover:bg-gray-50"
+        className="grid grid-cols-4 px-4 py-3 border-b cursor-pointer hover:bg-litegray items-center"
         onClick={() => setShowChannels(!showChannels)}
       >
-        <span className="font-medium">Channels</span>
-        <img
-          src={showChannels ? UpArrow : DownArrow}
-          alt="toggle"
-          className="h-4 w-4 object-contain"
-        />
+        <div className="flex items-center gap-2 font-medium">
+          Channels
+          <img
+            src={showChannels ? UpArrow : DownArrow}
+            alt="toggle"
+            className="h-4 w-4 object-contain"
+          />
+        </div>
+        <div></div>
+        <div></div>
+        <div></div>
       </div>
 
-      {/* Nested: Messages and Email */}
       {showChannels && (
         <>
-          {/* Messages */}
+          {/* -----------------------------------------Messages Section----------------------------------------- */}
           <div
-            className="flex justify-between items-center px-8 py-3 border-b cursor-pointer hover:bg-gray-50"
+            className="grid grid-cols-4 px-4.5 py-3 border-b cursor-pointer hover:bg-litegray items-center"
             onClick={() => setShowMessages(!showMessages)}
           >
-            <span className="font-medium">Messages</span>
-            <img
-              src={showMessages ? UpArrow : DownArrow}
-              alt="toggle"
-              className="h-4 w-4 object-contain"
-            />
+            <div className="flex items-center gap-2 font-medium">
+              Messages
+              <img
+                src={showMessages ? UpArrow : DownArrow}
+                alt="toggle"
+                className="h-4 w-4 object-contain"
+              />
+            </div>
+            <div></div>
+            <div></div>
+            <div></div>
           </div>
 
           {showMessages && (
             <>
-              {/* SMS/MMS Channel */}
-              <div className="grid grid-cols-4 px-12 py-3 border-b">
+              <div className="grid grid-cols-4 px-4.5 py-3 border-b items-center">
                 <div className="flex items-center gap-1">
                   SMS/MMS Channel
-                  <img
-                    src={vector}
-                    alt="info"
-                    className="h-4 w-4 object-contain"
-                  />
+                  <img src={VectorIcon} alt="info" className="h-4 w-4" />
                 </div>
                 <div>Segments</div>
                 <div>1300</div>
                 <div className="text-right">$71.50</div>
               </div>
 
-              {/* WhatsApp Channel */}
-              <div className="grid grid-cols-4 px-12 py-3 border-b">
+              <div className="grid grid-cols-4 px-4.5 py-3 border-b items-center">
                 <div>WhatsApp Channel</div>
                 <div>Messages</div>
                 <div>50</div>
@@ -97,21 +96,26 @@ function BillTable() {
             </>
           )}
 
-          {/* Email */}
+          {/*----------------------------------------- Email Section----------------------------------------- */}
           <div
-            className="flex justify-between items-center px-8 py-3 border-b cursor-pointer hover:bg-gray-50"
+            className="grid grid-cols-4 px-4.5 py-3 border-b cursor-pointer hover:bg-litegray items-center"
             onClick={() => setShowEmail(!showEmail)}
           >
-            <span className="font-medium">Email</span>
-            <img
-              src={showEmail ? UpArrow : DownArrow}
-              alt="toggle"
-              className="h-4 w-4 object-contain"
-            />
+            <div className="flex items-center gap-2 font-medium">
+              Email
+              <img
+                src={showEmail ? UpArrow : DownArrow}
+                alt="toggle"
+                className="h-4 w-4 object-contain"
+              />
+            </div>
+            <div></div>
+            <div></div>
+            <div></div>
           </div>
 
           {showEmail && (
-            <div className="grid grid-cols-4 px-12 py-3 border-b">
+            <div className="grid grid-cols-4 px-4.5 py-3 border-b items-center">
               <div>Email Channel</div>
               <div>Email</div>
               <div>2000</div>

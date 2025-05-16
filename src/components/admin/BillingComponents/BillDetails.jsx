@@ -17,12 +17,10 @@ const billingSchema = Yup.object().shape({
 function BillDetails() {
   const [focused, setFocused] = useState(false);
 
-
-
   return (
     <div className="w-full rounded-l-lg bg-white p-4.5 flex flex-col gap-10 h-full">
       {/* --------------------------------------Three Button Navigation-------------------------- */}
-      <div className="flex gap-4 mb-8">
+      <div className="flex gap-4">
         <Buttons content="Usage Summary" />
         <Buttons content="Pricing" />
         <Buttons content="Payment History" />
