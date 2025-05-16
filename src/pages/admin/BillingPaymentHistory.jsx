@@ -71,39 +71,39 @@ const BillingPaymentHistory = () => {
       <div className="text-2xl font-medium mb-4">Payment History</div>
 
       {/*----------------------Main white page----------------------*/}
-      <div className="bg-white shadow rounded-lg p-4 space-y-4">
+      <div className="bg-white shadow-xl rounded-lg  w-full flex flex-col gap-3 h-[72vh] overflow-y-auto">
         <div className="flex flex-col">
 
           {/*----------------------Container1----------------------*/}
-          <div className="flex flex-wrap items-center justify-between gap-4 w-full">
-            <div className="flex gap-20">
+          <div className="flex flex-wrap items-center justify-between p-[1%] gap-4 w-full">
+            <div className="flex gap-4 items-center">
 
               
               <div className="flex gap-4">
                 {/*----------------------Start Date----------------------*/}
                 <fieldset className="border rounded px-3 pt-1 pb-2 w-90">
-                <legend className="text-xs text-gray-500 px-1">
+                <legend className="text-s text-gray-500 px-1">
                   Start Date
                 </legend>
-                <input type="date" className="w-full outline-none text-sm" />
+                <input type="date" className="w-full uppercase outline-none text-base text-grey-font " />
                 </fieldset>
 
                 {/*----------------------End Date----------------------*/}
                 <fieldset className="border rounded px-3 pt-1 pb-2 w-90">
-                <legend className="text-xs text-gray-500 px-1">End Date</legend>
-                <input type="date" className="w-full outline-none text-sm" />
+                <legend className="text-s text-gray-500 px-1">End Date</legend>
+                <input type="date" className="w-full outline-none uppercase text-base text-grey-font " />
                 </fieldset>
               </div>
 
               {/*----------------------Apply Button----------------------*/}
-              <button className="bg-blue text-white px-5 h-12 mt-3 rounded text-sm ">
+              <button className="bg-blue text-white px-5 py-[1.2%] mt-[12px] rounded text-lg ">
                 Apply Filters
               </button>
             </div>
           </div>
 
           {/*----------------------Container2-----------------------*/}
-          <div>
+          <div className="mt-2 p-[1%]">
             <EntitySearch />
           </div>
 
@@ -111,12 +111,12 @@ const BillingPaymentHistory = () => {
 
         {/*----------------------Continer3 (Table)----------------------*/}
         <div>
-          <table className="w-full text-sm text-left text-gray-700">
-            <thead className="text-xs uppercase bg-gray-100 text-gray-600">
+          <table className="w-full text-sm text-left mt-6">
+            <thead className="text-lg bg-gray-100 text-black-500">
               <tr>
 
                 {/*----------------------Table Column Name----------------------*/}
-                <th className="p-4">
+                <th className="p-4 pr-2">
                   User ID <img src={udarrow} className="inline w-3 h-3 ml-1" />
                 </th>
                 <th className="p-4">
@@ -137,14 +137,14 @@ const BillingPaymentHistory = () => {
             {/*----------------------Table Body----------------------*/}
             <tbody>
               {data.map((item, index) => (
-                <tr key={index} className="even:bg-tabrow hover:bg-gray-100">
+                <tr key={index} className="even:bg-tabrow hover:bg-gray-300 text-lg text-black-500">
                   <td className="p-4">{item.userId}</td>
                   <td className="p-4">{item.date}</td>
                   <td className="p-4">{item.amount}</td>
                   <td className="p-4">
                     <span className="flex items-center gap-2">
                       <span
-                        className={`w-2 h-2 rounded-full ${item.status.color}`}
+                        className={`w-3 h-3 rounded-full ${item.status.color}`}
                       ></span>
                       {item.status.label}
                     </span>
@@ -157,9 +157,9 @@ const BillingPaymentHistory = () => {
         </div>
 
         {/*----------------------White page footer section----------------------*/}
-        <div className="flex justify-between items-center text-sm text-gray-600">
-          <div>Showing 1 to 5 of 5 entries</div>
-          <div className="flex items-center gap-2">
+        <div className="flex justify-between items-center text-base p-[1%] text-gray-600 mt-2">
+          <div className="text-base">Showing 1 to 5 of 5 entries</div>
+          <div className="flex items-center gap-8">
             <img src={greatarr} className="w-4 h-4 cursor-pointer" />
             <button className="w-6 h-6 rounded bg-blue-600 text-white">
               1
