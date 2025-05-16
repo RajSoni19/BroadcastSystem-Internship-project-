@@ -1,8 +1,13 @@
 import React from 'react'
+import LandingPageComponent from '../../components/website/landingPage/LandingPageComponent'
+import Header from '../../components/website/Header'
 
 const LandingPage = () => {
   return (
-    <div>LandingPage</div>
+    <div>
+      <Header/>
+      <LandingPageComponent/>
+    </div>
   )
 }
 
