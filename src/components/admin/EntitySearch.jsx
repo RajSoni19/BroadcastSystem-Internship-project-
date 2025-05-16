@@ -1,5 +1,4 @@
 import React from 'react';
-
 const EntitySearch = () => {
   return (
     <div className="flex items-end justify-between gap-6 mt-2">
@@ -24,5 +23,4 @@ const EntitySearch = () => {
     </div>
   );
 };
-
 export default EntitySearch;

@@ -15,7 +15,7 @@ const AddUsers = () => {
                   <p className="text-sm font-medium">Back</p>
                 </div>
               </div>
-
+              
         {/* This is the div of the white container */}
          <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
                 <AddUsersForm/>
@@ -37,14 +37,13 @@ const AddUsers = () => {
                   </div>
                 </div>
                 <div className=' fixed justify-end right-18 bottom-6  flex gap-[20px]'>
-  <button className='text-lg font-bold font-Montserrat text-white px-[40px] py-[13px] bg-tertiary rounded-[5px]'>
-    Add User
-  </button>
-  <button className='text-lg font-bold font-Montserrat text-tertiary px-[40px] py-[13px] bg-white rounded-[5px] border-[1.5px] border-tertiary'>
-    Cancel
-  </button>
-</div>
-
+                  <button className='text-lg font-bold font-Montserrat text-white px-[40px] py-[13px] bg-tertiary rounded-[5px]'>
+                    Add User
+                  </button>
+                  <button className='text-lg font-bold font-Montserrat text-tertiary px-[40px] py-[13px] bg-white rounded-[5px] border-[1.5px] border-tertiary'>
+                    Cancel
+                  </button>
+                </div>
             </div>     
         </div>
     </>

@@ -17,6 +17,7 @@ import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
 import AddUser from '../pages/admin/AddUsers';
 import UserGrantPermission from '../pages/admin/UserGrantPermission';
+import SubsUnsun from '../pages/admin/subsunsun';
 
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
@@ -66,6 +67,9 @@ const AdminRoutes = () => {
 
                 {/*-------------------------------------------------------------------User Grant Permission Route------------------------------------------------------------*/}
                 <Route path='user_grant' element={<UserGrantPermission/>}/>
+
+                {/* --------------------------------------------------------------------Subscribe Unsubscribe Route---------------------------------------------------------- */}
+                <Route path='sub_uns' element={<SubsUnsun/>}/>
 
             </Route>
         </Routes>

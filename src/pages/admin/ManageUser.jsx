@@ -5,6 +5,7 @@ import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/table_three_dot.svg';
+import Pagination from '../../components/admin/Pagination';
 
 // This are the array of objects of users in the table 
 const users = [
@@ -74,7 +75,7 @@ const users = [
   },
   
   
-];
+];          
 
 // here the function starts 
 
@@ -107,30 +108,60 @@ const ManageUser = () => {
         {/* This is the table div started */}
         <div className="relative w-full h-auto overflow-auto mt-4">
           <table className="w-full text-sm text-left text-gray-700">
-            <thead className="text-xs font-Montserrat font-light  bg-gray text-black">
-              <tr>
-                <th className="p-4">
-                  <input type="checkbox" />
-                </th>
-                <th className="p-4 flex items-center gap-1">
-                  Name <img src={udarrow} className="w-3 h-3" />
-                </th>
-                <th className="p-4">Job Title</th>
-                <th className="p-4">Email</th>
-                <th className="p-4">Mobile No.</th>
-                <th className="p-4 flex items-center gap-1">
-                  Subscribe <img src={udarrow} className="w-3 h-3" />
-                </th>
-                <th className="p-4">Status
-                  <img src={udarrow} className="w-3 h-3" />
-                </th>
-                <th className='p-4'>
-                  <div className="w-[20px] h-[20px] rounded-full border border-gray-400 flex items-center justify-center">
-                    <img className="w-[20px] h-[20px]" src={cdot} alt="dots" />
-                  </div>
-                </th>
-              </tr>
-            </thead>
+                    <thead className="text-xs font-Montserrat font-light bg-gray text-black">
+          <tr>
+            <th className="p-4">
+              <input type="checkbox" />
+            </th>
+            <th className="p-4">
+              <div className="flex items-center gap-1 whitespace-nowrap">
+                Name
+                <img src={udarrow} className="w-3 h-3" alt="sort" />
+              </div>
+            </th>
+
+            <th className="p-4">
+              <div className="flex items-center gap-1 whitespace-nowrap">
+                Job Title
+                <img src={udarrow} className="w-3 h-3" alt="sort" />
+              </div>
+            </th>
+
+            <th className="p-4">
+              <div className="flex items-center gap-1 whitespace-nowrap">
+                Email
+                <img src={udarrow} className="w-3 h-3" alt="sort" />
+              </div>
+            </th>
+
+            <th className="p-4">
+              <div className="flex items-center gap-1 whitespace-nowrap">
+                Mobile No.
+                <img src={udarrow} className="w-3 h-3" alt="sort" />
+              </div>
+            </th>
+
+            <th className="p-4">
+              <div className="flex items-center gap-1 whitespace-nowrap">
+                Subscribe
+                <img src={udarrow} className="w-3 h-3" alt="sort" />
+              </div>
+            </th>
+
+            <th className="p-4">
+              <div className="flex items-center gap-1 whitespace-nowrap">
+                Status
+                <img src={udarrow} className="w-3 h-3" alt="sort" />
+              </div>
+            </th>
+
+            <th className="p-4">
+              <div className="w-[20px] h-[20px] rounded-full border border-gray-400 flex items-center justify-center">
+                <img className="w-[20px] h-[20px]" src={cdot} alt="actions" />
+              </div>
+            </th>
+          </tr>
+        </thead>
             <tbody>
               {users.map((user, index) => (
                 <tr
@@ -161,20 +192,8 @@ const ManageUser = () => {
             </tbody>
           </table>
         </div>
-        
         {/* This is the footer div */}
-        <div className="flex justify-between items-center mt-6 text-sm text-gray-600">
-          <div>Showing 1 to 5 of 5 entries</div>
-          <div className="flex items-center gap-2">
-            <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-            <button className="w-6 h-6 rounded bg-blue-600 text-white text-sm">1</button>
-            <button className="w-6 h-6 rounded hover:bg-gray-200 text-sm">2</button>
-            <button className="w-6 h-6 rounded hover:bg-gray-200 text-sm">3</button>
-            <span>...</span>
-            <button className="w-6 h-6 rounded hover:bg-gray-200 text-sm">5</button>
-            <img src={smallarr} className="w-4 h-4 cursor-pointer" />
-          </div>
-        </div>
+        <Pagination/>
       </div>
     </div>
   );
