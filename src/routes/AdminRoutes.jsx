@@ -22,6 +22,8 @@ import AddUser from '../pages/admin/AddUsers';
 import UserGrantPermission from '../pages/admin/UserGrantPermission';
 import ManageAdmin from '../pages/admin/ManageAdmin';
 import ManageUserBroadcast from '../pages/admin/ManageUserBroadcast';
+import SubsUnsun from '../pages/admin/subsunsun';
+
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -85,6 +87,9 @@ const AdminRoutes = () => {
 
                 {/*-------------------------------------------------------------------User Grant Permission Route------------------------------------------------------------*/}
                 <Route path='user_grant' element={<UserGrantPermission/>}/>
+
+                {/* --------------------------------------------------------------------Subscribe Unsubscribe Route---------------------------------------------------------- */}
+                <Route path='sub_uns' element={<SubsUnsun/>}/>
 
             </Route>
         </Routes>

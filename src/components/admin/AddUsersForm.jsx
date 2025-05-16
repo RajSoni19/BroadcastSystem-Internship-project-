@@ -49,11 +49,11 @@ const AddUsersForm = () => {
 
           <div className="grid grid-cols-3 gap-[calc(24px)]">
                       <div>
-                        <Field placeholder="123" name="name" className="w-full border rounded px-[calc(12px)] py-[calc(8px)] bg-gray" />
+                        <Field placeholder="123" name="number" className="w-full border rounded px-[calc(12px)] py-[calc(8px)] bg-gray" />
                       </div>
           
                       <div>
-                        <Field placeholder="Organization Name" name="name" className="w-full border rounded px-[calc(12px)] py-[calc(8px)] bg-gray" />
+                        <Field placeholder="Organization Name" name="org_name" className="w-full border rounded px-[calc(12px)] py-[calc(8px)] bg-gray" />
                       </div>
 
                       <div className='relative'>
