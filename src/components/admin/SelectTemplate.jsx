@@ -2,7 +2,7 @@ import React from 'react'
 
 const SelectTemplate = () => {
   return (
-    <div className='font-Montserrat py-[32px] '>
+    <div className='font-Montserrat py-[32px]'>
         <div className=" w-full">
        <fieldset className=' border-[1.5px] border-[#C4C4C4] w-[737px] h-[50px] rounded-lg text-[13px]'>
         <legend className=''>Template</legend>

@@ -1,4 +1,3 @@
-
 import React from 'react';
 import AddWhatsAppTemplate from '../../components/admin/popupbuttons/AddWhatsappTemplate';
 
@@ -26,9 +25,9 @@ const AddTemplate = () => {
 
       <div
         id="whatsapp-popup"
-        className="fixed inset-0 bg-black bg-opacity-40 hidden items-center justify-center z-50 w-full "
+        className="fixed inset-0 bg-black/30 bg-opacity-40 hidden items-center justify-center z-50 w-full "
       >
-        <div className="bg-white w-full rounded-lg shadow-lg max-w-2xl ">
+        <div className="bg-white rounded-lg shadow-lg w-[959px]">
           <div className="flex justify-between items-center  p-4">
             <h2 className="text-lg font-semibold">Add WhatsApp Template</h2>
             <button
@@ -38,7 +37,7 @@ const AddTemplate = () => {
             </button>
           </div>
 
-          <div className="p-4" w-full>
+          <div className="p-4 ">
             <AddWhatsAppTemplate onClose={closePopup} />
           </div>
         </div>

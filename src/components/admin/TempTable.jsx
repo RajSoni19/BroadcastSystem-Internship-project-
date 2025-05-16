@@ -31,7 +31,7 @@ const TempTable = () => {
   };
   
   return (
-    <div className="p-4 font-Montserrat py-[32px]">
+    <div className=" font-Montserrat py-[32px]">
       <div className="overflow-x-auto">
         <table className="w-full border border-white text-sm text-left">
           <thead className="bg-gray-100 text-gray-700">
@@ -48,7 +48,7 @@ const TempTable = () => {
                   ) : header.sortable ? (
                     <div className="flex items-center gap-2">
                       {header.label}
-                      <img src={SortIcon} alt="Sort Icon" />
+                      <img src={SortIcon} alt="Sort Icon" className="object-right h-[20px] w-[20px] " />
                     </div>
                   ) : (
                     header.label
@@ -79,7 +79,7 @@ const TempTable = () => {
                     <img src={VectorIcon} alt="Vector icon" />
                   </button>
 
-                  {/* {openDropdown === index && (
+                  {openDropdown === index && (
                     <div className="absolute right-2 top-8 z-10 w-40 bg-[#ECF7FE] border rounded">
                       <button className="w-full text-left px-4 py-2 hover:bg-[#CCECFE]">
                         Edit Template
@@ -88,7 +88,8 @@ const TempTable = () => {
                         Delete Template
                       </button>
                     </div>
-                  )} */}
+                  )}
+
                 </td>
               </tr>
             ))}
