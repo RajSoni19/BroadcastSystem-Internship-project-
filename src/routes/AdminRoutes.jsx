@@ -18,6 +18,7 @@ import NotFound from '../pages/NotFound/NotFound';
 import AddUser from '../pages/admin/AddUsers';
 import UserGrantPermission from '../pages/admin/UserGrantPermission';
 import SubsUnsun from '../pages/admin/subsunsun';
+import SmsSchedule from '../pages/admin/SmsSchedule';
 
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
@@ -71,6 +72,8 @@ const AdminRoutes = () => {
                 {/* --------------------------------------------------------------------Subscribe Unsubscribe Route---------------------------------------------------------- */}
                 <Route path='sub_uns' element={<SubsUnsun/>}/>
 
+                {/* ---------------------------------------------------------------------SMS Schedule ----------------------------------------------------------------------- */}
+                <Route path='sms_schedule' element={<SmsSchedule/>}/>
             </Route>
         </Routes>
     );

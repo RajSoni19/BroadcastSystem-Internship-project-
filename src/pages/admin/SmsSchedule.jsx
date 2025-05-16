@@ -1,0 +1,134 @@
+import React from 'react'
+import Header from '../../components/admin/header'
+import EntitySearch from '../../components/admin/EntitySearch'
+import Dropdown from '../../components/admin/dropdown'
+import udarrow from '../../assets/icons/updown.svg';
+import smallarr from '../../assets/icons/rightarr.svg';
+import greatarr from '../../assets/icons/leftarr.svg';
+import cdot from '../../assets/icons/table_three_dot.svg';
+import Pagination from '../../components/admin/Pagination';
+
+
+//{/* -------------------------------------------------Dummy users data for table---------------------------------------------*/}
+const users = [
+    {
+        Name: 'Charlie Herwitz',
+        To: '+11234567890S',
+        Message: 'Hello, draft message draft',
+        Message_SID: 'SM12345678901234569806112278056315',
+        DateTime: 'Nov. 2, 2022, 4:45 pm',
+        Status: { label: 'Failed', color: 'bg-red', textColor: 'text-grey' },
+    },
+];
+
+const SmsSchedule = () => {
+    return (
+        <>
+            {/* -------------------------------------------------Main container---------------------------------------------*/}
+            <div className="w-full bg-gray p-6 font-Montserrat ">
+                {/* -------------------------------------------------Header with title and back button---------------------------------------------*/}
+                <Header left='SMS Schedule' right='Back' />
+
+                {/* -------------------------------------------------White card container---------------------------------------------*/}
+                <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
+
+                    {/* -------------------------------------------------New Schedule button---------------------------------------------*/}
+                    <div className='flex justify-end'>
+                        <button className='text-lg font-bold font-Montserrat text-white px-[40px] py-[13px] bg-tertiary rounded-[5px]'>
+                            + New Schedule
+                        </button>
+                    </div>
+
+                    {/* -------------------------------------------------Entity search bar---------------------------------------------*/}
+                    <EntitySearch />
+                    <div className=" relative flex flex-col w-full mt-4">
+                        {/* -------------------------------------------------Table for SMS schedules---------------------------------------------*/}
+                        <table className=" w-full text-sm text-left overflow-hidden text-gray-700">
+                            <thead className="  text-xs uppercase bg-gray text-gray-700 border-b">
+                                <tr>
+                                    {/* -------------------------------------------------Table headers with sort icons---------------------------------------------*/}
+                                    <th className="p-4">
+                                        <div className="flex items-center gap-1">
+                                            Name
+                                            <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        </div>
+                                    </th>
+                                    <th className="p-4">
+                                        <div className="flex items-center gap-1">
+                                            To
+                                            <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        </div>
+                                    </th>
+                                    <th className="p-4 whitespace-nowrap">
+                                        {/* -------------------------------------------------Empty header for spacing or future use---------------------------------------------*/}
+                                    </th>
+                                    <th className="p-4">
+                                        <div className="flex items-center gap-1">
+                                            Message
+                                            <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        </div>
+                                    </th>
+                                    <th className="p-4">
+                                        <div className="flex items-center gap-1">
+                                            Message SID
+                                            <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        </div>
+                                    </th>
+                                    <th className="p-4">
+                                        <div className="flex items-center gap-1">
+                                            Date/Time
+                                            <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        </div>
+                                    </th>
+                                    <th className="p-4">
+                                        <div className="flex items-center gap-1">
+                                            Status
+                                            <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        </div>
+                                    </th>
+                                    <th className='p-4'></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {/* -------------------------------------------------Render each user as a table row---------------------------------------------*/}
+                                {users.map((user, index) => (
+                                    <tr
+                                        key={index}
+                                        className={`text-left text-sm ${index % 2 === 1 ? 'bg-[#F5FAFF]' : 'bg-white'}`}
+                                    >
+                                        <td className="px-4 py-3 align-middle whitespace-nowrap">{user.Name}</td>
+                                        <td className="px-4 py-3 align-middle whitespace-nowrap">{user.To}</td>
+                                        <td className="px-4 py-3 align-middle whitespace-nowrap">{user.Whom}</td>
+                                        <td className="px-1 py-1 align-middle">
+                                            <div className="leading-tight">
+                                                <div>{user.Message}</div>
+                                                {/* -------------------------------------------------Read more link for message---------------------------------------------*/}
+                                                <a href="#" className="text-primary text-sm underline">Read more</a>
+                                            </div>
+                                        </td>
+                                        <td className="px-4 py-3 align-middle whitespace-nowrap">{user.Message_SID}</td>
+                                        <td className="px-4 py-3 align-middle whitespace-nowrap">{user.DateTime}</td>
+                                        <td className="px-4 py-3 align-middle">
+                                            {/* -------------------------------------------------Status indicator with color---------------------------------------------*/}
+                                            <span className={`flex items-center gap-2 ${user.Status.textColor}`}>
+                                                <span className={`w-2 h-2 rounded-full ${user.Status.color}`}></span>
+                                                {user.Status.label}
+                                            </span>
+                                        </td>
+                                        <td className="px-4 py-3 align-middle"></td>
+                                    </tr>
+
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+
+                    {/* -------------------------------------------------Pagination component---------------------------------------------*/}
+                    <Pagination />
+                </div>
+            </div>
+        </>
+    )
+}
+
+export default SmsSchedule
