@@ -15,6 +15,9 @@ import ManageUser from '../pages/admin/ManageUser';
 import RaiseQuery from '../pages/admin/RaiseQuery';
 import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
+import ViewProfile from '../components/admin/viewprofile/ViewProfile';
+import RequestPermision from '../components/admin/viewprofile/requestPermision';
+
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -57,7 +60,14 @@ const AdminRoutes = () => {
                 {/* ----------------------------------------------------------------Manage Users Route--------------------------------------------------------------------- */}
 
                 <Route path="manage_users" element={<ManageUser />} />
+                
+                {/* ----------------------------------------------------------------------View Profile-------------------------------------------------------------------   */}
 
+                <Route path="view_profile" element={<ViewProfile/>}  />
+
+                {/* ---------------------------------------------------------------------------Request Permision---------------------------------------------------------------------   */}
+                
+                <Route path="RequestPermision" element={<RequestPermision/> } />                
             </Route>
         </Routes>
     );

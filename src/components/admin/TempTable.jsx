@@ -78,7 +78,7 @@ const TempTable = () => {
                   <button onClick={() => toggleDropdown(index)}>
                     <img src={VectorIcon} alt="Vector icon" />
                   </button>
-
+{/* -----------------------------------------------------------------DropDown----------------------------------------------------------------------- */}
                   {openDropdown === index && (
                     <div className="absolute right-2 top-8 z-10 w-40 bg-[#ECF7FE] border rounded">
                       <button className="w-full text-left px-4 py-2 hover:bg-[#CCECFE]">

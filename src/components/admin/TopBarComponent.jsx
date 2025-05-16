@@ -1,12 +1,15 @@
 // ---------------------------------------------------------------- All Imports ----------------------------------------------------------------
 
 import { Link } from 'react-router-dom';
+import { useState } from 'react';
 import bellicon from '../../assets/icons/bellicon.png';
 import ProfileImage from '../../assets/images/profile.jpg';
+import ProfileDropdown from './viewprofile/profiledropdown';
 
 // ---------------------------------------------------------------- Component: TopBarComponent ----------------------------------------------------------------
 
 const TopBarComponent = () => {
+    const [dropdownOpen , setDropdownOpen] = useState(false)
     return (
         <div className="h-[100px] drop-shadow-xl w-full bg-white flex justify-center items-center">
             <div className="w-[95%] flex justify-between items-center">
@@ -35,15 +38,26 @@ const TopBarComponent = () => {
 
                     {/* ---------------------------------------------------------------- Profile Image ---------------------------------------------------------------- */}
 
-                    <img src={ProfileImage} className="h-[60px] w-[60px] rounded-full object-cover object-top" alt="Profile" />
+                    <img src={ProfileImage} className="h-[60px] w-[60px] rounded-full object-cover object-top" alt="Profile " 
+                    onClick={() => setDropdownOpen(!dropdownOpen)} />
 
                     {/*---------------------------------------------------------------- User Info ----------------------------------------------------------------*/}
 
                     <div className="text-left flex flex-col gap-1">
+                        
                         <p className="font-semibold font-Montserrat text-lg">Tiana Levin</p>
                         <p className="text-gray-500  font-Montserrat text-sm">Super Admin</p>
                         <p className="text-gray-400 font-Montserrat text-sm">ID: 1234</p>
                     </div>
+                    
+                    {/* --------------------------------------------------------------------View Profile DropDown-------------------------------------------------------------- */}
+                    
+                    {dropdownOpen &&(
+                        <div className='absolute top-[90px] right-0'>
+                            <ProfileDropdown/>
+                        </div>
+                    )
+                    }
                 </div>
             </div>
         </div>
@@ -51,3 +65,4 @@ const TopBarComponent = () => {
 };
 
 export default TopBarComponent;
+
