@@ -5,8 +5,9 @@ import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import dot from '../../assets/icons/threedots.svg';
+import Dropdown from '../../components/admin/Dropdown';
 
-// This are the array of objects of users in the table 
+// This is the array of objects of users in the table
 const users = [
     {
         Broadcast_Channel: 'Test 1',
@@ -22,20 +23,16 @@ const users = [
         End_Date: '2022-05-30',
         Access_Status: { label: 'Disable', color: 'bg-red', textColor: 'text-grey' },
     },
-
-
 ];
 
-// here the function starts 
-
 const ManageUserBroadcast = () => {
-    /*--------State to manage selected checkboxes-------*/
+    // State to manage selected checkboxes
     const [selected, setSelected] = useState([]);
 
-    /*-------Check if all are selected-------*/
+    // Check if all are selected
     const allSelected = selected.length === users.length;
 
-    /*------Handle select all-----------*/
+    // Handle select all
     const handleSelectAll = (e) => {
         if (e.target.checked) {
             setSelected(users.map((_, idx) => idx));
@@ -44,7 +41,7 @@ const ManageUserBroadcast = () => {
         }
     };
 
-    /*--------Handle individual select-------*/
+    // Handle individual select
     const handleSelect = (idx) => {
         setSelected((prev) =>
             prev.includes(idx)
@@ -54,8 +51,9 @@ const ManageUserBroadcast = () => {
     };
 
     return (
-        /*-----This is the outer div the big one where Grant Broadcast List Permission and back button are there---*/
+        // Outer container for the page
         <div className="w-full bg-gray p-6 font-[Montserrat]">
+            {/* Header with title and back button */}
             <div className="flex items-center justify-between mb-4">
                 <h2 className="text-xl font-semibold text-gray-800">Grant Broadcast List Permission</h2>
                 <div className="flex items-center gap-2 cursor-pointer text-grey-700">
@@ -64,33 +62,25 @@ const ManageUserBroadcast = () => {
                 </div>
             </div>
 
-            {/* This is the white container */}
+            {/* White content container with shadow and rounded corners */}
             <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
-                <div className="flex items-center justify-between mb-4"> {/* This is the div for titles of the container */}
+                {/* User info and permission dropdown row */}
+                <div className="flex items-center justify-between mb-4">
                     <p className="text-base text-gray-700">
                         User Name: Paityn Culhane
                     </p>
-                    <div className='relative w-2xl '>
-                        {/*----- Permission  Dropdown menu ----*/}
-                        <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-sm text-grey-700 duration-300">Permission</label>
-                        <select as="select" className="w-full border rounded px-[1%] py-[1%] ">
-                            <option value="">Broadcast Permission</option>
-                            <option value="type1">Type 1</option>
-                            <option value="type2">Type 2</option>
-                        </select>
-
-                    </div>
-
+                    <Dropdown label="Permisssion" />
                 </div>
 
-                {/* This is the entity dropdown and search component */}
+                {/* Entity search dropdown and search bar */}
                 <EntitySearch />
 
-                {/* This is the table div started */}
-                <div className=" relative flex flex-col w-full h-auto overflow-auto mt-4">
-                    <table className=" w-full text-sm text-left text-gray-700">
-                        <thead className="  text-xs uppercase bg-gray text-gray-700 border-b">
+                {/* Table displaying broadcast permissions */}
+                <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">
+                    <table className="w-full text-sm text-left text-gray-700">
+                        <thead className="text-xs uppercase bg-gray text-gray-700 border-b">
                             <tr>
+                                {/* Table headings with up/down arrow icons */}
                                 <th className="p-4">
                                     <input
                                         type="checkbox"
@@ -129,15 +119,16 @@ const ManageUserBroadcast = () => {
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4 bg-gray">    </th>
+                                <th className="p-4 bg-gray"> </th>
                             </tr>
                         </thead>
                         <tbody>
                             {users.map((user, index) => (
                                 <tr
                                     key={index}
-                                    className="bg-white   text-sm even:bg-tabrow"
+                                    className="bg-white text-sm even:bg-tabrow"
                                 >
+                                    {/* Checkbox column */}
                                     <td className="p-4">
                                         <input
                                             type="checkbox"
@@ -146,17 +137,23 @@ const ManageUserBroadcast = () => {
                                             onChange={() => handleSelect(index)}
                                         />
                                     </td>
+                                    {/* Broadcast Channel column */}
                                     <td className="p-[10px]">{user.Broadcast_Channel}</td>
+                                    {/* Channel Permission column */}
                                     <td className="p-[10px]">{user.Channel_Permission}</td>
+                                    {/* Start Date column */}
                                     <td className="p-[10px]">{user.Start_Date}</td>
+                                    {/* End Date column */}
                                     <td className="p-[10px]">{user.End_Date}</td>
+                                    {/* Access Status column */}
                                     <td className="p-[10px]">
                                         <span className={`flex items-center gap-2 ${user.Access_Status.textColor}`}>
                                             <span className={`w-2 h-2 rounded-full ${user.Access_Status.color}`}></span>
                                             {user.Access_Status.label}
                                         </span>
                                     </td>
-                                    <td className='p-4 '>
+                                    {/* Three-dot menu column */}
+                                    <td className="p-4">
                                         <div>
                                             <img className="w-[20px] h-[20px]" src={dot} alt="dots" />
                                         </div>
@@ -167,8 +164,8 @@ const ManageUserBroadcast = () => {
                     </table>
                 </div>
 
-                {/* This is the footer div */}
-                <div className=" flex justify-between items-center mt-6 text-sm text-gray-600">
+                {/* Footer with pagination and entry count */}
+                <div className="flex justify-between items-center mt-6 text-sm text-gray-600">
                     <div>Showing 1 to 5 of 5 entries</div>
                     <div className="flex items-center gap-2">
                         <img src={greatarr} className="w-4 h-4 cursor-pointer" />

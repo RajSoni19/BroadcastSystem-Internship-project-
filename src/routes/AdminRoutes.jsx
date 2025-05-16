@@ -17,6 +17,10 @@ import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
 import ManageAdmin from '../pages/admin/ManageAdmin';
 import ManageUserBroadcast from '../pages/admin/ManageUserBroadcast';
+import SmsSent from '../pages/admin/SmsSent';
+import SmsReceive from '../pages/admin/SmsReceive';
+import SmsFailed from '../pages/admin/SmsFailed';
+
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -66,6 +70,14 @@ const AdminRoutes = () => {
                 {/* ----------------------------------------------------------------Manage User Broadcast--------------------------------------------------------------------- */}
                 <Route path="manage_userbroadcast" element={<ManageUserBroadcast/>}/>
 
+                {/* ----------------------------------------------------------------Sms Sent --------------------------------------------------------------------- */}
+                <Route path='sms_sent' element={<SmsSent/>}/>
+ 
+                {/* ----------------------------------------------------------------Sms Receive --------------------------------------------------------------------- */}
+                <Route path='sms_receive' element={<SmsReceive/>}/>
+ 
+                {/* ----------------------------------------------------------------Sms Failed--------------------------------------------------------------------- */}
+                <Route path='sms_failed' element={<SmsFailed/>}/>
             </Route>
         </Routes>
     );

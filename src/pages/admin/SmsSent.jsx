@@ -1,0 +1,168 @@
+import React, { useState } from 'react';
+import EntitySearch from '../../components/admin/EntitySearch';
+import arrow from '../../assets/icons/Vector.svg';
+import udarrow from '../../assets/icons/updown.svg';
+import smallarr from '../../assets/icons/rightarr.svg';
+import greatarr from '../../assets/icons/leftarr.svg';
+import dot from '../../assets/icons/threedots.svg';
+import Dropdown from'../../components/admin/Dropdown.jsx'
+import exportIcon from '../../assets/icons/Export.svg';
+
+// {/*-----------Array of objects for users in the sent SMS table-------------*/}
+const users = [
+    {
+        Name: 'Charlie Herwitz',
+        To: '+11234567890S',
+        Whom: 'All',
+        Message:'Hello, draft message draft',
+        Message_SID: 'SM12345678901234569806112278056315',
+        DateTime: 'Nov. 2, 2022, 4:45 pm',
+        Status: { label: 'Failed', color: 'bg-red', textColor: 'text-grey' },
+    },
+    {
+        Name: 'Marley Dorwart',
+        To: '+11234567890',
+        Whom: 'All',
+        Message:'Hello, draft message draft',
+        Message_SID: 'SM12345678901234569806112278056315',
+        DateTime: 'Nov. 2, 2022, 4:45 pm',
+        Status: { label: 'Scheduled', color: 'bg-purple', textColor: 'text-grey' },
+    },
+];
+
+// {/*-----------Main component for the SMS Sent page-------------*/}
+const SmsSent = () => {
+   
+  return (
+   <div className="w-full bg-gray p-6 font-[Montserrat]">
+            {/*-----------Header with title and back button-------------*/}
+            <div className="flex items-center justify-between mb-4">
+                <h2 className="text-xl font-semibold text-gray-800">Sms Sent</h2>
+                <div className="flex items-center gap-2 cursor-pointer text-grey-700">
+                    <img src={arrow} alt="Back" />
+                    <p className="text-sm font-medium">Back</p>
+                </div>
+            </div>
+
+            {/*-----------White content container with shadow and rounded corners-------------*/}
+            <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
+                {/*-----------Dropdown and Export Excel button row-------------*/}
+                <div className="flex items-center justify-between mb-4 ">
+                    <Dropdown label="Whom to Send " />
+                    <div className=' text-primary border-1 p-2 bg-'><button className='flex px-0.5'><img  className="px-2"src={exportIcon}  alt="" />Export Excel</button></div>
+                </div>
+
+                {/*-----------Entity search dropdown and search bar-------------*/}
+                <div className='mt-9 '>
+                <EntitySearch />
+                 </div>
+
+                {/*-----------Table displaying sent SMS data-------------*/}
+                <div className=" relative flex flex-col w-full h-auto overflow-auto mt-4">
+                    <table className=" w-full text-sm text-left text-gray-700">
+                        <thead className="  text-xs uppercase bg-gray text-gray-700 border-b">
+                            <tr>
+                                {/*-----------Table headings with up/down arrow icons-------------*/}
+                                <th className="p-4">
+                                    <div className="flex items-center gap-1">
+                                        Name
+                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                    </div>
+                                </th>
+                                <th className="p-4">
+                                    <div className="flex items-center gap-1">
+                                        To
+                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                    </div>
+                                </th>
+                                <th className="p-4 whitespace-nowrap">
+                                    <div className="flex items-center gap-1">
+                                        Whom To Send
+                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                    </div>
+                                </th>
+                                <th className="p-4">
+                                    <div className="flex items-center gap-1">
+                                        Message
+                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                    </div>
+                                </th>
+                                <th className="p-4">
+                                    <div className="flex items-center gap-1">
+                                        Message SID
+                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                    </div>
+                                </th>
+                                <th className="p-4">
+                                    <div className="flex items-center gap-1">
+                                        Date/Time
+                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                    </div>
+                                </th>
+                                <th className="p-4">
+                                    <div className="flex items-center gap-1">
+                                        Status
+                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                    </div>
+                                </th>
+                               <th className='p-4'></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {users.map((user, index) => (
+                                <tr
+                                    key={index}
+                                    className={`text-left text-sm ${index % 2 === 1 ? 'bg-[#F5FAFF]' : 'bg-white'}`}
+                                >
+                                    {/*-----------Name column-------------*/}
+                                    <td className="px-4 py-3 align-middle whitespace-nowrap">{user.Name}</td>
+                                    {/*-----------To column-------------*/}
+                                    <td className="px-4 py-3 align-middle whitespace-nowrap">{user.To}</td>
+                                    {/*-----------Whom To Send column-------------*/}
+                                    <td className="px-4 py-3 align-middle whitespace-nowrap">{user.Whom}</td>
+                                    {/*-----------Message column with double line (message + Read more)-------------*/}
+                                    <td className="px-1 py-1 align-middle">
+                                        <div className="leading-tight">
+                                            <div>{user.Message}</div>
+                                            <a href="#" className="text-primary text-sm underline">Read more</a>
+                                        </div>
+                                    </td>
+                                    {/*-----------Message SID column-------------*/}
+                                    <td className="px-4 py-3 align-middle whitespace-nowrap">{user.Message_SID}</td>
+                                    {/*-----------Date/Time column-------------*/}
+                                    <td className="px-4 py-3 align-middle whitespace-nowrap">{user.DateTime}</td>
+                                    {/*-----------Status column-------------*/}
+                                    <td className="px-4 py-3 align-middle">
+                                        <span className={`flex items-center gap-2 ${user.Status.textColor}`}>
+                                            <span className={`w-2 h-2 rounded-full ${user.Status.color}`}></span>
+                                            {user.Status.label}
+                                        </span>
+                                    </td>
+                                    {/*-----------Empty column for future actions or spacing-------------*/}
+                                    <td className="px-4 py-3 align-middle"></td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                </div>
+
+                {/*-----------Footer with pagination and entry count-------------*/}
+                <div className=" flex justify-between items-center mt-6 text-sm text-gray-600">
+                    <div>Showing 1 to 5 of 5 entries</div>
+                    <div className="flex items-center gap-2">
+                        <img src={greatarr} className="w-4 h-4 cursor-pointer" />
+                        <button className="w-6 h-6 rounded bg-primary text-white text-sm">1</button>
+                        <button className="w-6 h-6 rounded hover:bg-gray text-sm">2</button>
+                        <button className="w-6 h-6 rounded hover:bg-gray text-sm">3</button>
+                        <span>...</span>
+                        <button className="w-6 h-6 rounded hover:bg-gray text-sm">5</button>
+                        <img src={smallarr} className="w-4 h-4 cursor-pointer" />
+                    </div>
+                </div>
+            </div>
+        </div>
+  )
+}
+
+// {/*-----------Export the SmsSent component as default-------------*/}
+export default SmsSent;
