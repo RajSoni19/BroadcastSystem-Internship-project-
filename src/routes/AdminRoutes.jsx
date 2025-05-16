@@ -8,15 +8,18 @@ import AdminLayout from '../layouts/AdminLayout';
 
 // ---------------------------------------------------------------- Pages ----------------------------------------------------------------
 
-import BillingOverview from '../pages/admin/BillingOverview';
-import BillingPricing from '../pages/admin/BillingPricing';
-import BillingPaymentHistory from '../pages/admin/BillingPaymentHistory';
+import BillingOverview from '../pages/admin/Billing/BillingOverview';
+import BillingPricing from '../pages/admin/Billing/BillingPricing';
+import BillingPaymentHistory from '../pages/admin/Billing/BillingPaymentHistory';
 import ContactUs from '../pages/admin/ContactUs';
 import Dashboard from '../pages/admin/Dashboard';
 import ManageUser from '../pages/admin/ManageUser';
 import RaiseQuery from '../pages/admin/RaiseQuery';
 import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
+import TicketHistoryUser from '../pages/admin/TicketHistory/TicketHistoryUser';
+import TicketHistorySuperAdmin from "../pages/admin/TicketHistory/TicketHistorySuperAdmin";
+import TicketHistoryChatSuperAdmin from '../pages/admin/TicketHistory/TicketHistoryChatSuperAdmin';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -51,6 +54,18 @@ const AdminRoutes = () => {
                 {/* ---------------------------Billing-Paymeny-History Route-------------------------- */}
 
                 <Route path="billing-payment-history" element={<BillingPaymentHistory />} />
+
+                {/* ---------------------------Ticket-History-User Route-------------------------- */}
+
+                <Route path="ticket-history-user" element={<TicketHistoryUser />} />
+
+                {/* ---------------------------Ticket-History-Super-Admin Route-------------------------- */}
+
+                <Route path="ticket-history-super-admin" element={<TicketHistorySuperAdmin />} />
+
+                {/* ---------------------------Ticket-History-Super-Admin Route-------------------------- */}
+
+                <Route path="ticket-history-chat-super-admin" element={<TicketHistoryChatSuperAdmin/>} />
 
                 {/* ---------------------------------------------------------------- Catch-All / 404 Route ---------------------------------------------------------------- */}
 
