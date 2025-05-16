@@ -22,6 +22,6 @@ const TemplateTable = () => {
     </div>
 
   )
-}
+} 
 
 export default TemplateTable

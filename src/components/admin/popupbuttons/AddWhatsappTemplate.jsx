@@ -6,8 +6,8 @@ const AddWhatsAppTemplate = ({ onClose }) => {
         <div className="font-Montserrat ">
             <div className="space-y-4">
                 <div>
-                    <label className="block text-sm text-gray-700">Template Type</label>
-                    <div className="flex space-x-4 mt-2">
+                    <label className="block text-sm text-gray-700 text-[20px]">Template Type</label>
+                    <div className="flex space-x-[16px] mt-2 text-[18px]">
                         {['Text', 'Image', 'Video', 'Document'].map((type, index) => (
                             <label key={index} className="flex items-center space-x-2">
                                 <input
@@ -23,7 +23,7 @@ const AddWhatsAppTemplate = ({ onClose }) => {
                 </div>
                 <div className="">
                     <fieldset className="border-[1.5px] border-[#C4C4C4] rounded-lg p-2 text-[13px]">
-                        <legend className="px-2 text-gray-700">Template Name</legend>
+                        <legend className="px-2 text-gray-700 ">Template Name</legend>
                         <input
                             type="text"
                             placeholder="Name"
@@ -35,7 +35,7 @@ const AddWhatsAppTemplate = ({ onClose }) => {
 
 
                 <div className="">
-                    <fieldset className="border-[1.5px] border-[#C4C4C4] rounded-lg p-2 outline-none">
+                    <fieldset className="border-[1.5px] border-[#C4C4C4] rounded-lg p-2 outline-none ">
                         <legend className="text-[13px] px-2 ">Approved Template Text</legend>
                         <textarea
                             placeholder="Write template content"

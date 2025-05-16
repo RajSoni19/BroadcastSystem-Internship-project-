@@ -31,7 +31,7 @@ const TempTable = () => {
   };
   
   return (
-    <div className="p-4 font-Montserrat py-[32px]">
+    <div className=" font-Montserrat py-[32px]">
       <div className="overflow-x-auto">
         <table className="w-full border border-white text-sm text-left">
           <thead className="bg-gray-100 text-gray-700">
@@ -48,7 +48,7 @@ const TempTable = () => {
                   ) : header.sortable ? (
                     <div className="flex items-center gap-2">
                       {header.label}
-                      <img src={SortIcon} alt="Sort Icon" />
+                      <img src={SortIcon} alt="Sort Icon" className="object-right h-[20px] w-[20px] " />
                     </div>
                   ) : (
                     header.label
