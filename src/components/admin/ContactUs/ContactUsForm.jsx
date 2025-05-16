@@ -171,3 +171,27 @@ const ContactUsForm = () => {
 };
 
 export default ContactUsForm;
+
+
+{/* <div className="relative w-full mt-6">
+  <Field
+    type="text"
+    id="name"
+    name="name"
+    placeholder="Enter your name"
+    className="peer w-full border border-gray-400 rounded px-3 pt-5 pb-2 bg-white text-sm 
+               focus:outline-none focus:ring-2 focus:ring-blue-500 font-family-montserrat"
+  />
+
+  <label
+    htmlFor="name"
+    className="absolute left-3 top-2 text-gray-500 text-sm font-medium font-family-montserrat 
+               transition-all duration-200 ease-in-out 
+               peer-placeholder-shown:top-3 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 
+               peer-focus:top-1 peer-focus:text-xs peer-focus:text-blue-600 bg-white px-1"
+  >
+    Name <span className="text-red-500">*</span>
+  </label>
+
+  <ErrorMessage name="name" component="div" className="text-red-500 text-sm mt-1" />
+</div> */}
