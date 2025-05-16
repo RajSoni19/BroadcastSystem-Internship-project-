@@ -16,6 +16,7 @@ import RaiseQuery from '../pages/admin/RaiseQuery';
 import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
 import BillingUsageSummary from '../pages/admin/Billing/BillingUsageSummary';
+import TemplatesEmail from '../components/admin/templets/TemplatesEmail';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -51,6 +52,7 @@ const AdminRoutes = () => {
                 {/*---------------------------------------------------------------------Templates--------------------------------------------------------------------------------------*/}
 
                 <Route path="templates" element={<Templates />} />
+                <Route path="templates-email" element={<TemplatesEmail/>} />
 
                 {/* ---------------------------------------------------------------- Contact Us Route ---------------------------------------------------------------- */}
 

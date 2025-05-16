@@ -20,7 +20,7 @@ function BillDetails() {
   return (
     <div className="w-full rounded-l-lg bg-white p-4.5 flex flex-col gap-10 h-full">
       {/* --------------------------------------Three Button Navigation-------------------------- */}
-      <div className="flex gap-4">
+      <div className="flex gap-4 font-family-montserrat">
         <Buttons content="Usage Summary" />
         <Buttons content="Pricing" />
         <Buttons content="Payment History" />
@@ -28,7 +28,7 @@ function BillDetails() {
 
       {/* Current Balance */}
       <div className="">
-        <h2 className="text-2xl font-bold font-family-montserrat ">Current Balance</h2>
+        <h2 className="text-2xl font-bold font-family-montserrat">Current Balance</h2>
         <p className="text-4xl font-bold text-litegreen font-family-montserrat">$ 5.00</p>
       </div>
 

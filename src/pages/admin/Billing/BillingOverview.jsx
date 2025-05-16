@@ -15,7 +15,7 @@ function BillingOverview() {
 
       <div className="h-full w-full pl-5">
             <div className="w-full h-full flex p-3 flex-col gap-5">
-              <p className="flex justify-start  text-2xl font-family-montserrat font-medium">Billing</p>
+              <p className="flex justify-start font-family-montserrat text-black pt-2 text-2xl">Billing</p>
               <div className="flex w-full h-full">
                 <div className="h-full w-full"><BillDetails/></div>
                 <div className="w-full h-full"><OrderSummery/></div>

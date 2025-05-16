@@ -37,7 +37,7 @@ function BillingHeader() {
 
             {/* ---------------------------button ------------------------------*/}
             <div>
-              <button className="bg-tertiary text-white px-5 py-2 mt-4 rounded text-sm font-semibold w-30">
+              <button className="bg-tertiary text-white px-5 py-2 mt-2 rounded text-sm font-semibold">
                 Apply Filters
               </button>
             </div>
