@@ -12,12 +12,12 @@ const EntitySearch = () => {
     <div className="w-full flex justify-between items-center mt-[38px]">
       {/* ---------------------------------------------------------------- Entity dropdown on the left----------------------------------------------------------------- */}
       <div className="relative">
-        <label className="absolute -top-5 left-0 px-1 text-xs text-black">
+        <label className="absolute -top-7 left-0 px-1 text-lg text-dgrey  font-normal">
           Entities:
         </label>
         <div
           onClick={() => setIsOpen(!isOpen)}
-          className="border border-gray-300 rounded-md px-4 py-2 w-40 cursor-pointer flex justify-between items-center bg-white"
+          className="border border-grey rounded-md px-4 py-2 w-42 cursor-pointer flex justify-between items-center bg-white"
         >
           <span>{selected}</span>
           <span className="text-gray-500">
@@ -25,7 +25,7 @@ const EntitySearch = () => {
           </span>
         </div>
         {isOpen && (
-          <ul className="absolute z-20 w-full bg-white border border-gray-300 rounded-md mt-1 shadow-md">
+          <ul className="absolute z-20 w-full bg-white border border-grey-400 rounded-md mt-1 shadow-md">
             {options.map((option) => (
               <li
                 key={option}
@@ -33,7 +33,7 @@ const EntitySearch = () => {
                   setSelected(option);
                   setIsOpen(false);
                 }}
-                className="px-4 py-2 hover:bg-gray-100 cursor-pointer"
+                className="px-4 py-2  cursor-pointer"
               >
                 {option}
               </li>
@@ -43,11 +43,11 @@ const EntitySearch = () => {
       </div>
 
       {/*---------------------------------------------------------------------- Search box on the right -----------------------------------------------------------------------------*/}
-      <div className=" flex relative">
+      <div className="  flex relative ">
         <input
           type="text"
           placeholder="Search"
-          className="border bg-gray border-gray-300 rounded-full px-4 py-2 text-sm w-[422px] h-[50px]"
+          className=" bg-gray  rounded-full px-4 py-2 text-lg font-normal w-[422px] h-[50px]"
         />
         <img src={search} className='absolute right-4 pt-3 '/>
       </div>

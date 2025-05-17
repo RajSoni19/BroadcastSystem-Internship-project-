@@ -27,7 +27,7 @@ const SmsSchedule = () => {
             {/* -------------------------------------------------Main container---------------------------------------------*/}
             <div className="w-full bg-gray p-6 font-Montserrat ">
                 {/* -------------------------------------------------Header with title and back button---------------------------------------------*/}
-                <Header left='SMS Schedule' right='Back' />
+                <Header left='SMS Schedule'/>
 
                 {/* -------------------------------------------------White card container---------------------------------------------*/}
                 <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">

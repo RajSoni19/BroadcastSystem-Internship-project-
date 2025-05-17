@@ -3,6 +3,7 @@ import React from 'react'
 //----------------------------------------------------------------- Importing assets and components -----------------------------------------
 import arrow from '../../assets/icons/Vector.svg';
 import AddUsersForm from '../../components/admin/AddUsersForm';
+import Header from '../../components/admin/header';
 
 const AddUsers = () => {
   return (
@@ -11,13 +12,7 @@ const AddUsers = () => {
         <div className="w-full bg-gray p-6 font-Montserrat">
 
             {/*----------------------------------------------------------------- This is the header section with title and back button -----------------------------------------*/}
-            <div className="flex items-center justify-between mb-4">
-                <h2 className="text-xl font-medium text-black">Add Users</h2>
-                <div className="flex items-center gap-2 cursor-pointer text-tertiary">
-                  <img src={arrow} alt="Back" />
-                  <p className="text-sm font-medium">Back</p>
-                </div>
-            </div>
+            <Header left='Add Users'/>
               
             {/*----------------------------------------------------------------- This is the white container that holds the form and footer buttons -----------------------------------------*/}
             <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">

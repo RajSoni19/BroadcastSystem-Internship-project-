@@ -4,10 +4,10 @@ import React from 'react';
 import { Formik, Form, Field, ErrorMessage } from 'formik';
 
 /*----------------------------------------------------- Import Initial Values -----------------------------------------------------*/
-import { initialvalues } from '../../Formik/initialValues/AddUserInitialValues';
+import { initialvalues } from '../../Formik/Add_user_initials/AddUserInitialValues';
 
 /*----------------------------------------------------- Import Validation Schema -----------------------------------------------------*/
-import { addvalidation } from '../../Formik/validationSchema/AddUsersValidation';
+import { addvalidation } from '../../Formik/Add_User_validation/AddUsersValidation';
 
 import vector from '../../assets/icons/Vector.svg';
 
@@ -130,5 +130,4 @@ const AddUsersForm = () => {
     </Formik>
   );
 };
-
 export default AddUsersForm;

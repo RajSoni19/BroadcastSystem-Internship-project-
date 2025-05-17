@@ -7,6 +7,8 @@ import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/table_three_dot.svg';
 import Pagination from '../../components/admin/Pagination';
+import Header from '../../components/admin/header';
+import Dropdown from '../../components/admin/dropdown';
 
 //----------------------------------------------------------------- Table data for rendering rows -----------------------------------------
 const data = [
@@ -27,55 +29,38 @@ const UserGrantPermission = () => {
       <div className="w-full bg-gray p-6 font-Montserrat">
         
         {/*----------------------------------------------------------------- Header with back button -----------------------------------------*/}
-        <div className="flex items-center justify-between mb-4">
-          <h2 className="text-xl font-medium text-black">Grant Broadcast List Permission</h2>
-          <div className="flex items-center gap-2 cursor-pointer text-tertiary">
-            <img src={arrow} alt="Back" />
-            <p className="text-sm font-medium">Back</p>
-          </div>
-        </div>
+        <Header left='Grant Broadcast List Permission'/>
 
         {/*----------------------------------------------------------------- White content container -----------------------------------------*/}
         <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
           
           {/*----------------------------------------------------------------- Permission dropdown -----------------------------------------*/}
-          <div className='relative w-full'>
-            <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-sm text-grey duration-300">
-              Permission
-            </label>
-            <select as="select" className=" border rounded w-[calc(100%-830px)] px-2 py-3 ">
-              <option value="">Param Wellness</option>
-              <option value="type1">Type 1</option>
-              <option value="type2">Type 2</option>
-            </select>
-          </div>
+          <Dropdown label='Permission'/>
 
           {/*----------------------------------------------------------------- Entity search component -----------------------------------------*/}
           <EntitySearch />
 
           {/*----------------------------------------------------------------- Table section -----------------------------------------*/}
           <div className="pt-4 w-full">
-            <table className="min-w-full divide-y divide-gray rounded-md mb-20">
-              
-              {/*----------------------------------------------------------------- Table headers -----------------------------------------*/}
-              <thead className="bg-gray-50 text-sm text-black font-medium">
-                <tr>
-                  <th className="px-4 py-2 text-left whitespace-nowrap">
-                    <div className="flex items-center gap-1">
-                      <input type="checkbox" className=" " />
-                      Broadcast List Name
-                      <span className="text-xs">⇅</span>
-                    </div>
-                  </th>
-                  <th className="px-4 py-2 text-left whitespace-nowrap">
-                    <div className="flex items-center gap-1">
-                      Recipients
-                      <span className="text-xs">⇅</span>
-                    </div>
-                  </th>
-                </tr>
-              </thead>
-
+  <table className="min-w-full divide-y divide-gray-200 rounded-md mb-20">
+    
+    {/* Table headers */}
+    <thead className="bg-gray-50 text-sm text-black font-medium">
+      <tr>
+        <th className="px-6 py-3 text-left whitespace-nowrap">
+          <div className="flex items-center gap-2">
+            Broadcast List Name
+            <span className="text-xs">⇅</span>
+          </div>
+        </th>
+        <th className="px-6 py-3 text-left whitespace-nowrap">
+          <div className="flex items-center gap-2">
+            Recipients
+            <span className="text-xs">⇅</span>
+          </div>
+        </th>
+      </tr>
+    </thead>
               {/*----------------------------------------------------------------- Table body with mapped data rows -----------------------------------------*/}
               <tbody>
                 {data.map((item, idx) => (

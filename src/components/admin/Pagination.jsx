@@ -3,18 +3,18 @@ import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 const Pagination = () => {
   return (
-        <div className="flex justify-between items-center mt-6 text-sm text-gray-600">
+        <div className="flex justify-between items-center mt-6 text-sm text-dgrey">
               <div>Showing 1 to 5 of 5 entries</div>
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-6">
                 <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-                <button className="w-6 h-6 rounded bg-blue-600 text-white text-sm">1</button>
-                <button className="w-6 h-6 rounded hover:bg-gray-200 text-sm">2</button>
-                <button className="w-6 h-6 rounded hover:bg-gray-200 text-sm">3</button>
+                <button className="w-6 h-6 rounded bg-tertiary text-white text-sm">1</button>
+                <button className="w-6 h-6 rounded hover:bg-gray text-sm text-tertiary">2</button>
+                <button className="w-6 h-6 rounded hover:bg-gray text-sm text-tertiary">3</button>
                 <span>...</span>
-                <button className="w-6 h-6 rounded hover:bg-gray-200 text-sm">5</button>
+                <button className="w-6 h-6 rounded hover:bg-gray text-sm text-tertiary">5</button>
                 <img src={smallarr} className="w-4 h-4 cursor-pointer" />
               </div>
-            </div>
+        </div>
   );
 };
 

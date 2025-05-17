@@ -8,6 +8,7 @@ import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/table_three_dot.svg';
 import Pagination from '../../components/admin/Pagination';
+import Header from '../../components/admin/header';
 
 //----------------------------------------------------------------- Array of user objects to populate the table -----------------------------------------
 const users = [
@@ -85,13 +86,7 @@ const ManageUser = () => {
       <div className="w-full bg-gray p-6 font-Montserrat">
 
         {/*----------------------------------------------------------------- Header with title and back button -----------------------------------------*/}
-        <div className="flex items-center justify-between mb-4">
-          <h2 className="text-xl font-medium text-black">Manage Users</h2>
-          <div className="flex items-center gap-2 cursor-pointer text-tertiary">
-            <img src={arrow} alt="Back" />
-            <p className="text-sm font-medium">Back</p>
-          </div>
-        </div>
+        <Header left='Manage Users'/>
 
         {/*----------------------------------------------------------------- White container with scroll and shadow -----------------------------------------*/}
         <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">

@@ -12,24 +12,24 @@ const Dropdown = ({ label = 'Broadcast List', options = ['Param Wellness', 'Heal
     <div className="relative w-100 mt-6">
 
       {/*----------------------------------------------------- Floating Label for Dropdown -----------------------------------------------------*/}
-      <label className="absolute -top-2 left-3 bg-white px-1 text-xs text-gray-500 z-10">
+      <label className="absolute -top-2 left-3 bg-white px-1 text-xs text-black z-10">
         {label}
       </label>
 
       {/*----------------------------------------------------- Dropdown Box -----------------------------------------------------*/}
       <div
         onClick={() => setIsOpen(!isOpen)}
-        className="border border-gray-300 rounded-md px-4 py-2 cursor-pointer flex justify-between items-center bg-white "
+        className="border border-grey rounded-md px-4 py-2 cursor-pointer flex justify-between items-center bg-white "
       >
         <span>{selected}</span>
-        <span className="text-gray-500">
+        <span className="text-grey">
           <img src={down} alt="dropdown arrow" />
         </span>
       </div>
-
+      
       {/*----------------------------------------------------- Dropdown Options -----------------------------------------------------*/}
       {isOpen && (
-        <ul className="absolute z-20 w-full bg-white border border-gray-300 rounded-md mt-1 shadow-md">
+        <ul className="absolute z-20 w-full bg-white border border-gray rounded-md mt-1 shadow-md">
           {options.map((option) => (
             <li
               key={option}
@@ -37,7 +37,7 @@ const Dropdown = ({ label = 'Broadcast List', options = ['Param Wellness', 'Heal
                 setSelected(option);
                 setIsOpen(false);
               }}
-              className="px-4 py-2 hover:bg-gray-100 cursor-pointer"
+              className="px-4 py-2  cursor-pointer"
             >
               {option}
             </li>
@@ -47,5 +47,4 @@ const Dropdown = ({ label = 'Broadcast List', options = ['Param Wellness', 'Heal
     </div>
   );
 };
-
 export default Dropdown;
