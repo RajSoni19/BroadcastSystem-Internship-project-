@@ -23,6 +23,8 @@ import UserGrantPermission from '../pages/admin/UserGrantPermission';
 import ManageAdmin from '../pages/admin/ManageAdmin';
 import ManageUserBroadcast from '../pages/admin/ManageUserBroadcast';
 import SubsUnsun from '../pages/admin/subsunsun';
+import ViewProfile from '../components/admin/viewprofile/ViewProfile';
+import RequestPermision from '../components/admin/viewprofile/requestPermision';
 
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
@@ -90,7 +92,13 @@ const AdminRoutes = () => {
 
                 {/* --------------------------------------------------------------------Subscribe Unsubscribe Route---------------------------------------------------------- */}
                 <Route path='sub_uns' element={<SubsUnsun/>}/>
+                {/* ----------------------------------------------------------------------View Profile-------------------------------------------------------------------   */}
 
+                <Route path="view_profile" element={<ViewProfile/>}  />
+
+                {/* ---------------------------------------------------------------------------Request Permision---------------------------------------------------------------------   */}
+                
+                <Route path="RequestPermision" element={<RequestPermision/> } />                
             </Route>
         </Routes>
     );
