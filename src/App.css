@@ -26,9 +26,9 @@
     --color-bordercolor: #C4C4C4;
     --color-reddot: #FF8986;
     --color-litegray: #C4C4C4;
-    --color-purple:#800080;
+    --color-purple: #800080;
     --color-hoverblue: #CCECFE;
-    --color-dgrey:#5E5E5E;
+    --color-dgrey: #5E5E5E;
 
     /* ---------------------------------------------------------------- Custom Font Sizes ---------------------------------------------------------------- */
 
@@ -61,16 +61,21 @@
     --gap-12: 12px;
     --gap-5: 5px;
     --gap-20: 20px;
-    --gap-5: 5px; 
+    --gap-5: 5px;
 
     /* ------------------------------------------------------------------Custom Border Radius Values--------------------------------------------------------- */
     --rounded-s: 5px;
 
 
     --breakpoint-1024: 1024px;
-
+    --breakpoint-mobile: 0px;
+    --breakpoint-tablet: 640px;
+    --breakpoint-laptop: 1024px;
+    --breakpoint-desktop: 1280px;
     /*-----------------------------------------------------------------Pagination-------------------------------------------------------------------------------------*/
 
-    --gap-20:20px;
+    --gap-20: 20px;
+
+
 
 }

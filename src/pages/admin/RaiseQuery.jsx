@@ -5,7 +5,7 @@ import RaiseQueryForm from '../../components/admin/RaiseQueryForm'
 
 const RaiseQuery = () => {
   return (
-    <div>
+    <div className='w-full'>
       {/*-----------Code for Heading-------------*/}
       <div className="relative h-20 flex items-center">
         <h2 className="absolute left-[calc(17px+13px)] text-lg font-bold">
