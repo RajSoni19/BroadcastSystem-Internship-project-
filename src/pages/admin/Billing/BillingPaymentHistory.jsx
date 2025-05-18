@@ -1,8 +1,9 @@
 import React from "react";
-import udarrow from "../../assets/icons/updown.svg";
-import smallarr from "../../assets/icons/rightarr.svg";
-import greatarr from "../../assets/icons/leftarr.svg";
-import EntitySearch from "../../components/admin/EntitySearch";
+import udarrow from "../../../assets/icons/updown.svg";
+import smallarr from "../../../assets/icons/rightarr.svg";
+import greatarr from "../../../assets/icons/leftarr.svg";
+import EntitySearch from "../../../components/admin/EntitySearch";
+import TitleWithBackButton from "../../../components/admin/TitleWithBackButton";
 
 const data = [
   {
@@ -65,10 +66,13 @@ const data = [
 
 const BillingPaymentHistory = () => {
   return (
-    <div className="p-6">
+    <>
+    <div className="p-4">
 
       {/*----------------------Payement History Title----------------------*/}
-      <div className="text-2xl font-medium mb-4">Payment History</div>
+      <div className="text-2xl font-medium mb-4">
+        <TitleWithBackButton title="Payment History"/>
+      </div>
 
       {/*----------------------Main white page----------------------*/}
       <div className="bg-white shadow-xl rounded-lg  w-full flex flex-col gap-3 h-[72vh] overflow-y-auto">
@@ -173,6 +177,7 @@ const BillingPaymentHistory = () => {
         </div>
       </div>
     </div>
+    </>
   );
 };
 
