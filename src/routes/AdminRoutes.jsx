@@ -25,6 +25,9 @@ import ManageUserBroadcast from '../pages/admin/ManageUserBroadcast';
 import SubsUnsun from '../pages/admin/subsunsun';
 import ViewProfile from '../components/admin/viewprofile/ViewProfile';
 import RequestPermision from '../components/admin/viewprofile/requestPermision';
+import SmsSent from '../pages/admin/SmsSent';
+import SmsReceive from '../pages/admin/SmsReceive';
+import SmsFailed from '../pages/admin/SmsFailed';
 
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
@@ -99,6 +102,14 @@ const AdminRoutes = () => {
                 {/* ---------------------------------------------------------------------------Request Permision---------------------------------------------------------------------   */}
                 
                 <Route path="RequestPermision" element={<RequestPermision/> } />                
+                {/* ----------------------------------------------------------------Sms Sent --------------------------------------------------------------------- */}
+                <Route path='sms_sent' element={<SmsSent/>}/>
+ 
+                {/* ----------------------------------------------------------------Sms Receive --------------------------------------------------------------------- */}
+                <Route path='sms_receive' element={<SmsReceive/>}/>
+ 
+                {/* ----------------------------------------------------------------Sms Failed--------------------------------------------------------------------- */}
+                <Route path='sms_failed' element={<SmsFailed/>}/>
             </Route>
         </Routes>
     );

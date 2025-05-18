@@ -68,13 +68,13 @@ const users = [
 // here the function starts 
 
 const ManageUser = () => {
-    /*--------State to manage selected checkboxes-------*/
+    // State to manage selected checkboxes
     const [selected, setSelected] = useState([]);
 
-    /*-------Check if all are selected-------*/
+    // Check if all are selected
     const allSelected = selected.length === users.length;
 
-    /*------Handle select all-----------*/
+    // Handle select all
     const handleSelectAll = (e) => {
         if (e.target.checked) {
             setSelected(users.map((_, idx) => idx));
@@ -83,7 +83,7 @@ const ManageUser = () => {
         }
     };
 
-    /*--------Handle individual select-------*/
+    // Handle individual select
     const handleSelect = (idx) => {
         setSelected((prev) =>
             prev.includes(idx)
@@ -93,25 +93,23 @@ const ManageUser = () => {
     };
 
     return (
-        /*-----This is the outer div the big one where the manage users and back button are there---*/
         <div className="w-full bg-gray p-6 font-[Montserrat]">
+            {/*-----------Header with title and back button-------------*/}
             <div className="flex items-center justify-between mb-4">
                 <h2 className="text-xl font-semibold text-gray-800">Manage Admin</h2>
-
             </div>
 
-            {/* This is the white container */}
+            {/*-----------White content container with shadow and rounded corners-------------*/}
             <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
-
-
-                {/* This is the entity dropdown and search component */}
+                {/*-----------Entity search dropdown and search bar-------------*/}
                 <EntitySearch />
 
-                {/* This is the table div started */}
+                {/*-----------Table displaying admin users-------------*/}
                 <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">
                     <table className="w-full text-sm text-left text-gray-700">
                         <thead className=" text-xs uppercase bg-gray text-gray-700 border-b">
                             <tr>
+                                {/*-----------Table headings with up/down arrow icons-------------*/}
                                 <th className="p-4">
                                     <input
                                         type="checkbox"
@@ -171,6 +169,7 @@ const ManageUser = () => {
                                     key={index}
                                     className="bg-white   text-sm even:bg-tabrow"
                                 >
+                                    {/*-----------Checkbox column-------------*/}
                                     <td className="p-4">
                                         <input
                                             type="checkbox"
@@ -179,18 +178,26 @@ const ManageUser = () => {
                                             onChange={() => handleSelect(index)}
                                         />
                                     </td>
+                                    {/*-----------Admin Name column-------------*/}
                                     <td className="p-[10px]">{user.Admin_Name}</td>
+                                    {/*-----------Organization Name column-------------*/}
                                     <td className="p-[10px]">{user.Organization_Name}</td>
+                                    {/*-----------Job Title column-------------*/}
                                     <td className="p-[10px]">{user.Job_Title}</td>
+                                    {/*-----------Organization ID column-------------*/}
                                     <td className="p-[10px]">{user.Organization_ID}</td>
+                                    {/*-----------Balance column-------------*/}
                                     <td className="p-[10px]">{user.Balance}</td>
+                                    {/*-----------No. of Users column-------------*/}
                                     <td className="p-[10px]">{user.No_of_Users}</td>
+                                    {/*-----------Status column-------------*/}
                                     <td className="p-[10px]">
                                         <span className={`flex items-center gap-2 ${user.status.textColor}`}>
                                             <span className={`w-2 h-2 rounded-full ${user.status.color}`}></span>
                                             {user.status.label}
                                         </span>
                                     </td>
+                                    {/*-----------Three-dot menu column-------------*/}
                                     <td className='p-4 '>
                                         <div>
                                             <img className="w-[20px] h-[20px]" src={dot} alt="dots" />
@@ -202,7 +209,7 @@ const ManageUser = () => {
                     </table>
                 </div>
 
-                {/* This is the footer div */}
+                {/*-----------Footer with pagination and entry count-------------*/}
                 <div className="flex justify-between items-center mt-6 text-sm text-gray-600">
                     <div>Showing 1 to 5 of 5 entries</div>
                     <div className="flex items-center gap-2">
