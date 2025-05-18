@@ -17,6 +17,11 @@ import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
 import ViewProfile from '../components/admin/viewprofile/ViewProfile';
 import RequestPermision from '../components/admin/viewprofile/requestPermision';
+import Contacts from '../components/admin/contactpages/Contacts';
+import ManageContactsTest1 from '../components/admin/contactpages/ManageContactsTest1';
+import EditContact from '../components/admin/contactpages/EditContact';
+import AddContact from '../components/admin/contactpages/AddContact';
+import OtherListContact from '../components/admin/contactpages/OtherListContact';
 
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
@@ -67,7 +72,23 @@ const AdminRoutes = () => {
 
                 {/* ---------------------------------------------------------------------------Request Permision---------------------------------------------------------------------   */}
                 
-                <Route path="RequestPermision" element={<RequestPermision/> } />                
+                <Route path="RequestPermision" element={<RequestPermision/> } />     
+
+                {/* --------------------------------------------------------------------------Contacts-------------------------------------------------------------------------- */}
+                <Route path='Contacts' element={<Contacts/> } /> 
+
+                {/* ------------------------------------------------------------------------Manage Contact test1------------------------------------------------------------------- */}
+                <Route path='ManageContactsTest1' element={<ManageContactsTest1 />} /> 
+
+                {/* ----------------------------------------------------------------------------Edit Contact Form----------------------------------------------------------------------------- */}
+                <Route path='EditContact' element={<EditContact />} /> 
+                {/* ---------------------------------------------------------------------------------Add Contact-------------------------------------------------------------------------------------- */}
+                <Route path='AddContact' element={<AddContact/>} /> 
+                {/* -----------------------------------------------------------------------------------Other List Contact-----------------------------------------------------------*/}
+                <Route path='OtherListContact' element={<OtherListContact />} />
+
+ 
+                 
             </Route>
         </Routes>
     );
