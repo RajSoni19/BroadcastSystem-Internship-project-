@@ -28,6 +28,7 @@ import RequestPermision from '../components/admin/viewprofile/requestPermision';
 import SmsSent from '../pages/admin/SmsSent';
 import SmsReceive from '../pages/admin/SmsReceive';
 import SmsFailed from '../pages/admin/SmsFailed';
+import SmsSchedule from '../pages/admin/SmsSchedule';
 
 import TicketHistoryUser from '../pages/admin/TicketHistory/TicketHistoryUser';
 import TicketHistorySuperAdmin from "../pages/admin/TicketHistory/TicketHistorySuperAdmin";
@@ -125,6 +126,8 @@ const AdminRoutes = () => {
  
                 {/* ----------------------------------------------------------------Sms Failed--------------------------------------------------------------------- */}
                 <Route path='sms_failed' element={<SmsFailed/>}/>
+                {/* ---------------------------------------------------------------------SMS Schedule ----------------------------------------------------------------------- */}
+                <Route path='sms_schedule' element={<SmsSchedule/>}/>
             </Route>
         </Routes>
     );

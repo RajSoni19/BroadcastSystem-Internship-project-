@@ -44,8 +44,13 @@ import down from '../../assets/icons/downarrow.svg';
   
   
   //// ---------------------------------------------- added by raj ----------------------------------
-const Dropdown = ({ label = 'Broadcast List', options = ['All', 'Health First', 'Zen Life'], defaultSelected }) => {
+// const Dropdown = ({ label = 'Broadcast List', options = ['All', 'Health First', 'Zen Life'], defaultSelected }) => {
+//   const [selected, setSelected] = useState(defaultSelected || options[0]);
+const Dropdown = ({ label = 'Broadcast List', options = ['Param Wellness', 'Health First', 'Zen Life'], defaultSelected }) => {
+  /*----------------------------------------------------- State for selected option -----------------------------------------------------*/
   const [selected, setSelected] = useState(defaultSelected || options[0]);
+
+  /*----------------------------------------------------- State to control dropdown visibility -----------------------------------------------------*/
   const [isOpen, setIsOpen] = useState(false);
 
   return (
@@ -84,5 +89,4 @@ const Dropdown = ({ label = 'Broadcast List', options = ['All', 'Health First', 
     </div>
   );
 };
-
 export default Dropdown;
