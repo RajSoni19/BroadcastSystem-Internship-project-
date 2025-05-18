@@ -33,6 +33,7 @@ import SmsSchedule from '../pages/admin/SmsSchedule';
 import TicketHistoryUser from '../pages/admin/TicketHistory/TicketHistoryUser';
 import TicketHistorySuperAdmin from "../pages/admin/TicketHistory/TicketHistorySuperAdmin";
 import TicketHistoryChatSuperAdmin from '../pages/admin/TicketHistory/TicketHistoryChatSuperAdmin';
+import TemplatesEmail from '../components/admin/templets/TemplatesEmail';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -88,6 +89,7 @@ const AdminRoutes = () => {
                 {/*---------------------------------------------------------------------Templates--------------------------------------------------------------------------------------*/}
 
                 <Route path="templates" element={<Templates />} />
+                <Route path="templates-email" element={<TemplatesEmail/>} />
 
                 {/* ---------------------------------------------------------------- Contact Us Route ---------------------------------------------------------------- */}
 
