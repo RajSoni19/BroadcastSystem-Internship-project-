@@ -39,6 +39,8 @@ import TicketHistoryUser from '../pages/admin/TicketHistory/TicketHistoryUser';
 import TicketHistorySuperAdmin from "../pages/admin/TicketHistory/TicketHistorySuperAdmin";
 import TicketHistoryChatSuperAdmin from '../pages/admin/TicketHistory/TicketHistoryChatSuperAdmin';
 import TemplatesEmail from '../components/admin/templets/TemplatesEmail';
+import Unsubscribe from '../pages/admin/Unsubscribe';
+import MessageEmail from '../pages/admin/MessageEmail';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -149,6 +151,12 @@ const AdminRoutes = () => {
                 <Route path='AddContact' element={<AddContact/>} /> 
                 {/* -----------------------------------------------------------------------------------Other List Contact-----------------------------------------------------------*/}
                 <Route path='OtherListContact' element={<OtherListContact />} />
+
+                {/* -----------------------------------------------------------------------------------Unsubscribe----------------------------------------------------------------- */}
+                <Route path='unsubscribe' element={<Unsubscribe/>}/>
+
+                {/* ---------------------------------------------------------------------------------Message-2 Email No Category Route--------------------------------------------------- */}
+                <Route path='mess_email' element={<MessageEmail/>}/>
 
  
                  
