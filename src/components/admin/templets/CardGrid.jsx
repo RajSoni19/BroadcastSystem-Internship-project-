@@ -1,8 +1,7 @@
-import React from 'react'
+import img1 from '../../../assets/images/card1.png';
+import img2 from '../../../assets/images/card2.png';
+import img3 from '../../../assets/images/card3.png';
 import Card from './Card';
-import img1 from '../../../assets/images/card1.png'
-import img2 from '../../../assets/images/card2.png'
-import img3 from '../../../assets/images/card3.png'
 const cardData = [
   {
     image: img1,
@@ -19,7 +18,7 @@ const cardData = [
     title: "Param Wellness Services",
     subtitle: "Wellness Template"
   },
-   {
+  {
     image: img2,
     title: "Param Wellness Services",
     subtitle: "Wellness Template"
@@ -28,37 +27,37 @@ const cardData = [
     title: "Param Wellness Services",
     subtitle: "Wellness Template"
   },
-   {
+  {
     image: img2,
     title: "Param Wellness Services",
     subtitle: "Wellness Template"
   },
-   {
+  {
     image: img3,
     title: "Param Wellness Services",
     subtitle: "Wellness Template"
   },
-   {
+  {
     image: img2,
     title: "Param Wellness Services",
     subtitle: "Wellness Template"
   },
-   {
+  {
     image: img1,
     title: "Param Wellness Services",
     subtitle: "Wellness Template"
   },
-   {
+  {
     image: img2,
     title: "Param Wellness Services",
     subtitle: "Wellness Template"
   },
-   {
+  {
     image: img3,
     title: "Param Wellness Services",
     subtitle: "Wellness Template"
   },
-   {
+  {
     image: img2,
     title: "Param Wellness Services",
     subtitle: "Wellness Template"
@@ -71,7 +70,7 @@ function CardGrid() {
         <Card key={index}
           image={card.image}
           title={card.title}
-          subtitle={card.subtitle}/>
+          subtitle={card.subtitle} />
       ))}
     </div>
   )

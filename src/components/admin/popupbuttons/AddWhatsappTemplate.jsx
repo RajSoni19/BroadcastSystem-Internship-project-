@@ -1,5 +1,4 @@
 
-import React from 'react';
 
 const AddWhatsAppTemplate = ({ onClose }) => {
     return (
@@ -23,7 +22,7 @@ const AddWhatsAppTemplate = ({ onClose }) => {
                     </div>
                 </div>
                 <div className="">
-            {/* -------------------------------------------------------------Template Name----------------------------------------------------------------------- */}
+                    {/* -------------------------------------------------------------Template Name----------------------------------------------------------------------- */}
 
                     <fieldset className="border-[1.5px] border-[#C4C4C4] rounded-lg p-2 text-[13px]">
                         <legend className="px-2 text-gray-700 ">Template Name</legend>
@@ -35,7 +34,7 @@ const AddWhatsAppTemplate = ({ onClose }) => {
                     </fieldset>
                 </div>
 
-         {/* ----------------------------------------------------------------Template Text ----------------------------------------------------------------------- */}
+                {/* ----------------------------------------------------------------Template Text ----------------------------------------------------------------------- */}
 
                 <div className="">
                     <fieldset className="border-[1.5px] border-[#C4C4C4] rounded-lg p-2 outline-none ">
@@ -47,7 +46,7 @@ const AddWhatsAppTemplate = ({ onClose }) => {
                     </fieldset>
                 </div>
 
-{/* -----------------------------------------------------------------------Add Template Button---------------------------------------------------------------------------------- */}
+                {/* -----------------------------------------------------------------------Add Template Button---------------------------------------------------------------------------------- */}
                 <div className="flex justify-end space-x-4  mt-6 pt-4">
                     <button className="bg-blue-600 text-white rounded px-4 py-2 hover:bg-blue-700">
                         Add Template

@@ -1,10 +1,8 @@
-import React, { useState } from 'react';
-import { Field, Formik, ErrorMessage } from 'formik';
+import { Formik } from 'formik';
+import { useState } from 'react';
 import * as Yup from 'yup';
-import Buttons from './Buttons';
 import i1 from '../../../assets/icons/Vector.png'; // Ensure correct path
-import UsageSummary from '../../../pages/admin/Billing/BillingUsageSummary';
-import { Link } from 'react-router-dom';
+import Buttons from './Buttons';
 
 const billingSchema = Yup.object().shape({
   balance: Yup.number()
@@ -35,53 +33,53 @@ function BillDetails() {
       {/*------------------------------------- Add Account Balance ---------------------------------------*/}
       <div className="">
         <Formik
-  initialValues={{ balance: '' }}
-  validationSchema={billingSchema}
-  validateOnChange={true}
-  validateOnBlur={true}
-  onSubmit={() => {}} // Not needed but Formik requires it
->
-  {({ values, errors, touched, handleChange, handleBlur }) => (
-    <div>
-      <div className="relative">
-        {/* --------------------------------------------------------------Floating Label ---------------------------------------------------*/}
-        <label
-          htmlFor="balance"
-          className={`absolute left-3 transition-all duration-200 font-family-montserrat text-black bg-white z-10
-            ${values.balance ? 'text-xs -top-2 px-1' : 'top-3.5 text-lg'}`}
+          initialValues={{ balance: '' }}
+          validationSchema={billingSchema}
+          validateOnChange={true}
+          validateOnBlur={true}
+          onSubmit={() => { }} // Not needed but Formik requires it
         >
-          Add Account Balance
-        </label>
+          {({ values, errors, touched, handleChange, handleBlur }) => (
+            <div>
+              <div className="relative">
+                {/* --------------------------------------------------------------Floating Label ---------------------------------------------------*/}
+                <label
+                  htmlFor="balance"
+                  className={`absolute left-3 transition-all duration-200 font-family-montserrat text-black bg-white z-10
+            ${values.balance ? 'text-xs -top-2 px-1' : 'top-3.5 text-lg'}`}
+                >
+                  Add Account Balance
+                </label>
 
-        {/*---------------------------------------------------------------------- $ Sign --------------------------------------------------------*/}
-        <div className="absolute left-3 top-1/2 -translate-y-1/2 text-black text-lg pointer-events-none">
-          $
-        </div>
+                {/*---------------------------------------------------------------------- $ Sign --------------------------------------------------------*/}
+                <div className="absolute left-3 top-1/2 -translate-y-1/2 text-black text-lg pointer-events-none">
+                  $
+                </div>
 
-        {/* Input Field */}
-        <input
-          type="text"
-          name="balance"
-          id="balance"
-          value={values.balance}
-          onChange={handleChange}
-          onBlur={handleBlur}
-          // ------------------------------------------------padding for content------------------------------------------------
-          className="w-full h-[48px] pl-8 pr-3 pt-1 pb-1 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-tertiary text-lg font-family-montserrat"
-        />
-      </div>
+                {/* Input Field */}
+                <input
+                  type="text"
+                  name="balance"
+                  id="balance"
+                  value={values.balance}
+                  onChange={handleChange}
+                  onBlur={handleBlur}
+                  // ------------------------------------------------padding for content------------------------------------------------
+                  className="w-full h-[48px] pl-8 pr-3 pt-1 pb-1 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-tertiary text-lg font-family-montserrat"
+                />
+              </div>
 
-      <p className="text-sm text-black mt-1 font-family-montserrat">
-        Enter an amount between $20 and $2,000
-      </p>
+              <p className="text-sm text-black mt-1 font-family-montserrat">
+                Enter an amount between $20 and $2,000
+              </p>
 
-      {/* Validation Error */}
-      {errors.balance && touched.balance && (
-        <div className="text-red-500 text-sm mt-1">{errors.balance}</div>
-      )}
-    </div>
-  )}
-</Formik>
+              {/* Validation Error */}
+              {errors.balance && touched.balance && (
+                <div className="text-red-500 text-sm mt-1">{errors.balance}</div>
+              )}
+            </div>
+          )}
+        </Formik>
 
       </div>
 
