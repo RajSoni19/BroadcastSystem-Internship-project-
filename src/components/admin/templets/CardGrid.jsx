@@ -3,6 +3,7 @@ import img2 from '../../../assets/images/card2.png';
 import img3 from '../../../assets/images/card3.png';
 import Card from './Card';
 const cardData = [
+  // -----------------------------------------------Card Data------------------------------------------------ 
   {
     image: img1,
     title: "Param Wellness Offer",

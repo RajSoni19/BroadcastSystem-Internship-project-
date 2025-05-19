@@ -5,7 +5,6 @@ import AddTemplate from './AddTemplate'
 import EntitySearch from './EntitySearch'
 import SelectTemplate from './SelectTemplate'
 
-
 const TemplateTable = () => {
   return (
     <div className=' pl-[20px] w-full pb-[54px] pr-[32px] font-Montserrat '>
