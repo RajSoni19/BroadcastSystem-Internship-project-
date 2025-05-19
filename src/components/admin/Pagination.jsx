@@ -3,8 +3,7 @@ import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 const Pagination = () => {
   return (
-        <div className="flex justify-between items-center mt-6 text-sm text-dgrey">
-              <div>Showing 1 to 5 of 5 entries</div>
+        <div className="flex justify-end items-center mt-6 text-sm text-dgrey mb-3 mr-6">
               <div className="flex items-center gap-6">
                 <img src={greatarr} className="w-4 h-4 cursor-pointer" />
                 <button className="w-6 h-6 rounded bg-tertiary text-white text-sm">1</button>

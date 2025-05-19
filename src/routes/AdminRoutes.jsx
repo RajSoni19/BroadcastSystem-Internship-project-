@@ -6,7 +6,7 @@ import { Navigate, Route, Routes } from 'react-router-dom';
 
 import AdminLayout from '../layouts/AdminLayout';
 
-// ---------------------------------------------------------------- Pages ----------------------------------------------------------------
+// ----------------------------------------------- Pages ----------------------------------------------------------
 
 import BillingOverview from '../pages/admin/Billing/BillingOverview';
 import BillingPricing from '../pages/admin/Billing/BillingPricing';
@@ -17,7 +17,7 @@ import ManageUser from '../pages/admin/ManageUser';
 import RaiseQuery from '../pages/admin/RaiseQuery';
 import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
-import BillingUsageSummary from '../pages/admin/Billing/BillingUsageSummary';
+import BillingUsageSummary from '../pages/admin/billing/BillingUsageSummary';
 import AddUser from '../pages/admin/AddUsers';
 import UserGrantPermission from '../pages/admin/UserGrantPermission';
 import ManageAdmin from '../pages/admin/ManageAdmin';
@@ -40,7 +40,7 @@ import TicketHistorySuperAdmin from "../pages/admin/TicketHistory/TicketHistoryS
 import TicketHistoryChatSuperAdmin from '../pages/admin/TicketHistory/TicketHistoryChatSuperAdmin';
 import TemplatesEmail from '../components/admin/templets/TemplatesEmail';
 
-// ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
+// -------------------------------------------- AdminRoutes --------------------------------------------------------
 
 
 const AdminRoutes = () => {

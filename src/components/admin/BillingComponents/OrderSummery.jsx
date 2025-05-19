@@ -1,9 +1,9 @@
-import React from "react";
+import React from 'react'
 import bigCircle from "../../../assets/images/bigCircle.png";
 import smallCircle from "../../../assets/images/smallCircle.png";
-function OrderSummary() {
+const OrderSummery = () => {
   return (
-    <>
+     <>
       <div className=" bg-liteblue relative w-full h-full  p-6 rounded-r-lg overflow-hidden">
         {/* -------------------------------------Order Summary Header------------------------------------ */}
         <div className="mb-6 mt-3">
@@ -12,7 +12,7 @@ function OrderSummary() {
           </h2>
         </div>
 
-        {/* -------------------------------------------Account Balance & Recurring Charges------------------------------------- */}
+        {/* ----------------------------------Account Balance & Recurring Charges------------------------------------- */}
         <div className="space-y-3 mb-6">
           <div className="flex justify-between items-center">
             <p className="text-lg text-gray-700 font-Montserrat">
@@ -60,7 +60,7 @@ function OrderSummary() {
         />
       </div>
     </>
-  );
+  )
 }
 
-export default OrderSummary;
+export default OrderSummery
