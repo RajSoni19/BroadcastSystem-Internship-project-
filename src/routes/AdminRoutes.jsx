@@ -39,6 +39,8 @@ import TicketHistoryUser from '../pages/admin/TicketHistory/TicketHistoryUser';
 import TicketHistorySuperAdmin from "../pages/admin/TicketHistory/TicketHistorySuperAdmin";
 import TicketHistoryChatSuperAdmin from '../pages/admin/TicketHistory/TicketHistoryChatSuperAdmin';
 import TemplatesEmail from '../components/admin/templets/TemplatesEmail';
+import Message1 from '../pages/messages/Message1';
+import Message2 from '../pages/messages/Message2';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -150,7 +152,11 @@ const AdminRoutes = () => {
                 {/* -----------------------------------------------------------------------------------Other List Contact-----------------------------------------------------------*/}
                 <Route path='OtherListContact' element={<OtherListContact />} />
 
+                  {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
+                <Route path="message-1" element={<Message1/>} />
  
+                  {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
+                <Route path="message-2" element={<Message2/>} />
                  
             </Route>
         </Routes>

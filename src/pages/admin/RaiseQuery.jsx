@@ -13,7 +13,8 @@ const RaiseQuery = () => {
         </h2>
       </div>
 
-      <div className="bg-white shadow-md px-[5%] py-[6%] ml-[2%] mr-[2%] mb-[2%] relative rounded-[16px] border border-[#E5E7EB]">
+     
+      <div className="bg-white rounded-xl shadow-md w-full p-6">
         {/*-----------Code for View Ticket Button-------------*/}
         <button className="absolute top-[24px] right-[3%] border border-primary text-primary font-medium px-4 py-2 rounded hover:bg-blue-50 transition-all">
           View Ticket History

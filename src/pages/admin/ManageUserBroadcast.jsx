@@ -63,7 +63,7 @@ const ManageUserBroadcast = () => {
             </div>
 
             {/* White content container with shadow and rounded corners */}
-            <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
+          <div className="bg-white rounded-xl shadow-md w-full p-6">
                 {/* User info and permission dropdown row */}
                 <div className="flex items-center justify-between mb-4">
                     <p className="text-base text-gray-700">

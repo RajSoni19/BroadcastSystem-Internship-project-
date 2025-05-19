@@ -100,7 +100,7 @@ const ManageUser = () => {
             </div>
 
             {/*-----------White content container with shadow and rounded corners-------------*/}
-            <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
+           <div className="bg-white rounded-xl shadow-md w-full p-6">
                 {/*-----------Entity search dropdown and search bar-------------*/}
                 <EntitySearch />
 
