@@ -11,6 +11,8 @@ import AuthRoutes from './AuthRoutes';
 
 import NotFound from '../pages/NotFound/NotFound';
 import LandingPage from '../pages/landing/LandingPage';
+import TwoFactorAuth from '../pages/admin/auth/TwoFactorAuth';
+import TwoFactorAuth1 from '../pages/admin/auth/TwoFactorAuth1';
 
 const AppRoutes = () => {
     return (
@@ -32,6 +34,8 @@ const AppRoutes = () => {
                 {/* ---------------------------------------------------------------- Fallback Route ---------------------------------------------------------------- */}
 
                 <Route path="*" element={<NotFound />} />
+                <Route path="twofactorauth" element={<TwoFactorAuth />} />
+                <Route path="twofactorauth1" element={<TwoFactorAuth1 />} />
 
             </Routes>
         </Router>

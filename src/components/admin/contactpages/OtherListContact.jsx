@@ -1,6 +1,6 @@
 import React from 'react'
 import EntitySearch from '../EntitySearch'
-import Pagination from '../Pagination';
+import Pagination from '../../common/Pagination';
 import { Link } from 'react-router-dom';
 import BackButton from '../../../assets/icons/BackButton.svg'
 const OtherListContact = () => {

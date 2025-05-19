@@ -1,12 +1,13 @@
 {/*-----------------------All imports-----------------------*/}
 import React, { useState } from "react";
-import TitleWithBackButton from "../../../components/admin/TitleWithBackButton";
+import TitleWithBackButton from "../../../components/common/TitleWithBackButton";
 import EntitySearch from "../../../components/admin/EntitySearch";
 import udarrow from "../../../assets/icons/updown.svg";
 import smallarr from "../../../assets/icons/rightarr.svg";
 import greatarr from "../../../assets/icons/leftarr.svg";
-import ThreeDot from "../../../assets/images/ThreeDot.png";
-import Filter from "../../../components/admin/ticketHistory/Filter";
+import ThreeDot from "../../../assets/images/ThreeDot.svg";
+import Filter from "../../../components/common/FilterStatusAndSubmitted";
+import Pagination from "../../../components/common/Pagination";
 
 {/*-----------------------Table Data-----------------------*/}
 
@@ -99,14 +100,14 @@ const TicketHistorySuperAdmin = () => {
 
   return (
     <>
-      <div className="p-4">
+      <div className="p-10 w-full">
         {/*----------------------Ticket History Title----------------------*/}
         <div className="text-2xl font-medium mb-4">
           <TitleWithBackButton title="Ticket History" />
         </div>
 
         {/*----------------------Main white page----------------------*/}
-        <div className="bg-white shadow-xl rounded-lg  w-full flex flex-col gap-3 h-[72vh] overflow-y-auto">
+        <div className="bg-white shadow-xl rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
           <div className="flex flex-col">
             {/*----------------------Container1----------------------*/}
             <Filter
@@ -129,16 +130,16 @@ const TicketHistorySuperAdmin = () => {
 
           {/*----------------------Continer3 (Table)----------------------*/}
           <div>
-            <table className="w-full text-sm text-left mt-6">
-              <thead className="text-lg bg-gray-100 text-black-500 font-Montserrat">
+            <table className="w-full text-sm text-left ">
+              <thead className="text-lg bg-gray-100 text-black font-[500] font-Montserrat">
                 <tr>
                   {/*----------------------Table Column Name----------------------*/}
                   <th className="p-4 pr-2">
-                    User ID{" "}
+                    User ID
                     <img src={udarrow} className="inline w-3 h-3 ml-1" />
                   </th>
-                  <th className="p-4 pr-2">
-                    Ticket ID{" "}
+                  <th className="p-4 pr-2 ">
+                    Ticket ID
                     <img src={udarrow} className="inline w-3 h-3 ml-1" />
                   </th>
                   <th className="p-4">
@@ -172,14 +173,14 @@ const TicketHistorySuperAdmin = () => {
                 </tr>
               </thead>
               {/*----------------------Table Body----------------------*/}
-              <tbody>
+              <tbody className="font-Montserrat">
                 {data.map((item, index) => (
                   <tr
                     key={index}
                     className="even:bg-tabrow hover:bg-gray-300 text-lg text-black-500"
                   >
                     <td className="p-4">{item.userId}</td>
-                    <td className="p-4">{item.ticketId}</td>
+                    <td className="p-4 text-tertiary underline">{item.ticketId}</td>
                     <td className="p-4">{item.name}</td>
 
                     <td className="p-4">{item.problemType}</td>
@@ -223,20 +224,7 @@ const TicketHistorySuperAdmin = () => {
           </div>
 
           {/*----------------------White page footer section----------------------*/}
-          <div className="flex justify-between items-center text-base p-[1%] text-gray-600 mt-2">
-            <div className="text-base">Showing 1 to 5 of 5 entries</div>
-            <div className="flex items-center gap-8">
-              <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-              <button className="w-6 h-6 rounded bg-blue-600 text-white">
-                1
-              </button>
-              <button className="w-6 h-6 rounded hover:bg-gray-200">2</button>
-              <button className="w-6 h-6 rounded hover:bg-gray-200">3</button>
-              <span>...</span>
-              <button className="w-6 h-6 rounded hover:bg-gray-200">5</button>
-              <img src={smallarr} className="w-4 h-4 cursor-pointer" />
-            </div>
-          </div>
+          <Pagination/>
         </div>
       </div>
     </>

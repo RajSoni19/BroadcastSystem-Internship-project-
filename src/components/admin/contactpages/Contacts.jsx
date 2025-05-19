@@ -2,8 +2,8 @@ import React from 'react'
 import BroadcastTable from './BroadcastTable'
 import EntitySearch from '../EntitySearch'
 import DeleteListButton from './DeleteListButton'
-import Pagination from '../Pagination'
 import AddButton from '../../common/AddButton'
+import Pagination from '../../common/Pagination'
 
 // ---------------------------------------------------------------------Main Contact Page--------------------------------------------------
 const Contacts = () => {
