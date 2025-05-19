@@ -97,7 +97,7 @@ const AddWhatsAppTemplate = ({ onClose }) => {
           Cancel
         </button>
       </div>
-    </>
+    </> 
   );
 };
 
