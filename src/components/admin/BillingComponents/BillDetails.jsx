@@ -2,8 +2,8 @@ import React, { useState } from 'react';
 import { Field, Formik, ErrorMessage } from 'formik';
 import * as Yup from 'yup';
 import Buttons from './Buttons';
-import i1 from '../../../assets/icons/Vector.png'; // Ensure correct path
-import UsageSummary from '../../../pages/admin/Billing/BillingUsageSummary';
+import i1 from '../../../assets/icons/Vector.png'; 
+import UsageSummary from '../../../pages/admin/billing/BillingUsageSummary';
 import { Link } from 'react-router-dom';
 
 const billingSchema = Yup.object().shape({
@@ -39,12 +39,12 @@ function BillDetails() {
   validationSchema={billingSchema}
   validateOnChange={true}
   validateOnBlur={true}
-  onSubmit={() => {}} // Not needed but Formik requires it
+  onSubmit={() => {}} 
 >
   {({ values, errors, touched, handleChange, handleBlur }) => (
     <div>
       <div className="relative">
-        {/* --------------------------------------------------------------Floating Label ---------------------------------------------------*/}
+        {/* ---------------------------------------------Floating Label ---------------------------------------------------*/}
         <label
           htmlFor="balance"
           className={`absolute left-3 transition-all duration-200 font-family-montserrat text-black bg-white z-10
@@ -53,12 +53,12 @@ function BillDetails() {
           Add Account Balance
         </label>
 
-        {/*---------------------------------------------------------------------- $ Sign --------------------------------------------------------*/}
+        {/*----------------------------------------------  Sign --------------------------------------------------------*/}
         <div className="absolute left-3 top-1/2 -translate-y-1/2 text-black text-lg pointer-events-none">
           $
         </div>
 
-        {/* Input Field */}
+        {/* -------------------------------------Input Field------------------------------------------------- */}
         <input
           type="text"
           name="balance"
@@ -85,7 +85,7 @@ function BillDetails() {
 
       </div>
 
-      {/* Info Notice */}
+      {/* -------------------------------------------------Info Notice--------------------------------------------- */}
       <div className="flex items-start">
         <div className="text-tertiary mr-2 mt-1 shrink-0">
           <img src={i1} alt="info icon" className="w-5 h-5" />
@@ -111,7 +111,7 @@ function BillDetails() {
         </button>
       </div>
 
-      {/*------------------------------------------------------------------- Footer------------------------------------------------------------ */}
+      {/*---------------------------------------------------- Footer------------------------------------------------------------ */}
       <div className="text-center text-black text-sm  font-family-montserrat">
         Powered by PayPal
       </div>

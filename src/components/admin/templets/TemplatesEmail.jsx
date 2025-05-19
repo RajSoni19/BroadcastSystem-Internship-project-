@@ -6,28 +6,30 @@ import Pagination from "../Pagination";
 
 function TemplatesEmail() {
   return (
+    //  -------------------------------Main Header--------------------------------
     <div className="h-full w-full pl-5 pr-8 font-Montserrat">
       <div className="pt-6 pb-4 font-medium">Templates</div>
       <div className="bg-white h-full w-full pt-1 rounded-2xl overflow-scroll">
         <div className="w-full h-[50px] mt-6 flex justify-between pl-5 pr-8">
           <div className="flex gap-5 w-full h-full mt-2">
-            {/* <div className="flex gap-20 w-full h-full bg-black"> */}
+           
+            {/* ----------------------------------------Droup down-1----------------------------------------- */}
               <Dropdown
                 title="Templatesets"
                 options={["A", "B", "C", "D"]}
                 placeholder="Email Template"
               />
-            {/* </div> */}
-            {/* <div className="flex gap-20 w-full h-full bg-green-400 justify-between"> */}
+            
+            {/* ------------------------------------------------droup down-2---------------------------------------- */}
               <Dropdown
                 title="Categories"
                 options={["A", "B", "C", "D"]}
                 placeholder="All"
               />
-            {/* </div> */}
+           
           </div>
-          {/* <div className=" w-full h-full bg-sky-400 flex justify-end"> */}
-            <div className="flex gap-8 w-[60%] h-full flex justify-end mt-2">
+      {/* ------------------------------------------------Two Buttons------------------------------------------------ */}
+            <div className="gap-8 w-[60%] h-full flex justify-end mt-2">
               <button className="border bg-blue w-40 h-10 text-white font-bold text-[16px] rounded">
                 <span className="text-[18px] leading-none">+</span> Add Category
               </button>
@@ -35,11 +37,12 @@ function TemplatesEmail() {
                 <span className="text-[18px] leading-none">+</span> Add Template
               </button>
             </div>
-          {/* </div> */}
+        
         </div> 
 
-       
+       {/* -------------------------------------------------------Cards-------------------------------------------------------- */}
         <div><CardGrid/></div>
+        {/* ------------------------------------------------------Footer------------------------------------------------------- */}
         <div><Pagination/></div>
       </div>
     </div>

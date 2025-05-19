@@ -4,6 +4,7 @@ import img1 from '../../../assets/images/card1.png'
 import img2 from '../../../assets/images/card2.png'
 import img3 from '../../../assets/images/card3.png'
 const cardData = [
+  // -----------------------------------------------Card Data------------------------------------------------ 
   {
     image: img1,
     title: "Param Wellness Offer",
