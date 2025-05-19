@@ -97,13 +97,13 @@ const RaiseQueryForm = () => {
               }} />
               <img src={upload} alt="" />
               <span className="block text-xs mb-[1%]">jpg, .png, .bmp, .gif, .doc, .docx, .xls, .xlsx, .csv, .zip, .txt, .pdf, .mp3, .mp4</span>
-              <span className="font-bold">Drag & Drop or <span className="text-primary cursor-pointer">Browse</span></span>
+              <span className="font-bold">Drag & Drop or <span className="text-blue cursor-pointer">Browse</span></span>
             </div>
           </div>
 
           {/*--------------------Submit Button--------------------*/}
           <div className="flex justify-center mt-[4%]">
-            <button type="submit" className="bg-primary text-white px-[5%] py-[1%] rounded-lg font-medium hover:bg-blue-700 transition-all min-w-[140px] text-base shadow">Submit</button>
+            <button type="submit" className="bg-blue text-white px-[5%] py-[1%] rounded-lg font-medium hover:bg-blue transition-all min-w-[140px] text-base shadow">Submit</button>
           </div>
         </Form>
       )}
