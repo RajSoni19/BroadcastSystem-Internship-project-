@@ -64,9 +64,9 @@ const cardData = [
     subtitle: "Wellness Template"
   },
 ];
-function CardGrid() {
+const CardGrid = () => {
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 p-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 p-6">
       {cardData.map((card, index) => (
         <Card key={index}
           image={card.image}
@@ -78,3 +78,4 @@ function CardGrid() {
 }
 
 export default CardGrid
+

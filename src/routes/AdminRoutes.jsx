@@ -6,7 +6,7 @@ import { Navigate, Route, Routes } from 'react-router-dom';
 
 import AdminLayout from '../layouts/AdminLayout';
 
-// ---------------------------------------------------------------- Pages ----------------------------------------------------------------
+// ----------------------------------------------- Pages ----------------------------------------------------------
 
 import BillingOverview from '../pages/admin/Billing/BillingOverview';
 import BillingPricing from '../pages/admin/Billing/BillingPricing';
@@ -44,7 +44,7 @@ import MessageEmail from '../pages/admin/MessageEmail';
 import TemplatesEmail from '../components/admin/templetes/TemplatesEmail';
 import SmsDashboard from '../components/admin/dashboard/SmsDashboard';
 
-// ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
+// -------------------------------------------- AdminRoutes --------------------------------------------------------
 
 
 const AdminRoutes = () => {
