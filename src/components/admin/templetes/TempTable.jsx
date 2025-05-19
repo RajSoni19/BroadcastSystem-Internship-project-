@@ -1,6 +1,6 @@
 import React, { useState } from "react";
-import VectorIcon from "../../assets/icons/threedots.svg";
-import SortIcon from "../../assets/icons/SortIcon.svg";
+import VectorIcon from "../../../assets/icons/threedots.svg";
+import SortIcon from "../../../assets/icons/SortIcon.svg";
 
 // --------------------------------------------HEADERS----------------------------------------------------------
 const tableHeaders = [

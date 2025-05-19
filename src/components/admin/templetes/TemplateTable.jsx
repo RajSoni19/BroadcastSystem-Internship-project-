@@ -1,8 +1,8 @@
 import React from 'react'
-import Pagination from './Pagination'
+import Pagination from '../Pagination'
 import TempTable from './TempTable'
 import AddTemplate from './AddTemplate'
-import EntitySearch from './EntitySearch'
+import EntitySearch from '../EntitySearch'
 import SelectTemplate from './SelectTemplate'
 
 const TemplateTable = () => {

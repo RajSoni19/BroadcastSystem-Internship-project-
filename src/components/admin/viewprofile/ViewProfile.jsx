@@ -7,7 +7,7 @@ const ViewProfile = () => {
     return (
         <div className='w-full   font-Montserrat '>
             <p className='text-2xl pb-6 pt-10'> View Profile </p>
-            <div className='w-full bg-white rounded-lg'>
+            <div className='w-full bg-white rounded-lg '>
                 {/* ---------------------------------------------------------------Profile Details------------------------------------------------------------ */}
                 <div className="flex items-center space-x-4 p-[40px]">
                     <div className="relative">
@@ -26,7 +26,7 @@ const ViewProfile = () => {
                         onSubmit={(values) => console.log(values)}
                     >
                         {() => (
-                            <Form className="space-y-6 font-Montserrat ">
+                            <Form className="space-y-6 pl-6 pr-6 font-Montserrat ">
 
                                 <div className="grid grid-cols-3 gap-6">
                                     <fieldset className="relative">

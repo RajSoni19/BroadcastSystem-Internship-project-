@@ -17,7 +17,7 @@ import ManageUser from '../pages/admin/ManageUser';
 import RaiseQuery from '../pages/admin/RaiseQuery';
 import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
-import BillingUsageSummary from '../pages/admin/Billing/BillingUsageSummary';
+import BillingUsageSummary from '../pages/admin/billing/BillingUsageSummary';
 import AddUser from '../pages/admin/AddUsers';
 import UserGrantPermission from '../pages/admin/UserGrantPermission';
 import ManageAdmin from '../pages/admin/ManageAdmin';
@@ -41,6 +41,8 @@ import TicketHistoryChatSuperAdmin from '../pages/admin/TicketHistory/TicketHist
 import TemplatesEmail from '../components/admin/templets/TemplatesEmail';
 import Unsubscribe from '../pages/admin/Unsubscribe';
 import MessageEmail from '../pages/admin/MessageEmail';
+import TemplatesEmail from '../components/admin/templetes/TemplatesEmail';
+import SmsDashboard from '../components/admin/dashboard/SmsDashboard';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -149,7 +151,7 @@ const AdminRoutes = () => {
                 <Route path='EditContact' element={<EditContact />} /> 
                 {/* ---------------------------------------------------------------------------------Add Contact-------------------------------------------------------------------------------------- */}
                 <Route path='AddContact' element={<AddContact/>} /> 
-                {/* -----------------------------------------------------------------------------------Other List Contact-----------------------------------------------------------*/}
+                {/* ----------------------------------------------------------------------------Other List Contact-----------------------------------------------------------*/}
                 <Route path='OtherListContact' element={<OtherListContact />} />
 
                 {/* -----------------------------------------------------------------------------------Unsubscribe----------------------------------------------------------------- */}
@@ -158,6 +160,8 @@ const AdminRoutes = () => {
                 {/* ---------------------------------------------------------------------------------Message-2 Email No Category Route--------------------------------------------------- */}
                 <Route path='mess_email' element={<MessageEmail/>}/>
 
+                {/* ------------------------------------------------------------------------------SMS Dashboard------------------------------------------------------------------------- */}
+                <Route path='SmsDashboard' element={<SmsDashboard/> } />
  
                  
             </Route>
