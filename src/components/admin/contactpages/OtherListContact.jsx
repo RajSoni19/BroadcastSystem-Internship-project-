@@ -26,7 +26,7 @@ const OtherListContact = () => {
         { name: "Cooper Bergson", text: "+11234567890", type: "+11234567890", email: "cooper@gmail.com", hasCheckbox: true },
     ];
     return (
-        <div className='font-Montserrat pl-5 pr-8 '>
+        <div className='font-Montserrat w-full '>
             <div className='flex justify-between  pt-10 pb-6'>
                 <p className='text-2xl'>Manage Contact</p>
                 <Link to="/admin/ManageContactsTest1" >

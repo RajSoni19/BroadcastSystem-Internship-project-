@@ -9,7 +9,7 @@ import { Link } from 'react-router-dom'
 
 const ManageContactsTest1 = () => {
   return (
-    <div className=' pl-[20px] pb-[54px] pr-[32px] font-Montserrat'>
+    <div className='  pb-[54px] w-full font-Montserrat'>
 
       <div className='flex justify-between pt-10 pb-6'>
         <p className='text-2xl '>Manage Contacts</p>

@@ -17,7 +17,7 @@ import ManageUser from '../pages/admin/ManageUser';
 import RaiseQuery from '../pages/admin/RaiseQuery';
 import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
-import BillingUsageSummary from '../pages/admin/Billing/BillingUsageSummary';
+import BillingUsageSummary from '../pages/admin/billing/BillingUsageSummary';
 import AddUser from '../pages/admin/AddUsers';
 import UserGrantPermission from '../pages/admin/UserGrantPermission';
 import ManageAdmin from '../pages/admin/ManageAdmin';
@@ -38,7 +38,8 @@ import OtherListContact from '../components/admin/contactpages/OtherListContact'
 import TicketHistoryUser from '../pages/admin/TicketHistory/TicketHistoryUser';
 import TicketHistorySuperAdmin from "../pages/admin/TicketHistory/TicketHistorySuperAdmin";
 import TicketHistoryChatSuperAdmin from '../pages/admin/TicketHistory/TicketHistoryChatSuperAdmin';
-import TemplatesEmail from '../components/admin/templets/TemplatesEmail';
+import TemplatesEmail from '../components/admin/templetes/TemplatesEmail';
+import SmsDashboard from '../components/admin/dashboard/SmsDashboard';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -147,9 +148,11 @@ const AdminRoutes = () => {
                 <Route path='EditContact' element={<EditContact />} /> 
                 {/* ---------------------------------------------------------------------------------Add Contact-------------------------------------------------------------------------------------- */}
                 <Route path='AddContact' element={<AddContact/>} /> 
-                {/* -----------------------------------------------------------------------------------Other List Contact-----------------------------------------------------------*/}
+                {/* ----------------------------------------------------------------------------Other List Contact-----------------------------------------------------------*/}
                 <Route path='OtherListContact' element={<OtherListContact />} />
 
+                {/* ------------------------------------------------------------------------------SMS Dashboard------------------------------------------------------------------------- */}
+                <Route path='SmsDashboard' element={<SmsDashboard/> } />
  
                  
             </Route>
