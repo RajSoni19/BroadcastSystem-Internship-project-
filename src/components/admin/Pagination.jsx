@@ -1,29 +1,20 @@
 import React from 'react'
-
+import smallarr from '../../assets/icons/rightarr.svg';
+import greatarr from '../../assets/icons/leftarr.svg';
 const Pagination = () => {
   return (
-    <div className="flex items-center justify-between px-4 py-3">
-      {/* -------------------------------------------Left Text-------------------------- */}
-      <div className="text-[16px] text-graypagination font-Montserrat" >
-
-        Showing 1 to 5 of 5 entries
-      </div>
-
-      {/* -------------------------------------------Pagination----------------------------- */}
-      <div className="flex items-center gap-[31.83px] font-Montserrat">
-        <button className="text-blue  ">
-            &lt;
-        </button>
-        <button className="bg-blue text-white px-[9px] py-[1px] rounded">1</button>
-        <button className="text-blue ">2</button>
-        <button className="text-blue ">3</button>
-        <span className="text-blue">...</span>
-        <button className="text-blue">5</button>
-        <button className="text-blue ">
-            &gt;
-        </button>
-      </div>
-    </div>
+        <div className="flex justify-between items-center mt-6 text-sm text-dgrey">
+              <div>Showing 1 to 5 of 5 entries</div>
+              <div className="flex items-center gap-6">
+                <img src={greatarr} className="w-4 h-4 cursor-pointer" />
+                <button className="w-6 h-6 rounded bg-tertiary text-white text-sm">1</button>
+                <button className="w-6 h-6 rounded hover:bg-gray text-sm text-tertiary">2</button>
+                <button className="w-6 h-6 rounded hover:bg-gray text-sm text-tertiary">3</button>
+                <span>...</span>
+                <button className="w-6 h-6 rounded hover:bg-gray text-sm text-tertiary">5</button>
+                <img src={smallarr} className="w-4 h-4 cursor-pointer" />
+              </div>
+        </div>
   );
 };
 

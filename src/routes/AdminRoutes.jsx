@@ -8,9 +8,9 @@ import AdminLayout from '../layouts/AdminLayout';
 
 // ---------------------------------------------------------------- Pages ----------------------------------------------------------------
 
-import BillingOverview from '../pages/admin/BillingOverview';
-import BillingPricing from '../pages/admin/BillingPricing';
-import BillingPaymentHistory from '../pages/admin/BillingPaymentHistory';
+import BillingOverview from '../pages/admin/Billing/BillingOverview';
+import BillingPricing from '../pages/admin/Billing/BillingPricing';
+import BillingPaymentHistory from '../pages/admin/Billing/BillingPaymentHistory';
 import ContactUs from '../pages/admin/ContactUs';
 import Dashboard from '../pages/admin/Dashboard';
 import ManageUser from '../pages/admin/ManageUser';
@@ -22,6 +22,23 @@ import AddUser from '../pages/admin/AddUsers';
 import UserGrantPermission from '../pages/admin/UserGrantPermission';
 import ManageAdmin from '../pages/admin/ManageAdmin';
 import ManageUserBroadcast from '../pages/admin/ManageUserBroadcast';
+import SubsUnsun from '../pages/admin/subsunsun';
+import ViewProfile from '../components/admin/viewprofile/ViewProfile';
+import RequestPermision from '../components/admin/viewprofile/requestPermision';
+import SmsSent from '../pages/admin/SmsSent';
+import SmsReceive from '../pages/admin/SmsReceive';
+import SmsFailed from '../pages/admin/SmsFailed';
+import SmsSchedule from '../pages/admin/SmsSchedule';
+import Contacts from '../components/admin/contactpages/Contacts';
+import ManageContactsTest1 from '../components/admin/contactpages/ManageContactsTest1';
+import EditContact from '../components/admin/contactpages/EditContact';
+import AddContact from '../components/admin/contactpages/AddContact';
+import OtherListContact from '../components/admin/contactpages/OtherListContact';
+
+import TicketHistoryUser from '../pages/admin/TicketHistory/TicketHistoryUser';
+import TicketHistorySuperAdmin from "../pages/admin/TicketHistory/TicketHistorySuperAdmin";
+import TicketHistoryChatSuperAdmin from '../pages/admin/TicketHistory/TicketHistoryChatSuperAdmin';
+import TemplatesEmail from '../components/admin/templets/TemplatesEmail';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -58,6 +75,18 @@ const AdminRoutes = () => {
 
                 <Route path="billing-payment-history" element={<BillingPaymentHistory />} />
 
+                {/* ---------------------------Ticket-History-User Route-------------------------- */}
+
+                <Route path="ticket-history-user" element={<TicketHistoryUser />} />
+
+                {/* ---------------------------Ticket-History-Super-Admin Route-------------------------- */}
+
+                <Route path="ticket-history-super-admin" element={<TicketHistorySuperAdmin />} />
+
+                {/* ---------------------------Ticket-History-Super-Admin Route-------------------------- */}
+
+                <Route path="ticket-history-chat-super-admin" element={<TicketHistoryChatSuperAdmin/>} />
+
                 {/* ---------------------------------------------------------------- Catch-All / 404 Route ---------------------------------------------------------------- */}
 
                 <Route path="*" element={<NotFound />} />
@@ -65,6 +94,7 @@ const AdminRoutes = () => {
                 {/*---------------------------------------------------------------------Templates--------------------------------------------------------------------------------------*/}
 
                 <Route path="templates" element={<Templates />} />
+                <Route path="templates-email" element={<TemplatesEmail/>} />
 
                 {/* ---------------------------------------------------------------- Contact Us Route ---------------------------------------------------------------- */}
 
@@ -86,6 +116,42 @@ const AdminRoutes = () => {
                 {/*-------------------------------------------------------------------User Grant Permission Route------------------------------------------------------------*/}
                 <Route path='user_grant' element={<UserGrantPermission/>}/>
 
+                {/* --------------------------------------------------------------------Subscribe Unsubscribe Route---------------------------------------------------------- */}
+                <Route path='sub_uns' element={<SubsUnsun/>}/>
+                {/* ----------------------------------------------------------------------View Profile-------------------------------------------------------------------   */}
+
+                <Route path="view_profile" element={<ViewProfile/>}  />
+
+                {/* ---------------------------------------------------------------------------Request Permision---------------------------------------------------------------------   */}
+                
+                <Route path="RequestPermision" element={<RequestPermision/> } />                
+                {/* ----------------------------------------------------------------Sms Sent --------------------------------------------------------------------- */}
+                <Route path='sms_sent' element={<SmsSent/>}/>
+ 
+                {/* ----------------------------------------------------------------Sms Receive --------------------------------------------------------------------- */}
+                <Route path='sms_receive' element={<SmsReceive/>}/>
+ 
+                {/* ----------------------------------------------------------------Sms Failed--------------------------------------------------------------------- */}
+                <Route path='sms_failed' element={<SmsFailed/>}/>
+                {/* ---------------------------------------------------------------------SMS Schedule ----------------------------------------------------------------------- */}
+                <Route path='sms_schedule' element={<SmsSchedule/>}/>
+                <Route path="RequestPermision" element={<RequestPermision/> } />     
+
+                {/* --------------------------------------------------------------------------Contacts-------------------------------------------------------------------------- */}
+                <Route path='Contacts' element={<Contacts/> } /> 
+
+                {/* ------------------------------------------------------------------------Manage Contact test1------------------------------------------------------------------- */}
+                <Route path='ManageContactsTest1' element={<ManageContactsTest1 />} /> 
+
+                {/* ----------------------------------------------------------------------------Edit Contact Form----------------------------------------------------------------------------- */}
+                <Route path='EditContact' element={<EditContact />} /> 
+                {/* ---------------------------------------------------------------------------------Add Contact-------------------------------------------------------------------------------------- */}
+                <Route path='AddContact' element={<AddContact/>} /> 
+                {/* -----------------------------------------------------------------------------------Other List Contact-----------------------------------------------------------*/}
+                <Route path='OtherListContact' element={<OtherListContact />} />
+
+ 
+                 
             </Route>
         </Routes>
     );

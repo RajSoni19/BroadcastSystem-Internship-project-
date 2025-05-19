@@ -1,7 +1,6 @@
 export const initialValues = {
-  name: "",
-  email: "",
-  number: "",
-  message: "",
-};
-
+    name: "",
+    email: "",
+    number: "",
+    message: "",
+  };

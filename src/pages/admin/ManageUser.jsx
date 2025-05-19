@@ -1,12 +1,16 @@
 import React from 'react';
+
+//----------------------------------------------------------------- Importing components and icons -----------------------------------------
 import EntitySearch from '../../components/admin/EntitySearch';
 import arrow from '../../assets/icons/Vector.svg';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/table_three_dot.svg';
+import Pagination from '../../components/admin/Pagination';
+import Header from '../../components/admin/header';
 
-// This are the array of objects of users in the table 
+//----------------------------------------------------------------- Array of user objects to populate the table -----------------------------------------
 const users = [
   {
     name: 'Paityn Culhane',
@@ -72,111 +76,131 @@ const users = [
     subscribe: 'SMS',
     status: { label: 'Enable', color: 'bg-green-500', textColor: 'text-green-600' },
   },
-  
-  
 ];
 
-// here the function starts 
-
+//----------------------------------------------------------------- Main functional component starts here -----------------------------------------
 const ManageUser = () => {
   return (
-    // This is the outer div the big one where the manage users and back button are there 
-    <div className="w-full bg-gray-100 p-6 font-[Montserrat]">
-      <div className="flex items-center justify-between mb-4">
-        <h2 className="text-xl font-semibold text-gray-800">Manage Users</h2>
-        <div className="flex items-center gap-2 cursor-pointer text-blue-600">
-          <img src={arrow} alt="Back" />
-          <p className="text-sm font-medium">Back</p>
-        </div>
-      </div>
+    <>
+      {/*----------------------------------------------------------------- Outer container with gray background and padding -----------------------------------------*/}
+      <div className="w-full bg-gray p-6 font-Montserrat">
 
-      {/* This is the white container */}
-      <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
-        <div className="flex items-center justify-between mb-4"> {/* This is the div for titles of the container */}
-          <p className="text-base text-gray-700">
-            Organization: Param Healthcare (10001)
-          </p>
-          <button className="bg-blue-600 hover:bg-blue-700 text-white text-sm px-5 py-2 rounded-[5px] font-medium">
-            + Add User
-          </button>
-        </div>
+        {/*----------------------------------------------------------------- Header with title and back button -----------------------------------------*/}
+        <Header left='Manage Users'/>
 
-        {/* This is the entity dropdown and search component */}
-        <EntitySearch />
+        {/*----------------------------------------------------------------- White container with scroll and shadow -----------------------------------------*/}
+        <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
 
-        {/* This is the table div started */}
-        <div className="relative w-full h-auto overflow-auto mt-4">
-          <table className="w-full text-sm text-left text-gray-700">
-            <thead className="text-xs font-Montserrat font-light  bg-gray text-black">
-              <tr>
-                <th className="p-4">
-                  <input type="checkbox" />
-                </th>
-                <th className="p-4 flex items-center gap-1">
-                  Name <img src={udarrow} className="w-3 h-3" />
-                </th>
-                <th className="p-4">Job Title</th>
-                <th className="p-4">Email</th>
-                <th className="p-4">Mobile No.</th>
-                <th className="p-4 flex items-center gap-1">
-                  Subscribe <img src={udarrow} className="w-3 h-3" />
-                </th>
-                <th className="p-4">Status
-                  <img src={udarrow} className="w-3 h-3" />
-                </th>
-                <th className='p-4'>
-                  <div className="w-[20px] h-[20px] rounded-full border border-gray-400 flex items-center justify-center">
-                    <img className="w-[20px] h-[20px]" src={cdot} alt="dots" />
-                  </div>
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {users.map((user, index) => (
-                <tr
-                  key={index}
-                  className="bg-white   text-sm even:bg-tabrow"
-                >
-                  <td className="p-4">
-                    <input type="checkbox" />
-                  </td>
-                  <td className="p-[10px]">{user.name}</td>
-                  <td className="p-[10px]">{user.title}</td>
-                  <td className="p-[10px]">{user.email}</td>
-                  <td className="p-[10px]">{user.mobile}</td>
-                  <td className="p-[10px]">{user.subscribe}</td>
-                  <td className="p-[10px]">
-                    <span className={`flex items-center gap-2 ${user.status.textColor}`}>
-                      <span className={`w-2 h-2 rounded-full ${user.status.color}`}></span>
-                      {user.status.label}
-                    </span>
-                  </td>
-                  <td className='p-4'>
-                    <div className="w-[20px] h-[20px] rounded-full border border-gray-400 flex items-center justify-center">
-                    <img className="w-[20px] h-[20px]" src={cdot} alt="dots" />
-                  </div>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        
-        {/* This is the footer div */}
-        <div className="flex justify-between items-center mt-6 text-sm text-gray-600">
-          <div>Showing 1 to 5 of 5 entries</div>
-          <div className="flex items-center gap-2">
-            <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-            <button className="w-6 h-6 rounded bg-blue-600 text-white text-sm">1</button>
-            <button className="w-6 h-6 rounded hover:bg-gray-200 text-sm">2</button>
-            <button className="w-6 h-6 rounded hover:bg-gray-200 text-sm">3</button>
-            <span>...</span>
-            <button className="w-6 h-6 rounded hover:bg-gray-200 text-sm">5</button>
-            <img src={smallarr} className="w-4 h-4 cursor-pointer" />
+          {/*----------------------------------------------------------------- Title and "Add User" button section -----------------------------------------*/}
+          <div className="flex items-center justify-between mb-4">
+            <p className="text-base text-black font-medium">
+              Organization: Param Healthcare (10001)
+            </p>
+            <button className="bg-tertiary text-white text-sm px-5 py-2 rounded-[5px] font-medium">
+              + Add User
+            </button>
           </div>
+
+          {/*----------------------------------------------------------------- Search and dropdown filter section -----------------------------------------*/}
+          <EntitySearch />
+
+          {/*----------------------------------------------------------------- Table container -----------------------------------------*/}
+          <div className="relative w-full h-auto overflow-auto mt-4">
+            <table className="w-full text-sm text-left text-black">
+
+              {/*----------------------------------------------------------------- Table header with column titles and sort icons -----------------------------------------*/}
+              <thead className="text-xs font-Montserrat font-light bg-gray text-black">
+                <tr>
+                  <th className="p-4">
+                    <input type="checkbox" />
+                  </th>
+                  <th className="p-4">
+                    <div className="flex items-center gap-1 whitespace-nowrap">
+                      Name
+                      <img src={udarrow} className="w-3 h-3" alt="sort" />
+                    </div>
+                  </th>
+                  <th className="p-4">
+                    <div className="flex items-center gap-1 whitespace-nowrap">
+                      Job Title
+                      <img src={udarrow} className="w-3 h-3" alt="sort" />
+                    </div>
+                  </th>
+                  <th className="p-4">
+                    <div className="flex items-center gap-1 whitespace-nowrap">
+                      Email
+                      <img src={udarrow} className="w-3 h-3" alt="sort" />
+                    </div>
+                  </th>
+                  <th className="p-4">
+                    <div className="flex items-center gap-1 whitespace-nowrap">
+                      Mobile No.
+                      <img src={udarrow} className="w-3 h-3" alt="sort" />
+                    </div>
+                  </th>
+                  <th className="p-4">
+                    <div className="flex items-center gap-1 whitespace-nowrap">
+                      Subscribe
+                      <img src={udarrow} className="w-3 h-3" alt="sort" />
+                    </div>
+                  </th>
+                  <th className="p-4">
+                    <div className="flex items-center gap-1 whitespace-nowrap">
+                      Status
+                      <img src={udarrow} className="w-3 h-3" alt="sort" />
+                    </div>
+                  </th>
+                  <th className="p-4">
+                    {/* Action column */}
+                  </th>
+                </tr>
+              </thead>
+
+              {/*----------------------------------------------------------------- Table body mapping through users -----------------------------------------*/}
+              <tbody>
+                {users.map((user, index) => (
+                  <tr
+                    key={index}
+                    className="bg-white text-sm even:bg-tabrow"
+                  >
+                    {/* Checkbox column */}
+                    <td className="p-4">
+                      <input type="checkbox" />
+                    </td>
+
+                    {/* User details columns */}
+                    <td className="p-[10px]">{user.name}</td>
+                    <td className="p-[10px]">{user.title}</td>
+                    <td className="p-[10px]">{user.email}</td>
+                    <td className="p-[10px]">{user.mobile}</td>
+                    <td className="p-[10px]">{user.subscribe}</td>
+
+                    {/* Status column with colored dot and label */}
+                    <td className="p-[10px]">
+                      <span className={`flex items-center gap-2 ${user.status.textColor}`}>
+                        <span className={`w-2 h-2 rounded-full ${user.status.color}`}></span>
+                        {user.status.label}
+                      </span>
+                    </td>
+
+                    {/* Action menu with three dots */}
+                    <td className="p-4">
+                      <div className="w-[20px] h-[20px] rounded-full border border-grey flex items-center justify-center">
+                        <img className="w-[20px] h-[20px]" src={cdot} alt="dots" />
+                      </div>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+
+            </table>
+          </div>
+
+          {/*----------------------------------------------------------------- Pagination section -----------------------------------------*/}
+          <Pagination />
         </div>
       </div>
-    </div>
+    </>
   );
 };
 

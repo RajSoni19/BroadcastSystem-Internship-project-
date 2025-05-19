@@ -9,6 +9,7 @@ import { AdminNavItems } from '../../data/AdminNavItems';
 //---------------------------------------------------------------- Importing logo image ----------------------------------------------------------------
 
 import uchatLogo from '../../assets/images/uchatLogo.png';
+import hamburgerIcon from '../../assets/icons/hamburger.svg';
 
 const SidebarComponent = () => {
 
