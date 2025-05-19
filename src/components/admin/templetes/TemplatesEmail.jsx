@@ -1,10 +1,10 @@
 import React from "react";
-import Dropdown from "./Dropdown";
 import Card from "./Card";
 import CardGrid from "./CardGrid";
 import Pagination from "../../common/Pagination";
+import Dropdown from "./Droupdown";
 
-function TemplatesEmail() {
+const TemplatesEmail = () => {
   return (
     //  -------------------------------Main Header--------------------------------
     <div className="h-full w-full font-Montserrat">

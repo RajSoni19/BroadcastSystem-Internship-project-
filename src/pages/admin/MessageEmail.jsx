@@ -1,14 +1,11 @@
-import React, { useState } from 'react';
-import Dropdown from '../../components/admin/dropdown';
-import Buttons from '../../components/admin/BillingComponents/Buttons';
-import EntitySearch from '../../components/admin/EntitySearch';
 import err from '../../assets/icons/note.svg';
+import Dropdown from '../../components/admin/dropdown';
 // import ReactCustomTextEditor from '../../../node_modules/react-custom-text-editor';
 
 
 const MessageEmail = () => {
 
-  {/*-----------------------------------------------------------------Function to handle editor content change------------------------------------*/}
+  {/*-----------------------------------------------------------------Function to handle editor content change------------------------------------*/ }
   const handleChange = (html) => {
     console.log('Editor content:', html);
   };

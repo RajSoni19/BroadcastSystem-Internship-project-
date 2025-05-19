@@ -39,13 +39,12 @@ import TwoFactorAuth1 from '../pages/admin/auth/TwoFactorAuth1';
 import TicketHistoryUser from '../pages/admin/ticket_history/TicketHistoryUser';
 import TicketHistorySuperAdmin from "../pages/admin/ticket_history/TicketHistorySuperAdmin";
 import TicketHistoryChatSuperAdmin from '../pages/admin/ticket_history/TicketHistoryChatSuperAdmin';
-import TemplatesEmail from '../components/admin/templets/TemplatesEmail';
 import Unsubscribe from '../pages/admin/Unsubscribe';
 import MessageEmail from '../pages/admin/MessageEmail';
-import TemplatesEmail from '../components/admin/templetes/TemplatesEmail';
 import SmsDashboard from '../components/admin/dashboard/SmsDashboard';
 import Message1 from '../pages/messages/Message1';
 import Message2 from '../pages/messages/Message2';
+import TemplatesEmail from '../components/admin/templetes/TemplatesEmail';
 
 // -------------------------------------------- AdminRoutes --------------------------------------------------------
 

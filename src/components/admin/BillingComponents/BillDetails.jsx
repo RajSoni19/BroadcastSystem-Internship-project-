@@ -1,10 +1,8 @@
-import React, { useState } from 'react';
-import { Field, Formik, ErrorMessage } from 'formik';
-import * as Yup from 'yup';
-import Buttons from './Buttons';
-import i1 from '../../../assets/icons/Vector.png';
-import UsageSummary from '../../../pages/admin/billing/BillingUsageSummary';
-import { Link } from 'react-router-dom';
+import { Formik } from 'formik';
+import { useState } from 'react';
+import i1 from '../../../assets/icons/Vector.svg';
+import Buttons from '../billing_Components/Buttons';
+import { billingSchema } from '../../../Formik/validationSchema/BillDetails.validation';
 
 const BillDetails = () => {
   const [focused, setFocused] = useState(false);
@@ -25,7 +23,7 @@ const BillDetails = () => {
         </p>
       </div>
 
-      {/------------------------------------- Add Account Balance ---------------------------------------/}
+      {/* {/------------------------------------- Add Account Balance ---------------------------------------/} */}
       <div className="">
         <Formik
           initialValues={{ balance: '' }}
@@ -64,9 +62,9 @@ ${values.balance ? 'text-xs -top-2 px-1' : 'top-3.5 text-lg'}`}
                 />
               </div>
 
-<p className="text-sm text-black mt-1 font-family-montserrat">
-Enter an amount between $20 and $2,000
-</p>
+              <p className="text-sm text-black mt-1 font-family-montserrat">
+                Enter an amount between $20 and $2,000
+              </p>
 
               {/* ---------------------------Validation Error--------------------- */}
               {errors.balance && touched.balance && (

@@ -1,6 +1,6 @@
 import React from "react";
 import BillingHeader from "../../../components/admin/billing_components/BillingHeader";
-import back from "../../../assets/icons/back.png";
+import back from "../../../assets/icons/back.svg";
 import BillTable from "../../../components/admin/billing_components/BillTable";
 function BillingUsageSummary() {
   return (

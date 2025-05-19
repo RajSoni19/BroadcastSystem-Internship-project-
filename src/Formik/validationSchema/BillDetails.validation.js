@@ -1,6 +1,6 @@
 import * as Yup from "yup";
 
-export const validationSchema = Yup.object().shape({
+export const billingSchema = Yup.object().shape({
   balance: Yup.number()
     .typeError("Amount must be a number")
     .min(20, "Minimum amount is $20")
