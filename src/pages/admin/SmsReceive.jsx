@@ -46,7 +46,7 @@ return (
             </div>
 
             {/*-----------White content container with shadow and rounded corners-------------*/}
-            <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
+           <div className="bg-white rounded-xl shadow-md w-full p-6">
                 {/*-----------Export Excel button aligned to the right-------------*/}
                 <div className="flex justify-end-safe mb-4 ">
                     <div className='text-primary border-1 p-2'>
@@ -122,11 +122,11 @@ return (
                 </div>
 
                 {/*-----------Footer with pagination and entry count-------------*/}
-                <div className="flex justify-between items-center mt-6 text-sm text-gray-600">
+                <div className="flex justify-between items-center mt-6 text-sm text-gray-600 p-5">
                     <div>Showing 1 to 5 of 5 entries</div>
                     <div className="flex items-center gap-2">
                         <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-                        <button className="w-6 h-6 rounded bg-primary text-white text-sm">1</button>
+                        <button className="w-6 h-6 rounded bg-primary text-white text-sm ">1</button>
                         <button className="w-6 h-6 rounded hover:bg-gray text-sm">2</button>
                         <button className="w-6 h-6 rounded hover:bg-gray text-sm">3</button>
                         <span>...</span>

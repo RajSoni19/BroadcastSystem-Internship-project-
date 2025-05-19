@@ -1,6 +1,6 @@
 import React from "react";
-import ContactUsForm from "../../components/admin/contactUs/ContactUsForm";
-import ContactUsAddress from "../../components/admin/contactUs/ContactUsAddress";
+import ContactUsForm from "../../components/admin/contact_us/ContactUsForm";
+import ContactUsAddress from "../../components/admin/contact_us/ContactUsAddress";
 import Map from "../../assets/images/Map.png";
 import LocationIcon from "../../assets/images/Vector.png";
 
