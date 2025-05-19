@@ -2,9 +2,9 @@ import React from 'react';
  {/* ------------------------------ Imported from Formik Library----------------------------------------- */}
 import { Formik, Form, Field, ErrorMessage } from 'formik';
 {/*---------------------------------Import from formik folder for Initail Values-------------------------*/}
-import { invalues } from '../../formik/initialValues/RaiseQueryinitialvalues';
+import { invalues } from '../../formik/initialValues/RaiseQuery.initialvalues';
 {/*--------------------------------Import from formik folder for Validation Schema----------------------*/}
-import { validation } from '../../formik/validationSchema/RaiseQueryvalidation';
+import { validation } from '../../formik/validationSchema/RaiseQuery.validation';
 /* --------------------Import for image from icons------------------------ */
 import upload from '../../assets/icons/Uploadimg.svg';
 

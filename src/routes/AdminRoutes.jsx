@@ -34,7 +34,6 @@ import ManageContactsTest1 from '../components/admin/contactpages/ManageContacts
 import EditContact from '../components/admin/contactpages/EditContact';
 import AddContact from '../components/admin/contactpages/AddContact';
 import OtherListContact from '../components/admin/contactpages/OtherListContact';
-
 import TicketHistoryUser from '../pages/admin/TicketHistory/TicketHistoryUser';
 import TicketHistorySuperAdmin from "../pages/admin/TicketHistory/TicketHistorySuperAdmin";
 import TicketHistoryChatSuperAdmin from '../pages/admin/TicketHistory/TicketHistoryChatSuperAdmin';
@@ -43,6 +42,8 @@ import Unsubscribe from '../pages/admin/Unsubscribe';
 import MessageEmail from '../pages/admin/MessageEmail';
 import TemplatesEmail from '../components/admin/templetes/TemplatesEmail';
 import SmsDashboard from '../components/admin/dashboard/SmsDashboard';
+import Message1 from '../pages/messages/Message1';
+import Message2 from '../pages/messages/Message2';
 
 // -------------------------------------------- AdminRoutes --------------------------------------------------------
 
@@ -162,7 +163,11 @@ const AdminRoutes = () => {
 
                 {/* ------------------------------------------------------------------------------SMS Dashboard------------------------------------------------------------------------- */}
                 <Route path='SmsDashboard' element={<SmsDashboard/> } />
+                  {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
+                <Route path="message-1" element={<Message1/>} />
  
+                  {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
+                <Route path="message-2" element={<Message2/>} />
                  
             </Route>
         </Routes>
