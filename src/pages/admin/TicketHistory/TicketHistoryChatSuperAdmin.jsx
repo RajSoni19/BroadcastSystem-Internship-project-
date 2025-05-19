@@ -1,26 +1,30 @@
+{/*------------------All Imports------------------*/}
 import React from "react";
 import TitleWithBackButton from "../../../components/admin/TitleWithBackButton";
 import cricle1 from "../../../assets/images/circle1.png";
 import cricle2 from "../../../assets/images/circle2.png";
+import Cancelicon from "../../../assets/images/Cancelicon.png";
+import Sendicon from "../../../assets/images/Sendicon.png";
+import Attachment from "../../../assets/images/Attachment.png";
 
 const TicketHistoryChatSuperAdmin = () => {
   return (
     <>
+      {/*------------------Title------------------*/}
       <div className="p-4">
         <div className="text-2xl font-medium mb-4">
           <TitleWithBackButton title="Ticket History Chat" />
         </div>
 
+        {/*------------------Main page------------------*/}
         <div className="bg-white shadow-xl rounded-lg w-full flex gap-4 h-[72vh] overflow-hidden">
-
           {/*----------------------Left Section---------------------*/}
-          <div className="w-[49%] bg-[#F3F9FF] flex flex-col p-6 relative font-Montserrat">
-
+          <div className="w-[49%] bg-liteblue flex flex-col p-6 relative font-Montserrat">
             {/*----------------------2 Circle Images---------------------*/}
             <img src={cricle2} className="absolute left-0  bottom-0" />
-            <img src={cricle1} className="absolute right-0 top-[30%]" />
+            <img src={cricle1} className="absolute right-0 top-[18%]" />
 
-            {/*------------------------Content------------------------*/}
+            {/*------------------------Left section Content------------------------*/}
 
             {/*----------------------Title---------------------*/}
 
@@ -49,10 +53,10 @@ const TicketHistoryChatSuperAdmin = () => {
             {/*----------------------Section Having Radio Buttons---------------------*/}
 
             <div className=" flex flex-col text-base font-Montserrat">
-                {/*----------------------Section1---------------------*/}
+              {/*----------------------Section1---------------------*/}
               <div className="flex items-start gap-1">
                 <p className="w-[200px] font-medium mt-1">Change Status:</p>
-                <div className="flex flex-wrap gap-2 gap-y-2 w-full">
+                <div className="flex flex-wrap gap-2 gap-y-2 mt-1 w-full">
                   {["New", "Open", "In-Progress", "Pending", "Closed"].map(
                     (status, index) => (
                       <label
@@ -62,7 +66,7 @@ const TicketHistoryChatSuperAdmin = () => {
                         <input
                           type="radio"
                           name="status"
-                          className="form-radio border-8 border-primary checked:border-primary"
+                          className="form-radio border-2 border-primary checked:border-primary checked:border-8"
                         />
                         {status}
                       </label>
@@ -75,7 +79,7 @@ const TicketHistoryChatSuperAdmin = () => {
 
               <div className="flex text-base items-start mb-6 mt-2">
                 <p className="w-[200px] font-medium mt-1">Change Priority:</p>
-                <div className="flex flex-wrap mt-1 gap-y-2 gap-2 w-full">
+                <div className="flex flex-wrap mt-1 gap-y-2 gap-x-2 ml-1 w-full">
                   {["High", "Medium", "Low", "General"].map((status, index) => (
                     <label
                       key={status}
@@ -89,9 +93,11 @@ const TicketHistoryChatSuperAdmin = () => {
               </div>
             </div>
             {/*----------------------Update Button---------------------*/}
-            <div className="flex w-full justify-center"><button className="bg-white text-primary justify-center border-primary w-[30%]  border-2 py-1 rounded ">
-              Update
-            </button></div>
+            <div className="flex w-full justify-center">
+              <button className="bg-white text-primary justify-center border-primary w-[30%]  border-2 py-1 rounded ">
+                Update
+              </button>
+            </div>
           </div>
 
           {/*----------------------Right Section---------------------*/}
@@ -100,16 +106,15 @@ const TicketHistoryChatSuperAdmin = () => {
             <div className="bg-white w-full p-6 flex flex-col justify-between h-full">
               {/*----------------------Cotainer 1---------------------*/}
               <div className="container1  border-1 border-bordercolor rounded p-3 flex flex-col gap-4 mb-4">
-
                 {/*--------------------User Message--------------------*/}
-                <div className="self-end bg-[#E2F0FF] text-black rounded-lg p-3 w-[48%]">
-                  <div className="text-sm mb-4">
-                    <ul className="flex justify-between">
-                        <li>You</li>
-                        <li>2023-03-20 9:00 AM</li>
+                <div className="self-end bg-[#E2F0FF] text-black rounded-lg p-3 w-[48%] mb-4">
+                  <div className="text-base mb-4">
+                    <ul className="flex justify-between font-Montserrat">
+                      <li className="font-[600]">You</li>
+                      <li>2023-03-20 9:00 AM</li>
                     </ul>
                   </div>
-                  <div className="mt-1 text-base mb-2">
+                  <div className="mt-1 text-base mb-2 font-Montserrat">
                     Lorem ipsum dolor sit amet, consectetur adipiscing elit.
                     Nunc vulputate libero et velit interdum, ac aliquet odio
                     mattis.
@@ -117,20 +122,20 @@ const TicketHistoryChatSuperAdmin = () => {
                     Class aptent taciti sociosqu ad litora torquent per conubia
                     nostra, per inceptos himenaeos.
                   </div>
-                  <button className="mt-4 rounded border-primary border-2 bg-white p-1.5 cursor-pointer text-sm">
+                  <button className="mt-4 rounded border-primary border-2 bg-white p-1.5 cursor-pointer text-sm font-Montserrat">
                     1. image.jpg
                   </button>
                 </div>
 
                 {/*-------------------------Admin Message-------------------*/}
                 <div className="bg-gray-100 text-black rounded-lg p-3 max-w-[48%]">
-                  <div className="text-sm mb-4">
-                    <ul className="flex justify-between">
-                        <li>UChat Team</li>
-                        <li>2023-03-20 9:00 AM</li>
-                    </ul>  
+                  <div className="text-base mb-2">
+                    <ul className="flex justify-between font-Montserrat">
+                      <li className="font-[600]">UChat Team</li>
+                      <li>2023-03-20 9:00 AM</li>
+                    </ul>
                   </div>
-                  <p className="mt-1 text-base">
+                  <p className="mt-1 text-base font-Montserrat">
                     Lorem ipsum dolor sit amet, consectetur adipiscing elit.
                     Nunc vulputate libero et velit interdum, ac aliquet odio
                     mattis.
@@ -140,31 +145,40 @@ const TicketHistoryChatSuperAdmin = () => {
 
               {/*------------------Comment Area----------------*/}
               <div className="continer2 mb-4">
-                <div className="text-lg font-semibold mb-2">Comment</div>
+                <div className="text-lg font-semibold mb-2 font-Montserrat">Comment</div>
                 <div>
-                  <textarea
-                    className="w-full border-1 border-bordercolor rounded-md p-3 resize-none h-[100px]"
-                  />
+                  <textarea className="w-full border-1 border-bordercolor rounded-md p-3  z-0 resize-none h-[100px] " />
+                  <div className="flex justify-end">
+                    <img src={Attachment} className="z-10 mt-[-3.8%] w-8 h-8 cursor-pointer"></img>
+                  </div>
                 </div>
               </div>
 
               {/*------------------File Upload and Submit------------------*/}
-              <div className="container3">
-                <div className="flex justify-between gap-3">
-                    <ul className="flex justify-between gap-20 ">
-                  <li className="text-sm font-semibold flex flex-col list-none">
-                    <div>Upload Files</div>
-                    <div className="bg-[#F0F7FF] text-blue-600 rounded-md px-3 py-1 w-fit text-sm">
-                      1. image.jpg
+              <div className="container3 flex items-center justify-between font-Montserrat">
+                <div className="container3 flex items-center justify-between">
+                  <div className="flex flex-col items-center gap-3">
+                    {/*------------------Uploaded files------------------*/}
+                    <div className="text-base font-semibold">
+                      Uploaded files:
                     </div>
-                  </li>
-                  <li className="list-none mt-2">
-                    <button className="bg-primary text-white px-6 py-2 rounded hover:bg-blue-700">
-                      Submit
-                    </button>
-                  </li>
-                  </ul>
+                    <div className="flex flex-wrap gap-1">
+                      <div className="flex items-center bg-liteblue text-black rounded px-3 py-1 gap-1 text-sm font-Montserrat">
+                        1. image.jpg
+                        <img
+                          src={Cancelicon}
+                          className="w-4 h-4 cursor-pointer"
+                          alt="Cancel"
+                        ></img>
+                      </div>
+                    </div>
+                  </div>
                 </div>
+                {/*------------------Submit button------------------*/}
+                <button className="bg-blue flex gap-1 text-white text-lg px-6 py-2 rounded font-Montserrat cursor-pointer">
+                  <img src={Sendicon} className="w-5 h-4 mt-1"></img>
+                  Submit
+                </button>
               </div>
             </div>
           </div>
