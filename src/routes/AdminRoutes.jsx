@@ -17,7 +17,6 @@ import ManageUser from '../pages/admin/ManageUser';
 import RaiseQuery from '../pages/admin/RaiseQuery';
 import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
-import BillingUsageSummary from '../pages/admin/Billing/BillingUsageSummary';
 import AddUser from '../pages/admin/AddUsers';
 import UserGrantPermission from '../pages/admin/UserGrantPermission';
 import ManageAdmin from '../pages/admin/ManageAdmin';
@@ -39,6 +38,7 @@ import TicketHistoryUser from '../pages/admin/TicketHistory/TicketHistoryUser';
 import TicketHistorySuperAdmin from "../pages/admin/TicketHistory/TicketHistorySuperAdmin";
 import TicketHistoryChatSuperAdmin from '../pages/admin/TicketHistory/TicketHistoryChatSuperAdmin';
 import TemplatesEmail from '../components/admin/templets/TemplatesEmail';
+import BillingUsageSummary from '../pages/admin/billing/BillingUsageSummary';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
 
@@ -158,3 +158,4 @@ const AdminRoutes = () => {
 };
 
 export default AdminRoutes;
+    

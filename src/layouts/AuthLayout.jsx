@@ -1,12 +1,13 @@
 // ---------------------------------------------------------------- AuthLayout.jsx ----------------------------------------------------------------
+import { Outlet } from 'react-router-dom';
 import Logo from '../assets/icons/Logo.png';
 import AuthImage from '../assets/icons/authImage.svg';
 import FacebookIcon from '../assets/icons/facebook.svg';
 import InstaIcon from '../assets/icons/instagram.svg';
 
 const AuthLayout = ({ children }) => (
-    <div className="h-screen  w-full desktop:flex flex flex-col items-center bg-gray-100 ">
-        <div className='bg-[#ffffff] desktop:w-[40%] h-full  w-full flex flex-col items-center' >
+    <div className="h-screen  flex items-center bg-gray-100 ">
+        <div className='bg-[#ffffff] w-[40%] h-full   flex flex-col items-center' >
             <img src={Logo} className='w-[100%] h-auto max-w-[17%] max-h-[15%]' />
             <img src={AuthImage} className='w-[75%] h-auto ' />
             <div className='flex flex-col'>
@@ -17,14 +18,14 @@ const AuthLayout = ({ children }) => (
                 </div>
             </div>
         </div>
+        <div className="w-[60%] p-6 h-full bg-[linear-gradient(180deg,_#00D3B0_-32.22%,_#2464E4_83.33%)] flex justify-center">
 
-        <div className="desktop:w-[60%] w-full p-6 h-full bg-linear-to-t from-[#2464E4] to-[#00D3B0] flex justify-center ">
             <div className='w-[100%] flex justify-center'>
 
                 <div className='w-[90%] flex flex-col items-center'>
-                    <p className='text-[#FFFFFF] desktop:text-[50px] font-Montserrat font-[700]'>UCHATGLOBAL</p>
+                    <p className='text-[#FFFFFF] text-[50px] font-Montserrat font-[700]'>UCHATGLOBAL</p>
 
-                    {children}
+                    <Outlet />
                 </div>
             </div>
         </div>

@@ -1,8 +1,8 @@
-import { Formik } from 'formik';
-import { useState } from 'react';
+import React, { useState } from 'react';
+import { Field, Formik, ErrorMessage } from 'formik';
 import * as Yup from 'yup';
 import Buttons from './Buttons';
-import i1 from '../../../assets/icons/Vector.png'; 
+import i1 from '../../../assets/icons/Vector.png';
 import UsageSummary from '../../../pages/admin/billing/BillingUsageSummary';
 import { Link } from 'react-router-dom';
 
@@ -32,53 +32,44 @@ function BillDetails() {
         <p className="text-4xl font-bold text-litegreen font-family-montserrat">$ 5.00</p>
       </div>
 
-      {/*------------------------------------- Add Account Balance ---------------------------------------*/}
+      {/------------------------------------- Add Account Balance ---------------------------------------/}
       <div className="">
         <Formik
-  initialValues={{ balance: '' }}
-  validationSchema={billingSchema}
-  validateOnChange={true}
-  validateOnBlur={true}
-  onSubmit={() => {}} 
->
-  {({ values, errors, touched, handleChange, handleBlur }) => (
-    <div>
-      <div className="relative">
-        {/* ---------------------------------------------Floating Label ---------------------------------------------------*/}
-        <label
-          htmlFor="balance"
-          className={`absolute left-3 transition-all duration-200 font-family-montserrat text-black bg-white z-10
-            ${values.balance ? 'text-xs -top-2 px-1' : 'top-3.5 text-lg'}`}
+          initialValues={{ balance: '' }}
+          validationSchema={billingSchema}
+          validateOnChange={true}
+          validateOnBlur={true}
+          onSubmit={() => { }}
         >
           {({ values, errors, touched, handleChange, handleBlur }) => (
             <div>
               <div className="relative">
-                {/* --------------------------------------------------------------Floating Label ---------------------------------------------------*/}
+                {/* ---------------------------------------------Floating Label ---------------------------------------------------*/}
                 <label
                   htmlFor="balance"
                   className={`absolute left-3 transition-all duration-200 font-family-montserrat text-black bg-white z-10
-            ${values.balance ? 'text-xs -top-2 px-1' : 'top-3.5 text-lg'}`}
+${values.balance ? 'text-xs -top-2 px-1' : 'top-3.5 text-lg'}`}
                 >
                   Add Account Balance
                 </label>
 
-        {/*----------------------------------------------  Sign --------------------------------------------------------*/}
-        <div className="absolute left-3 top-1/2 -translate-y-1/2 text-black text-lg pointer-events-none">
-          $
-        </div>
+                {/---------------------------------------------- Sign --------------------------------------------------------/}
+                <div className="absolute left-3 top-1/2 -translate-y-1/2 text-black text-lg pointer-events-none">
+                  $
+                </div>
 
-        {/* -------------------------------------Input Field------------------------------------------------- */}
-        <input
-          type="text"
-          name="balance"
-          id="balance"
-          value={values.balance}
-          onChange={handleChange}
-          onBlur={handleBlur}
-          // ------------------------------------------------padding for content------------------------------------------------
-          className="w-full h-[48px] pl-8 pr-3 pt-1 pb-1 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-tertiary text-lg font-family-montserrat"
-        />
-      </div>
+                {/* -------------------------------------Input Field------------------------------------------------- */}
+                <input
+                  type="text"
+                  name="balance"
+                  id="balance"
+                  value={values.balance}
+                  onChange={handleChange}
+                  onBlur={handleBlur}
+                  // ------------------------------------------------padding for content------------------------------------------------
+                  className="w-full h-[48px] pl-8 pr-3 pt-1 pb-1 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-tertiary text-lg font-family-montserrat"
+                />
+              </div>
 
               <p className="text-sm text-black mt-1 font-family-montserrat">
                 Enter an amount between $20 and $2,000
@@ -89,8 +80,7 @@ function BillDetails() {
                 <div className="text-red-500 text-sm mt-1">{errors.balance}</div>
               )}
             </div>
-                  )}
-                  
+          )}
         </Formik>
 
       </div>
@@ -122,7 +112,7 @@ function BillDetails() {
       </div>
 
       {/*---------------------------------------------------- Footer------------------------------------------------------------ */}
-      <div className="text-center text-black text-sm  font-family-montserrat">
+      <div className="text-center text-black text-sm font-family-montserrat">
         Powered by PayPal
       </div>
     </div>
