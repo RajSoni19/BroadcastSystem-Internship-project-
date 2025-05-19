@@ -1,8 +1,8 @@
-
 import React from 'react';
 import AddWhatsAppTemplate from '../../components/admin/popupbuttons/AddWhatsappTemplate';
 
 const AddTemplate = () => {
+  
   const openPopup = () => {
     const popup = document.getElementById('whatsapp-popup');
     if (popup) popup.style.display = 'flex';
