@@ -9,6 +9,7 @@ import { AdminNavItems } from '../../data/AdminNavItems';
 //---------------------------------------------------------------- Importing logo image ----------------------------------------------------------------
 
 import uchatLogo from '../../assets/images/uchatLogo.png';
+import hamburgerIcon from '../../assets/icons/hamburger.svg';
 
 const SidebarComponent = () => {
 
@@ -51,7 +52,7 @@ const SidebarComponent = () => {
 
                             {/*---------------------------------------------------------------- Label for the navigation item ----------------------------------------------------------------*/}
 
-                            <span className="text-xl font-family-montserrat">{item.label}</span>
+                            <span className="text-xl font-Montserrat">{item.label}</span>
                         </div>
                     );
                 })}

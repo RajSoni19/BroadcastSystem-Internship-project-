@@ -19,6 +19,8 @@ const AuthRoutes = () => {
                 {/* ---------------------------------------------------------------- Login Route ---------------------------------------------------------------- */}
 
                 <Route path="login" element={<Login />} />
+                <Route path="login" element={<Login />} />
+                <Route path="signup" element={<Login />} />
 
             </Routes>
         </AuthLayout>

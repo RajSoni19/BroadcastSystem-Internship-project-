@@ -2,21 +2,25 @@ import React from 'react'
 import Pagination from './Pagination'
 import TempTable from './TempTable'
 import AddTemplate from './AddTemplate'
-import SelectTemplate from '../SelectTemplate'
-
+import EntitySearch from './EntitySearch'
+import SelectTemplate from './SelectTemplate'
 
 const TemplateTable = () => {
   return (
-    <div className='bg-white p-[20px]'>
-        <div className='flex flex-row place-content-between '>
-            <SelectTemplate/>
-            <AddTemplate/>  
+    <div className=' pl-[20px] w-full pb-[54px] pr-[32px] font-Montserrat '>
+      <p className='text-[24px] pt-[40px] pb-[24px]'> Template</p>
+      <div className='bg-white rounded-lg '>
+        <div className='flex flex-row place-content-between  px-[24px] '>
+           <SelectTemplate/>
+          <AddTemplate/>
         </div>
-        
-        <TempTable/>
-        <Pagination/>
+        <EntitySearch />
+        <TempTable />
+        <Pagination />
+      </div>
     </div>
+
   )
-}
+} 
 
 export default TemplateTable

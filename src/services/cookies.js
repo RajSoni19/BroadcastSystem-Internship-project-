@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------- Cookie import ----------------------------------------------------------------
-    
+
 import Cookies from 'js-cookie';
 
 export const setCookie = (key, value, options = {}) => {
