@@ -1,7 +1,7 @@
 import React from "react";
-import BillingHeader from "../../../components/admin/BillingComponents/BillingHeader";
+import BillingHeader from "../../../components/admin/billing_components/BillingHeader";
 import back from "../../../assets/icons/back.png";
-import BillTable from "../../../components/admin/BillingComponents/BillTable";
+import BillTable from "../../../components/admin/billing_components/BillTable";
 function BillingUsageSummary() {
   return (
     <>

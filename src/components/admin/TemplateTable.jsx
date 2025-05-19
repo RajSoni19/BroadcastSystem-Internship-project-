@@ -1,5 +1,5 @@
 import React from 'react'
-import Pagination from './Pagination'
+import Pagination from '../common/Pagination'
 import TempTable from './TempTable'
 import AddTemplate from './AddTemplate'
 import EntitySearch from './EntitySearch'

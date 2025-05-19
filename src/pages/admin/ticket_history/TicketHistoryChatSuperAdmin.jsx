@@ -1,11 +1,11 @@
 {/*------------------All Imports------------------*/}
 import React from "react";
-import TitleWithBackButton from "../../../components/admin/TitleWithBackButton";
+import TitleWithBackButton from "../../../components/common/TitleWithBackButton";
 import cricle1 from "../../../assets/images/circle1.png";
 import cricle2 from "../../../assets/images/circle2.png";
-import Cancelicon from "../../../assets/images/Cancelicon.png";
-import Sendicon from "../../../assets/images/Sendicon.png";
-import Attachment from "../../../assets/images/Attachment.png";
+import Cancel from "../../../assets/images/Cancel.svg";
+import Sendicon from "../../../assets/images/Sendicon.svg";
+import Attachments from "../../../assets/images/Attachments.svg";
 
 const TicketHistoryChatSuperAdmin = () => {
   return (
@@ -17,7 +17,7 @@ const TicketHistoryChatSuperAdmin = () => {
         </div>
 
         {/*------------------Main page------------------*/}
-        <div className="bg-white shadow-xl rounded-lg w-full flex gap-4 h-[72vh] overflow-hidden">
+        <div className="bg-white shadow-xl rounded-lg w-full flex gap-4 h-[calc(100% - 26vh)]; overflow-hidden">
           {/*----------------------Left Section---------------------*/}
           <div className="w-[49%] bg-liteblue flex flex-col p-6 relative font-Montserrat">
             {/*----------------------2 Circle Images---------------------*/}
@@ -54,9 +54,9 @@ const TicketHistoryChatSuperAdmin = () => {
 
             <div className=" flex flex-col text-base font-Montserrat">
               {/*----------------------Section1---------------------*/}
-              <div className="flex items-start gap-1">
+              <div className="flex items-start gap-1 mt-1">
                 <p className="w-[200px] font-medium mt-1">Change Status:</p>
-                <div className="flex flex-wrap gap-2 gap-y-2 mt-1 w-full">
+                <div className="flex flex-wrap gap-2  mt-[-6px] w-full">
                   {["New", "Open", "In-Progress", "Pending", "Closed"].map(
                     (status, index) => (
                       <label
@@ -79,7 +79,7 @@ const TicketHistoryChatSuperAdmin = () => {
 
               <div className="flex text-base items-start mb-6 mt-2">
                 <p className="w-[200px] font-medium mt-1">Change Priority:</p>
-                <div className="flex flex-wrap mt-1 gap-y-2 gap-x-2 ml-1 w-full">
+                <div className="flex flex-wrap mt-1 gap-2 ml-1 w-full">
                   {["High", "Medium", "Low", "General"].map((status, index) => (
                     <label
                       key={status}
@@ -94,7 +94,7 @@ const TicketHistoryChatSuperAdmin = () => {
             </div>
             {/*----------------------Update Button---------------------*/}
             <div className="flex w-full justify-center">
-              <button className="bg-white text-primary justify-center border-primary w-[30%]  border-2 py-1 rounded ">
+              <button className="bg-white text-tertiary justify-center border-tertiary w-[30%]  border-2 py-1 rounded font-[500]">
                 Update
               </button>
             </div>
@@ -107,7 +107,7 @@ const TicketHistoryChatSuperAdmin = () => {
               {/*----------------------Cotainer 1---------------------*/}
               <div className="container1  border-1 border-bordercolor rounded p-3 flex flex-col gap-4 mb-4">
                 {/*--------------------User Message--------------------*/}
-                <div className="self-end bg-[#E2F0FF] text-black rounded-lg p-3 w-[48%] mb-4">
+                <div className="self-end bg-hoverblue text-black rounded-lg p-3 w-[48%] mb-4">
                   <div className="text-base mb-4">
                     <ul className="flex justify-between font-Montserrat">
                       <li className="font-[600]">You</li>
@@ -122,13 +122,13 @@ const TicketHistoryChatSuperAdmin = () => {
                     Class aptent taciti sociosqu ad litora torquent per conubia
                     nostra, per inceptos himenaeos.
                   </div>
-                  <button className="mt-4 rounded border-primary border-2 bg-white p-1.5 cursor-pointer text-sm font-Montserrat">
+                  <button className="mt-4 rounded border-tertiary border-2 bg-white p-1.5 cursor-pointer text-sm font-Montserrat">
                     1. image.jpg
                   </button>
                 </div>
 
                 {/*-------------------------Admin Message-------------------*/}
-                <div className="bg-gray-100 text-black rounded-lg p-3 max-w-[48%]">
+                <div className="bg-gray text-black rounded-lg p-3 max-w-[48%]">
                   <div className="text-base mb-2">
                     <ul className="flex justify-between font-Montserrat">
                       <li className="font-[600]">UChat Team</li>
@@ -147,9 +147,9 @@ const TicketHistoryChatSuperAdmin = () => {
               <div className="continer2 mb-4">
                 <div className="text-lg font-semibold mb-2 font-Montserrat">Comment</div>
                 <div>
-                  <textarea className="w-full border-1 border-bordercolor rounded-md p-3  z-0 resize-none h-[100px] " />
+                  <textarea className="w-full border-1 border-bordercolor rounded-md p-3  z-0 resize-none h-[calc(100%-85vh)] " />
                   <div className="flex justify-end">
-                    <img src={Attachment} className="z-10 mt-[-3.8%] w-8 h-8 cursor-pointer"></img>
+                    <img src={Attachments} className="z-10 mt-[-3%] mr-1 w-5 h-5 cursor-pointer"></img>
                   </div>
                 </div>
               </div>
@@ -157,7 +157,7 @@ const TicketHistoryChatSuperAdmin = () => {
               {/*------------------File Upload and Submit------------------*/}
               <div className="container3 flex items-center justify-between font-Montserrat">
                 <div className="container3 flex items-center justify-between">
-                  <div className="flex flex-col items-center gap-3">
+                  <div className="flex flex-col items-start gap-3">
                     {/*------------------Uploaded files------------------*/}
                     <div className="text-base font-semibold">
                       Uploaded files:
@@ -166,17 +166,17 @@ const TicketHistoryChatSuperAdmin = () => {
                       <div className="flex items-center bg-liteblue text-black rounded px-3 py-1 gap-1 text-sm font-Montserrat">
                         1. image.jpg
                         <img
-                          src={Cancelicon}
+                          src={Cancel}
                           className="w-4 h-4 cursor-pointer"
                           alt="Cancel"
                         ></img>
-                      </div>
+                      </div>   
                     </div>
                   </div>
                 </div>
                 {/*------------------Submit button------------------*/}
-                <button className="bg-blue flex gap-1 text-white text-lg px-6 py-2 rounded font-Montserrat cursor-pointer">
-                  <img src={Sendicon} className="w-5 h-4 mt-1"></img>
+                <button className="bg-tertiary flex gap-2 font-[700] text-white text-lg px-6 py-2 rounded font-Montserrat cursor-pointer">
+                  <img src={Sendicon} className="w-4 h-4 mt-1.5 "></img>
                   Submit
                 </button>
               </div>

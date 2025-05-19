@@ -2,7 +2,7 @@ import React from "react";
 import Dropdown from "./Droupdown";
 import Card from "./Card";
 import CardGrid from "./CardGrid";
-import Pagination from "../Pagination";
+import Pagination from "../../common/Pagination";
 
 function TemplatesEmail() {
   return (

@@ -1,14 +1,19 @@
-{/*-----------------------All imports-----------------------*/}
+{
+  /*-----------------------All imports-----------------------*/
+}
 import React, { useState } from "react";
-import TitleWithBackButton from "../../../components/admin/TitleWithBackButton";
+import TitleWithBackButton from "../../../components/common/TitleWithBackButton";
 import EntitySearch from "../../../components/admin/EntitySearch";
 import udarrow from "../../../assets/icons/updown.svg";
 import smallarr from "../../../assets/icons/rightarr.svg";
 import greatarr from "../../../assets/icons/leftarr.svg";
-import ThreeDot from "../../../assets/images/ThreeDot.png";
-import Filter from "../../../components/admin/ticketHistory/Filter";
+import ThreeDot from "../../../assets/images/ThreeDot.svg";
+import Filter from "../../../components/common/FilterStatusAndSubmitted";
+import Pagination from "../../../components/common/Pagination";
 
-{/*-----------------------Table Data-----------------------*/}
+{
+  /*-----------------------Table Data-----------------------*/
+}
 
 const data = [
   {
@@ -16,7 +21,7 @@ const data = [
     problemType: "Login Issue",
     priority: "High",
     subject: "Billing and Pricing",
-    status: { label: "New", color: "bg-orange-500" },
+    status: { label: "New", color: "bg-reddot" },
     submitted: "2023-03-20 10:20 AM",
     lastUpdate: "2023-03-23 12:30 PM",
   },
@@ -25,7 +30,7 @@ const data = [
     problemType: "Bug Report",
     priority: "Low",
     subject: "WhatsApp Media Template",
-    status: { label: "Open", color: "bg-green-600" },
+    status: { label: "Open", color: "bg-greendot" },
     submitted: "2023-03-20 10:20 AM",
     lastUpdate: "2023-03-23 12:30 PM",
   },
@@ -34,7 +39,7 @@ const data = [
     problemType: "My Account",
     priority: "Medium",
     subject: "Official Business",
-    status: { label: "In-Progress", color: "bg-blue-500" },
+    status: { label: "In-Progress", color: "bg-bluedot" },
     submitted: "2023-03-20 10:20 AM",
     lastUpdate: "2023-03-23 01:30 PM",
   },
@@ -43,7 +48,7 @@ const data = [
     problemType: "Payment Issue",
     priority: "Low",
     subject: "WhatsApp Template",
-    status: { label: "Pending", color: "bg-yellow-400" },
+    status: { label: "Pending", color: "bg-orangedot" },
     submitted: "2023-03-20 10:20 AM",
     lastUpdate: "2023-03-23 03:30 PM",
   },
@@ -52,24 +57,30 @@ const data = [
     problemType: "Login Issue",
     priority: "General",
     subject: "WhatsApp Template",
-    status: { label: "Closed", color: "bg-gray-600" },
+    status: { label: "Closed", color: "bg-graydot" },
     submitted: "2023-03-20 10:20 AM",
     lastUpdate: "2023-03-23 04:00 PM",
   },
 ];
 
 const TicketHistoryUser = () => {
-  {/*-----------------------Three dot button drop down-----------------------*/}
+  {
+    /*-----------------------Three dot button drop down-----------------------*/
+  }
   const [openDropdown, setOpenDropdown] = useState(null);
   const toggleDropdown = (index) => {
     setOpenDropdown(openDropdown === index ? null : index);
   };
 
-  {/*-----------------------Sttus button useState-----------------------*/}
+  {
+    /*-----------------------Sttus button useState-----------------------*/
+  }
   const [selected, setSelected] = useState("All");
   const [isOpen, setIsOpen] = useState(false);
   const options = ["All", "New", "Open", "In-Progress", "Pending", "Closed"];
-  {/*-----------------------Sybmitted button useState-----------------------*/}
+  {
+    /*-----------------------Sybmitted button useState-----------------------*/
+  }
   const [selected1, setSelected1] = useState("All");
   const [isOpen1, setIsOpen1] = useState(false);
   const optionsSubmitted = [
@@ -87,14 +98,14 @@ const TicketHistoryUser = () => {
 
   return (
     <>
-      <div className="p-4">
+      <div className="py-10 w-full">
         {/*----------------------Payement History Title----------------------*/}
         <div className="text-2xl font-medium mb-4">
           <TitleWithBackButton title="Ticket History" />
         </div>
 
         {/*----------------------Main white page----------------------*/}
-        <div className="bg-white shadow-xl rounded-lg  w-full flex flex-col gap-3 h-[72vh] overflow-y-auto">
+        <div className="bg-white shadow-xl rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
           <div className="flex flex-col">
             {/*----------------------Container1----------------------*/}
             <Filter
@@ -117,7 +128,7 @@ const TicketHistoryUser = () => {
 
           {/*----------------------Continer3 (Table)----------------------*/}
           <div>
-            <table className="w-full text-sm text-left mt-6">
+            <table className="w-full text-sm text-left mt-4">
               <thead className="text-lg bg-gray-100 text-black-500 font-Montserrat">
                 <tr>
                   {/*----------------------Table Column Name----------------------*/}
@@ -152,15 +163,29 @@ const TicketHistoryUser = () => {
                 </tr>
               </thead>
               {/*----------------------Table Body----------------------*/}
-              <tbody>
+              <tbody className="font-Montserrat">
                 {data.map((item, index) => (
                   <tr
                     key={index}
                     className="even:bg-tabrow hover:bg-gray-300 text-lg text-black-500"
                   >
-                    <td className="p-4">{item.ticketId}</td>
+                    <td className="p-4 text-tertiary underline">{item.ticketId}</td>
                     <td className="p-4">{item.problemType}</td>
-                    <td className="p-4">{item.priority}</td>
+                    <td className="p-4">
+                      <span
+                        className={`font-[500] ${item.priority === "High"
+                            ? "text-reddot"
+                            : item.priority === "Medium"
+                              ? "text-orangedot"
+                              : item.priority === "Low"
+                                ? "text-greendot"
+                                : "text-graydot"
+                          }`}
+                      >
+                        {item.priority}
+                      </span>
+                    </td>
+
                     <td className="p-4">{item.subject}</td>
                     <td className="p-4">
                       <span className="flex items-center gap-2">
@@ -200,20 +225,7 @@ const TicketHistoryUser = () => {
           </div>
 
           {/*----------------------White page footer section----------------------*/}
-          <div className="flex justify-between items-center text-base p-[1%] text-gray-600 mt-2">
-            <div className="text-base">Showing 1 to 5 of 5 entries</div>
-            <div className="flex items-center gap-8">
-              <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-              <button className="w-6 h-6 rounded bg-blue-600 text-white">
-                1
-              </button>
-              <button className="w-6 h-6 rounded hover:bg-gray-200">2</button>
-              <button className="w-6 h-6 rounded hover:bg-gray-200">3</button>
-              <span>...</span>
-              <button className="w-6 h-6 rounded hover:bg-gray-200">5</button>
-              <img src={smallarr} className="w-4 h-4 cursor-pointer" />
-            </div>
-          </div>
+          <Pagination />
         </div>
       </div>
     </>

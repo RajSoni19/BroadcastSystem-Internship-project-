@@ -8,16 +8,16 @@ import AdminLayout from '../layouts/AdminLayout';
 
 // ---------------------------------------------------------------- Pages ----------------------------------------------------------------
 
-import BillingOverview from '../pages/admin/Billing/BillingOverview';
-import BillingPricing from '../pages/admin/Billing/BillingPricing';
-import BillingPaymentHistory from '../pages/admin/Billing/BillingPaymentHistory';
+import BillingOverview from '../pages/admin/billing/BillingOverview';
+import BillingPricing from '../pages/admin/billing/BillingPricing';
+import BillingPaymentHistory from '../pages/admin/billing/BillingPaymentHistory';
 import ContactUs from '../pages/admin/ContactUs';
 import Dashboard from '../pages/admin/Dashboard';
 import ManageUser from '../pages/admin/ManageUser';
 import RaiseQuery from '../pages/admin/RaiseQuery';
 import Templates from '../pages/admin/Templates';
 import NotFound from '../pages/NotFound/NotFound';
-import BillingUsageSummary from '../pages/admin/Billing/BillingUsageSummary';
+import BillingUsageSummary from '../pages/admin/billing/BillingUsageSummary';
 import AddUser from '../pages/admin/AddUsers';
 import UserGrantPermission from '../pages/admin/UserGrantPermission';
 import ManageAdmin from '../pages/admin/ManageAdmin';
@@ -34,10 +34,11 @@ import ManageContactsTest1 from '../components/admin/contactpages/ManageContacts
 import EditContact from '../components/admin/contactpages/EditContact';
 import AddContact from '../components/admin/contactpages/AddContact';
 import OtherListContact from '../components/admin/contactpages/OtherListContact';
-
-import TicketHistoryUser from '../pages/admin/TicketHistory/TicketHistoryUser';
-import TicketHistorySuperAdmin from "../pages/admin/TicketHistory/TicketHistorySuperAdmin";
-import TicketHistoryChatSuperAdmin from '../pages/admin/TicketHistory/TicketHistoryChatSuperAdmin';
+import TwoFactorAuth from '../pages/admin/auth/TwoFactorAuth';
+import TwoFactorAuth1 from '../pages/admin/auth/TwoFactorAuth1';
+import TicketHistoryUser from '../pages/admin/ticket_history/TicketHistoryUser';
+import TicketHistorySuperAdmin from "../pages/admin/ticket_history/TicketHistorySuperAdmin";
+import TicketHistoryChatSuperAdmin from '../pages/admin/ticket_history/TicketHistoryChatSuperAdmin';
 import TemplatesEmail from '../components/admin/templets/TemplatesEmail';
 
 // ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------

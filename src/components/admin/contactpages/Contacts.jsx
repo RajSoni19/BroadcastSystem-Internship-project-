@@ -3,7 +3,7 @@ import BroadcastTable from './BroadcastTable'
 import EntitySearch from '../EntitySearch'
 import CreateListButton from './CreateListButton'
 import DeleteListButton from './DeleteListButton'
-import Pagination from '../Pagination'
+import Pagination from '../../common/Pagination'
 
 const Contacts = () => {
   return (

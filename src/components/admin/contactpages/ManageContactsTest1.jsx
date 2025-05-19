@@ -1,6 +1,6 @@
 import React from 'react'
 import EntitySearch from '../EntitySearch'
-import Pagination from '../Pagination'
+import Pagination from '../../common/Pagination'
 import Test1Table from '../Test1Table'
 import ButtonsTest1 from './ButtonsTest1'
 import Filter from './Filter'
