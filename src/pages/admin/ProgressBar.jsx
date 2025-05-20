@@ -1,5 +1,5 @@
 import React from 'react'
-import Buttons from '../../components/admin/billingcomponents/Buttons';
+import Buttons from '../../components/admin/billing_components/Buttons';
 
 const ProgressBar = ({percentage = 70}) => {
      const degree = (percentage / 100) * 360;

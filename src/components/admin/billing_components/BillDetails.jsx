@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Field, Formik, ErrorMessage } from 'formik';
 import * as Yup from 'yup';
 import Buttons from './Buttons';
-import i1 from '../../../assets/icons/Vector.png';
+import i1 from '../../../assets/icons/!_icon.svg';
 import UsageSummary from '../../../pages/admin/billing/BillingUsageSummary';
 import { Link } from 'react-router-dom';
 

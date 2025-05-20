@@ -47,6 +47,8 @@ import Message2 from '../pages/messages/Message2';
 import TemplatesEmail from '../components/admin/templetes/TemplatesEmail';
 import UnauthorizedAccess from '../pages/admin/UnauthorizedAccess';
 import ProgressBar from '../pages/admin/ProgressBar';
+import Demo from '../components/Demo';
+import HomePage from '../pages/admin/HomePage';
 
 // -------------------------------------------- AdminRoutes --------------------------------------------------------
 
@@ -178,6 +180,11 @@ const AdminRoutes = () => {
  
                   {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
                 <Route path="message-2" element={<Message2/>} />
+
+
+                {/* -----------------------------------------------------------------------------------Home Page -----------------------------------------------------------*/}
+
+                <Route path='homepage' element={<HomePage />} />
                  
             </Route>
         </Routes>
