@@ -2,7 +2,7 @@ import React from 'react'
 
 const LandingPageComponent = () => {
   return (
-    <div>LandingPageComponent</div>
+    <div className='mb-[100px]'>LandingPageComponent</div>
   )
 }
 
