@@ -2,14 +2,15 @@ import React from "react";
 import eye from "../../../assets/icons/eye.png";
 import edit from "../../../assets/icons/edit.png";
 import delet from "../../../assets/icons/delet.png";
-function Card({ image, title, subtitle }) {
+
+const Card = ({image,title,subtitle}) => {
   return (
-    <div className="relative rounded-xl overflow-hidden shadow-md group border border-gray-300 bg-white font-Montserrat">
+     <div className="relative rounded-xl overflow-hidden shadow-md group border border-gray-300 bg-white font-Montserrat">
       {/* -----------------------------------------------Image--------------------------------------- */}
       <img
         src={image}
         alt={title}
-        className="w-full h-[175px] object-cover p-4 border-xl"
+        className="w-full h-[200px] object-cover p-4 border-xl border-litegray"
       />
 
       {/* ---------------------------------------------Content----------------------------------------- */}
@@ -33,7 +34,8 @@ function Card({ image, title, subtitle }) {
         </div>
       </div>
     </div>
-  );
+  )
 }
 
-export default Card;
+export default Card
+

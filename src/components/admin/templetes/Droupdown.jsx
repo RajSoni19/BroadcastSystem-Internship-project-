@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import down from '../../../assets/icons/downarrow.png';
+import down from '../../../assets/icons/downarrow.svg';
 
 const Dropdown = ({
   title = 'Broadcast List',

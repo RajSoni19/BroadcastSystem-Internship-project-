@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import AddWhatsAppTemplate from '../../components/admin/popupbuttons/AddWhatsappTemplate';
-import Plusicon from '../../assets/icons/Plus.svg';
+import AddWhatsAppTemplate from '../popupbuttons/AddWhatsappTemplate';
+import Plusicon from '../../../assets/icons/Plus.svg';
+import AddButton from '../../common/AddButton';
 
 const AddTemplate = () => {
   const [isPopupOpen, setIsPopupOpen] = useState(false);
@@ -17,11 +18,13 @@ const AddTemplate = () => {
     <div className="relative font-Montserrat flex flex-col">
       {/* ------------------------------------------------------------------ Add Template Button ---------------------------------------------------------- */}
       <div className="py-[34px] w-full ">
+
+        {/* <AddButton content="Add Template"  /> */}
+
         <button
           onClick={openPopup}
-          className="border bg-blue-600 px-[24px] py-[10px] text-white font-bold text-[16px] rounded-[5px]"
-        >
-          <img src={Plusicon} alt='plus' className=''/> 
+          className="flex items-center gap-2 border bg-blue-600 px-[24px] py-[10px] text-white text-[16px] rounded-[5px]">
+          <img src={Plusicon} alt='plus' className="w-4 h-4" />
           Add Template
         </button>
       </div>

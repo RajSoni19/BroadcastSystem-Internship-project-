@@ -3,12 +3,14 @@ import { Link } from "react-router-dom";
 import ThreedotIcon from "../../../assets/icons/threedots.svg";
 import sorticon from "../../../assets/icons/SortIcon.svg";
 
+// ---------------------------------------------------------------------Table Header-------------------------------------------------------
 const tableHeaders = [
   { label: "", isCheckbox: true },
   { label: "Broadcast List Name", sortable: true },
   { label: "Recepients", sortable: true },
 ];
 
+// -------------------------------------------------------------------------Table Data----------------------------------------------------------
 const tableData = [
   { name: "Test 1", text: "250" },
   { name: "MBS Demo 1", text: "500" },
@@ -79,13 +81,13 @@ const BroadcastTable = () => {
                           to="#"
                           className="block px-4 py-2 text-gray-700 hover:bg-[#CCECFE]"
                         >
-                          Request Permission
+                          Edit List Name
                         </Link>
                         <Link
                           to="#"
                           className="block px-4 py-2 text-[#D02F44] hover:bg-[#CCECFE]"
                         >
-                          Log Out
+                          Delete List
                         </Link>
                       </div>
                     </div>

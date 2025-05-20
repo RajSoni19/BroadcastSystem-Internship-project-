@@ -6,7 +6,7 @@ import { Navigate, Route, Routes } from 'react-router-dom';
 
 import AdminLayout from '../layouts/AdminLayout';
 
-// ---------------------------------------------------------------- Pages ----------------------------------------------------------------
+// ----------------------------------------------- Pages ----------------------------------------------------------
 
 import BillingOverview from '../pages/admin/billing/BillingOverview';
 import BillingPricing from '../pages/admin/billing/BillingPricing';
@@ -39,9 +39,16 @@ import TwoFactorAuth1 from '../pages/admin/auth/TwoFactorAuth1';
 import TicketHistoryUser from '../pages/admin/ticket_history/TicketHistoryUser';
 import TicketHistorySuperAdmin from "../pages/admin/ticket_history/TicketHistorySuperAdmin";
 import TicketHistoryChatSuperAdmin from '../pages/admin/ticket_history/TicketHistoryChatSuperAdmin';
-import TemplatesEmail from '../components/admin/templets/TemplatesEmail';
+import Unsubscribe from '../pages/admin/Unsubscribe';
+import MessageEmail from '../pages/admin/MessageEmail';
+import SmsDashboard from '../components/admin/dashboard/SmsDashboard';
+import Message1 from '../pages/messages/Message1';
+import Message2 from '../pages/messages/Message2';
+import TemplatesEmail from '../components/admin/templetes/TemplatesEmail';
+import UnauthorizedAccess from '../pages/admin/UnauthorizedAccess';
+import ProgressBar from '../pages/admin/ProgressBar';
 
-// ---------------------------------------------------------------- AdminRoutes ----------------------------------------------------------------
+// -------------------------------------------- AdminRoutes --------------------------------------------------------
 
 
 const AdminRoutes = () => {
@@ -148,10 +155,29 @@ const AdminRoutes = () => {
                 <Route path='EditContact' element={<EditContact />} /> 
                 {/* ---------------------------------------------------------------------------------Add Contact-------------------------------------------------------------------------------------- */}
                 <Route path='AddContact' element={<AddContact/>} /> 
-                {/* -----------------------------------------------------------------------------------Other List Contact-----------------------------------------------------------*/}
+                {/* ----------------------------------------------------------------------------Other List Contact-----------------------------------------------------------*/}
                 <Route path='OtherListContact' element={<OtherListContact />} />
 
+                {/* -----------------------------------------------------------------------------------Unsubscribe----------------------------------------------------------------- */}
+                <Route path='unsubscribe' element={<Unsubscribe/>}/>
+
+                {/* ---------------------------------------------------------------------------------Message-2 Email No Category Route--------------------------------------------------- */}
+                <Route path='mess_email' element={<MessageEmail/>}/>
+
+                {/* ------------------------------------------------------------------------------SMS Dashboard------------------------------------------------------------------------- */}
+                <Route path='SmsDashboard' element={<SmsDashboard/> } />
+                  {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
+                <Route path="message-1" element={<Message1/>} />
+
+                {/* -----------------------------Unauthorized Access------------------------------------- */}
+                 <Route path='unauthorizedaccess' element={<UnauthorizedAccess/>} />
+
+                {/* ------------------------------------Progress Bar--------------------------------------- */}
+                 <Route path='progressbar' element={<ProgressBar/>} />
+
  
+                  {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
+                <Route path="message-2" element={<Message2/>} />
                  
             </Route>
         </Routes>
@@ -159,3 +185,4 @@ const AdminRoutes = () => {
 };
 
 export default AdminRoutes;
+    
