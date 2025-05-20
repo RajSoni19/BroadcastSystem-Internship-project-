@@ -12,13 +12,13 @@ const BillingHeader = () => {
           {/* ---------------------------start date ------------------------------*/}
           <div className="mt-8 flex gap-8 ml-6">
             <div className="">
-              <fieldset className="border border-gray-300 rounded px-3 pt-1 pb-2 w-100">
-                <legend className="text-xs text-gray-500 px-1">
+              <fieldset className="border border-gray-300 rounded px-3 pt-1 pb-2 w-100 text-grey-font">
+                <legend className="text-xs px-1">
                   Start Date
                 </legend>
                 <input
                   type="date"
-                  className="w-full outline-none text-sm"
+                  className="w-full outline-none text-sm grey-font"
                   placeholder="YYYY-MM-DD"
                 />
               </fieldset>
@@ -26,7 +26,7 @@ const BillingHeader = () => {
 
             {/* ---------------------------end date ------------------------------*/}
             <div className="">
-              <fieldset className="border  border-gray-300 rounded px-3 pt-1 pb-2 w-100">
+              <fieldset className="border  border-gray-300 rounded px-3 pt-1 pb-2 w-100 text-grey-font">
                 <legend className="text-xs text-gray-500 px-1">End Date</legend>
                 <input
                   type="date"
@@ -38,7 +38,7 @@ const BillingHeader = () => {
 
             {/* ---------------------------button ------------------------------*/}
             <div>
-              <button className="bg-tertiary text-white px-5 py-3 mt-2 rounded text-sm font-semibold  w-40">
+              <button className="bg-tertiary text-white px-5 py-2 mt-2 text-lg rounded font-bold  w-40">
                 Apply Filters
               </button>
             </div>

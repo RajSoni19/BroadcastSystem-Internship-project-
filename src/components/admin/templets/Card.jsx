@@ -10,7 +10,7 @@ const Card = ({image,title,subtitle}) => {
       <img
         src={image}
         alt={title}
-        className="w-full h-[175px] object-cover p-4 border-xl"
+        className="w-full h-[200px] object-cover p-4 border-xl border-litegray"
       />
 
       {/* ---------------------------------------------Content----------------------------------------- */}

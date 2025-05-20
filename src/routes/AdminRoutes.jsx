@@ -39,6 +39,8 @@ import TicketHistoryUser from '../pages/admin/TicketHistory/TicketHistoryUser';
 import TicketHistorySuperAdmin from "../pages/admin/TicketHistory/TicketHistorySuperAdmin";
 import TicketHistoryChatSuperAdmin from '../pages/admin/TicketHistory/TicketHistoryChatSuperAdmin';
 import TemplatesEmail from '../components/admin/templets/TemplatesEmail';
+import UnauthorizedAccess from '../pages/admin/UnauthorizedAccess';
+import ProgressBar from '../pages/admin/ProgressBar';
 
 // -------------------------------------------- AdminRoutes --------------------------------------------------------
 
@@ -149,6 +151,13 @@ const AdminRoutes = () => {
                 <Route path='AddContact' element={<AddContact/>} /> 
                 {/* -----------------------------------------------------------------------------------Other List Contact-----------------------------------------------------------*/}
                 <Route path='OtherListContact' element={<OtherListContact />} />
+
+
+                {/* -----------------------------Unauthorized Access------------------------------------- */}
+                 <Route path='unauthorizedaccess' element={<UnauthorizedAccess/>} />
+
+                {/* ------------------------------------Progress Bar--------------------------------------- */}
+                 <Route path='progressbar' element={<ProgressBar/>} />
 
  
                  
