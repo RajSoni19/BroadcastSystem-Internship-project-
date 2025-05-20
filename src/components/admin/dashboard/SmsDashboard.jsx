@@ -1,12 +1,16 @@
 import React from 'react'
 import Filterdiv from './Filterdiv'
+import MessageDetails from './MessageDetails'
+import Activity from './Activity'
+
 
 const SmsDashboard = () => {
   return (
-    <div className=' '>
-        SMS Dashboard
+    <div className='font-Montserrat '>
+        <p className='text-2xl pt-10 pb-6 '>SMS Dashboard</p>
         <Filterdiv/>
-
+        <MessageDetails/>
+        <Activity/>
     </div>
   )
 }

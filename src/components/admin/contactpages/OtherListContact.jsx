@@ -34,7 +34,7 @@ const OtherListContact = () => {
                 </Link>
             </div>
             <div className='bg-white '>
-                <div className='w-full pl-6 pt-8 pb-6'>
+                <div className='w-full pl-6 pt-8 pb-8'>
                     <fieldset className=' border-[1.5px] border-[#C4C4C4] w-[737px] h-[50px] rounded-lg text-[13px]'>
                         <legend className=''>Department</legend>
                         <select name="" id="" className='outline-none w-full text-[#232323] py-[8px] px-[16px] flex justify-center text-[16px]'>
