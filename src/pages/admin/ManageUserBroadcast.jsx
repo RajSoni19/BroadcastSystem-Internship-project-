@@ -66,7 +66,7 @@ const ManageUserBroadcast = () => {
           <div className="bg-white rounded-xl shadow-md w-full p-6">
                 {/* User info and permission dropdown row */}
                 <div className="flex items-center justify-between mb-4">
-                    <p className="text-base text-gray-700">
+                    <p className="text-base text-dgrey">
                         User Name: Paityn Culhane
                     </p>
                     <Dropdown label="Permisssion" />

@@ -1,64 +1,57 @@
 import React from "react";
 
-const steps = [
-  { title: "How to Send", subtitle: "Select platform to send message" },
-  { title: "Whom to Send", subtitle: "Choose appropriate option" },
-  { title: "What to Send", subtitle: "Write your message" },
-];
-
-const MessageHeaderFlow = () => {
-  const currentStep = 0;
+const MessageHeaderFlow = ({
+  Howsend,
+  Whomsend,
+  howColor = "bg-liteblue text-blue border-liteblue",
+  whomColor = "bg-white text-black border-dgrey",
+  whatColor = "bg-white text-black border-dgrey",
+  Arrow1bg = "border-l-liteblue",
+  Arrow2bg = "border-l-white",
+  Arrow3bg = "border-l-white"
+}) => {
   return (
-    <div className="flex w-full bg-white relative">
-      {/*----------- Stepper with arrow/clip-path effect -------------*/}
-      {steps.map((step, index) => (
-        <div
-          key={index}
-          className={`relative flex-1 flex flex-col justify-center items-start min-w-[220px] bg-white transition-colors duration-200
-            ${index === 0 ? "rounded-l-md" : ""}
-            ${index === steps.length - 1 ? "rounded-r-md" : ""}
-            ${index === currentStep ? "border border-blue text-blue" : "border border-gray-300 text-grey"}
-            py-3 px-6
-            overflow-visible
-          `}
-          style={{
-            marginLeft: index !== 0 ? '-18px' : 0,
-            zIndex: 10 - index,
-            clipPath:
-              // Use clip-path to create arrow effect for all but last step
-              index < steps.length - 1
-                ? 'polygon(0 0, calc(100% - 18px) 0, 100% 50%, calc(100% - 18px) 100%, 0 100%)'
-                // For last step, left arrow
-                : 'polygon(18px 0, 100% 0, 100% 100%, 18px 100%, 0 50%)',
-          }}
-        >
-          {/*----------- Right arrow for all but last step -------------*/}
-          {index < steps.length - 1 && (
-            <span
-              className="absolute right-0 top-0 h-full w-5 flex items-center pointer-events-none"
-              style={{ zIndex: 20 }}
-            >
-              <span
-                className={`block w-0 h-0 border-t-[24px] border-t-transparent border-b-[24px] border-b-transparent border-l-[18px] ${index === currentStep ? 'border-l-blue' : 'border-l-gray'}`}
-              ></span>
-            </span>
-          )}
-          {/*----------- Left arrow for last step -------------*/}
-          {index === steps.length - 1 && (
-            <span
-              className="absolute left-0 top-0 h-full w-5 flex items-center pointer-events-none"
-              style={{ zIndex: 20 }}
-            >
-              <span
-                className={`block w-0 h-0 border-t-[24px] border-t-transparent border-b-[24px] border-b-transparent border-r-[18px] ${index === currentStep ? 'border-r-blue' : 'border-r-gray'}`}
-              ></span>
-            </span>
-          )}
-          {/*----------- Step Title and Subtitle -------------*/}
-          <span className="text-sm font-medium leading-tight">{step.title}</span>
-          <span className="text-xs text-grey leading-tight">{step.subtitle}</span>
-        </div>
-      ))}
+    <div className="flex justify-center gap-1.5 mt-1 px-6 pt-1">
+
+      {/* --- Step 1: How to Send --- */}
+      <div className={`relative min-w-[320px] min-h-[50px] rounded-md p-1 px-4 border ${howColor}`}>
+        {/* --- Step Title and Description --- */}
+        <p className="text-sm font-medium ml-1 mt-1">How to Send</p>
+        <p className="text-xs ml-1">
+          Select platform to send message:
+          <label htmlFor="channel" className="ml-2">{Howsend}</label>
+        </p>
+
+        {/* --- Arrow to Next Step --- */}
+        <div className={`absolute -top-1 -right-4 w-0 h-0 border-t-[26px] border-b-[31px] border-l-[17px] border-t-transparent border-b-transparent ${Arrow1bg} drop-shadow-sm`}></div>
+      </div>
+
+      {/* --- Step 2: Whom to Send --- */}
+      <div className={`relative min-w-[300px] min-h-[50px] rounded-md p-1 px-6 ml-4 border-y border-r ${whomColor}`}>
+        {/* --- Left Arrow from Previous Step --- */}
+        <div className={`absolute -top-1 left-0 w-0 h-0 border-t-[27px] border-b-[28px] border-l-[14px] border-t-transparent border-b-transparent ${Arrow2bg} drop-shadow-sm`}></div>
+
+        {/* --- Step Title and Description --- */}
+        <p className="text-sm font-medium ml-1 mt-1">Whom to Send</p>
+        <p className="text-xs ml-1">
+          Choose appropriate option:
+          <label htmlFor="channel" className="ml-2">{Whomsend}</label>
+        </p>
+
+        {/* --- Arrow to Next Step --- */}
+        <div className={`absolute -top-1 -right-4 w-0 h-0 border-t-[26px] border-b-[31px] border-l-[17px] border-t-transparent border-b-transparent ${Arrow2bg} drop-shadow-sm`}></div>
+      </div>
+
+      {/* --- Step 3: What to Send --- */}
+      <div className={`relative min-w-[300px] min-h-[50px] rounded-md p-1 px-6 ml-4 mr-auto border-y border-r border shadow-sm ${whatColor}`}>
+        {/* --- Left Arrow from Previous Step --- */}
+        <div className={`absolute -top-1 left-0 w-0 h-0 border-t-[27px] border-b-[28px] border-l-[14px] border-t-transparent border-b-transparent ${Arrow3bg} drop-shadow-sm`}></div>
+
+        {/* --- Step Title and Instruction --- */}
+        <p className="text-sm font-medium ml-1 mt-1">What to Send</p>
+        <p className="text-xs ml-1">Write your message</p>
+      </div>
+
     </div>
   );
 };
