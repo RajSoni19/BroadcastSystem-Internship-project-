@@ -34,7 +34,7 @@ const BillDetails = () => {
           validateOnBlur={true}
           onSubmit={() => { }}
         >
-          {({ values, errors, touched, handleChange, handleBlur }) => (
+          {({ values, errors, touched,isFocused, handleChange, handleBlur }) => (
             <>
              
                 <div className="relative">
@@ -66,12 +66,11 @@ const BillDetails = () => {
                     onChange={handleChange}
                     onBlur={(e) => {
                       handleBlur(e);
-                      setIsFocused(false);
+                      // setIsFocused(false);
                     }}
-                    onFocus={() => setIsFocused(true)}
+                    // onFocus={() => setIsFocused(true)}
                     className="w-full h-[48px] pl-8 pr-3 pt-1 pb-1 border border-gray-300 rounded text-base font-Montserrat outline-none focus:outline-none focus:ring-2 focus:ring-litegray focus:border-transparent"
                   />
-                </div>
 
                 <p className="text-xs text-black font-Montserrat font-normal mt-2">
                   Enter an amount between $20 and $2,000
@@ -84,10 +83,9 @@ const BillDetails = () => {
                   </div>
                 )}
               </div>
-            );
-          }}
+              </>)}
         </Formik>
-      </div>
+  </div>
 
       {/* -------------------------------------------------Info Notice--------------------------------------------- */}
       <div className="flex items-start">
