@@ -50,8 +50,6 @@ const BillTable = () => {
           Recurring Charges
           <img src={VectorIcon} alt="info" className="h-5 w-5 object-contain" />
         </div>
-        <div></div>
-        <div></div>
         <div className="text-right font-Montserrat text-xl font-normal">$10.00</div>
       </div>
 
@@ -64,7 +62,7 @@ const BillTable = () => {
           >
             <h2 className="mb-4 font-Montserrat text-xl font-normal">Recurring Charges</h2>
             <p className="mb-4 font-Montserrat text-xl font-normal">
-              We will be charging a sum of{" "}
+              We will be charging a sum of {" "}
               <span className="text-blue-600 font-Montserrat text-xl font-normal">
                 $10.00 every month
               </span>{" "}
@@ -119,9 +117,6 @@ const BillTable = () => {
                 className="h-4 w-4 object-contain"
               />
             </div>
-            <div></div>
-            <div></div>
-            <div></div>
           </div>
 
           {showMessages && (
@@ -133,16 +128,17 @@ const BillTable = () => {
                   Segments
                   <abbr className="group relative" title="">
                     <img src={VectorIcon} alt="info" className="h-5 w-5" />
-                    <div className="absolute left-1/2 -translate-x-1/2 bottom-full mb-2 w-72 rounded-md bg-black text-white text-sm p-3 shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200 z-10">
+                    <div className="absolute left-1/2 -translate-x-5 bottom-full mb-7 w-72 rounded-md bg-black text-white text-sm p-3 shadow-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200 z-10">
                       <p className="font-black">Segment</p>
                       <p className="text-sm">
                         Once your message reaches the maximum limit, we must
                         split up the messages in order to send them.
                       </p>
-                      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 w-2 h-2 rotate-45 bg-[#13101F]"></div>
+                      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 w-2 h-2 rotate-45 bg-black"></div>
                     </div>
                   </abbr>
                 </div>
+                
 
                 <div className="font-Montserrat text-xl font-normal">1300</div>
                 <div className="text-right font-Montserrat text-xl font-normal">$71.50</div>

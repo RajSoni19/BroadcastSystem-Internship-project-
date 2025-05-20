@@ -45,6 +45,8 @@ import SmsDashboard from '../components/admin/dashboard/SmsDashboard';
 import Message1 from '../pages/messages/Message1';
 import Message2 from '../pages/messages/Message2';
 import TemplatesEmail from '../components/admin/templetes/TemplatesEmail';
+import UnauthorizedAccess from '../pages/admin/UnauthorizedAccess';
+import ProgressBar from '../pages/admin/ProgressBar';
 
 // -------------------------------------------- AdminRoutes --------------------------------------------------------
 
@@ -166,6 +168,13 @@ const AdminRoutes = () => {
                 <Route path='SmsDashboard' element={<SmsDashboard/> } />
                   {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
                 <Route path="message-1" element={<Message1/>} />
+
+                {/* -----------------------------Unauthorized Access------------------------------------- */}
+                 <Route path='unauthorizedaccess' element={<UnauthorizedAccess/>} />
+
+                {/* ------------------------------------Progress Bar--------------------------------------- */}
+                 <Route path='progressbar' element={<ProgressBar/>} />
+
  
                   {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
                 <Route path="message-2" element={<Message2/>} />
