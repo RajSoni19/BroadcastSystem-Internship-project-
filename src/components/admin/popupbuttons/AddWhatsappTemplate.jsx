@@ -65,38 +65,7 @@ const AddWhatsAppTemplate = ({ onClose }) => {
           </div>
         </div>
       </div>
-      <div className="">
-        <fieldset className="border-[1.5px] border-[#C4C4C4] rounded-lg p-2 text-[13px] ">
-          <legend className="px-2 text-gray-700">Template Name</legend>
-          <input
-            type="text"
-            placeholder="Name"
-            className="w-full p-2 border border-white rounded-md "
-          />
-        </fieldset>
-      </div>
 
-      <div className="">
-        <fieldset className="border-[1.5px] border-[#C4C4C4] rounded-lg p-2">
-          <legend className="text-[13px] px-2">Approved Template Text</legend>
-          <textarea
-            placeholder="Write template content"
-            className="w-full h-[150px] p-2 border border-white rounded-md resize-none "
-          />
-        </fieldset>
-      </div>
-
-      <div className="flex justify-end space-x-4  mt-6 pt-4">
-        <button className="bg-blue-600 text-white rounded px-4 py-2 hover:bg-blue-700">
-          Add Template
-        </button>
-        <button
-          onClick={onClose}
-          className="border border-blue-600 text-blue-600 rounded px-4 py-2 hover:bg-blue-50"
-        >
-          Cancel
-        </button>
-      </div>
     </> 
   );
 };

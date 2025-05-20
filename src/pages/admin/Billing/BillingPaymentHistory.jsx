@@ -3,7 +3,8 @@ import udarrow from "../../../assets/icons/updown.svg";
 import smallarr from "../../../assets/icons/rightarr.svg";
 import greatarr from "../../../assets/icons/leftarr.svg";
 import EntitySearch from "../../../components/admin/EntitySearch";
-import TitleWithBackButton from "../../../components/admin/TitleWithBackButton";
+import TitleWithBackButton from "../../../components/common/TitleWithBackButton";
+import Pagination from "../../../components/common/Pagination";
 
 const data = [
   {
@@ -67,7 +68,7 @@ const data = [
 const BillingPaymentHistory = () => {
   return (
     <>
-    <div className="p-4">
+    <div className="p-4 w-full">
 
       {/*----------------------Payement History Title----------------------*/}
       <div className="text-2xl font-medium mb-4">
@@ -75,7 +76,7 @@ const BillingPaymentHistory = () => {
       </div>
 
       {/*----------------------Main white page----------------------*/}
-      <div className="bg-white shadow-xl rounded-lg  w-full flex flex-col gap-3 h-[72vh] overflow-y-auto">
+      <div className="bg-white shadow-xl rounded-lg  w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
         <div className="flex flex-col">
 
           {/*----------------------Container1----------------------*/}
@@ -161,20 +162,7 @@ const BillingPaymentHistory = () => {
         </div>
 
         {/*----------------------White page footer section----------------------*/}
-        <div className="flex justify-between items-center text-base p-[1%] text-gray-600 mt-2">
-          <div className="text-base">Showing 1 to 5 of 5 entries</div>
-          <div className="flex items-center gap-8">
-            <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-            <button className="w-6 h-6 rounded bg-blue-600 text-white">
-              1
-            </button>
-            <button className="w-6 h-6 rounded hover:bg-gray-200">2</button>
-            <button className="w-6 h-6 rounded hover:bg-gray-200">3</button>
-            <span>...</span>
-            <button className="w-6 h-6 rounded hover:bg-gray-200">5</button>
-            <img src={smallarr} className="w-4 h-4 cursor-pointer" />
-          </div>
-        </div>
+        <Pagination/>
       </div>
     </div>
     </>

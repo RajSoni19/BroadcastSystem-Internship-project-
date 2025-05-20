@@ -29,6 +29,11 @@
     --color-purple: #800080;
     --color-hoverblue: #CCECFE;
     --color-dgrey: #5E5E5E;
+    --color-reddot: #FF5F00;
+    --color-greendot: #2FA860;
+    --color-graydot: #767676;
+    --color-bluedot: #2464E4;
+    --color-orangedot: #FFC700;
 
     /* ---------------------------------------------------------------- Custom Font Sizes ---------------------------------------------------------------- */
 
@@ -40,6 +45,7 @@
     --font-size-xl: 20px;
     --font-size-2xl: 24px;
     --font-size-3xl: 30px;
+    --text-40: 40px;
     --font-size-4xl: 36px;
     --font-size-5xl: 48px;
     --font-size-6xl: 60px;
@@ -53,13 +59,15 @@
     --font-weight-normal: 400;
     --font-weight-medium: 500;
     --font-weight-bold: 700;
+    --font-weight-extrabold:800;
     --font-weight-black: 900;
+    --font-weight-semibold: 600;
 
     /* ---------------------------------------------------------------- Gaps ---------------------------------------------------------------- */
 
     --gap-16: 16px;
     --gap-12: 12px;
-    --gap-5: 5px;
+    /* --gap-5: 5px; */
     --gap-20: 20px;
     --gap-5: 5px;
 
@@ -79,4 +87,138 @@
 
 
 
+}
+.clip-chevron {
+    clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.arrow-pointer-first-three {
+    margin-left: auto;
+    /* width: 493px; */
+    width: min(30vw, 493px);
+    background-color: #456AB3;
+    border: 1px solid #456AB3;
+    padding: 4px;
+    position: relative;
+    min-height: 50px;
+    border-radius: 5px;
+}
+
+.afterElementFive:after {
+    border-radius: 3px;
+    content: '';
+    display: block;
+    position: absolute;
+    /* top: 0px;
+    left: 489px; */
+    margin-left: -3px;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 26px 0 31px 17px;
+    border-color: transparent transparent transparent #456AB3;
+    filter: drop-shadow(1px 0 0 #456AB3) drop-shadow(0 .5px 0 #456AB3);
+}
+.tabLayout {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    padding: 40px 24px 0px 24px;
+}
+.backAndDeleteButton {
+    margin-top: 48px;
+    margin-left: 17px;
+    margin-bottom: 135px;
+}
+.arrow-pointer-second-three {
+    margin-left: 15px;
+    /* width: 493px; */
+    width: min(30vw, 493px);
+    border-right: 1px solid #456AB3;
+    border-top: 1px solid #456AB3;
+    border-bottom: 1px solid #456AB3;
+    padding: 4px;
+    background-color: #456AB3;
+    position: relative;
+    min-height: 50px;
+    border-radius: 5px;
+}
+.arrow-pointer-second-three:before {
+    border-radius: 3px;
+    content: '';
+    display: block;
+    position: absolute;
+    top: 0px;
+    width: 0;
+    left: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 27px 0 28px 14px;
+    border-color: transparent transparent transparent white;
+    filter: drop-shadow(1px 0 0 #456AB3) drop-shadow(0 .5px 0 #456AB3);
+}
+.PrimaryTextSecondThree {
+    color: white;
+    font-family: Montserrat;
+    font-size: 14px;
+    font-weight: 500;
+    margin-left: 24px;
+    margin-top: 3px;
+}
+.afterElementSix:after {
+    border-radius: 3px;
+    content: '';
+    display: block;
+    position: absolute;
+    /* top: 0px;
+    left: 490px; */
+    margin-left: -3px;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 26px 0 31px 17px;
+    border-color: transparent transparent transparent #456AB3;
+    filter: drop-shadow(1px 0 0 #456AB3) drop-shadow(0 .5px 0 #456AB3);
+}
+.arrow-pointer-second-three {
+    margin-left: 15px;
+    /* width: 493px; */
+    width: min(30vw, 493px);
+    border-right: 1px solid #456AB3;
+    border-top: 1px solid #456AB3;
+    border-bottom: 1px solid #456AB3;
+    padding: 4px;
+    background-color: #456AB3;
+    position: relative;
+    min-height: 50px;
+    border-radius: 5px;
+}
+.arrow-pointer-third-three {
+    margin-left: 15px;
+    margin-right: auto;
+    /* width: 493px; */
+    width: min(30vw, 493px);
+    border-right: 1px solid #456AB3;
+    border-top: 1px solid #456AB3;
+    border-bottom: 1px solid #456AB3;
+    background-color: #CCECFE;
+    padding: 4px;
+    position: relative;
+    min-height: 50px;
+    border-radius: 5px;
+    box-shadow: 0px 1px 2px rgba(55, 65, 81, 0.08);
+}
+
+.arrow-pointer-third-three:before {
+    border-radius: 3px;
+    content: '';
+    display: block;
+    position: absolute;
+    top: 0px;
+    width: 0;
+    left: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 28px 0 26px 16px;
+    border-color: transparent transparent transparent white;
+    filter: drop-shadow(1px 0 0 #456AB3) drop-shadow(0 .5px 0 #456AB3);
 }

@@ -17,8 +17,8 @@ const RequestPermision = () => {
   };
 
   return (
-    <div className=' pl-[20px] pr-[32px] font-Montserrat'>
-      <div className='flex justify-between'>
+    <div className=' w-full font-Montserrat '>
+      <div className='flex justify-between '>
       <p className='pt-[40px] pb-[24px] text-[24px] '>Request Permision</p>
       
         <img src={BackButton} alt="back button" className='pt-[40px] pb-[24px] '  />
@@ -26,7 +26,7 @@ const RequestPermision = () => {
 
         
       </div>
-    <div className="p-6  bg-white shadow-sm rounded-md">
+    <div className="p-6 h-[776px] bg-white shadow-sm rounded-md">
   <h2 className="text-[24px] mb-4 text-gray-700">Permission Type</h2>
   <div className="flex items-center gap-8 border-b border-[#C4C4C4] pb-4 mb-6 ">
     <label className="flex items-center space-x-2 text-gray-700 text-[18px] ">

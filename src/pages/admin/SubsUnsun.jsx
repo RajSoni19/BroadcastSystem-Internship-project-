@@ -8,7 +8,7 @@ import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/table_three_dot.svg';
-import Pagination from '../../components/admin/Pagination';
+import Pagination from '../../components/common/Pagination';
 import exp from '../../assets/icons/export.svg';
 import Header from '../../components/admin/header';
 
