@@ -5,7 +5,6 @@ import EntitySearch from '../../components/admin/EntitySearch';
 import err from '../../assets/icons/note.svg';
 // import ReactCustomTextEditor from '../../../node_modules/react-custom-text-editor';
 
-
 const MessageEmail = () => {
 
   {/*-----------------------------------------------------------------Function to handle editor content change------------------------------------*/}
