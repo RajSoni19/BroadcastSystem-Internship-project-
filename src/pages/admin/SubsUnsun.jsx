@@ -1,7 +1,7 @@
 import React from 'react'
 
 //----------------------------------------------------------------- Importing components and icons -----------------------------------------
-import Dropdown from '../../components/admin/dropdown'
+import Dropdown from '../../components/admin/Dropdown'
 import arrow from '../../assets/icons/Vector.svg';
 import EntitySearch from '../../components/admin/EntitySearch';
 import udarrow from '../../assets/icons/updown.svg';

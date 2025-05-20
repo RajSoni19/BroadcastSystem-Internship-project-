@@ -5,7 +5,7 @@ import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import dot from '../../assets/icons/threedots.svg';
-import Dropdown from'../../components/admin/Dropdown.jsx'
+import Dropdown from '../../components/admin/Dropdown.jsx'
 import exportIcon from '../../assets/icons/Export.svg';
 
 // {/*-----------Array of objects for users in the sent SMS table-------------*/}
@@ -37,7 +37,7 @@ const SmsSent = () => {
    <div className="w-full bg-gray p-6 font-[Montserrat]">
             {/*-----------Header with title and back button-------------*/}
             <div className="flex items-center justify-between mb-4">
-                <h2 className="text-xl font-semibold text-gray-800">Sms Sent</h2>
+                <h2 className="text-xl font-semibold text-black">Sms Sent</h2>
                 <div className="flex items-center gap-2 cursor-pointer text-grey-700">
                     <img src={arrow} alt="Back" />
                     <p className="text-sm font-medium">Back</p>
@@ -59,8 +59,8 @@ const SmsSent = () => {
 
                 {/*-----------Table displaying sent SMS data-------------*/}
                 <div className=" relative flex flex-col w-full h-auto overflow-auto mt-4">
-                    <table className=" w-full text-sm text-left text-gray-700">
-                        <thead className="  text-xs uppercase bg-gray text-gray-700 border-b">
+                    <table className=" w-full text-sm text-left text-dgrey">
+                        <thead className="  text-xs uppercase bg-gray text-dgrey border-b">
                             <tr>
                                 {/*-----------Table headings with up/down arrow icons-------------*/}
                                 <th className="p-4">
@@ -112,7 +112,7 @@ const SmsSent = () => {
                             {users.map((user, index) => (
                                 <tr
                                     key={index}
-                                    className={`text-left text-sm ${index % 2 === 1 ? 'bg-[#F5FAFF]' : 'bg-white'}`}
+                                    className={`text-left text-sm ${index % 2 === 1 ? 'bg-liteblue' : 'bg-white'}`}
                                 >
                                     {/*-----------Name column-------------*/}
                                     <td className="px-4 py-3 align-middle whitespace-nowrap">{user.Name}</td>
