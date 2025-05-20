@@ -64,7 +64,7 @@ const TopBarComponent = ({ onToggleSidebar }) => {
 
                 {/* -------- Profile Dropdown -------- */}
                 {dropdownOpen && (
-                    <div className='absolute top-[90px] right-0 z-50'>
+                    <div className='absolute top-[73px] right-0 z-50'>
                         <ProfileDropdown />
                     </div>
                 )}

@@ -63,8 +63,8 @@ const RequestPermision = () => {
           onChange={(e) => setDepartment(e.target.value)}
           className="w-full border border-gray-300 rounded-md px-4 py-2 text-[16px] focus:outline-none focus:ring-1 focus:ring-blue-500"
         >
-          <option value="Param Wellness">Param Wellness</option>
           <option value="Select Department" >Select Department</option>
+          <option value="Param Wellness">Param Wellness</option>
           <option value="Param Adult Day Care">Param Adult Day Care</option>
           <option value="Param Wellness">Param Wellness</option>
           <option value="Param Healthcare">Param Healthcare</option>
@@ -78,9 +78,10 @@ const RequestPermision = () => {
       </button>
     </div>
   ) : (
-    <div className="space-y-4 ">
-      <h3 className="text-[24px]  text-gray-800 ">Channel Permission</h3>
-      <p className="text-[20px] text-blue-600">Current Channel: SMS</p>
+    <div className="space-y-4 font-Montserrat">
+      <h3 className="text-[24px]  text-gray-800 ">Channel Permission 
+        <span className="text-[20px] text-blue-600 p-[24px]">Current Channel: SMS</span> </h3>
+      
       <p className='text-[18px]'>Available Channel: </p>
       <div className="flex items-center space-x-6 text-[16px]">
         <label className="flex items-center space-x-2  text-gray-700">

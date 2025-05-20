@@ -23,7 +23,7 @@ const AddTemplate = () => {
 
         <button
           onClick={openPopup}
-          className="flex items-center gap-2 border bg-blue-600 px-[24px] py-[10px] text-white text-[16px] rounded-[5px]">
+          className="flex items-center gap-2 border cursor-pointer  bg-blue-600 px-[24px] py-[10px] text-white text-[16px] rounded-[5px]">
           <img src={Plusicon} alt='plus' className="w-4 h-4" />
           Add Template
         </button>

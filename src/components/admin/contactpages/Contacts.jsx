@@ -12,7 +12,8 @@ const Contacts = () => {
         
         <p className='pt-10 pb-6 text-2xl'>Manage Contacts</p>
         <div className='bg-white rounded-lg'>
-            {/* <DeleteListButton/> */}
+            
+            
             <div className='py-[34px] w-full flex justify-end pr-4'>
             <AddButton content="Create List" />
             </div>

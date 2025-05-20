@@ -1,5 +1,4 @@
 
-
 const AddWhatsAppTemplate = ({ onClose }) => {
   return (
     <>
@@ -58,7 +57,7 @@ const AddWhatsAppTemplate = ({ onClose }) => {
             </button>
             <button
               onClick={onClose}
-              className="border border-blue-600 text-blue-600 rounded px-4 py-2 hover:bg-blue-50"
+              className="border border-blue-600 text-blue-600 rounded px-4 py-2 cursor-pointer hover:bg-blue-50"
             >
               Cancel
             </button>

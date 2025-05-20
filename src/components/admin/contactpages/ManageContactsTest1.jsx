@@ -4,18 +4,22 @@ import Pagination from '../../common/Pagination'
 import Test1Table from '../Test1Table'
 import ButtonsTest1 from './ButtonsTest1'
 import Filter from './Filter'
-import BackButton from './../../../assets/icons/BackButton.svg'
+import BackButton from '../../../assets/icons/Back.svg'
 import { Link } from 'react-router-dom'
 
 const ManageContactsTest1 = () => {
   return (
     <div className='  pb-[54px] w-full font-Montserrat'>
 
-      <div className='flex justify-between pt-10 pb-6'>
+      <div className='flex justify-between pt-10 pb-6 '>
+       
         <p className='text-2xl '>Manage Contacts</p>
-        <Link to="/admin/contacts" >
+        
+        <Link to="/admin/contacts" className='flex gap-1.5 text-2xl ' >
           <img src={BackButton} alt="Back Button" />
+          Back
         </Link>
+        
       </div>
       <div className='bg-white rounded-lg '>
         <div className='pr-6'>

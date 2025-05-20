@@ -1,7 +1,7 @@
 const initialValues = {
   firstName: '',
   lastName: '',
-  category: ' ',
+  category: '',
   address1: '',
   address2: '',
   city: ' ',
@@ -12,7 +12,7 @@ const initialValues = {
   sms2: '',
   email: '',
   whatsapp: '',
-  department: ' ',
+  department: '',
   broadcastList: 'Test 1',
   subscribe: {
     sms: true,

@@ -2,9 +2,11 @@ import React from 'react'
 import EntitySearch from '../EntitySearch'
 import Pagination from '../../common/Pagination';
 import { Link } from 'react-router-dom';
-import BackButton from '../../../assets/icons/BackButton.svg'
+import BackButton from '../../../assets/icons/Back.svg'
+import SortIcon from '../../../assets/icons/SortIcon.svg'
+
 const OtherListContact = () => {
-    // --------------------------------------------HEADERS----------------------------------------------------------
+    // --------------------------------------------------------------------------------------------HEADERS----------------------------------------------------------
     const tableHeaders = [
         { label: "", isCheckbox: true },
         { label: "Name", sortable: true },
@@ -14,7 +16,7 @@ const OtherListContact = () => {
 
     ];
 
-    // ------------------------------------------------------ROW DATA------------------------------------------------
+    // ------------------------------------------------------------------------------------------ROW DATA------------------------------------------------
     const tableData = [
         { name: "Jaydon Torff", text: "+11234567890", type: "+11234567890", email: "troff@gmail.com", hasCheckbox: true },
         { name: "Ryan Culhane", text: "---", type: "---", email: "ryan@yahoo.com", hasCheckbox: true },
@@ -26,19 +28,22 @@ const OtherListContact = () => {
         { name: "Cooper Bergson", text: "+11234567890", type: "+11234567890", email: "cooper@gmail.com", hasCheckbox: true },
     ];
     return (
+        <>
+        {/* --------------------------------------------------------------------------------Header And Back Button-------------------------------------------------- */}
         <div className='font-Montserrat w-full '>
             <div className='flex justify-between  pt-10 pb-6'>
                 <p className='text-2xl'>Manage Contact</p>
-                <Link to="/admin/ManageContactsTest1" >
-                    <img src={BackButton} alt="Back Button" />
-                </Link>
+                <Link to="/admin/ManageContactsTest1" className='flex gap-1.5 text-2xl ' >
+                          <img src={BackButton} alt="Back Button" />
+                          Back
+                        </Link>
             </div>
+            {/* -------------------------------------------------------------------------------Department Selection------------------------------------------------------------------*/}
             <div className='bg-white '>
                 <div className='w-full pl-6 pt-8 pb-8'>
-                    <fieldset className=' border-[1.5px] border-[#C4C4C4] w-[737px] h-[50px] rounded-lg text-[13px]'>
+                    <fieldset className=' border-[1.5px] border-[#C4C4C4] w-[737px] h-[50px] px-3 rounded-lg text-[13px]'>
                         <legend className=''>Department</legend>
-                        <select name="" id="" className='outline-none w-full text-[#232323] py-[8px] px-[16px] flex justify-center text-[16px]'>
-                            {/* ----------------------------------------------------Add Options--------------------------------------------------------------------------- */}
+                        <select name=" " id=" " className='outline-none w-full text-[#232323] py-[8px] px-[16px] flex justify-center text-[16px]'>
                             <option value="Select Template" className='w-3'  >Select Department</option>
                             <option value="All" className='w-3'>All</option>
                             <option value="Param Healthcare" className='w-3'>Param Healthcare</option>
@@ -49,9 +54,9 @@ const OtherListContact = () => {
                         </select>
                     </fieldset>
                 </div>
-
+                
                 <EntitySearch />
-
+            {/* -------------------------------------------------------------------------------------------Table--------------------------------------------------------- */}
                 <div className="font-Montserrat py-8">
                     <div className="overflow-x-auto">
                         <table className="w-full text-sm text-left border border-gray-200 rounded">
@@ -60,15 +65,18 @@ const OtherListContact = () => {
                                     {tableHeaders.map((header, index) => (
                                         <th
                                             key={index}
-                                            className={`px-4 py-2 ${header.isCheckbox ? "text-center" : ""}`}
+                                            className={`px-4 py-4 ${header.isCheckbox ? "text-center" : ""}`}
                                         >
                                             {header.isCheckbox ? (
                                                 <input type="checkbox" className="mx-auto" />
                                             ) : header.sortable ? (
                                                 <div className="flex items-center gap-2">
+                                                    
                                                     {header.label}
+                                                    <img src={SortIcon} alt="Sort Icon" className="h-[20px] w-[20px]"/> 
                                                 </div>
                                             ) : (
+                                                
                                                 header.label
                                             )}
                                         </th>
@@ -79,9 +87,9 @@ const OtherListContact = () => {
                                 {tableData.map((row, index) => (
                                     <tr
                                         key={index}
-                                        className={`relative hover:bg-gray-50 ${index % 2 === 0 ? "bg-white" : "bg-blue-50"} `}
+                                        className={`relative py-4 hover:bg-gray-50 ${index % 2 === 0 ? "bg-white" : "bg-blue-50"} `}
                                     >
-                                        <td className="text-center px-4 py-2">
+                                        <td className="text-center px-4 py-[16px]">
                                             {row.hasCheckbox ? (
                                                 <input type="checkbox" />
                                             ) : (
@@ -100,11 +108,11 @@ const OtherListContact = () => {
                     </div>
                 </div>
 
-
-
                 <Pagination />
+
             </div>
         </div>
+        </>
     )
 }
 

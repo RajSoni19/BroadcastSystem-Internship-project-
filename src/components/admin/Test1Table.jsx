@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import VectorIcon from '../../assets/icons/threedots.svg';
 import { Link } from "react-router-dom";
+import SortIcon from '../../assets/icons/SortIcon.svg';
 
 // --------------------------------------------HEADERS----------------------------------------------------------
 const tableHeaders = [
@@ -49,6 +50,7 @@ const Test1Table = () => {
                                     ) : header.sortable ? (
                                         <div className="flex items-center gap-2">
                                             {header.label}
+                                            <img src={SortIcon} alt="Sort Icon" className="h-[20px] w-[20px]"/>
                                         </div>
                                     ) : (
                                         header.label
