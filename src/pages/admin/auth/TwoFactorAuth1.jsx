@@ -58,27 +58,27 @@ const TwoFactorAuth1 = () => {
 
             <div className="space-y-4  flex flex-col">
               {/*-------------------------Input field-----------------*/}
-              <div className=" gap-10">
+              <div className="flex gap-5">
 
                 <input
                   type="text"
                   maxLength="1"
-                  className="w-14 h-14 text-center text-2xl border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-tertiary"
+                  className="w-14 h-14 text-center text-2xl border border-bordercolor rounded focus:outline-none focus:ring-2 focus:ring-tertiary"
                 />
                 <input
                   type="text"
                   maxLength="1"
-                  className="w-14 h-14 text-center text-2xl border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-tertiary"
+                  className="w-14 h-14 text-center text-2xl border border-bordercolor rounded focus:outline-none focus:ring-2 focus:ring-tertiary"
                 />
                 <input
                   type="text"
                   maxLength="1"
-                  className="w-14 h-14 text-center text-2xl border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-tertiary"
+                  className="w-14 h-14 text-center text-2xl border border-bordercolor rounded focus:outline-none focus:ring-2 focus:ring-tertiary"
                 />
                 <input
                   type="text"
                   maxLength="1"
-                  className="w-14 h-14 text-center text-2xl border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-tertiary"
+                  className="w-14 h-14 text-center text-2xl border border-bordercolor rounded focus:outline-none focus:ring-2 focus:ring-tertiary"
                 />
               </div>
               {/*-------------------------Buttons-----------------*/}
@@ -86,13 +86,13 @@ const TwoFactorAuth1 = () => {
               <div className="flex  gap-4  ml-[-%] font-Monteserrat">
                 <button
                   type="submit"
-                  className="bg-blue-600 text-white px-6 py-2 rounded-md font-semibold"
+                  className="bg-blue-600 text-white px-6 py-2 rounded font-semibold cursor-pointer"
                 >
                   Verify
                 </button>
                 <button
                   type="button"
-                  className="border border-blue-600 text-blue-600 px-6 py-2 rounded-md hover:bg-blue-50 font-semibold"
+                  className="border border-blue-600 text-blue-600 px-6 py-2 rounded cursor-pointer font-semibold"
                 >
                   Resend Code
                 </button>
