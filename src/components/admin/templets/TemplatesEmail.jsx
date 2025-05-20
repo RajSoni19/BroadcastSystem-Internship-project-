@@ -1,5 +1,5 @@
 import React from "react";
-import Dropdown from "./Droupdown";
+import Dropdown from "../Dropdown";
 import Card from "./Card";
 import CardGrid from "./CardGrid";
 import Pagination from "../Pagination";
