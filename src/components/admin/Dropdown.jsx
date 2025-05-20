@@ -23,10 +23,10 @@ const Dropdown = ({ label = 'Broadcast List', options = ['Param Wellness', 'Heal
       {/*---------------- Dropdown box---------- */}
       <div
         onClick={() => setIsOpen(!isOpen)}
-        className="border border-gray-300 rounded-md px-4 py-2 cursor-pointer flex justify-between items-center bg-white "
+        className="border border-grey rounded-md px-4 py-2 cursor-pointer flex justify-between items-center bg-white "
       >
         <span>{selected}</span>
-        <span className="text-gray-500"><img src={down} alt=""/></span>
+        <span className="text-grey"><img src={down} alt=""/></span>
       </div>
 
       {/*--------------Dropdown options-----------*/}

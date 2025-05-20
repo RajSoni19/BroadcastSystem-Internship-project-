@@ -1,12 +1,11 @@
 import React from 'react'
 import Header from '../../components/admin/header'
 import EntitySearch from '../../components/admin/EntitySearch'
-import Dropdown from '../../components/admin/dropdown'
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/table_three_dot.svg';
-import Pagination from '../../components/admin/Pagination';
+import Pagination from '../../components/common/Pagination';
 
 
 //{/* -------------------------------------------------Dummy users data for table---------------------------------------------*/}

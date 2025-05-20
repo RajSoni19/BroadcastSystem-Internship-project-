@@ -1,4 +1,4 @@
-import TemplateTable from "../../components/admin/TemplateTable"
+import TemplateTable from "../../components/admin/templetes/TemplateTable"
 
 const Templates = () => {
   return (

@@ -2,9 +2,9 @@ import React from 'react';
  {/* ------------------------------ Imported from Formik Library----------------------------------------- */}
 import { Formik, Form, Field, ErrorMessage } from 'formik';
 {/*---------------------------------Import from formik folder for Initail Values-------------------------*/}
-import { invalues } from '../../formik/initialValues/RaiseQueryinitialvalues';
+import { invalues } from '../../formik/initialValues/RaiseQuery.initialvalues';
 {/*--------------------------------Import from formik folder for Validation Schema----------------------*/}
-import { validation } from '../../formik/validationSchema/RaiseQueryvalidation';
+import { validation } from '../../formik/validationSchema/RaiseQuery.validation';
 /* --------------------Import for image from icons------------------------ */
 import upload from '../../assets/icons/Uploadimg.svg';
 
@@ -97,13 +97,13 @@ const RaiseQueryForm = () => {
               }} />
               <img src={upload} alt="" />
               <span className="block text-xs mb-[1%]">jpg, .png, .bmp, .gif, .doc, .docx, .xls, .xlsx, .csv, .zip, .txt, .pdf, .mp3, .mp4</span>
-              <span className="font-bold">Drag & Drop or <span className="text-primary cursor-pointer">Browse</span></span>
+              <span className="font-bold">Drag & Drop or <span className="text-blue cursor-pointer">Browse</span></span>
             </div>
           </div>
 
           {/*--------------------Submit Button--------------------*/}
           <div className="flex justify-center mt-[4%]">
-            <button type="submit" className="bg-primary text-white px-[5%] py-[1%] rounded-lg font-medium hover:bg-blue-700 transition-all min-w-[140px] text-base shadow">Submit</button>
+            <button type="submit" className="bg-blue text-white px-[5%] py-[1%] rounded-lg font-medium hover:bg-blue transition-all min-w-[140px] text-base shadow">Submit</button>
           </div>
         </Form>
       )}

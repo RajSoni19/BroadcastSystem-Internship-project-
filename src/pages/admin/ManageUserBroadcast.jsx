@@ -63,7 +63,7 @@ const ManageUserBroadcast = () => {
             </div>
 
             {/* White content container with shadow and rounded corners */}
-            <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
+          <div className="bg-white rounded-xl shadow-md w-full p-6">
                 {/* User info and permission dropdown row */}
                 <div className="flex items-center justify-between mb-4">
                     <p className="text-base text-gray-700">
@@ -77,8 +77,8 @@ const ManageUserBroadcast = () => {
 
                 {/* Table displaying broadcast permissions */}
                 <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">
-                    <table className="w-full text-sm text-left text-gray-700">
-                        <thead className="text-xs uppercase bg-gray text-gray-700 border-b">
+                    <table className="w-full text-sm text-left text-dgrey">
+                        <thead className="text-xs uppercase bg-gray text-dgrey border-b">
                             <tr>
                                 {/* Table headings with up/down arrow icons */}
                                 <th className="p-4">
@@ -165,7 +165,7 @@ const ManageUserBroadcast = () => {
                 </div>
 
                 {/* Footer with pagination and entry count */}
-                <div className="flex justify-between items-center mt-6 text-sm text-gray-600">
+                <div className="flex justify-between items-center mt-6 text-sm text-dgrey p-5">
                     <div>Showing 1 to 5 of 5 entries</div>
                     <div className="flex items-center gap-2">
                         <img src={greatarr} className="w-4 h-4 cursor-pointer" />

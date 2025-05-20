@@ -4,8 +4,6 @@ import arrow from '../../assets/icons/Vector.svg';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
-import dot from '../../assets/icons/threedots.svg';
-import Dropdown from '../../components/admin/Dropdown.jsx'
 import exportIcon from '../../assets/icons/Export.svg';
 
 /*-----------Array of objects representing received SMS users-------------*/
@@ -38,7 +36,7 @@ return (
         <div className="w-full bg-gray p-6 font-[Montserrat]">
             {/*-----------Header with title and back button-------------*/}
             <div className="flex items-center justify-between mb-4">
-                <h2 className="text-xl font-semibold text-gray-800">Sms Receive</h2>
+                <h2 className="text-xl font-semibold text-black">Sms Receive</h2>
                 <div className="flex items-center gap-2 cursor-pointer text-grey-700">
                     <img src={arrow} alt="Back" />
                     <p className="text-sm font-medium">Back</p>
@@ -46,7 +44,7 @@ return (
             </div>
 
             {/*-----------White content container with shadow and rounded corners-------------*/}
-            <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
+           <div className="bg-white rounded-xl shadow-md w-full p-6">
                 {/*-----------Export Excel button aligned to the right-------------*/}
                 <div className="flex justify-end-safe mb-4 ">
                     <div className='text-primary border-1 p-2'>
@@ -63,8 +61,8 @@ return (
 
                 {/*-----------Table displaying received SMS data-------------*/}
                 <div className="relative flex flex-col w-full h-auto overflow-hidden mt-4">
-                    <table className="w-full text-sm text-left text-gray-700">
-                        <thead className="text-xs uppercase bg-gray text-gray-700 border-b">
+                    <table className=" w-full text-sm text-left text-dgrey">
+                        <thead className="  text-xs uppercase bg-gray text-dgrey border-b">
                             <tr>
                                 {/*-----------Table headings with up/down arrow icons-------------*/}
                                 <th className="p-4">
@@ -122,11 +120,11 @@ return (
                 </div>
 
                 {/*-----------Footer with pagination and entry count-------------*/}
-                <div className="flex justify-between items-center mt-6 text-sm text-gray-600">
+                <div className="flex justify-between items-center mt-6 text-sm text-dgrey p-5">
                     <div>Showing 1 to 5 of 5 entries</div>
                     <div className="flex items-center gap-2">
                         <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-                        <button className="w-6 h-6 rounded bg-primary text-white text-sm">1</button>
+                        <button className="w-6 h-6 rounded bg-primary text-white text-sm ">1</button>
                         <button className="w-6 h-6 rounded hover:bg-gray text-sm">2</button>
                         <button className="w-6 h-6 rounded hover:bg-gray text-sm">3</button>
                         <span>...</span>

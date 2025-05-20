@@ -67,7 +67,7 @@ const users = [
 
 // here the function starts 
 
-const ManageUser = () => {
+const ManageAdmin = () => {
     // State to manage selected checkboxes
     const [selected, setSelected] = useState([]);
 
@@ -96,18 +96,18 @@ const ManageUser = () => {
         <div className="w-full bg-gray p-6 font-[Montserrat]">
             {/*-----------Header with title and back button-------------*/}
             <div className="flex items-center justify-between mb-4">
-                <h2 className="text-xl font-semibold text-gray-800">Manage Admin</h2>
+                <h2 className="text-xl font-semibold text-black">Manage Admin</h2>
             </div>
 
             {/*-----------White content container with shadow and rounded corners-------------*/}
-            <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
+           <div className="bg-white rounded-xl shadow-md w-full p-6">
                 {/*-----------Entity search dropdown and search bar-------------*/}
                 <EntitySearch />
 
                 {/*-----------Table displaying admin users-------------*/}
                 <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">
-                    <table className="w-full text-sm text-left text-gray-700">
-                        <thead className=" text-xs uppercase bg-gray text-gray-700 border-b">
+                    <table className=" w-full text-sm text-left text-dgrey">
+                        <thead className=" text-xs uppercase bg-gray text-dgrey border-b">
                             <tr>
                                 {/*-----------Table headings with up/down arrow icons-------------*/}
                                 <th className="p-4">
@@ -118,13 +118,13 @@ const ManageUser = () => {
                                         onChange={handleSelectAll}
                                     />
                                 </th>
-                                <th className="p-4">
+                                <th className="p-4 whitespace-nowrap">
                                     <div className="flex items-center gap-1">
                                         Admin Name
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-1">
+                                <th className="p-4 whitespace-nowrap">
                                     <div className="flex items-center gap-1">
                                         Organization Name
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
@@ -136,7 +136,7 @@ const ManageUser = () => {
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4">
+                                <th className="p-4 whitespace-nowrap">
                                     <div className="flex items-center gap-1">
                                         Organization ID
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
@@ -148,7 +148,7 @@ const ManageUser = () => {
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4">
+                                <th className="p-4 whitespace-nowrap">
                                     <div className="flex items-center gap-1">
                                         No. of Users
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
@@ -210,7 +210,7 @@ const ManageUser = () => {
                 </div>
 
                 {/*-----------Footer with pagination and entry count-------------*/}
-                <div className="flex justify-between items-center mt-6 text-sm text-gray-600">
+                <div className="flex justify-between items-center mt-6 text-sm text-dgrey p-4">
                     <div>Showing 1 to 5 of 5 entries</div>
                     <div className="flex items-center gap-2">
                         <img src={greatarr} className="w-4 h-4 cursor-pointer" />
@@ -227,4 +227,4 @@ const ManageUser = () => {
     );
 };
 
-export default ManageUser;
+export default ManageAdmin;

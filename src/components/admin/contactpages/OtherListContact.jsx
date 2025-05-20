@@ -1,6 +1,6 @@
 import React from 'react'
 import EntitySearch from '../EntitySearch'
-import Pagination from '../Pagination';
+import Pagination from '../../common/Pagination';
 import { Link } from 'react-router-dom';
 import BackButton from '../../../assets/icons/BackButton.svg'
 const OtherListContact = () => {
@@ -26,7 +26,7 @@ const OtherListContact = () => {
         { name: "Cooper Bergson", text: "+11234567890", type: "+11234567890", email: "cooper@gmail.com", hasCheckbox: true },
     ];
     return (
-        <div className='font-Montserrat pl-5 pr-8 '>
+        <div className='font-Montserrat w-full '>
             <div className='flex justify-between  pt-10 pb-6'>
                 <p className='text-2xl'>Manage Contact</p>
                 <Link to="/admin/ManageContactsTest1" >
@@ -34,7 +34,7 @@ const OtherListContact = () => {
                 </Link>
             </div>
             <div className='bg-white '>
-                <div className='w-full pl-6 pt-8 pb-6'>
+                <div className='w-full pl-6 pt-8 pb-8'>
                     <fieldset className=' border-[1.5px] border-[#C4C4C4] w-[737px] h-[50px] rounded-lg text-[13px]'>
                         <legend className=''>Department</legend>
                         <select name="" id="" className='outline-none w-full text-[#232323] py-[8px] px-[16px] flex justify-center text-[16px]'>

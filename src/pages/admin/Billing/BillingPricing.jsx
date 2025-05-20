@@ -1,16 +1,16 @@
 import React from "react";
-import Chaticon from "../../../assets/images/Chaticon.png";
-import Infoicon from "../../../assets/images/Infoicon.png";
-import Whatsappicon from "../../../assets/images/Whatsappicon.png";
-import Mailicon from "../../../assets/images/Mailicon.png";
-import Tickmarkicon from "../../../assets/images/Tickmarkicon.png";
-import Leftarrow from "../../../assets/images/Leftarrow.png"
-import TitleWithBackButton from "../../../components/admin/TitleWithBackButton";
+import Chaticon from "../../../assets/images/Chaticon.svg";
+import Infoicon from "../../../assets/images/Infoicon.svg";
+import Whatsappicon from "../../../assets/images/Whatsappicon.svg";
+import Mailicon from "../../../assets/images/Mailicon.svg";
+import Tickmarkicon from "../../../assets/images/Tickmarkicon.svg";
+import Leftarrow from "../../../assets/images/Leftarrow.svg"
+import TitleWithBackButton from "../../../components/common/TitleWithBackButton";
 
 const BillingPricing = () => {
   return (
     <>
-      <div className="p-[1.6%]">
+      <div className="p-[1.6%] w-full">
         {/*--------------------------Billing Title---------------------------*/}
         <div className="flex flex-col justify-start text-2xl font-family-montserrat font-medium ">  
           <div className="">
@@ -19,7 +19,7 @@ const BillingPricing = () => {
           </div>
           
         {/*--------------------------Main White Page Container---------------------------*/}
-        <div className="bg-white shadow-xl rounded-lg p-[1%] mt-[1%] w-full flex gap-3 h-[72vh] overflow-y-auto">
+        <div className="bg-white shadow-xl rounded-lg p-[1%] mt-[1%] w-full flex gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
           
           <div className=" w-[50%] border border-[#C4C4C4] rounded h-[130%] p-[2%] flex flex-col gap-6">
 
