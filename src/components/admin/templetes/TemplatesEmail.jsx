@@ -2,7 +2,7 @@ import React from "react";
 import Card from "./Card";
 import CardGrid from "./CardGrid";
 import Pagination from "../../common/Pagination";
-import Dropdown from "./Droupdown";
+import Dropdown from "../../admin/Dropdown";
 import add from "../../../assets/icons/add.svg";
 
 const TemplatesEmail = () => {
@@ -10,26 +10,25 @@ const TemplatesEmail = () => {
 
     <div className="h-full w-full font-Montserrat">
        {/* -------------------------------Main Header-------------------------------- */}
-      <div className="pt-6 pb-4 font-medium">Templates</div>
+      <div className="pt-6 pb-4 font-medium text-2xl">Templates</div>
       <div className="bg-white h-[calc(100%-18vh)] w-full pt-1 rounded-2xl overflow-scroll drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]">
-        <div className="w-full h-[50px] mt-6 flex justify-between pl-5 pr-8">
-          <div className="flex gap-5 w-full h-full mt-2">
+        <div className="flex flex-col gap-5">
+          <div className="w-full flex justify-between pl-5 pr-8">
+          <div className="flex gap-5 w-full h-full items-center pb-4 font-normal text-base font-Montserrat text-black">
             {/* ----------------------------------------Droup down-1----------------------------------------- */}
             <Dropdown
-              title="Templatesets"
-              options={["A", "B", "C", "D"]}
-              placeholder="Email Template"
+              label="Templatesets"
+              options={["Email Template", "B", "C", "D"]}
             />
 
             {/* ------------------------------------------------droup down-2---------------------------------------- */}
             <Dropdown
-              title="Categories"
-              options={["A", "B", "C", "D"]}
-              placeholder="All"
+              label="Categories"
+              options={["All", "B", "C", "D"]}
             />
           </div>
           {/* ------------------------------------------------Two Buttons------------------------------------------------ */}
-          <div className="gap-5 w-[60%] h-full flex justify-end mt-2">
+          <div className="gap-5 w-[60%] h-full flex justify-end mt-6">
             <button className="flex items-center gap-3 bg-tertiary w-45 h-10 text-white font-bold text-base rounded px-3">
               <img src={add} alt="Add" className="h-5 w-5" />
               <span>Add Category</span>
@@ -42,13 +41,13 @@ const TemplatesEmail = () => {
           </div>
         </div>
 
-        {/* -----------------------------------------------Cards-------------------------------------------------------- */}
-        <div>
+       <div className="px-[24px] flex flex-col gap-10 pb-3">
+
+         {/* -----------------------------------------------Cards-------------------------------------------------------- */}
           <CardGrid />
-        </div>
         {/* -----------------------------------------------Footer------------------------------------------------------- */}
-        <div>
           <Pagination />
+       </div>
         </div>
       </div>
     </div>
