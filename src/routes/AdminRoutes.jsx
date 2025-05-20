@@ -45,6 +45,7 @@ import SmsDashboard from '../components/admin/dashboard/SmsDashboard';
 import Message1 from '../pages/messages/Message1';
 import Message2 from '../pages/messages/Message2';
 import TemplatesEmail from '../components/admin/templetes/TemplatesEmail';
+import Message3_email from '../pages/messages/Message3_email'
 
 // -------------------------------------------- AdminRoutes --------------------------------------------------------
 
@@ -170,6 +171,8 @@ const AdminRoutes = () => {
                   {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
                 <Route path="message-2" element={<Message2/>} />
                  
+                  {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
+                <Route path="message3email" element={<Message3_email/>} />
             </Route>
         </Routes>
     );

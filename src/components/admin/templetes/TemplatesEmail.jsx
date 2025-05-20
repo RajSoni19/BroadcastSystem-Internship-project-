@@ -1,9 +1,9 @@
 import React from "react";
-import Dropdown from "../Dropdown";
+import Dropdown from "../../admin/Dropdown";
 import Card from "./Card";
 import CardGrid from "./CardGrid";
 import Pagination from "../../common/Pagination";
-import Dropdown from "./Droupdown";
+// import Dropdown from "./Droupdown";
 
 const TemplatesEmail = () => {
   return (
