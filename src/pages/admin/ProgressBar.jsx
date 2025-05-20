@@ -1,5 +1,5 @@
 import React from 'react'
-import Buttons from '../../components/admin/billingcomponents/Buttons';
+import Buttons from '../../components/admin/billing_components/Buttons';
 
 const ProgressBar = ({percentage = 70}) => {
      const degree = (percentage / 100) * 360;
@@ -9,7 +9,7 @@ const ProgressBar = ({percentage = 70}) => {
             <div className="flex items-center justify-center h-[400px] w-[400px] rounded-full bg-white relative">
       {/* -----------------------------Outer Circle with Conic Gradient----------------------------------- */}
       <div
-        className="absolute top-0 left-0 h-full w-full rounded-full"
+        className="absolute top-0 left-0 h-full w-full  rounded-full"
         style={{
           background: `conic-gradient(#2563eb ${degree}deg, #CCECFE80 ${degree}deg)`,
         }}

@@ -1,5 +1,5 @@
 import React from 'react'
-import Dropdown from '../templetes/Droupdown'
+import Dropdown from '../Dropdown'
 
 const Filterdiv = () => {
     return (

@@ -9,10 +9,10 @@ const EntitySearch = () => {
   const options = ['50', '100', '200'];
 
   return (
-    <div className="w-full flex justify-between items-center  px-6">
+    <div className="w-full flex justify-between items-center   mt-[30px]">
       {/* ---------------------------------------------------------------- Entity dropdown on the left----------------------------------------------------------------- */}
       <div className="relative">
-        <label className="absolute -top-7 left-0 px-1 text-lg text-dgrey  font-normal">
+        <label className="absolute -top-7  px-1 text-lg text-dgrey  font-normal">
           Entities:
         </label>
         <div

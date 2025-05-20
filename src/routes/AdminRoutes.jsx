@@ -8,7 +8,7 @@ import AdminLayout from '../layouts/AdminLayout';
 
 // ----------------------------------------------- Pages ----------------------------------------------------------
 
-import BillingOverview from '../pages/admin/billing/BillingOverview';
+import BillingOverview from '../pages/admin/Billing/BillingOverview';
 import BillingPricing from '../pages/admin/billing/BillingPricing';
 import BillingPaymentHistory from '../pages/admin/billing/BillingPaymentHistory';
 import ContactUs from '../pages/admin/ContactUs';
@@ -47,6 +47,7 @@ import Message2 from '../pages/messages/Message2';
 import TemplatesEmail from '../components/admin/templetes/TemplatesEmail';
 import UnauthorizedAccess from '../pages/admin/UnauthorizedAccess';
 import ProgressBar from '../pages/admin/ProgressBar';
+import MessEmailSelDraf from '../pages/admin/MessEmailSelDraf';
 
 // -------------------------------------------- AdminRoutes --------------------------------------------------------
 
@@ -178,6 +179,9 @@ const AdminRoutes = () => {
  
                   {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
                 <Route path="message-2" element={<Message2/>} />
+
+                  {/* -----------------------------------------------------------------------------Message Email Select Drat------------------------------------------------- */}
+                  <Route path='hello' element={<MessEmailSelDraf />} />
                  
             </Route>
         </Routes>

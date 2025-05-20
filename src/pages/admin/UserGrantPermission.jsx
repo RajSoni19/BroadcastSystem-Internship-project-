@@ -8,7 +8,7 @@ import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/table_three_dot.svg';
 import Pagination from '../../components/common/Pagination';
 import Header from '../../components/admin/header';
-import Dropdown from '../../components/admin/Dropdown';
+import Dropdown from '../../components/admin/Dropdown'
 
 //----------------------------------------------------------------- Table data for rendering rows -----------------------------------------
 const data = [
@@ -45,7 +45,7 @@ const UserGrantPermission = () => {
   <table className="min-w-full divide-y divide-gray-200 rounded-md mb-20">
     
     {/* Table headers */}
-    <thead className="bg-gray-50 text-sm text-black font-medium">
+    <thead className="bg-gray text-sm text-black font-medium">
       <tr>
         <th className="px-6 py-3 text-left whitespace-nowrap">
           <div className="flex items-center gap-2">

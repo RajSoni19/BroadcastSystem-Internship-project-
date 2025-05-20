@@ -2,7 +2,7 @@ import React from "react";
 import Card from "./Card";
 import CardGrid from "./CardGrid";
 import Pagination from "../../common/Pagination";
-import Dropdown from "./Droupdown";
+import Dropdown from "../Dropdown";
 import add from "../../../assets/icons/add.svg";
 
 const TemplatesEmail = () => {
