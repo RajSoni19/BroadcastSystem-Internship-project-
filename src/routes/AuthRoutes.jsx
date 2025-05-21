@@ -13,6 +13,9 @@ import Dashboard from '../pages/admin/Dashboard.jsx';
 import VerifyLayout from '../layouts/VerifyLayout.jsx';
 import TwoFactorAuth from '../pages/admin/auth/TwoFactorAuth.jsx';
 import TwoFactorAuth1 from '../pages/admin/auth/TwoFactorAuth1.jsx';
+import ForgotPassword from '../pages/auth/ForgotPassword.jsx';
+import ForgotEmployeeID from '../pages/auth/ForgotEmployeeID.jsx';
+import ResetPassword from '../pages/auth/ResetPassword.jsx';
 
 
 const AuthRoutes = () => {
@@ -24,6 +27,9 @@ const AuthRoutes = () => {
 
                 <Route element={<AuthLayout />}>
                     <Route path="login" element={<Login />} />
+                    <Route path="forgotpassword" element={<ForgotPassword/>} />
+                    <Route path="forgotemployeeid" element={<ForgotEmployeeID/>} />
+                    <Route path="resetpassword" element={<ResetPassword/>} />
                 </Route>
 
                 {/* ---------------------------------------------------------------- verification screens ---------------------------------------------------------------- */}

@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect } from "react";
 import UpArrow from "../../../assets/icons/uparrow.svg";
 import DownArrow from "../../../assets/icons/downarrow.svg";
-import VectorIcon from "../../../assets/icons/!_icon.svg";
+import VectorIcon from "../../../assets/icons/note.svg";
 
 const BillTable = () => {
   const [showChannels, setShowChannels] = useState(true);
@@ -34,22 +34,22 @@ const BillTable = () => {
       </div>
 
       {/* ---------------------------------------All Services Total------------------------------------------- */}
-      <div className="grid grid-cols-4 px-5 py-6 font-bold border-y border-gray-100 items-center">
+      <div className="flex px-5 py-6 font-bold border-y border-gray-100 items-center w-full justify-between">
         <div className="font-Montserrat text-xl font-semibold">All Services Total</div>
-        <div></div>
-        <div></div>
         <div className="text-right font-Montserrat text-xl font-semibold">$123.00</div>
       </div>
 
       {/* -------------------------------Recurring Charges---------------------------------------- */}
       <div
-        className="grid grid-cols-4 px-4 py-6 border-y border-gray-100 items-center cursor-pointer"
+        className="flex justify-between px-4 py-6 border-y border-gray-100 items-center cursor-pointer"
         onClick={() => setShowModal(true)}
       >
         <div className="flex items-center gap-1 font-Montserrat text-xl font-normal">
           Recurring Charges
           <img src={VectorIcon} alt="info" className="h-5 w-5 object-contain" />
         </div>
+        <div></div>
+        <div></div>
         <div className="text-right font-Montserrat text-xl font-normal">$10.00</div>
       </div>
 

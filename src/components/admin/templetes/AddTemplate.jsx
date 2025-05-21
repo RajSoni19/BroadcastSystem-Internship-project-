@@ -16,11 +16,8 @@ const AddTemplate = () => {
 
   return (
     <div className="relative font-Montserrat flex flex-col">
-      {/* ------------------------------------------------------------------ Add Template Button ---------------------------------------------------------- */}
+      {/* --------------------------------------- Add Template Button --------------------------------------- */}
       <div className="py-[34px] w-full ">
-
-        {/* <AddButton content="Add Template"  /> */}
-
         <button
           onClick={openPopup}
           className="flex items-center gap-2 border cursor-pointer  bg-blue-600 px-[24px] py-[10px] text-white text-[16px] rounded-[5px]">

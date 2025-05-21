@@ -4,8 +4,7 @@ import greatarr from "../../assets/icons/leftarr.svg";
 const Pagination = () => {
   return (
     <>
-      <div className="flex justify-between items-center text-base p-[1%] text-graypagination mt-2 font-Monteserrat">
-        <div className="text-base font-Montserrat">Showing 1 to 5 of 5 entries</div>
+      <div className="flex justify-end items-center text-base text-graypagination font-Monteserrat">
         <div className="flex items-center gap-8">
           <img src={greatarr} className="w-4 h-4 cursor-pointer" />
           <button className="w-6 h-6 rounded bg-tertiary text-white">1</button>
