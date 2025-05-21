@@ -6,7 +6,7 @@ const Header = ({ left = "Manage Users", right = "Back" }) => {
         <>
             <div className="flex items-center justify-between mb-4">
                 <p className="text-xl font-medium text-black">{left}</p>
-                <div className="flex items-center gap-2 cursor-pointer text-tertiary">
+                <div className="flex items-center gap-2 cursor-pointer text-black">
                     <img src={arrow} alt="Back" />
                     <p className="text-sm font-medium">{right}</p>
                 </div>

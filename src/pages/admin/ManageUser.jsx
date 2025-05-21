@@ -1,4 +1,5 @@
 import React from 'react';
+import { useState, useRef } from 'react';
 
 //----------------------------------------------------------------- Importing components and icons -----------------------------------------
 import EntitySearch from '../../components/admin/EntitySearch';
@@ -6,9 +7,10 @@ import arrow from '../../assets/icons/Vector.svg';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
-import cdot from '../../assets/icons/table_three_dot.svg';
+import cdot from '../../assets/icons/threedots.svg';
 import Pagination from '../../components/common/Pagination';
 import Header from '../../components/admin/header';
+import ManageUsersPopup from '../../components/admin/models/ManageUsersPopup';
 
 //----------------------------------------------------------------- Array of user objects to populate the table -----------------------------------------
 const users = [
@@ -18,7 +20,7 @@ const users = [
     email: 'troff@gmail.com',
     mobile: '+11234567890',
     subscribe: 'Email',
-    status: { label: 'Disable', color: 'bg-orange-500'},
+    status: { label: 'Disable', color: 'bg-orange-500' },
   },
   {
     name: 'Dulce George',
@@ -26,7 +28,7 @@ const users = [
     email: 'ryan@yahoo.com',
     mobile: '+11234567890',
     subscribe: 'SMS, Email',
-    status: { label: 'Enable', color: 'bg-green-500'},
+    status: { label: 'Enable', color: 'bg-green-500' },
   },
   {
     name: 'Tatiana Lubin',
@@ -34,7 +36,7 @@ const users = [
     email: 'talan@gmail.com',
     mobile: '+11234567890',
     subscribe: 'WhatsApp',
-    status: { label: 'Enable', color: 'bg-green-500'},
+    status: { label: 'Enable', color: 'bg-green-500' },
   },
   {
     name: 'Gretchen Dias',
@@ -42,7 +44,7 @@ const users = [
     email: 'botosh@yahoo.com',
     mobile: '+11234567890',
     subscribe: 'WhatsApp',
-    status: { label: 'Pending Approval', color: 'bg-blue-500'},
+    status: { label: 'Pending Approval', color: 'bg-blue-500' },
   },
   {
     name: 'Kierra Dorwart',
@@ -50,7 +52,7 @@ const users = [
     email: 'nolan@gmail.com',
     mobile: '+11234567890',
     subscribe: 'Email',
-    status: { label: 'Rejected', color: 'bg-red-500'},
+    status: { label: 'Rejected', color: 'bg-red-500' },
   },
   {
     name: 'Livia Philips',
@@ -58,7 +60,7 @@ const users = [
     email: 'james@gmail.com',
     mobile: '+11234567890',
     subscribe: 'WhatsApp',
-    status: { label: 'Rejected', color: 'bg-red-500'},
+    status: { label: 'Rejected', color: 'bg-red-500' },
   },
   {
     name: 'Skylar Carder',
@@ -66,7 +68,7 @@ const users = [
     email: 'brandon@yahoo.com',
     mobile: '+11234567890',
     subscribe: 'SMS',
-    status: { label: 'Enable', color: 'bg-green-500'},
+    status: { label: 'Enable', color: 'bg-green-500' },
   },
   {
     name: 'Paityn Gouse',
@@ -80,13 +82,17 @@ const users = [
 
 //----------------------------------------------------------------- Main functional component starts here -----------------------------------------
 const ManageUser = () => {
+
+  const [openIndex, setOpenIndex] = useState(null);
+  const iconRefs = useRef([]);
+
   return (
     <>
       {/*----------------------------------------------------------------- Outer container with gray background and padding -----------------------------------------*/}
       <div className="w-full bg-gray p-6 font-Montserrat">
 
         {/*----------------------------------------------------------------- Header with title and back button -----------------------------------------*/}
-        <Header left='Manage Users'/>
+        <Header left='Manage Users' />
 
         {/*----------------------------------------------------------------- White container with scroll and shadow -----------------------------------------*/}
         <div className="bg-white  rounded-xl shadow-md w-full  overflow-auto p-6">
@@ -183,11 +189,24 @@ const ManageUser = () => {
                       </span>
                     </td>
 
-                    {/* Action menu with three dots */}
-                    <td className="p-4">
-                      <div className="w-[20px] h-[20px] rounded-full border border-grey flex items-center justify-center">
-                        <img className="w-[20px] h-[20px]" src={cdot} alt="dots" />
+
+                    <td className="p-4 relative">
+                      <div
+                        onClick={() => {
+                          setOpenIndex(index === openIndex ? null : index);
+                        }}
+                        className="cursor-pointer"
+                      >
+                        <img src={cdot} alt="menu" className="w-[20px] h-[20px]" />
                       </div>
+
+
+                      {openIndex === index && (
+                        <ManageUsersPopup
+                          isOpen={true}
+                          onClose={() => setOpenIndex(null)}
+                        />
+                      )}
                     </td>
                   </tr>
                 ))}
@@ -197,7 +216,7 @@ const ManageUser = () => {
           </div>
 
           {/*----------------------------------------------------------------- Pagination section -----------------------------------------*/}
-          <Pagination />
+          <Pagination/>
         </div>
       </div>
     </>

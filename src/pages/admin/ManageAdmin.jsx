@@ -1,10 +1,11 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
 import EntitySearch from '../../components/admin/EntitySearch';
 import arrow from '../../assets/icons/Vector.svg';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import dot from '../../assets/icons/threedots.svg';
+import ManageAdminPopup from '../../components/admin/models/ManageAdminPopup';
 
 // This are the array of objects of users in the table 
 const users = [
@@ -65,16 +66,16 @@ const users = [
 
 ];
 
-// here the function starts 
+
 
 const ManageAdmin = () => {
-    // State to manage selected checkboxes
+    
     const [selected, setSelected] = useState([]);
 
-    // Check if all are selected
+    
     const allSelected = selected.length === users.length;
 
-    // Handle select all
+    
     const handleSelectAll = (e) => {
         if (e.target.checked) {
             setSelected(users.map((_, idx) => idx));
@@ -83,7 +84,7 @@ const ManageAdmin = () => {
         }
     };
 
-    // Handle individual select
+    
     const handleSelect = (idx) => {
         setSelected((prev) =>
             prev.includes(idx)
@@ -100,7 +101,7 @@ const ManageAdmin = () => {
             </div>
 
             {/*-----------White content container with shadow and rounded corners-------------*/}
-           <div className="bg-white rounded-xl shadow-md w-full p-6">
+            <div className="bg-white rounded-xl shadow-md w-full p-6">
                 {/*-----------Entity search dropdown and search bar-------------*/}
                 <EntitySearch />
 
@@ -199,9 +200,8 @@ const ManageAdmin = () => {
                                     </td>
                                     {/*-----------Three-dot menu column-------------*/}
                                     <td className='p-4 '>
-                                        <div>
-                                            <img className="w-[20px] h-[20px]" src={dot} alt="dots" />
-                                        </div>
+                                        <ManageAdminPopup
+                                        />
                                     </td>
                                 </tr>
                             ))}
