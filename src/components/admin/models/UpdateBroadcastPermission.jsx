@@ -75,7 +75,7 @@ const UpdateBroadcastPermission = ({ onClose }) => {
          
           <button
             onClick={onClose}
-            className="px-4 py-2 bg-dgrey  rounded text-sm"
+            className="px-4 py-2 bg-white text-blue border-blue border-2 rounded text-sm"
           >
             Cancel
           </button>
