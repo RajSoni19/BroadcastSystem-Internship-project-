@@ -1,10 +1,10 @@
-import React, { useState } from "react";
-import { Field, Formik, ErrorMessage } from "formik";
-import * as Yup from "yup";
-import Buttons from "./Buttons";
-import i1 from "../../../assets/icons/note.svg";
-import UsageSummary from "../../../pages/admin/billing/BillingUsageSummary";
-import { Link } from "react-router-dom";
+import React, { useState } from 'react';
+import { Field, Formik, ErrorMessage } from 'formik';
+import * as Yup from 'yup';
+import Buttons from './Buttons';
+import i1 from '../../../assets/icons/!_icon.svg';
+import UsageSummary from '../../../pages/admin/billing/BillingUsageSummary';
+import { Link } from 'react-router-dom';
 
 const billingSchema = Yup.object().shape({
   balance: Yup.number()

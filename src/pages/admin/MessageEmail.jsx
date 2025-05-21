@@ -1,5 +1,5 @@
 import err from '../../assets/icons/note.svg';
-import Dropdown from '../../components/admin/dropdown';
+import Dropdown from '../../components/admin/Dropdown';
 // import ReactCustomTextEditor from '../../../node_modules/react-custom-text-editor';
 
 

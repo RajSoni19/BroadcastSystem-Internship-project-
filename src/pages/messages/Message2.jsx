@@ -10,31 +10,41 @@ import all from '../../assets/images/all_sms.png'
 const Message2 = () => {
   return (
     <>
-    {/*----------- Page container with background and font styling -------------*/}
-    <div className='w-full bg-gray p-6 font-[Montserrat]'>
-      <div className="bg-white rounded-xl shadow-md w-full p-6">
-        {/*----------- Stepper header for message flow -------------*/}
-        <MesasageHeaderFlow/>
+      {/*----------- Page container with background and font styling -------------*/}
+      <div className='w-full bg-gray p-6 font-[Montserrat]'>
+        <div className="bg-white rounded-xl shadow-md w-full p-6">
+          {/*----------- Stepper header for message flow -------------*/}
+          <MesasageHeaderFlow
+            Howsend="Email"
+            Whomsend="All"
+            howColor="bg-blue text-white border-blue"
 
-      {/*----------- Recipient selection prompt -------------*/}
-      <div className='flex justify-center mt-8'>
-        <p>Please Select Whom to Send</p>
+            whomColor="bg-liteblue text-blue border-liteblue"
+            whatColor="bg-white text-black border-dgrey"
+            Arrow1bg="border-l-blue"
+            Arrow2bg="border-l-liteblue"
+            Arrow3bg="border-l-white"
+          />
+
+          {/*----------- Recipient selection prompt -------------*/}
+          <div className='flex justify-center mt-8'>
+            <p>Please Select Whom to Send</p>
+          </div>
+          {/*----------- Recipient cards (Department, Broadcast, Direct, All) -------------*/}
+          <div className='flex  justify-center gap-10 mt-11'>
+            <MessageCard imgs={department} title={"Department"} />
+            <MessageCard imgs={broadcast} title={"Broadcast List"} />
+            <MessageCard imgs={message} title={"Direct Message"} />
+            <MessageCard imgs={all} title={"All"} />
+          </div>
+          {/*----------- Navigation buttons: Previous and Next -------------*/}
+          <div className='flex justify-end-safe mt-13 gap-4 mb-8'>
+            <button className="text-blue border-blue border-2  px-10 py-2">Previous </button>
+            <button className='text-white bg-blue  px-10 py-2'>Next</button>
+          </div>
+        </div>
       </div>
-      {/*----------- Recipient cards (Department, Broadcast, Direct, All) -------------*/}
-      <div className='flex  justify-center gap-10 mt-11'>
-        <MessageCard  imgs={department} title={"Department"} />
-        <MessageCard imgs={broadcast} title={"Broadcast List"}  />
-        <MessageCard imgs={message} title={"Direct Message"} />
-        <MessageCard imgs={all} title={"All"} />
-      </div>
-      {/*----------- Navigation buttons: Previous and Next -------------*/}
-      <div className='flex justify-end-safe mt-13 gap-4 mb-8'>  
-        <button className="text-blue border-blue border-2  px-10 py-2">Previous </button> 
-        <button className='text-white bg-blue  px-10 py-2'>Next</button>
-      </div>
-      </div>
-    </div>
-    </> 
+    </>
   )
 }
 // {/*----------- Export Message2 for use in message flow -------------*/}
