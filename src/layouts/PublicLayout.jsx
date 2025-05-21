@@ -1,7 +1,9 @@
 
 const PublicLayout = () => {
     return (
-        <div>PublicLayout</div>
+        <>
+        <Header/>
+        </>
     )
 }
 
