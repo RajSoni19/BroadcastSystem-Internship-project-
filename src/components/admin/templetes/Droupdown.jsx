@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import down from '../../../assets/icons/downarrow.svg';
 
-const Dropdown = ({
+const Droupdown = ({
   title = 'Broadcast List',
   options = ['Param Wellness', 'Health First', 'Zen Life'],
   placeholder = 'Select an option'
@@ -50,4 +50,4 @@ const Dropdown = ({
   );
 };
 
-export default Dropdown;
+export default Droupdown;
