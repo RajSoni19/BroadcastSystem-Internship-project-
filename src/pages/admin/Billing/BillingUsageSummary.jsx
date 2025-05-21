@@ -18,7 +18,7 @@ const BillingUsageSummary = () => {
           </div>
           </Link>
         </div>
-        <div className="h-full w-full bg-white mt-5 rounded-2xl drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]">
+        <div className="h-[calc(100%-15vh)] w-full bg-white mt-5 rounded-2xl drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]">
           <div>
             <BillingHeader />
           </div>

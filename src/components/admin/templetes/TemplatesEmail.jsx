@@ -3,8 +3,9 @@ import Dropdown from "../../admin/Dropdown";
 import Card from "./Card";
 import CardGrid from "./CardGrid";
 import Pagination from "../../common/Pagination";
-import Dropdown from "../../admin/Dropdown";
+// import Dropdown from "../../admin/Dropdown";
 import add from "../../../assets/icons/add.svg";
+
 
 const TemplatesEmail = () => {
   return (

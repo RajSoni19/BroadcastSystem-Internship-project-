@@ -1,3 +1,4 @@
+// --------------------------------------- All Imports -----------------------------------------
 import React from "react";
 import { Formik, Form, Field, ErrorMessage } from "formik";
 import * as Yup from "yup";
@@ -53,9 +54,7 @@ const ForgotPassword = () => {
 
         <p className="text-center font-medium text-base text-white mt-8">
           Back To{" "}
-          <a href="#" className="font-extrabold hover:underline">
-            Sign Up
-          </a>
+          <Link to={'#'} className="font-extrabold hover:underline">Sign Up</Link>
         </p>
       </div>
       
