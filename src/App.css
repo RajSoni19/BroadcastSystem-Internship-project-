@@ -34,6 +34,7 @@
     --color-graydot: #767676;
     --color-bluedot: #2464E4;
     --color-orangedot: #FFC700;
+    --color-cardborder: #E0E0E0;
 
     /* ---------------------------------------------------------------- Custom Font Sizes ---------------------------------------------------------------- */
 
@@ -58,6 +59,7 @@
     --font-weight-light: 300;
     --font-weight-normal: 400;
     --font-weight-medium: 500;
+    --font-weight-ml: 600;
     --font-weight-bold: 700;
     --font-weight-extrabold:800;
     --font-weight-black: 900;
