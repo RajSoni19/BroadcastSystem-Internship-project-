@@ -1,0 +1,104 @@
+
+import React from "react";
+import { useState } from "react";
+import { Formik, Form, Field, ErrorMessage } from "formik";
+import * as Yup from "yup";
+import { initialValues } from "../../Formik/initialValues/ResetPassword.initialvalues";
+import { validationSchema } from "../../Formik/validationSchema/ResetPassword.validation";
+import closeEye from "../../assets/icons/closeEye.svg";
+import openEye from "../../assets/icons/openEye.svg";
+
+
+
+const ResetPassword = () => {
+  const [showPassword, setShowPassword] = useState(false);
+  const togglePasswordVisibility = () => {
+    setShowPassword((prev) => !prev);
+  };
+ {/* ----------------------------------------Reset Password ---------------------------------------*/}
+
+  return (
+    <div className="flex font-Montserrat w-full items-center justify-center px-4">
+      <div className="w-full p-8 rounded-md">
+        <h2 className="text-40 font-semibold text-center text-white mb-2">
+          Reset Password
+        </h2>
+        <p className="text-base text-center text-white mb-6">
+          Please reset your password
+        </p>
+
+        {/* ----------------------------------------Formik for Form ---------------------------------------*/}
+
+        <Formik
+          initialValues={initialValues}
+          validationSchema={validationSchema}
+        >
+          {() => (
+            <Form className="flex flex-col gap-6 mt-10">
+              {/* ----------------------------------New Password--------------------------------------- */}
+
+              <div className="relative">
+                <Field
+                  name="newPassword"
+                  type={showPassword ? "text" : "password"}
+                  placeholder="New Password"
+                  className="w-full px-4 py-3 bg-white rounded-md focus:border-0 focus:outline-0 focus:ring-0"
+                />
+                <ErrorMessage
+                  name="newPassword"
+                  component="div"
+                  className="text-red-500 text-sm mt-1"
+                />
+                <span
+                  className="absolute right-3 top-4 cursor-pointer"
+                  onClick={togglePasswordVisibility}
+                >
+                  {showPassword ? (
+                    <img src={closeEye} />
+                  ) : (
+                    <img src={openEye} />
+                  )}
+                </span>
+              </div>
+              {/* -------------------------------Confirm Password------------------------------------------ */}
+              <div className="relative">
+                <Field
+                  name="confirmPassword"
+                  type={showPassword ? "text" : "password"}
+                  placeholder="Confirm Password"
+                  className="w-full px-4 py-3 bg-white rounded-md focus:border-0 focus:outline-0 focus:ring-0"
+                />
+                <ErrorMessage
+                  name="confirmPassword"
+                  component="div"
+                  className="text-red-500 text-sm mt-1"
+                />
+                <span
+                  className="absolute right-3 top-4 cursor-pointer"
+                  onClick={togglePasswordVisibility}
+                >
+                  {showPassword ? (
+                    <img src={closeEye} />
+                  ) : (
+                    <img src={openEye} />
+                  )}
+                </span>
+              </div>
+
+              {/* ------------------------ Resset Password button ------------------------------------ */}
+
+              <button
+                type="submit"
+                className="w-full py-2 text-lg bg-white text-tertiary font-bold rounded-md hover:bg-tertiary hover:text-white transition duration-200"
+              >
+                Reset Password
+              </button>
+            </Form>
+          )}
+        </Formik>
+      </div>
+    </div>
+  );
+};
+
+export default ResetPassword;
