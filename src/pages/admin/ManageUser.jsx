@@ -18,7 +18,7 @@ const users = [
     email: 'troff@gmail.com',
     mobile: '+11234567890',
     subscribe: 'Email',
-    status: { label: 'Disable', color: 'bg-orange-500', textColor: 'text-orange-500' },
+    status: { label: 'Disable', color: 'bg-orange-500'},
   },
   {
     name: 'Dulce George',
@@ -26,7 +26,7 @@ const users = [
     email: 'ryan@yahoo.com',
     mobile: '+11234567890',
     subscribe: 'SMS, Email',
-    status: { label: 'Enable', color: 'bg-green-500', textColor: 'text-green-600' },
+    status: { label: 'Enable', color: 'bg-green-500'},
   },
   {
     name: 'Tatiana Lubin',
@@ -34,7 +34,7 @@ const users = [
     email: 'talan@gmail.com',
     mobile: '+11234567890',
     subscribe: 'WhatsApp',
-    status: { label: 'Enable', color: 'bg-green-500', textColor: 'text-green-600' },
+    status: { label: 'Enable', color: 'bg-green-500'},
   },
   {
     name: 'Gretchen Dias',
@@ -42,7 +42,7 @@ const users = [
     email: 'botosh@yahoo.com',
     mobile: '+11234567890',
     subscribe: 'WhatsApp',
-    status: { label: 'Pending Approval', color: 'bg-blue-500', textColor: 'text-blue-500' },
+    status: { label: 'Pending Approval', color: 'bg-blue-500'},
   },
   {
     name: 'Kierra Dorwart',
@@ -50,7 +50,7 @@ const users = [
     email: 'nolan@gmail.com',
     mobile: '+11234567890',
     subscribe: 'Email',
-    status: { label: 'Rejected', color: 'bg-red-500', textColor: 'text-red-600' },
+    status: { label: 'Rejected', color: 'bg-red-500'},
   },
   {
     name: 'Livia Philips',
@@ -58,7 +58,7 @@ const users = [
     email: 'james@gmail.com',
     mobile: '+11234567890',
     subscribe: 'WhatsApp',
-    status: { label: 'Rejected', color: 'bg-red-500', textColor: 'text-red-600' },
+    status: { label: 'Rejected', color: 'bg-red-500'},
   },
   {
     name: 'Skylar Carder',
@@ -66,7 +66,7 @@ const users = [
     email: 'brandon@yahoo.com',
     mobile: '+11234567890',
     subscribe: 'SMS',
-    status: { label: 'Enable', color: 'bg-green-500', textColor: 'text-green-600' },
+    status: { label: 'Enable', color: 'bg-green-500'},
   },
   {
     name: 'Paityn Gouse',
@@ -89,7 +89,7 @@ const ManageUser = () => {
         <Header left='Manage Users'/>
 
         {/*----------------------------------------------------------------- White container with scroll and shadow -----------------------------------------*/}
-        <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
+        <div className="bg-white  rounded-xl shadow-md w-full  overflow-auto p-6">
 
           {/*----------------------------------------------------------------- Title and "Add User" button section -----------------------------------------*/}
           <div className="flex items-center justify-between mb-4">
