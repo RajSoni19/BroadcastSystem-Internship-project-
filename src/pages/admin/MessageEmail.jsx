@@ -1,12 +1,13 @@
 import React, { useState } from 'react';
 import err from '../../assets/icons/note.svg';
 import Dropdown from '../../components/admin/Dropdown';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import Card from '../../components/admin/templetes/Card.jsx';
 import CardGrid from '../../components/admin/templetes/CardGrid.jsx';
 import MessageHeaderFlow from '../../components/admin/messages/MessageHeaderFlow.jsx';
 import SearchDropdown from '../../components/admin/messages/SearchDropDown.jsx';
 import SaveDraft from '../../components/admin/models/SaveDraft'; 
+// import { Link } from 'react-router-dom';
 
 const MessageEmail = () => {
   const navigate = useNavigate();
@@ -68,12 +69,15 @@ const MessageEmail = () => {
           >
             Save As Draft
           </button>
+          <Link to="/admin/sel_draft">
           <button
-            onClick={() => navigate('/admin/hello')}
+            
             className="border border-tertiary text-tertiary text-lg px-6 py-2 rounded-md font-medium cursor-pointer"
           >
+            
             Select From Draft
           </button>
+          </Link>
         </div>
       </div>
 
@@ -104,10 +108,12 @@ const MessageEmail = () => {
         <p>Note: You can choose to send an email every 15 minutes and only for 3 days.</p>
       </div>
 
-      <div className='flex justify-end gap-4 flex-wrap'>
-        <button className="bg-white text-tertiary text-lg px-6 py-2 rounded-md border border-tertiary font-medium">
+      <div className='flex justify-end gap-4 flex-wrap mb-9'>
+       <Link to="/admin/message-2">  
+         <button className="bg-white text-tertiary text-lg px-6 py-2 rounded-md border border-tertiary font-medium">
           Previous
         </button>
+        </Link>
         <button className="border bg-tertiary text-white text-lg px-6 py-2 rounded-md font-bold">
           Send
         </button>

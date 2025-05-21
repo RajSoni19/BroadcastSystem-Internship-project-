@@ -4,6 +4,7 @@ import MessageCard from '../../components/admin/messages/MessageCard'
 import sms from '../../assets/images/sms.png'
 import email from '../../assets/images/email.png'
 import whatsapp from '../../assets/images/whatsapp.png'
+import { Link } from 'react-router-dom';
 
 // {/*----------- Message1 page: Platform selection UI for sending messages (SMS, Email, WhatsApp) -------------*/}
 const Message1 = () => {
@@ -26,8 +27,10 @@ const Message1 = () => {
         <MessageCard imgs={whatsapp} title={"WHATSAPP"} />
       </div>
       {/*----------- Next button aligned to the end -------------*/}
-      <div className='flex justify-end-safe mt-13 mb-8'>   
+      <div className='flex justify-end-safe mt-13 mb-8'> 
+        <Link to="/admin/message-2">  
         <button className='text-white bg-blue  px-10 py-2'>Next</button>
+        </Link>
       </div>
       </div>
     </div>

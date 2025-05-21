@@ -5,6 +5,7 @@ import EntitySearch from '../../components/admin/EntitySearch';
 import Pagination from '../../components/common/Pagination';
 import udarrow from '../../assets/icons/updown.svg';
 import cdot from '../../assets/icons/table_three_dot.svg';
+import { Link } from 'react-router-dom';
 
 const MessEmailSelDraf = () => {
   {/*--------------------------------------Dummy drafts data------------------------------------------*/}
@@ -28,10 +29,12 @@ const MessEmailSelDraf = () => {
           <MessageHeaderFlow Howsend={'Email'} Whomsend={'All'} />
           {/*--------------------------------------Back button and delete button row------------------------------------------*/}
           <div className="flex justify-between items-center mt-[58px]">
-            <div className=' flex items-center gap-2 cursor-pointer'>
-              <img src={arrow} alt="Back" />
-              <p className="text-lg font-medium text-black font-Montserrat">Back</p>
-            </div>
+            <Link to="/admin/mess_email">
+              <div className=' flex items-center gap-2 cursor-pointer'>
+                <img src={arrow} alt="Back" />
+                <p className="text-lg font-medium text-black font-Montserrat">Back</p>
+              </div>
+            </Link>
             <div>
               <button className="border border-tertiary text-tertiary text-lg px-6 py-2 rounded-md font-medium">
                 Delete Draft Messages
