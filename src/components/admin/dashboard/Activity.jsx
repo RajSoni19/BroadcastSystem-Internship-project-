@@ -1,18 +1,20 @@
 import React from "react";
 import ActivityCard from "./ActivityCard";
-
+import { Link } from "react-router-dom";
 
 const Activity = () => {
     return (
         <>
             <div className=" pt-10 flex flex-row gap-6 rounded-lg font-Montserrat">
                 <div className="bg-white flex-1 rounded-lg">
+                    
                     <ActivityCard title="Activities"
                         legends={[
                             { label: "Messages Sent", color: "#5D0084" },
                             { label: "Messages Received", color: "#007E80" },
                         ]}
                     />
+                    
                 </div>
 
                 <div className="flex flex-col gap-6 w-[550px]">

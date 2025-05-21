@@ -1,5 +1,5 @@
 import React from 'react'
-
+import { Link } from 'react-router-dom'
 import Dropdown from '../Dropdown'
 
 const Filterdiv = () => {
@@ -48,9 +48,11 @@ const Filterdiv = () => {
         </div>
         {/* ------------------------------------------------------------------------------------Buttons----------------------------------------------- */}
         <div className="flex justify-end gap-3 pb-8 pt-8 ">
+            <Link to="/admin/sub_uns" >
                 <button className="border border-[#2563eb] text-[#2563eb] px-4 py-2 rounded-md text-sm hover:bg-blue-50 transition">
                      View Subscribe/Unsubscribe Data
                  </button>
+                 </Link>
                  <button className="border border-[#2563eb] text-[#2563eb] px-4 py-2 rounded-md text-sm hover:bg-blue-50 transition">
                      View Scheduled Data
                  </button>

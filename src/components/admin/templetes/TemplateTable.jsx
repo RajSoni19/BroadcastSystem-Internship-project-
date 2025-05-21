@@ -14,9 +14,13 @@ const TemplateTable = () => {
            <SelectTemplate/>
           <AddTemplate/>
         </div>
+        <div className='pl-6 pr-6'>
         <EntitySearch />
+        </div>
         <TempTable />
+        <div className='pb-[96px] pr-6 pl-6'>
         <Pagination />
+        </div>
       </div>
     </div>
 
