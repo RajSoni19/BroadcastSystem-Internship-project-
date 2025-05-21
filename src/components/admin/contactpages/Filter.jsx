@@ -8,7 +8,7 @@ const Filter = () => {
                 <label htmlFor="filter" className="text-gray-700 font-medium">
                     Filter:
                 </label>
-                <select id="filter"  className="border border-gray-300 rounded-md px-4 py-2 w-[485px]" >
+                <select id="filter"  className="border border-gray-300 rounded-md px-4 py-2 w-[485px] outline-none" >
                     <option>Columns</option>
                     <option>200</option>
                     <option>300</option>

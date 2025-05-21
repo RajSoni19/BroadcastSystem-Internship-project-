@@ -22,7 +22,10 @@ const tableData = [
   { name: "MBS Demon 7", text: "440" },
 ];
 
-const BroadcastTable = () => {
+const BroadcastTable = ({ openEditPopup }) => {
+  const handleEditClick = () => {
+    openEditPopup('Test 1')
+  }
   const [openDropdown, setOpenDropdown] = useState(null);
 
   const toggleDropdown = (index) => {
@@ -52,7 +55,7 @@ const BroadcastTable = () => {
                   )}
                 </th>
               ))}
-              <th></th> 
+              <th></th>
             </tr>
           </thead>
           <tbody>
@@ -67,26 +70,24 @@ const BroadcastTable = () => {
                   <button onClick={() => toggleDropdown(index)} >
                     <img src={ThreedotIcon} alt="Menu icon" />
                   </button>
-              {/* --------------------------------------------------------------DropDown Menu ---------------------------------------------- */}
+        {/* -------------------------------------------------------------------------------DropDown Menu ---------------------------------------------- */}
                   {openDropdown === index && (
                     <div className="absolute right-0 mt-2 rounded-lg bg-[#ECF7FE] w-[187px] shadow-lg z-10">
                       <div className="py-2 divide-y divide-gray-200">
                         <Link
                           to="/admin/ManageContactsTest1"
-                          className="block px-4 py-2 text-blue-600 font-medium hover:bg-blue-100"
-                        >
+                          className="block px-4 py-2 text-blue-600 font-medium hover:bg-blue-100" >
                           View Contact
                         </Link>
-                        <Link
-                          to="#"
-                          className="block px-4 py-2 text-gray-700 hover:bg-[#CCECFE]"
-                        >
+
+                        <button
+                          onClick={handleEditClick}
+                          className=" px-4 py-2 w-full flex justify-start text-blue-600 hover:bg-[#CCECFE] cursor-pointer">
                           Edit List Name
-                        </Link>
+                        </button>
                         <Link
                           to="#"
-                          className="block px-4 py-2 text-[#D02F44] hover:bg-[#CCECFE]"
-                        >
+                          className="block px-4 py-2 text-[#D02F44] hover:bg-[#CCECFE]" >
                           Delete List
                         </Link>
                       </div>
