@@ -1,11 +1,9 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 
-const ManageAdminPopup = ({ isOpen, onClose, onEnableAdmin}) => {
-  // const [isOpen, setIsOpen] = useState(false);
+const ManageAdminPopup = ({ isOpen, onClose, onEnableAdmin , onDisableAdmin}) => {
+  
   const menuRef = useRef(null);
-
-  // const handleToggle = () => setIsOpen((prev) => !prev);
 
   useEffect(() => {
     const handleClickOutside = (event) => {
@@ -22,15 +20,7 @@ const ManageAdminPopup = ({ isOpen, onClose, onEnableAdmin}) => {
 
   return (
     <div className="absolute right-0 z-10 w-[240px] rounded-md bg-white shadow-md" ref={menuRef}>
-      {/* <div onClick={handleToggle} className="cursor-pointer">
-        <img
-          src={cdot}
-          alt="menu"
-          className="w-[20px] h-[20px]"
-        />
-      </div> */}
-
-
+      
           <div className="py-1 text-sm text-black ">
             <div
               className="px-4 py-2  cursor-pointer bg-hoverblue"
@@ -57,6 +47,7 @@ const ManageAdminPopup = ({ isOpen, onClose, onEnableAdmin}) => {
             <div className='border border-popborder'/>
             <div
               className=" px-4 py-2 bg-tabrow cursor-pointer text-red"
+              onClick={onDisableAdmin}
             >
               Disable Admin
             </div>

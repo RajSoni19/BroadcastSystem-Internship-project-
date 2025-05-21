@@ -1,8 +1,6 @@
 import err from '../../assets/icons/note.svg';
 import Dropdown from '../../components/admin/Dropdown';
-// import ReactCustomTextEditor from '../../../node_modules/react-custom-text-editor';
 import { useNavigate } from 'react-router-dom';
-// import Description from '../../components/common/Description';
 import Card from '../../components/admin/templetes/Card.jsx';
 import CardGrid from '../../components/admin/templetes/CardGrid.jsx';
 import MessageHeaderFlow from '../../components/admin/messages/MessageHeaderFlow.jsx';
@@ -76,7 +74,7 @@ const MessageEmail = () => {
           <button className="bg-white text-tertiary text-lg px-6 py-2 rounded-md border border-tertiary font-medium cursor-pointer">
             Save As Draft
           </button>
-          <button onClick={() => navigate('/admin/hello')} className="border border-tertiary text-tertiary text-lg px-6 py-2 rounded-md font-medium cursor-pointer">
+          <button onClick={() => navigate('/admin/sel_draft')} className="border border-tertiary text-tertiary text-lg px-6 py-2 rounded-md font-medium cursor-pointer">
             Select From Draft
           </button>
         </div>

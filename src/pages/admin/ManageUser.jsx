@@ -1,5 +1,6 @@
 import React from 'react';
 import { useState, useRef } from 'react';
+import { Link } from 'react-router-dom';
 
 //----------------------------------------------------------------- Importing components and icons -----------------------------------------
 import EntitySearch from '../../components/admin/EntitySearch';
@@ -11,6 +12,8 @@ import cdot from '../../assets/icons/threedots.svg';
 import Pagination from '../../components/common/Pagination';
 import Header from '../../components/admin/header';
 import ManageUsersPopup from '../../components/admin/models/ManageUsersPopup';
+import EnableAdmin from '../../components/admin/models/EnableAdmin';
+import DisableAdmin from '../../components/admin/models/DisableAdmin';
 
 //----------------------------------------------------------------- Array of user objects to populate the table -----------------------------------------
 const users = [
@@ -84,6 +87,9 @@ const users = [
 const ManageUser = () => {
 
   const [openIndex, setOpenIndex] = useState(null);
+  const [showEnablePopup, setShowEnablePopup] = useState(false);
+  const [showDisablePopup, setshowDisablePopup] = useState(false);
+  // const [isopen ,setIsOpen] =useState(true);
   const iconRefs = useRef([]);
 
   return (
@@ -102,9 +108,16 @@ const ManageUser = () => {
             <p className="text-base text-black font-medium">
               Organization: Param Healthcare (10001)
             </p>
-            <button className="bg-tertiary text-white text-sm px-5 py-2 rounded-[5px] font-medium">
-              + Add User
-            </button>
+
+            <Link
+              to="/admin/add_users"
+              onClick={() => setIsOpen(false)}
+            >
+              <button className="bg-tertiary text-white text-sm px-5 py-2 rounded-[5px] font-medium cursor-pointer">
+                + Add User
+              </button>
+            </Link>
+
           </div>
 
           {/*----------------------------------------------------------------- Search and dropdown filter section -----------------------------------------*/}
@@ -205,6 +218,14 @@ const ManageUser = () => {
                         <ManageUsersPopup
                           isOpen={true}
                           onClose={() => setOpenIndex(null)}
+                          onEnableAdmin={() => {
+                            setOpenIndex(null);
+                            setShowEnablePopup(true);
+                          }}
+                          onDisableAdmin={() => {
+                            setOpenIndex(null);
+                            setshowDisablePopup(true);
+                          }}
                         />
                       )}
                     </td>
@@ -213,10 +234,16 @@ const ManageUser = () => {
               </tbody>
 
             </table>
+            {showEnablePopup && (
+              <EnableAdmin title={"user"} onClose={() => setShowEnablePopup(false)} />
+            )}
+            {showDisablePopup && (
+              <DisableAdmin title={"user"} onClose={() => setshowDisablePopup(false)} />
+            )}
           </div>
 
           {/*----------------------------------------------------------------- Pagination section -----------------------------------------*/}
-          <Pagination/>
+          <Pagination />
         </div>
       </div>
     </>

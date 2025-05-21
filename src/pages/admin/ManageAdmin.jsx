@@ -6,7 +6,8 @@ import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/threedots.svg';
 import ManageAdminPopup from '../../components/admin/models/ManageAdminPopup';
-import RevokePermission from '../../components/admin/models/RevokePermission';
+import EnableAdmin from '../../components/admin/models/EnableAdmin';
+import DisableAdmin from '../../components/admin/models/DisableAdmin';
 
 // This are the array of objects of users in the table 
 const users = [
@@ -71,9 +72,10 @@ const users = [
 
 const ManageAdmin = () => {
     const [isPopupOpen, setIsPopupOpen] = useState(false);
-    const [showRevokePopup, setShowRevokePopup] = useState(false);
+    const [showEnablePopup, setShowEnablePopup] = useState(false);
+    const [showDisablePopup, setshowDisablePopup] = useState(false);
     const [openIndex, setOpenIndex] = useState(null);
-    const iconRefs = useRef([]);
+    // const iconRefs = useRef([]);
 
     const [selected, setSelected] = useState([]);
 
@@ -219,19 +221,27 @@ const ManageAdmin = () => {
                                                 isOpen={true}
                                                 onClose={() => setOpenIndex(null)}
                                                 onEnableAdmin={() => {
-                                                    setOpenIndex(null); // close popup
-                                                    setShowRevokePopup(true); // open revoke confirmation
+                                                    setOpenIndex(null);
+                                                    setShowEnablePopup(true);
+                                                }}
+                                                onDisableAdmin={() => {
+                                                    setOpenIndex(null);
+                                                    setshowDisablePopup(true);
                                                 }}
                                             />
 
                                         )}
-                                        {showRevokePopup && (
-                                            <RevokePermission onClose={() => setShowRevokePopup(false)} />
-                                        )}
+
                                     </td>
                                 </tr>
                             ))}
                         </tbody>
+                        {showEnablePopup && (
+                            <EnableAdmin title={"admin"} onClose={() => setShowEnablePopup(false)} />
+                        )}
+                        {showDisablePopup && (
+                            <DisableAdmin title={"admin"} onClose={() => setshowDisablePopup(false)} />
+                        )}
                     </table>
                 </div>
 
