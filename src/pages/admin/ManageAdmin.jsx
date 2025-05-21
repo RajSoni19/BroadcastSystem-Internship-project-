@@ -4,8 +4,9 @@ import arrow from '../../assets/icons/Vector.svg';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
-import dot from '../../assets/icons/threedots.svg';
+import cdot from '../../assets/icons/threedots.svg';
 import ManageAdminPopup from '../../components/admin/models/ManageAdminPopup';
+import RevokePermission from '../../components/admin/models/RevokePermission';
 
 // This are the array of objects of users in the table 
 const users = [
@@ -69,13 +70,17 @@ const users = [
 
 
 const ManageAdmin = () => {
-    
+    const [isPopupOpen, setIsPopupOpen] = useState(false);
+    const [showRevokePopup, setShowRevokePopup] = useState(false);
+    const [openIndex, setOpenIndex] = useState(null);
+    const iconRefs = useRef([]);
+
     const [selected, setSelected] = useState([]);
 
-    
+
     const allSelected = selected.length === users.length;
 
-    
+
     const handleSelectAll = (e) => {
         if (e.target.checked) {
             setSelected(users.map((_, idx) => idx));
@@ -84,7 +89,7 @@ const ManageAdmin = () => {
         }
     };
 
-    
+
     const handleSelect = (idx) => {
         setSelected((prev) =>
             prev.includes(idx)
@@ -200,8 +205,29 @@ const ManageAdmin = () => {
                                     </td>
                                     {/*-----------Three-dot menu column-------------*/}
                                     <td className='p-4 '>
-                                        <ManageAdminPopup
-                                        />
+                                        <div
+                                            onClick={() => {
+                                                setOpenIndex(index === openIndex ? null : index);
+                                            }}
+                                            className="cursor-pointer"
+                                        >
+                                            <img src={cdot} alt="menu" className="w-[20px] h-[20px]" />
+                                        </div>
+
+                                        {openIndex === index && (
+                                            <ManageAdminPopup
+                                                isOpen={true}
+                                                onClose={() => setOpenIndex(null)}
+                                                onEnableAdmin={() => {
+                                                    setOpenIndex(null); // close popup
+                                                    setShowRevokePopup(true); // open revoke confirmation
+                                                }}
+                                            />
+
+                                        )}
+                                        {showRevokePopup && (
+                                            <RevokePermission onClose={() => setShowRevokePopup(false)} />
+                                        )}
                                     </td>
                                 </tr>
                             ))}

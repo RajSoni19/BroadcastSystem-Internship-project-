@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 
-const ManageAdminPopup = ({ isOpen, onClose}) => {
+const ManageAdminPopup = ({ isOpen, onClose, onEnableAdmin}) => {
   // const [isOpen, setIsOpen] = useState(false);
   const menuRef = useRef(null);
 
@@ -50,6 +50,7 @@ const ManageAdminPopup = ({ isOpen, onClose}) => {
             <div className='border border-popborder'/>
             <div
               className="px-4 py-2 bg-tabrow cursor-pointer"
+              onClick={onEnableAdmin}
             >
               Enable Admin
             </div>
