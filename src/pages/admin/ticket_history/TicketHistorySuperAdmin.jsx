@@ -5,7 +5,7 @@ import EntitySearch from "../../../components/admin/EntitySearch";
 import udarrow from "../../../assets/icons/updown.svg";
 import smallarr from "../../../assets/icons/rightarr.svg";
 import greatarr from "../../../assets/icons/leftarr.svg";
-import ThreeDot from "../../../assets/images/ThreeDot.svg";
+import ThreeDot from "../../../assets/icons/ThreeDot.svg";
 import Filter from "../../../components/common/FilterStatusAndSubmitted";
 import Pagination from "../../../components/common/Pagination";
 

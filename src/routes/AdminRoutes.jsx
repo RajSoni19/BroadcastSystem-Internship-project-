@@ -48,6 +48,8 @@ import TemplatesEmail from '../components/admin/templetes/TemplatesEmail';
 import UnauthorizedAccess from '../pages/admin/UnauthorizedAccess';
 import ProgressBar from '../pages/admin/ProgressBar';
 import MessEmailSelDraf from '../pages/admin/MessEmailSelDraf';
+import Demo from '../components/Demo';
+import HomePage from '../pages/admin/HomePage';
 
 // -------------------------------------------- AdminRoutes --------------------------------------------------------
 
@@ -182,6 +184,10 @@ const AdminRoutes = () => {
 
                   {/* -----------------------------------------------------------------------------Message Email Select Drat------------------------------------------------- */}
                   <Route path='hello' element={<MessEmailSelDraf />} />
+
+                {/* -----------------------------------------------------------------------------------Home Page -----------------------------------------------------------*/}
+
+                <Route path='homepage' element={<HomePage />} />
                  
                   {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
                

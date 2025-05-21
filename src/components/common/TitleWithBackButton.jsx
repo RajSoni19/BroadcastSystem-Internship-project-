@@ -1,5 +1,5 @@
 import React from 'react';
-import LeftarrowBackButton from '../../assets/images/LeftarrowBackButton.svg';
+import LeftarrowBackButton from '../../assets/icons/LeftarrowBackButton.svg';
 
 const TitleWithBackButton = ({title}) => {
   return (

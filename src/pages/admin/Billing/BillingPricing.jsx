@@ -1,10 +1,10 @@
 import React from "react";
-import Chaticon from "../../../assets/images/Chaticon.svg";
-import Infoicon from "../../../assets/images/Infoicon.svg";
-import Whatsappicon from "../../../assets/images/Whatsappicon.svg";
-import Mailicon from "../../../assets/images/Mailicon.svg";
-import Tickmarkicon from "../../../assets/images/Tickmarkicon.svg";
-import Leftarrow from "../../../assets/images/Leftarrow.svg"
+import Chaticon from "../../../assets/icons/Chaticon.svg";
+import Infoicon from "../../../assets/icons/Infoicon.svg";
+import Whatsappicon from "../../../assets/icons/Whatsappicon.svg";
+import Mailicon from "../../../assets/icons/Mailicon.svg";
+import Tickmarkicon from "../../../assets/icons/Tickmarkicon.svg";
+import Leftarrow from "../../../assets/icons/Leftarrow.svg"
 import TitleWithBackButton from "../../../components/common/TitleWithBackButton";
 
 const BillingPricing = () => {

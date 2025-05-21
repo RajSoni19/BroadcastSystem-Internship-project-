@@ -3,9 +3,9 @@ import React from "react";
 import TitleWithBackButton from "../../../components/common/TitleWithBackButton";
 import cricle1 from "../../../assets/images/circle1.png";
 import cricle2 from "../../../assets/images/circle2.png";
-import Cancel from "../../../assets/images/Cancel.svg";
-import Sendicon from "../../../assets/images/Sendicon.svg";
-import Attachments from "../../../assets/images/Attachments.svg";
+import Cancel from "../../../assets/icons/Cancel.svg";
+import Sendicon from "../../../assets/icons/Sendicon.svg";
+import Attachments from "../../../assets/icons/attachments.svg"
 
 const TicketHistoryChatSuperAdmin = () => {
   return (

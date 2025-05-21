@@ -2,7 +2,7 @@ import React from "react";
 import ContactUsForm from "../../components/admin/contact_us/ContactUsForm";
 import ContactUsAddress from "../../components/admin/contact_us/ContactUsAddress";
 import Map from "../../assets/images/Map.png";
-import LocationIcon from "../../assets/images/Vector.png";
+import LocationIcon from "../../assets/icons/location.svg";
 
 const ContactUs = () => {
   return (
@@ -15,7 +15,7 @@ const ContactUs = () => {
           <div className="w-full p-10">
             <div className="flex flex-col md:flex-row w-full border-gray-400 justify-center items-start gap-6">
               {/*-----------------------------------Form Container-----------------------------------*/}
-              <div className="w-full md:w-1/2 z-10">
+              <div className="w-full">
                 {/*-----------------------------------Form-----------------------------------*/}
                 <ContactUsForm />
               </div>
