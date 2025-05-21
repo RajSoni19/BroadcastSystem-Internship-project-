@@ -17,7 +17,7 @@ const VerifyLayout = () => {
                             <p class="PrimaryTextFirstThree">How to Send</p>
                             <p class="SecondaryTextFirstThree">Select plateform to send message :
                                 <label for="platform">
-                                   "-----------------------"
+                                    "-----------------------"
                                 </label>
                             </p>
                         </div>
@@ -26,7 +26,7 @@ const VerifyLayout = () => {
                             <p class="PrimaryTextSecondThree">Whom to Send</p>
                             <p class="SecondaryTextSecondThree">Choose appropriate option :
                                 <label for="channel">
-                                   test
+                                    test
 
                                 </label>
                             </p>
