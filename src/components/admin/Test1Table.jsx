@@ -1,5 +1,3 @@
-
-
 import React, { useState } from "react";
 import VectorIcon from '../../assets/icons/threedots.svg';
 import { Link } from "react-router-dom";
@@ -93,6 +91,7 @@ const Test1Table = () => {
                                             </button>
                                         </div>
                                     )}
+
                                 </td>
                             </tr>
                         ))}

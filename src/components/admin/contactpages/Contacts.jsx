@@ -1,15 +1,14 @@
-
 import React, { useState } from 'react'
 import BroadcastTable from './BroadcastTable'
 import EntitySearch from '../EntitySearch'
 import AddButton from '../../common/AddButton'
 import Pagination from '../../common/Pagination'
-
 import CreateList from '../popupbuttons/CreateList'
-
+import DeletIcon from '../../../assets/icons/Dustbin.svg'
 const Contacts = () => {
   const [isPopupOpen, setIsPopupOpen] = useState(false)
   const [listName, setListName] = useState('')
+  const [showDelete, setShowDelete] = useState(false)
 
   const openPopup = (name = '') => {
     setListName(name)
@@ -29,18 +28,27 @@ const Contacts = () => {
     <div className='w-full font-Montserrat relative'>
       <p className='pt-10 pb-6 text-2xl'>Manage Contacts</p>
       <div className='bg-white rounded-lg'>
-        <div className='py-[34px] w-full flex justify-end pr-4'>
+        <div className='py-[34px] w-full flex justify-end pr-4 gap-4'>
+          {showDelete && (
+            <button className='border border-blue text-blue px-4 py-2 flex gap-2 justify-center items-center rounded-lg hover:bg-blue-50'>
+              <img src={DeletIcon} alt="Delete" className='h-5 w-[16.97px]' />
+              Delete Lists
+            </button>
+          )}
           <AddButton content="Create List" onClick={() => openPopup()} />
         </div>
-        <EntitySearch />
-        <BroadcastTable openEditPopup={openPopup} />
-        <Pagination />
+        <div className='pl-6 pr-6'>
+          <EntitySearch />
+        </div>
+        <BroadcastTable openEditPopup={openPopup} setShowDelete={setShowDelete} />
+        <div className='pb-[96px] pr-6'>
+          <Pagination />
+        </div>
       </div>
 
-{/* -----------------------------------------------------------Popup Model----------------------------------------------------------------- */}
       {isPopupOpen && (
-        <div className="fixed inset-0 bg-black/30 bg-opacity-40 flex items-center justify-center z-50">
-          <div className="bg-white p-6 rounded-lg shadow-xl">
+        <div className="fixed inset-0 bg-black/30 flex items-center justify-center z-50">
+          <div className="bg-white w-[30%] p-6 rounded-lg font-Montserrat">
             <CreateList
               value={listName}
               onChange={setListName}
