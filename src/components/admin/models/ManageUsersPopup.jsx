@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 
-const ManageUsersPopup = ({ isOpen, onClose , onEnableAdmin , onDisableAdmin }) => {
+const ManageUsersPopup = ({ isOpen, onClose , onEnableAdmin , onDisableAdmin , onChannelPermission }) => {
     const popupRef = useRef(null);
     //   const [issOpen, setIssOpen] = useState(false);
 
@@ -19,7 +19,7 @@ const ManageUsersPopup = ({ isOpen, onClose , onEnableAdmin , onDisableAdmin }) 
         return () => document.removeEventListener('mousedown', handleClickOutside);
     }, [onClose]);
 
-    if (!isOpen) return null;
+    // if (!isOpen) return null;
 
     return (
 
@@ -30,20 +30,26 @@ const ManageUsersPopup = ({ isOpen, onClose , onEnableAdmin , onDisableAdmin }) 
             <div className="py-1 text-sm text-black">
                 <div className="px-4 py-2 cursor-pointer bg-hoverblue">View Dashboard</div>
                 <div className="border border-popborder" />
-                <div className="px-4 py-2 bg-tabrow cursor-pointer">View Permission</div>
+                <Link
+                    to="/admin/manage_userbroadcast"
+                    className="block px-4 py-2 bg-tabrow  cursor-pointer"
+                    onClick={() => setisOpen(false)}
+                >
+                    View Permission
+                </Link>
                 
                 <div className="border border-popborder" />
                 <Link
-                    to="/admin/manage_userbroadcast"
+                    to="/admin/user_grant"
                     className="block px-4 py-2 bg-tabrow  cursor-pointer"
                     onClick={() => setisOpen(false)}
                 >
                     Broadcast Permission
                 </Link>
                 <div className="border border-popborder" />
-                <div className="px-4 py-2 bg-tabrow cursor-pointer">Channel Permission</div>
+                <div className="px-4 py-2 bg-tabrow cursor-pointer " onClick={onChannelPermission}>Channel Permission</div>
                 <div className="border border-popborder" />
-                <div className="px-4 py-2 bg-tabrow cursor-pointer" onClick={onEnableAdmin}>Enable Users</div>
+                <div className="px-4 py-2 bg-tabrow cursor-pointer" ref={popupRef} onClick={onEnableAdmin}>Enable Users</div>
                 <div className="border border-popborder" />
                 <div className="px-4 py-2 bg-tabrow cursor-pointer  text-red" onClick={onDisableAdmin}>Disable Users</div>
             </div>

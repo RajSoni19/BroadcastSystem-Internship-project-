@@ -1,10 +1,10 @@
 import React from 'react'
 import MessageHeaderFlow from '../../components/admin/messages/MessageHeaderFlow'
-import arrow from '../../assets/icons/Vector.svg';
+import arrow from '../../assets/icons/back.svg';
 import EntitySearch from '../../components/admin/EntitySearch';
 import Pagination from '../../components/common/Pagination';
 import udarrow from '../../assets/icons/updown.svg';
-import cdot from '../../assets/icons/table_three_dot.svg';
+import cdot from '../../assets/icons/threedots.svg';
 
 const MessEmailSelDraf = () => {
   {/*--------------------------------------Dummy drafts data------------------------------------------*/}
@@ -71,8 +71,8 @@ const MessEmailSelDraf = () => {
                     <td className="p-4">{draft.id}</td>
                     <td className="p-4">{draft.name}</td>
                     <td className="p-4 truncate">{draft.message}</td>
-                    <td className="p-4">
-                      <img src={cdot} alt="Info" className="w-4 h-4 mx-auto" />
+                    <td className="p-4 relative">
+                      <img src={cdot} alt="Info" className='w-[20px] h-[20px]'/>
                     </td>
                   </tr>
                 ))}

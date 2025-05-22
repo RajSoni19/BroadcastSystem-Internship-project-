@@ -1,10 +1,22 @@
-import React from 'react';
+import {React,useRef , useEffect} from 'react';
 import disable from '../../../assets/icons/Disable.svg'
 
 const DisableAdmin = ({ onClose,title }) => {
+  const menuRef = useRef(null);
+    
+      useEffect(() => {
+        const handleClickOutside = (event) => {
+          if (menuRef.current && !menuRef.current.contains(event.target)) {
+            onClose();
+          }
+        };
+    
+        document.addEventListener('mousedown', handleClickOutside);
+        return () => document.removeEventListener('mousedown', handleClickOutside);
+      }, [onClose]);
   return (
     <div className="fixed inset-0 bg-black/30 bg-opacity-30 flex justify-center items-center z-50">
-      <div className="bg-white rounded-lg shadow-lg p-6 w-[550px]">
+      <div ref={menuRef} className="bg-white rounded-lg shadow-lg p-6 w-[550px]">
         <img src={disable} alt="Revoke Icon" className="mx-auto mb-4" />
         <h2 className="text-xl font-ml text-center text-black">
           Are you sure you want to disable {title}?

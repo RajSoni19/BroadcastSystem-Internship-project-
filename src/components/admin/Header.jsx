@@ -1,5 +1,5 @@
 import React from 'react'
-import arrow from '../../assets/icons/Vector.svg';
+import arrow from '../../assets/icons/back.svg';
 
 const Header = ({ left = "Manage Users", right = "Back" }) => {
     return (

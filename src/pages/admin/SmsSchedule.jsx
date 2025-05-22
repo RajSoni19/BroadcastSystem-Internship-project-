@@ -6,6 +6,7 @@ import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/table_three_dot.svg';
 import Pagination from '../../components/common/Pagination';
+import { Link } from 'react-router-dom';
 
 
 //{/* -------------------------------------------------Dummy users data for table---------------------------------------------*/}
@@ -33,9 +34,12 @@ const SmsSchedule = () => {
 
                     {/* -------------------------------------------------New Schedule button---------------------------------------------*/}
                     <div className='flex justify-end'>
-                        <button className='text-lg font-bold font-Montserrat text-white px-[40px] py-[13px] bg-tertiary rounded-[5px]'>
+                        <Link 
+                        to={'/admin/message-1'}>
+                        <button className='text-lg font-bold font-Montserrat text-white px-[40px] py-[13px] bg-tertiary rounded-[5px] cursor-pointer'>
                             + New Schedule
                         </button>
+                        </Link>
                     </div>
 
                     {/* -------------------------------------------------Entity search bar---------------------------------------------*/}

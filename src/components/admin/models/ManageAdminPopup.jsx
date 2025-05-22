@@ -16,8 +16,6 @@ const ManageAdminPopup = ({ isOpen, onClose, onEnableAdmin , onDisableAdmin}) =>
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, [onClose]);
 
-  if(!isOpen) return null;
-
   return (
     <div className="absolute right-0 z-10 w-[240px] rounded-md bg-white shadow-md" ref={menuRef}>
       

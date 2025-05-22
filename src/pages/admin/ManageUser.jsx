@@ -4,7 +4,6 @@ import { Link } from 'react-router-dom';
 
 //----------------------------------------------------------------- Importing components and icons -----------------------------------------
 import EntitySearch from '../../components/admin/EntitySearch';
-import arrow from '../../assets/icons/Vector.svg';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
@@ -14,6 +13,7 @@ import Header from '../../components/admin/header';
 import ManageUsersPopup from '../../components/admin/models/ManageUsersPopup';
 import EnableAdmin from '../../components/admin/models/EnableAdmin';
 import DisableAdmin from '../../components/admin/models/DisableAdmin';
+import ChannelPermission from '../../components/admin/models/ChannelPermission';
 
 //----------------------------------------------------------------- Array of user objects to populate the table -----------------------------------------
 const users = [
@@ -89,6 +89,7 @@ const ManageUser = () => {
   const [openIndex, setOpenIndex] = useState(null);
   const [showEnablePopup, setShowEnablePopup] = useState(false);
   const [showDisablePopup, setshowDisablePopup] = useState(false);
+  const [showChannelPermission , setShowChannelPermission] = useState(false);
   // const [isopen ,setIsOpen] =useState(true);
   const iconRefs = useRef([]);
 
@@ -226,6 +227,10 @@ const ManageUser = () => {
                             setOpenIndex(null);
                             setshowDisablePopup(true);
                           }}
+                          onChannelPermission={() => {
+                            setOpenIndex(null);
+                            setShowChannelPermission(true);
+                          }}
                         />
                       )}
                     </td>
@@ -239,6 +244,9 @@ const ManageUser = () => {
             )}
             {showDisablePopup && (
               <DisableAdmin title={"user"} onClose={() => setshowDisablePopup(false)} />
+            )}
+            {showChannelPermission && (
+              <ChannelPermission onClose={() => setShowChannelPermission(false)}/>
             )}
           </div>
 

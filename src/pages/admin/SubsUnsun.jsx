@@ -1,8 +1,7 @@
-import React from 'react'
+import {React , useState} from 'react'
 
 //----------------------------------------------------------------- Importing components and icons -----------------------------------------
 import Dropdown from '../../components/admin/Dropdown'
-import arrow from '../../assets/icons/Vector.svg';
 import EntitySearch from '../../components/admin/EntitySearch';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
@@ -11,6 +10,8 @@ import cdot from '../../assets/icons/table_three_dot.svg';
 import Pagination from '../../components/common/Pagination';
 import exp from '../../assets/icons/export.svg';
 import Header from '../../components/admin/header';
+import ExportExcelPopupSubsUnsu from '../../components/admin/models/ExportExcelPopupSubsUnsu';
+
 
 //----------------------------------------------------------------- Static users data to populate the table -----------------------------------------
 const users = [
@@ -31,6 +32,7 @@ const users = [
 ];
 
 const SubsUnsun = () => {
+    const [showPopup, setShowPopup] = useState(false);
     return (
         <>
             {/*----------------------------------------------------------------- Header section with title and back button -----------------------------------------*/}
@@ -57,7 +59,8 @@ const SubsUnsun = () => {
                             </div>
 
                             {/* Export Button */}
-                            <button className="flex items-center gap-2 border border-blue-500 text-blue-500 text-sm px-4 py-2 rounded-md font-medium">
+                            <button onClick={() => setShowPopup(true)} 
+                                    className="flex items-center gap-2 border border-blue text-blue text-sm px-4 py-2 rounded-md font-medium cursor-pointer">
                                 <img src={exp} alt="export" className="w-4 h-4" />
                                 Export Excel
                             </button>
@@ -140,6 +143,7 @@ const SubsUnsun = () => {
                     <Pagination />
 
                 </div>
+                {showPopup && <ExportExcelPopupSubsUnsu onClose={() => setShowPopup(false)} />}
             </div>
         </>
     );

@@ -1,11 +1,12 @@
 import React, { useState } from 'react';
 import EntitySearch from '../../components/admin/EntitySearch';
-import arrow from '../../assets/icons/Vector.svg';
+import arrow from '../../assets/icons/back.svg';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import dot from '../../assets/icons/threedots.svg';
 import Dropdown from '../../components/admin/Dropdown';
+import Header from '../../components/admin/header';
 
 // This is the array of objects of users in the table
 const users = [
@@ -54,13 +55,7 @@ const ManageUserBroadcast = () => {
         // Outer container for the page
         <div className="w-full bg-gray p-6 font-[Montserrat]">
             {/* Header with title and back button */}
-            <div className="flex items-center justify-between mb-4">
-                <h2 className="text-xl font-semibold text-gray-800">Grant Broadcast List Permission</h2>
-                <div className="flex items-center gap-2 cursor-pointer text-grey-700">
-                    <img src={arrow} alt="Back" />
-                    <p className="text-sm font-medium">Back</p>
-                </div>
-            </div>
+            <Header left='View Permission'/>
 
             {/* White content container with shadow and rounded corners */}
           <div className="bg-white rounded-xl shadow-md w-full p-6">
