@@ -1,8 +1,11 @@
 import React from 'react'
+import HeroSeection from './HeroSection'
 
 const LandingPageComponent = () => {
   return (
-    <div className='mb-[100px]'>LandingPageComponent</div>
+    <div>
+      <HeroSeection/>
+    </div>
   )
 }
 
