@@ -48,6 +48,7 @@
     --font-size-2xl: 24px;
     --font-size-3xl: 30px;
     --text-40: 40px;
+    --font-size-header: 32px;
     --font-size-4xl: 36px;
     --font-size-5xl: 48px;
     --font-size-6xl: 60px;
@@ -82,11 +83,14 @@
     --rounded-s: 5px;
 
 
-    --breakpoint-1024: 1024px;
-    --breakpoint-mobile: 0px;
-    --breakpoint-tablet: 640px;
-    --breakpoint-laptop: 1024px;
-    --breakpoint-desktop: 1280px;
+    --breakpoint-mobile:0px;
+    --breakpoint-tablet:640px;
+    --breakpoint-laptop:1024px;
+    --breakpoint-desktop:1280px;
+    --breakpoint-lgscreen: 1920px;
+    --breakpoint-test:800px;
+    --breakpoint-1500:1500px;
+    --breakpoint-426:426px;
     --breakpoint-1200:1200px;
     /*-----------------------------------------------------------------Pagination-------------------------------------------------------------------------------------*/
 

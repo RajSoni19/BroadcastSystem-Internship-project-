@@ -37,20 +37,23 @@ const TwoFactorAuth = () => {
         </div>
         {/*-------------------------Content-----------------*/}
         <div className="w-full flex justify-center mt-[-35%]">
-          <div className="flex flex-col items-start h-[95%] px-6 ">
+          <div className="flex flex-col items-start px-6 gap-2">
             <form
               onSubmit={formik.handleSubmit}
               className="w-full space-y-6 font-Montserrat font-medium"
             >
+              {/*------------------------------Title----------------------------*/}
               <div className="flex justify-center flex-col">
                 <p className="font-medium text-4xl text-black">
                   Secure your account with two-factor authentication
                 </p>
-                <p className="text-2xl font-normal mt-2">
+                <p className="text-2xl font-normal ">
                   Enter a mobile phone you would like to use for SMS
                   verification.
                 </p>
               </div>
+
+              {/*------------------------------Input field----------------------------*/}
 
               <div className="py-1 font-Montserrat">
                 <label
@@ -80,25 +83,30 @@ const TwoFactorAuth = () => {
                       {formik.errors.mobileNo}
                     </div>
                   ) : null}
-                  <button
+                  {/*------------------------------Button----------------------------*/}
+                  <div className="flex items-start">
+                    <button
                     type="submit"
-                    className="w-[23%] bg-tertiary text-white px-2 py-2 rounded font-bold font-Montserrat text-lg"
+                    className=" bg-tertiary text-white px-2 py-2 rounded font-bold font-Montserrat text-lg"
                     disabled={formik.isSubmitting}
                   >
                     <a href="../twofactorauth1">Send Code via SMS</a>
                   </button>
+                  </div>
                 </div>
               </div>
             </form>
           </div>
         </div>
-        <div className=" w-full flex justify-end z-10  ml-[-5%]">
+        {/*------------------------------Large image----------------------------*/}
+        <div className=" w-full flex justify-end absolute right-25">
           <img src={img} alt="" className="w-120 h-120" />
         </div>
-        <div className="flex justify-center">
+        {/*------------------------------Cricle small image----------------------------*/}
+        <div className="flex justify-center mt-[22.5%] ml-[-20%]">
           <img
             src={circlesmall}
-            className="w-[7%] h-[7%] rotate-270 ml-10 mt-[-30px] mr-[30%]"
+            className="w-[7%] h-[7%] rotate-270 "
           />
         </div>
       </div>

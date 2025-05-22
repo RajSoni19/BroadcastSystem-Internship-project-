@@ -2,7 +2,7 @@ import React from "react";
 import Chaticon from "../../../assets/icons/Chaticon.svg";
 import Infoicon from "../../../assets/icons/Infoicon.svg";
 import Whatsappicon from "../../../assets/icons/Whatsappicon.svg";
-import Mailicon from "../../../assets/icons/Mailicon.svg";
+import Mailicon from "../../../assets/icons/mailicon.svg";
 import Tickmarkicon from "../../../assets/icons/Tickmarkicon.svg";
 import Leftarrow from "../../../assets/icons/Leftarrow.svg"
 import TitleWithBackButton from "../../../components/common/TitleWithBackButton";
