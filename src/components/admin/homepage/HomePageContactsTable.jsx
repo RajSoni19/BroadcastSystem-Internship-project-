@@ -35,7 +35,7 @@ const HomePageContactsTable = () => {
     {/*-------------------------------------------------------Table Container---------------------------------------*/}
     <div className='w-full h-[81.95%] overflow-y-auto rounded-b-[10px]'>
         <table className="w-full text-left">
-          <thead className="text-lg bg-gray-100 text-black font-medium font-Montserrat">
+          <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray-100 text-black font-medium font-Montserrat">
             <tr>
               {/*----------------------Table Column Name----------------------*/}
               <th className="px-4 py-2">
@@ -53,7 +53,7 @@ const HomePageContactsTable = () => {
             {broadcastListData.map((item, index) => (
               <tr
                 key={index}
-                className="even:bg-tabrow  text-lg text-black" 
+                className="even:bg-tabrow  text-[clamp(16px,2.5vw,18px)]  text-black" 
               >
                 {/*-------------------------------------------------------Rows---------------------------------------*/}
                 <td className="p-4">

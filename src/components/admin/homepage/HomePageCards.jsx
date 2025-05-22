@@ -13,8 +13,8 @@ export const HomePageCards = ({ imageSrc, title, description }) => {
               </div>
             </div>
             <div className="font-Montserrat px-4 py-6">
-              <p className="text-lg font-medium">{title}</p>
-              <p className="text-base text-graydot">{description}</p>
+              <p className="text-[clamp(16px,2.5vw,18px)] font-medium">{title}</p>
+              <p className="text-sm text-graydot">{description}</p>
             </div>
         </li>
       </ul>

@@ -44,10 +44,10 @@ const HomePageActivityTable = () => {
   return (
     <>
       {/*-------------------------------------------------------Table Container---------------------------------------*/}
-      <div className="w-full h-[81.95%] overflow-y-auto rounded-b-[10px]">
+      <div className="w-full tablet: laptop:h-[81.95%] overflow-y-auto rounded-b-[10px]">
         <table className="w-full  text-left ">
           {/*-------------------------------------------------------Table Header---------------------------------------*/}
-          <thead className="text-lg bg-gray-100 text-black font-medium  font-Montserrat">
+          <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray-100 text-black font-medium font-Montserrat">
             <tr>
               {/*-------------------------------------------------------All Columns---------------------------------------*/}
 
@@ -91,7 +91,7 @@ const HomePageActivityTable = () => {
           {/*-------------------------------------------------------Table Body---------------------------------------*/}
           <tbody className="font-Montserrat">
             {data.map((item, index) => (
-              <tr key={index} className="even:bg-tabrow text-lg text-black-500">
+              <tr key={index} className="even:bg-tabrow text-[clamp(16px,2.5vw,18px)] text-black-500">
                 {/*-------------------------------------------------------Rows---------------------------------------*/}
                 <td className="p-4">{item.date}</td>
                 <td className="p-4">{item.messageType}</td>

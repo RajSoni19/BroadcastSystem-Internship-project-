@@ -65,11 +65,11 @@ const TwoFactorAuth1 = () => {
               onSubmit={formik.handleSubmit}
               className="w-full space-y-6 mt-[-85%] font-Montserrat font-medium"
             >
-              <div className="flex justify-center text-black flex-col">
+              <div className="flex justify-center text-black flex-col gap-2">
                 <p className="font-medium text-4xl">
                   Enter your verification code
                 </p>
-                <p className="text-2xl  font-normal mt-2">
+                <p className="text-2xl  font-normal">
                   Input the verification code we sent to +1 - XXX-XXX-1234
                 </p>
               </div>
@@ -153,14 +153,14 @@ const TwoFactorAuth1 = () => {
           </div>
         </div>
         {/*------------------------------Large image----------------------------*/}
-        <div className=" w-full flex justify-end z-10 ml-[-5%] mt-[-15.8%]">
+        <div className=" w-full flex justify-end absolute right-25 top-[49%]">
           <img src={img} alt="" className="w-120 h-120" />
         </div>
         {/*------------------------------Cricle small image----------------------------*/}
-        <div className="flex justify-center">
+        <div className="flex justify-center  mt-[6.4%] ml-[-20%]">
           <img
             src={circlesmall}
-            className="w-[7%] h-[7%] rotate-270 mt-[-30px] ml-10 mr-[30%]"
+            className="w-[7%] h-[7%] rotate-270"
           />
         </div>
       </div>
