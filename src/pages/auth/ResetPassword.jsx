@@ -1,4 +1,4 @@
-
+// ----------------------------------------- All Imports -------------------------------------------------
 import React from "react";
 import { useState } from "react";
 import { Formik, Form, Field, ErrorMessage } from "formik";
@@ -8,14 +8,20 @@ import { validationSchema } from "../../Formik/validationSchema/ResetPassword.va
 import closeEye from "../../assets/icons/closeEye.svg";
 import openEye from "../../assets/icons/openEye.svg";
 
-
-
+// ------------------------------------- state variables -------------------------------------------
 const ResetPassword = () => {
-  const [showPassword, setShowPassword] = useState(false);
-  const togglePasswordVisibility = () => {
-    setShowPassword((prev) => !prev);
+  const [showNewPassword, setShowNewPassword] = useState(false);
+  const [showConfirmPassword, setShowConfirmPassword] = useState(false);
+  
+  const toggleNewPasswordVisibility = () => {
+    setShowNewPassword((prev) => !prev);
   };
- {/* ----------------------------------------Reset Password ---------------------------------------*/}
+
+  const toggleConfirmPasswordVisibility = () => {
+    setShowConfirmPassword((prev) => !prev);
+  };
+
+  {/* ----------------------------------------Reset Password ---------------------------------------*/}
 
   return (
     <div className="flex font-Montserrat w-full items-center justify-center px-4">
@@ -40,7 +46,7 @@ const ResetPassword = () => {
               <div className="relative">
                 <Field
                   name="newPassword"
-                  type={showPassword ? "text" : "password"}
+                  type={showNewPassword ? "text" : "password"}
                   placeholder="New Password"
                   className="w-full px-4 py-3 bg-white rounded-md focus:border-0 focus:outline-0 focus:ring-0"
                 />
@@ -51,9 +57,9 @@ const ResetPassword = () => {
                 />
                 <span
                   className="absolute right-3 top-4 cursor-pointer"
-                  onClick={togglePasswordVisibility}
+                  onClick={toggleNewPasswordVisibility}
                 >
-                  {showPassword ? (
+                  {!showNewPassword ? (
                     <img src={closeEye} />
                   ) : (
                     <img src={openEye} />
@@ -64,7 +70,7 @@ const ResetPassword = () => {
               <div className="relative">
                 <Field
                   name="confirmPassword"
-                  type={showPassword ? "text" : "password"}
+                  type={showConfirmPassword ? "text" : "password"}
                   placeholder="Confirm Password"
                   className="w-full px-4 py-3 bg-white rounded-md focus:border-0 focus:outline-0 focus:ring-0"
                 />
@@ -75,9 +81,9 @@ const ResetPassword = () => {
                 />
                 <span
                   className="absolute right-3 top-4 cursor-pointer"
-                  onClick={togglePasswordVisibility}
+                  onClick={toggleConfirmPasswordVisibility}
                 >
-                  {showPassword ? (
+                  {!showConfirmPassword ? (
                     <img src={closeEye} />
                   ) : (
                     <img src={openEye} />
