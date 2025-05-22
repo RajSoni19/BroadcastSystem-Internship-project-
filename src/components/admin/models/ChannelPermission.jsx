@@ -1,0 +1,76 @@
+import {React , useRef,useEffect}from 'react';
+
+const ChannelPermission = ({ onClose }) => {
+    const menuRef = useRef(null);
+      
+        useEffect(() => {
+          const handleClickOutside = (event) => {
+            if (menuRef.current && !menuRef.current.contains(event.target)) {
+              onClose();
+            }
+          };
+      
+          document.addEventListener('mousedown', handleClickOutside);
+          return () => document.removeEventListener('mousedown', handleClickOutside);
+        }, [onClose]);
+  return (
+    <div className="fixed inset-0 bg-black/30 flex items-center justify-center z-50">
+      <div ref={menuRef} className="bg-white rounded-lg shadow-lg w-[40%] h-[75%] p-6 flex flex-col gap-5 overflow-y-auto">
+        {/* Header */}
+        <div className="flex justify-between items-center mb-2">
+          <h2 className="text-2xl font-medium font-Montserrat">Channel Permission</h2>
+          
+        </div>
+
+        {/* Channel Permission */}
+        <div>
+          <p className="text-lg font-medium text-tertiary">Current Channel.</p>
+          <div className='mt-[16px]'>
+            <p className='text-base text-black font-normal'>SMS <span className='text-base text-red font-normal'>(2024-01-02 to 2024-01-10)</span></p>
+            <p className='text-base text-black font-normal'>Email <span className='text-base text-red font-normal'>(2024-01-02 to 2024-01-10)</span></p>
+          </div>
+          <div className='mt-[32px]'>
+            <p className='text-lg text-black font-normal'>Available Channels:</p>
+            <div className='flex items-center gap-[8px] mt-[18px]'>
+            <input type='radio' className='w-[24px] h-[24px] rounded-md border border-blue'></input>
+            <p className='text-base font-normal'>Whatsapp</p>
+            </div>
+          </div>
+          <hr className="my-4 border-bordercolor" />
+        </div>
+
+        {/* Duration */}
+        <div>
+          <label className="text-xl text-black font-normal">Duration</label>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
+            <div>
+              <label className="block text-xs mb-1">Start Date</label>
+              <input type="datetime-local" className="w-full border border-gray-300 rounded px-3 py-2 text-sm" />
+            </div>
+            <div>
+              <label className="block text-xs mb-1">End Date</label>
+              <input type="datetime-local" className="w-full border border-gray-300 rounded px-3 py-2 text-sm" />
+            </div>
+          </div>
+        </div>
+
+         <div className="mt-auto flex justify-end gap-4">
+          <button
+            className="px-4 py-2 bg-blue text-white hover:bg-primary-dark rounded text-sm"
+          >
+            Done
+          </button>
+         
+          <button
+            onClick={onClose}
+            className="px-4 py-2 bg-white text-blue border-blue border-2 rounded text-sm"
+          >
+            Cancel
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default ChannelPermission;

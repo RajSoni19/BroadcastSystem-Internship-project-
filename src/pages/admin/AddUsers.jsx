@@ -1,7 +1,6 @@
 import React from 'react'
 
 //----------------------------------------------------------------- Importing assets and components -----------------------------------------
-import arrow from '../../assets/icons/Vector.svg';
 import AddUsersForm from '../../components/admin/AddUsersForm';
 import Header from '../../components/admin/header';
 

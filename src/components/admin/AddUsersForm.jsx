@@ -9,7 +9,7 @@ import { initialvalues } from '../../Formik/initialValues/AddUserInitialValues';
 /*----------------------------------------------------- Import Validation Schema -----------------------------------------------------*/
 import { addvalidation } from '../../Formik/Add_User_validation/AddUsersValidation';
 
-import vector from '../../assets/icons/Vector.svg';
+import vector from '../../assets/icons/back.svg';
 
 const AddUsersForm = () => {
   return (

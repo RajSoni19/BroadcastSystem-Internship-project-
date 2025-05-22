@@ -1,10 +1,12 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
 import EntitySearch from '../../components/admin/EntitySearch';
-import arrow from '../../assets/icons/Vector.svg';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
-import dot from '../../assets/icons/threedots.svg';
+import cdot from '../../assets/icons/threedots.svg';
+import ManageAdminPopup from '../../components/admin/models/ManageAdminPopup';
+import EnableAdmin from '../../components/admin/models/EnableAdmin';
+import DisableAdmin from '../../components/admin/models/DisableAdmin';
 
 // This are the array of objects of users in the table 
 const users = [
@@ -65,16 +67,21 @@ const users = [
 
 ];
 
-// here the function starts 
+
 
 const ManageAdmin = () => {
-    // State to manage selected checkboxes
+    const [isPopupOpen, setIsPopupOpen] = useState(false);
+    const [showEnablePopup, setShowEnablePopup] = useState(false);
+    const [showDisablePopup, setshowDisablePopup] = useState(false);
+    const [openIndex, setOpenIndex] = useState(null);
+    // const iconRefs = useRef([]);
+
     const [selected, setSelected] = useState([]);
 
-    // Check if all are selected
+
     const allSelected = selected.length === users.length;
 
-    // Handle select all
+
     const handleSelectAll = (e) => {
         if (e.target.checked) {
             setSelected(users.map((_, idx) => idx));
@@ -83,7 +90,7 @@ const ManageAdmin = () => {
         }
     };
 
-    // Handle individual select
+
     const handleSelect = (idx) => {
         setSelected((prev) =>
             prev.includes(idx)
@@ -100,7 +107,7 @@ const ManageAdmin = () => {
             </div>
 
             {/*-----------White content container with shadow and rounded corners-------------*/}
-           <div className="bg-white rounded-xl shadow-md w-full p-6">
+            <div className="bg-white rounded-xl shadow-md w-full p-6">
                 {/*-----------Entity search dropdown and search bar-------------*/}
                 <EntitySearch />
 
@@ -199,13 +206,41 @@ const ManageAdmin = () => {
                                     </td>
                                     {/*-----------Three-dot menu column-------------*/}
                                     <td className='p-4 '>
-                                        <div>
-                                            <img className="w-[20px] h-[20px]" src={dot} alt="dots" />
+                                        <div
+                                            onClick={() => {
+                                                setOpenIndex(index === openIndex ? null : index);
+                                            }}
+                                            className="cursor-pointer"
+                                        >
+                                            <img src={cdot} alt="menu" className="w-[20px] h-[20px]" />
                                         </div>
+
+                                        {openIndex === index && (
+                                            <ManageAdminPopup
+                                                isOpen={true}
+                                                onClose={() => setOpenIndex(null)}
+                                                onEnableAdmin={() => {
+                                                    setOpenIndex(null);
+                                                    setShowEnablePopup(true);
+                                                }}
+                                                onDisableAdmin={() => {
+                                                    setOpenIndex(null);
+                                                    setshowDisablePopup(true);
+                                                }}
+                                            />
+
+                                        )}
+
                                     </td>
                                 </tr>
                             ))}
                         </tbody>
+                        {showEnablePopup && (
+                            <EnableAdmin title={"admin"} onClose={() => setShowEnablePopup(false)} />
+                        )}
+                        {showDisablePopup && (
+                            <DisableAdmin title={"admin"} onClose={() => setshowDisablePopup(false)} />
+                        )}
                     </table>
                 </div>
 

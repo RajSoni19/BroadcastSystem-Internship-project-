@@ -1,6 +1,7 @@
 import React from 'react'
+import { useState } from 'react'
+import key from '../../assets/icons/key.svg'
 //----------------------------------------------------------------- Importing icons and components -----------------------------------------
-import arrow from '../../assets/icons/Vector.svg';
 import EntitySearch from '../../components/admin/EntitySearch';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
@@ -9,6 +10,8 @@ import cdot from '../../assets/icons/table_three_dot.svg';
 import Pagination from '../../components/common/Pagination';
 import Header from '../../components/admin/header';
 import Dropdown from '../../components/admin/Dropdown'
+import GrantPermissionPopup from '../../components/admin/models/GrantPermissionPopup';
+
 
 //----------------------------------------------------------------- Table data for rendering rows -----------------------------------------
 const data = [
@@ -23,51 +26,82 @@ const data = [
 ];
 
 const UserGrantPermission = () => {
+  const [selectedRows, setSelectedRows] = useState({});
+  const [showPopup, setShowPopup] = useState(false);
+
+
+  const toggleCheckbox = (index) => {
+    setSelectedRows((prev) => ({
+      ...prev,
+      [index]: !prev[index],
+    }));
+  };
+
+  const isAnySelected = Object.values(selectedRows).some((val) => val);
   return (
     <>
       {/*----------------------------------------------------------------- Outer container wrapping the page -----------------------------------------*/}
       <div className="w-full bg-gray p-6 font-Montserrat">
-        
+
         {/*----------------------------------------------------------------- Header with back button -----------------------------------------*/}
-        <Header left='Grant Broadcast List Permission'/>
+        <Header left='Grant Broadcast List Permission' />
+
+
 
         {/*----------------------------------------------------------------- White content container -----------------------------------------*/}
         <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
-          
+
           {/*----------------------------------------------------------------- Permission dropdown -----------------------------------------*/}
-          <Dropdown label='Permission'/>
+          <div className='flex justify-between items-center'>
+            <Dropdown label='Permission' />
+
+            {isAnySelected && (
+              <button
+                onClick={() => setShowPopup(true)}
+                className="flex items-center bg-white text-blue border border-blue px-4 py-2 rounded-md gap-1 cursor-pointer"
+              >
+                <img src={key} alt='key' />
+                Grant Permission
+              </button>
+            )}
+
+          </div>
 
           {/*----------------------------------------------------------------- Entity search component -----------------------------------------*/}
           <EntitySearch />
 
           {/*----------------------------------------------------------------- Table section -----------------------------------------*/}
           <div className="pt-4 w-full">
-  <table className="min-w-full divide-y divide-gray-200 rounded-md mb-20">
-    
-    {/* Table headers */}
-    <thead className="bg-gray text-sm text-black font-medium">
-      <tr>
-        <th className="px-6 py-3 text-left whitespace-nowrap">
-          <div className="flex items-center gap-2">
-            Broadcast List Name
-            <span className="text-xs">⇅</span>
-          </div>
-        </th>
-        <th className="px-6 py-3 text-left whitespace-nowrap">
-          <div className="flex items-center gap-2">
-            Recipients
-            <span className="text-xs">⇅</span>
-          </div>
-        </th>
-      </tr>
-    </thead>
+            <table className="min-w-full divide-y divide-gray-200 rounded-md mb-20">
+
+              {/* Table headers */}
+              <thead className="bg-gray text-sm text-black font-medium">
+                <tr>
+                  <th className="px-6 py-3 text-left whitespace-nowrap">
+                    <div className="flex items-center gap-2">
+                      Broadcast List Name
+                      <span className="text-xs">⇅</span>
+                    </div>
+                  </th>
+                  <th className="px-6 py-3 text-left whitespace-nowrap">
+                    <div className="flex items-center gap-2">
+                      Recipients
+                      <span className="text-xs">⇅</span>
+                    </div>
+                  </th>
+                </tr>
+              </thead>
               {/*----------------------------------------------------------------- Table body with mapped data rows -----------------------------------------*/}
               <tbody>
                 {data.map((item, idx) => (
                   <tr key={idx} className={idx % 2 === 0 ? 'bg-white' : 'bg-tabrow'}>
                     <td className="px-4 py-2">
                       <div className="flex items-center gap-2">
-                        <input type="checkbox" />
+                        <input
+                          type="checkbox"
+                          checked={!!selectedRows[idx]}
+                          onChange={() => toggleCheckbox(idx)}
+                        />
                         {item.name}
                       </div>
                     </td>
@@ -82,6 +116,7 @@ const UserGrantPermission = () => {
           </div>
 
         </div>
+        {showPopup && <GrantPermissionPopup onClose={() => setShowPopup(false)} />}
       </div>
     </>
   )
