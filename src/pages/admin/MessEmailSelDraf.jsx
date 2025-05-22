@@ -1,14 +1,21 @@
-import React from 'react'
+import React, { useState } from 'react'
 import MessageHeaderFlow from '../../components/admin/messages/MessageHeaderFlow'
 import arrow from '../../assets/icons/Vector.svg';
 import EntitySearch from '../../components/admin/EntitySearch';
 import Pagination from '../../components/common/Pagination';
 import udarrow from '../../assets/icons/updown.svg';
-import cdot from '../../assets/icons/table_three_dot.svg';
+import cdot from '../../assets/icons/threedots.svg';
 import { Link } from 'react-router-dom';
+import DeleteDraft from '../../components/admin/models/DeleteDraft'
+import DropDownDraft from '../../components/admin/models/DropDownDraft';
 
 const MessEmailSelDraf = () => {
-  {/*--------------------------------------Dummy drafts data------------------------------------------*/}
+
+   const [dropdownOpenIndex, setDropdownOpenIndex] = useState(null);
+  const [deletes, setShowsdelete] = useState(false);
+   
+
+  {/*--------------------------------------Dummy drafts data------------------------------------------*/ }
   const drafts = [
     { id: 1, name: 'Draft 1', message: 'Hello, draft message draft message draft message draft message...' },
     { id: 2, name: 'Draft 2', message: 'Hello, draft message draft message draft message draft message...' },
@@ -19,8 +26,15 @@ const MessEmailSelDraf = () => {
     { id: 7, name: 'Draft 7', message: 'Hello, draft message draft message draft message draft message...' },
     { id: 8, name: 'Draft 8', message: 'Hello, draft message draft message draft message draft message...' },
   ];
+
   return (
     <>
+      {deletes && (
+        <DeleteDraft
+          onClose={() => setShowsdelete(false)}
+
+        />
+      )}
       {/*--------------------------------------Main screen container------------------------------------------*/}
       <div className=' w-full p-6'>
         {/*--------------------------------------White card container------------------------------------------*/}
@@ -36,7 +50,9 @@ const MessEmailSelDraf = () => {
               </div>
             </Link>
             <div>
-              <button className="border border-tertiary text-tertiary text-lg px-6 py-2 rounded-md font-medium">
+              <button className="border border-tertiary text-tertiary text-lg px-6 py-2 rounded-md font-medium"
+                onClick={() => setShowsdelete(true)}
+              >
                 Delete Draft Messages
               </button>
             </div>
@@ -56,7 +72,7 @@ const MessEmailSelDraf = () => {
                     </div>
                   </th>
                   <th className=" p-4 ">No.</th>
-                  <th className=" p-4  flex items-center gap-1">Draft Name 
+                  <th className=" p-4  flex items-center gap-1">Draft Name
                     <img src={udarrow} alt="Sort" className="w-3 h-3 gap-" />
                   </th>
                   <th className=" p-4 ">Message
@@ -74,17 +90,34 @@ const MessEmailSelDraf = () => {
                     <td className="p-4">{draft.id}</td>
                     <td className="p-4">{draft.name}</td>
                     <td className="p-4 truncate">{draft.message}</td>
+
+
                     <td className="p-4">
-                      <img src={cdot} alt="Info" className="w-4 h-4 mx-auto" />
+                      <div>
+                        <img src={cdot} alt="Info" className="w-[20px] h-[20px]"
+                          onClick={() =>
+                            setDropdownOpenIndex(index === dropdownOpenIndex ? null : index)
+                          }
+                        />
+                        {dropdownOpenIndex === index && (
+                                            <DropDownDraft
+                                                
+                                            />
+                                        )}
+                      </div>
                     </td>
+
+
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
           {/*--------------------------------------Pagination component------------------------------------------*/}
-          <Pagination/>
+          <Pagination />
         </div>
+
+       
       </div>
     </>
   )

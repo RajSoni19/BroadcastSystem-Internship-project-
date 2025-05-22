@@ -7,11 +7,14 @@ import CardGrid from '../../components/admin/templetes/CardGrid.jsx';
 import MessageHeaderFlow from '../../components/admin/messages/MessageHeaderFlow.jsx';
 import SearchDropdown from '../../components/admin/messages/SearchDropDown.jsx';
 import SaveDraft from '../../components/admin/models/SaveDraft'; 
+import Send from '../../components/admin/models/PlanExpire.jsx'
 // import { Link } from 'react-router-dom';
 
 const MessageEmail = () => {
   const navigate = useNavigate();
   const [showSaveDraft, setShowSaveDraft] = useState(false); 
+  const [showsend,setShowsend]=useState(false);
+
 
   
   const handleSaveDraft = (draftName) => {
@@ -69,6 +72,9 @@ const MessageEmail = () => {
           >
             Save As Draft
           </button>
+
+
+
           <Link to="/admin/sel_draft">
           <button
             
@@ -114,7 +120,12 @@ const MessageEmail = () => {
           Previous
         </button>
         </Link>
-        <button className="border bg-tertiary text-white text-lg px-6 py-2 rounded-md font-bold">
+
+
+        <button className="border bg-tertiary text-white text-lg px-6 py-2 rounded-md font-bold"
+         onClick={() => setShowsend(true)} 
+        >
+           
           Send
         </button>
       </div>
@@ -126,6 +137,16 @@ const MessageEmail = () => {
           onSave={handleSaveDraft}
         />
       )}
+
+      {showsend && (
+           <Send
+           onClose={()=>setShowsend(false)}
+            onSave={handleSaveDraft}
+           />
+      )}
+      
+
+
     </div>
   );
 };

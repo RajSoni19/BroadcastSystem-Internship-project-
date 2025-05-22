@@ -64,7 +64,7 @@ const ManageUserBroadcast = () => {
         <div className="w-full bg-gray p-6 font-[Montserrat]">
             {/* Header with title and back button */}
             <div className="flex items-center justify-between mb-4">
-                <h2 className="text-xl font-semibold text-gray-800">Grant Broadcast List Permission</h2>
+                <h2 className="text-xl font-semibold text-gray-800">View Permission</h2>
                 <div className="flex items-center gap-2 cursor-pointer text-grey-700">
                     <img src={arrow} alt="Back" />
                     <p className="text-sm font-medium">Back</p>
