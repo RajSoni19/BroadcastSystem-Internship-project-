@@ -17,7 +17,7 @@ const HomePageHeader = () => {
           </div>
           <div className="text-[clamp(16px,2.35vw,20px)] underline font-ml">Learn More</div>
         </div>
-        <div className="w-[35%] flex justify-center absolute mobile:hidden tablet:w-[50%] tablet:h-71 tablet:top-[-12%] tablet:right-0 laptop:top-[-32%] laptop:right-0 object-cover ">
+        <div className="w-[35%]  absolute 426:block mobile:hidden tablet:w-[50%] tablet:h-72  laptop:h-100 tablet:top-[-12%] tablet:right-0 laptop:top-[-32%] laptop:right-0 object-cover">
           {/*-------------------------------------------------------Image---------------------------------------*/}
           <img className="object-cover " src={homeimage}></img>
         </div>
