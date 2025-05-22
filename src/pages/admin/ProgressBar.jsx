@@ -1,5 +1,6 @@
 import React from 'react'
 import Buttons from '../../components/admin/billing_components/Buttons';
+import { Link } from 'react-router-dom';
 
 const ProgressBar = ({ percentage = 70 }) => {
   const degree = (percentage / 100) * 360;
@@ -45,9 +46,11 @@ const ProgressBar = ({ percentage = 70 }) => {
         </div>
 
         <div>
+         <Link to="/admin/message-1">
           <button className="bg-tertiary text-white rounded border border-tertiary h-[50px] w-[132px] font-Montserrat text-lg font-bold">
             Close
           </button>
+          </Link>
         </div>
       </div>
     </div>
