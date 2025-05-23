@@ -4,13 +4,13 @@ import CryptoJS from 'crypto-js';
 
 // ---------------------------------------------------------------- Secret Key from .env ----------------------------------------------------------------
 
-const SECRET_KEY = import.meta.env.COOKIE_SECRET;
-
+const SECRET_KEY = import.meta.env.VITE_COOKIE_SECRET;
 // ---------------------------------------------------------------- Encrypt Function ----------------------------------------------------------------
 
 export const encrypt = (data) => {
     try {
-        return CryptoJS.AES.encrypt(data, SECRET_KEY).toString();
+        const dataString = typeof data === 'string' ? data : JSON.stringify(data);
+        return CryptoJS.AES.encrypt(dataString, SECRET_KEY).toString();
     } catch (error) {
         console.error('Encryption error:', error);
         return null;

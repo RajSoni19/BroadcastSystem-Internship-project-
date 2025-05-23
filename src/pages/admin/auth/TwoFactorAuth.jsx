@@ -8,16 +8,31 @@ import { useFormik } from "formik";
 import circlesmall from "../../../assets/images/circle2.png";
 import { initialValues } from "../../../Formik/initialValues/TwoFactorAuth.initialValues";
 import { validationSchema } from "../../../Formik/validationSchema/TwoFactorAuth.validation";
+import { useSelector } from "react-redux";
+import { useSendOtpMutation } from "../../../services/apiQueries/authApiQueries";
+import toast from "react-hot-toast";
 
 const TwoFactorAuth = () => {
+// ---------------------------------------------------------------- Integration code ------------------------------------------------------
+
+  const user = useSelector((state) => state.auth.user);
+  console.log("pppppppppp", user)
+
+  const sendOTPMutation = useSendOtpMutation();
+
   const formik = useFormik({
     initialValues: initialValues,
     validationSchema: validationSchema,
-    onSubmit: (values) => {
-      console.log("done");
+    onSubmit: async (values) => {
+      try {
+        await sendOTPMutation.mutateAsync(values);
+        toast.success("Otp send successfully");
+      } catch (error) {
+      toast.error(error.response?.data?.message || 'OTP send failed!');
+      }
     },
   });
-
+// ---------------------------------------------------------------- Integration code ------------------------------------------------------
   return (
     <>
       {/*-------------------------Main page-----------------*/}
@@ -57,7 +72,7 @@ const TwoFactorAuth = () => {
 
               <div className="py-1 font-Montserrat">
                 <label
-                  htmlFor="mobileNo"
+                  htmlFor="phoneNumber"
                   className="block text-sm font-medium text-grey-font"
                 >
                   Mobile No.<span className="text-red"> *</span>
@@ -71,16 +86,16 @@ const TwoFactorAuth = () => {
                     />
                     <span className="ml-2 text-grey-font">+1</span>
                     <input
-                      id="mobileNo"
+                      id="phoneNumber"
                       type="tel"
                       className="flex-grow px-3 py-2 focus:outline-none bg-transparent"
                       placeholder=""
-                      {...formik.getFieldProps("mobileNo")}
+                      {...formik.getFieldProps("phoneNumber")}
                     />
                   </div>
-                  {formik.touched.mobileNo && formik.errors.mobileNo ? (
+                  {formik.touched.phoneNumber && formik.errors.phoneNumber ? (
                     <div className="text-red-500 text-sm">
-                      {formik.errors.mobileNo}
+                      {formik.errors.phoneNumber}
                     </div>
                   ) : null}
                   {/*------------------------------Button----------------------------*/}
@@ -90,7 +105,7 @@ const TwoFactorAuth = () => {
                     className=" bg-tertiary text-white px-2 py-2 rounded font-bold font-Montserrat text-lg"
                     disabled={formik.isSubmitting}
                   >
-                    <a href="../twofactorauth1">Send Code via SMS</a>
+                    Send Code via SMS
                   </button>
                   </div>
                 </div>

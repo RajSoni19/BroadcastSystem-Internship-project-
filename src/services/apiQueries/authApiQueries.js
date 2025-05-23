@@ -1,11 +1,12 @@
 // ---------------------------------------------------------------- TanStack API Queries ----------------------------------------------------------------
 
 import { useMutation, useQuery } from '@tanstack/react-query';
-import { getAllUsersApi, loginApi } from '../apiEndpoints/auth';
+import { getAllUsersApi, loginApi, twoFactorAuthOtpApi } from '../apiEndpoints/auth';
 import axiosInstance from '../axiosInstance';
 import { setCookie } from '../cookies';
 import { encrypt } from '../crypto';
 import { useDispatch } from 'react-redux';
+import { setUser } from '../../store/slices/authSlice';
 
 const TOKEN_KEY = 'auth_token';
 
@@ -19,8 +20,9 @@ export const useLoginMutation = () => {
             console.log(credentials, "credentials-----------------------------------------")
             const res = await loginApi(credentials);
             console.log(res,"--------------------res")
-            const token = res.data.token;
+            const token = res.data.access_token;
             const userData = res.data.user;
+            console.log("pppppppppppppppppppppppp", userData)
 
             if (token) {
                 const encrypted = encrypt(token);
@@ -32,6 +34,21 @@ export const useLoginMutation = () => {
         },
     });
 };
+
+//---------------------------------------------------------------- Mutation: Two step verification otp send ----------------------------------------------------------------
+
+export const useSendOtpMutation = () => {
+    
+    return useMutation({
+        mutationFn: async (credentials) => {
+            console.log("---------------- credentials", credentials)
+            const res = await twoFactorAuthOtpApi(credentials);
+            console.log("--------------- res", res);
+            return res.data
+        }
+    });
+};
+
 
 // ---------------------------------------------------------------- Query: Get User ----------------------------------------------------------------
 
