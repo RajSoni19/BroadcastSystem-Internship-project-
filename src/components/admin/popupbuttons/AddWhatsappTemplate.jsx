@@ -1,8 +1,23 @@
+import { useRef, useEffect } from 'react';
 
 const AddWhatsAppTemplate = ({ onClose }) => {
+  const modalRef = useRef(null);
+  
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (modalRef.current && !modalRef.current.contains(event.target)) {
+        onClose();
+      }
+    };
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => {
+      document.removeEventListener("mousedown", handleClickOutside);
+    };
+  }, [onClose]);
+
   return (
     <>
-      <div className="font-Montserrat ">
+      <div ref={modalRef} className="font-Montserrat ">
         <div className="space-y-4">
           <div>
             {/* ------------------------------------------------Select Template Type---------------------------------------------------------- */}
@@ -25,8 +40,7 @@ const AddWhatsAppTemplate = ({ onClose }) => {
           </div>
           <div className="">
             {/* -------------------------------------------------------------Template Name----------------------------------------------------------------------- */}
-
-            <fieldset className="border-[1.5px] border-[#C4C4C4] rounded-lg p-2 text-[13px]">
+             <fieldset className="border-[1.5px] border-[#C4C4C4] rounded-lg p-2 text-[13px]">
               <legend className="px-2 text-gray-700 ">Template Name</legend>
               <input
                 type="text"
@@ -35,10 +49,8 @@ const AddWhatsAppTemplate = ({ onClose }) => {
               />
             </fieldset>
           </div>
-
-          {/* ----------------------------------------------------------------Template Text ----------------------------------------------------------------------- */}
-
-          <div className="">
+           {/* ----------------------------------------------------------------Template Text ----------------------------------------------------------------------- */}
+           <div className="font-Montserrat">
             <fieldset className="border-[1.5px] border-[#C4C4C4] rounded-lg p-2 outline-none ">
               <legend className="text-[13px] px-2 ">
                 Approved Template Text
@@ -49,8 +61,7 @@ const AddWhatsAppTemplate = ({ onClose }) => {
               />
             </fieldset>
           </div>
-
-          {/* -----------------------------------------------------------------------Add Template Button---------------------------------------------------------------------------------- */}
+           {/* -----------------------------------------------------------------------Add Template Button---------------------------------------------------------------------------------- */}
           <div className="flex justify-end space-x-4  mt-6 pt-4">
             <button className="bg-blue-600 text-white rounded px-4 py-2 hover:bg-blue-700">
               Add Template
@@ -64,9 +75,8 @@ const AddWhatsAppTemplate = ({ onClose }) => {
           </div>
         </div>
       </div>
-
-    </> 
-  );
+     </>
+   );
 };
 
 export default AddWhatsAppTemplate;

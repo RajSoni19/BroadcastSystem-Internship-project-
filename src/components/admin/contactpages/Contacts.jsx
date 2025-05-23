@@ -1,28 +1,38 @@
-import React, { useState } from 'react'
-import BroadcastTable from './BroadcastTable'
-import EntitySearch from '../EntitySearch'
-import AddButton from '../../common/AddButton'
-import Pagination from '../../common/Pagination'
-import CreateList from '../popupbuttons/CreateList'
-import DeletIcon from '../../../assets/icons/Dustbin.svg'
+import React, { useState } from 'react';
+import BroadcastTable from './BroadcastTable';
+import EntitySearch from '../EntitySearch';
+import AddButton from '../../common/AddButton';
+import Pagination from '../../common/Pagination';
+import CreateList from '../popupbuttons/CreateList';
+import DeletePopup from '../popupbuttons/DeletePopup'; 
+import DeletIcon from '../../../assets/icons/Dustbin.svg';
+
 const Contacts = () => {
-  const [isPopupOpen, setIsPopupOpen] = useState(false)
-  const [listName, setListName] = useState('')
-  const [showDelete, setShowDelete] = useState(false)
+  const [isPopupOpen, setIsPopupOpen] = useState(false);
+  const [isDeletePopupOpen, setIsDeletePopupOpen] = useState(false);
+  const [listName, setListName] = useState('');
+  const [showDelete, setShowDelete] = useState(false);
+    const [showModal, setShowModal] = React.useState(false);
+
 
   const openPopup = (name = '') => {
-    setListName(name)
-    setIsPopupOpen(true)
-  }
+    setListName(name);
+    setIsPopupOpen(true);
+  };
 
   const handleUpdate = () => {
-    console.log('List name updated to:', listName)
-    setIsPopupOpen(false)
-  }
+    console.log('List name updated to:', listName);
+    setIsPopupOpen(false);
+  };
 
   const handleCancel = () => {
-    setIsPopupOpen(false)
-  }
+    setIsPopupOpen(false);
+  };
+
+  const handleDeleteConfirm = () => {
+    console.log('Broadcast list deleted!');
+    setIsDeletePopupOpen(false);
+  };
 
   return (
     <div className='w-full font-Montserrat relative'>
@@ -30,13 +40,18 @@ const Contacts = () => {
       <div className='bg-white rounded-lg'>
         <div className='py-[34px] w-full flex justify-end pr-4 gap-4'>
           {showDelete && (
-            <button className='border border-blue text-blue px-4 py-2 flex gap-2 justify-center items-center rounded-lg hover:bg-blue-50'>
+            <button
+              className='border border-blue text-blue cursor-pointer px-4 py-2 flex gap-2 justify-center items-center rounded-lg hover:bg-blue-50'
+              onClick={() => setIsDeletePopupOpen(true)}
+            >
               <img src={DeletIcon} alt="Delete" className='h-5 w-[16.97px]' />
               Delete Lists
             </button>
           )}
+          
           <AddButton content="Create List" onClick={() => openPopup()} />
         </div>
+        
         <div className='pl-6 pr-6'>
           <EntitySearch />
         </div>
@@ -58,8 +73,15 @@ const Contacts = () => {
           </div>
         </div>
       )}
-    </div>
-  )
-}
 
-export default Contacts
+      {isDeletePopupOpen && (
+        <DeletePopup
+          onCancel={() => setIsDeletePopupOpen(false)}
+          onDelete={handleDeleteConfirm}
+        />
+      )}
+    </div>
+  );
+};
+
+export default Contacts;
