@@ -29,89 +29,91 @@ const OtherListContact = () => {
     ];
     return (
         <>
-        {/* --------------------------------------------------------------------------------Header And Back Button-------------------------------------------------- */}
-        <div className='font-Montserrat w-full '>
-            <div className='flex justify-between  pt-10 pb-6'>
-                <p className='text-2xl'>Manage Contact</p>
-                <Link to="/admin/ManageContactsTest1" className='flex gap-1.5 text-2xl ' >
-                          <img src={BackButton} alt="Back Button" />
-                          Back
-                        </Link>
-            </div>
-            {/* -------------------------------------------------------------------------------Department Selection------------------------------------------------------------------*/}
-            <div className='bg-white '>
-                <div className='w-full pl-6 pt-8 pb-8'>
-                    <fieldset className=' border-[1.5px] border-[#C4C4C4] w-[737px] h-[50px] px-3 rounded-lg text-[13px]'>
-                        <legend className=''>Department</legend>
-                        <select name=" " id=" " className='outline-none w-full text-[#232323] py-[8px] px-[16px] flex justify-center text-[16px]'>
-                            <option value="Select Template" className='w-3'  >Select Department</option>
-                            <option value="All" className='w-3'>All</option>
-                            <option value="Param Healthcare" className='w-3'>Param Healthcare</option>
-                            <option value="Param Wellness" className='w-3'>Param Wellness</option>
-                            <option value="Param Education" className='w-3'>Param Education</option>
-                            <option value="Param Consultansy" className='w-3'>Param Consultancy</option>
-
-                        </select>
-                    </fieldset>
+            {/* --------------------------------------------------------------------------------Header And Back Button-------------------------------------------------- */}
+            <div className='font-Montserrat w-full'>
+                <div className='flex justify-between  pt-10 pb-6'>
+                    <p className='text-2xl'>Manage Contact</p>
+                    <Link to="/admin/ManageContactsTest1" className='flex gap-1.5 text-2xl ' >
+                        <img src={BackButton} alt="Back Button" />
+                        Back
+                    </Link>
                 </div>
-                
-                <EntitySearch />
-            {/* -------------------------------------------------------------------------------------------Table--------------------------------------------------------- */}
-                <div className="font-Montserrat py-8">
-                    <div className="overflow-x-auto">
-                        <table className="w-full text-sm text-left border border-gray-200 rounded">
-                            <thead className="bg-[#F5F5F5] text-gray-700">
-                                <tr>
-                                    {tableHeaders.map((header, index) => (
-                                        <th
-                                            key={index}
-                                            className={`px-4 py-4 ${header.isCheckbox ? "text-center" : ""}`}
-                                        >
-                                            {header.isCheckbox ? (
-                                                <input type="checkbox" className="mx-auto" />
-                                            ) : header.sortable ? (
-                                                <div className="flex items-center gap-2">
-                                                    
-                                                    {header.label}
-                                                    <img src={SortIcon} alt="Sort Icon" className="h-[20px] w-[20px]"/> 
-                                                </div>
-                                            ) : (
-                                                
-                                                header.label
-                                            )}
-                                        </th>
-                                    ))}
-                                </tr>
-                            </thead>
-                            <tbody>
-                                {tableData.map((row, index) => (
-                                    <tr
-                                        key={index}
-                                        className={`relative py-4 hover:bg-gray-50 ${index % 2 === 0 ? "bg-white" : "bg-blue-50"} `}
-                                    >
-                                        <td className="text-center px-4 py-[16px]">
-                                            {row.hasCheckbox ? (
-                                                <input type="checkbox" />
-                                            ) : (
-                                                row.checkbox
-                                            )}
-                                        </td>
-                                        <td>{row.name}</td>
-                                        <td>{row.text}</td>
-                                        <td className="px-4 py-2">{row.type}</td>
-                                        <td className="px-4 py-2">{row.email || "---"}</td>
+                {/* -------------------------------------------------------------------------------Department Selection------------------------------------------------------------------*/}
+                <div className='bg-white rouneded-lg '>
+                    <div className='w-full pl-6 pt-8 pb-8'>
+                        <fieldset className=' border-[1.5px] border-[#C4C4C4] w-[737px] h-[50px] px-3 rounded-lg text-[13px]'>
+                            <legend className=''>Department</legend>
+                            <select name=" " id=" " className='outline-none w-full text-[#232323] py-[8px] px-[16px] flex justify-center text-[16px]'>
+                                <option value="Select Template" className='w-3'  >Select Department</option>
+                                <option value="All" className='w-3'>All</option>
+                                <option value="Param Healthcare" className='w-3'>Param Healthcare</option>
+                                <option value="Param Wellness" className='w-3'>Param Wellness</option>
+                                <option value="Param Education" className='w-3'>Param Education</option>
+                                <option value="Param Consultansy" className='w-3'>Param Consultancy</option>
 
-                                    </tr>
-                                ))}
-                            </tbody>
-                        </table>
+                            </select>
+                        </fieldset>
                     </div>
+                    <div className='pl-6 pr-6'>
+                        <EntitySearch />
+                    </div>
+                    {/* -------------------------------------------------------------------------------------------Table--------------------------------------------------------- */}
+                    <div className="font-Montserrat py-8">
+                        <div className="overflow-x-auto">
+                            <table className="w-full text-sm text-left border border-gray-200 rounded">
+                                <thead className="bg-[#F5F5F5] text-gray-700">
+                                    <tr>
+                                        {tableHeaders.map((header, index) => (
+                                            <th
+                                                key={index}
+                                                className={`px-4 py-4 ${header.isCheckbox ? "text-center" : ""}`}
+                                            >
+                                                {header.isCheckbox ? (
+                                                    <input type="checkbox" className="mx-auto" />
+                                                ) : header.sortable ? (
+                                                    <div className="flex items-center gap-2">
+
+                                                        {header.label}
+                                                        <img src={SortIcon} alt="Sort Icon" className="h-[20px] w-[20px]" />
+                                                    </div>
+                                                ) : (
+
+                                                    header.label
+                                                )}
+                                            </th>
+                                        ))}
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {tableData.map((row, index) => (
+                                        <tr
+                                            key={index}
+                                            className={`relative py-4 hover:bg-gray-50 ${index % 2 === 0 ? "bg-white" : "bg-blue-50"} `}
+                                        >
+                                            <td className="text-center px-4 py-[16px]">
+                                                {row.hasCheckbox ? (
+                                                    <input type="checkbox" />
+                                                ) : (
+                                                    row.checkbox
+                                                )}
+                                            </td>
+                                            <td>{row.name}</td>
+                                            <td>{row.text}</td>
+                                            <td className="px-4 py-2">{row.type}</td>
+                                            <td className="px-4 py-2">{row.email || "---"}</td>
+
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div className='pl-6 pr-6 pb-12'>
+                        <Pagination />
+                    </div>
+
                 </div>
-
-                <Pagination />
-
             </div>
-        </div>
         </>
     )
 }

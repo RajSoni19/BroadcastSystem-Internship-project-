@@ -1,10 +1,23 @@
-
-import React from "react";
+import React, { useRef, useEffect } from "react";
 
 const CreateList = ({ value, onChange, onCancel }) => {
+  const modalRef = useRef(null);
+  
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (modalRef.current && !modalRef.current.contains(event.target)) {
+        onCancel();
+      }
+    };
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => {
+      document.removeEventListener("mousedown", handleClickOutside);
+    };
+  }, [onCancel]);
+
   return (
     // ---------------------------------------------------------Create List Popup-------------------------------------------------------------------
-    <div className="p-4 bg-white rounded  font-Montserrat">
+    <div ref={modalRef} className="p-4 bg-white rounded  font-Montserrat">
       <h2 className="text-[20px] pb-6  font-semibold text-center">
         Add Broadcast List Name
       </h2>
@@ -21,6 +34,6 @@ const CreateList = ({ value, onChange, onCancel }) => {
       </div>
     </div>
   );
-};
+}; 
 
 export default CreateList;
