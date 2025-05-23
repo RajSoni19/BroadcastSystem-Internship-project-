@@ -42,7 +42,7 @@ const UserGrantPermission = () => {
   return (
     <>
       {/*----------------------------------------------------------------- Outer container wrapping the page -----------------------------------------*/}
-      <div className="w-full bg-gray p-6 font-Montserrat">
+      <div className="w-full bg-gray  font-Montserrat laptop:p-4">
 
         {/*----------------------------------------------------------------- Header with back button -----------------------------------------*/}
         <Header left='Grant Broadcast List Permission' />
@@ -53,7 +53,7 @@ const UserGrantPermission = () => {
         <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
 
           {/*----------------------------------------------------------------- Permission dropdown -----------------------------------------*/}
-          <div className='flex justify-between items-center'>
+          <div className='flex justify-between items-center mobile:flex-wrap mobile:justify-end mobile:justify-items-end-safe tablet:flex-row desktop:flex-row'>
             <Dropdown label='Permission' />
 
             {isAnySelected && (
@@ -72,8 +72,8 @@ const UserGrantPermission = () => {
           <EntitySearch />
 
           {/*----------------------------------------------------------------- Table section -----------------------------------------*/}
-          <div className="pt-4 w-full">
-            <table className="min-w-full divide-y divide-gray-200 rounded-md mb-20">
+          <div className="pt-4 w-full overflow-scroll">
+            <table className="min-w-full divide-y divide-gray rounded-md mb-20  " >
 
               {/* Table headers */}
               <thead className="bg-gray text-sm text-black font-medium">

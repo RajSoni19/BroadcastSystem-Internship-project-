@@ -62,7 +62,7 @@ const ManageUserBroadcast = () => {
 
     return (
         /*--- Outer container for the page----*/
-        <div className="w-full bg-gray p-6 font-[Montserrat]">
+        <div className="w-full bg-gray laptop:p-4 font-[Montserrat]">
             {/* Header with title and back button */}
             <Header left='View Permission'/>
 
@@ -80,7 +80,7 @@ const ManageUserBroadcast = () => {
                 <EntitySearch />
 
                 {/* Table displaying broadcast permissions */}
-                <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">
+                <div className="relative flex flex-col w-full h-auto overflow-scroll mt-4">
                     <table className="w-full text-sm text-left text-dgrey">
                         <thead className="text-xs uppercase bg-gray text-dgrey border-b">
                             <tr>
@@ -93,14 +93,14 @@ const ManageUserBroadcast = () => {
                                         onChange={handleSelectAll}
                                     />
                                 </th>
-                                <th className="p-4">
-                                    <div className="flex items-center gap-1">
+                                <th className="p-4 mobile:">
+                                    <div className="flex items-center gap-1 ">
                                         BroadCast Permission
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="p-4">
-                                    <div className="flex items-center gap-1">
+                                    <div className="flex items-center gap-1 ">
                                         Channel Permission
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>

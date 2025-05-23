@@ -170,7 +170,7 @@ const AdminRoutes = () => {
                 {/* ------------------------------------------------------------------------------SMS Dashboard------------------------------------------------------------------------- */}
                 <Route path='SmsDashboard' element={<SmsDashboard/> } />
                   {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
-                <Route path="message-1" element={<Message1/>} />
+                <Route path="messages" element={<Message1/>} />
 
                 {/* -----------------------------Unauthorized Access------------------------------------- */}
                  <Route path='unauthorizedaccess' element={<UnauthorizedAccess/>} />
@@ -182,7 +182,7 @@ const AdminRoutes = () => {
                   {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
                 <Route path="message-2" element={<Message2/>} />
 
-                <Route path='demo' element={<Demo />} />
+                {/* <Route path='demo' element={<Demo />} /> */}
 
                   {/* -----------------------------------------------------------------------------Message Email Select Drat------------------------------------------------- */}
                   <Route path='sel_draft' element={<MessEmailSelDraf />} />

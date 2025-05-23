@@ -40,7 +40,7 @@ const Message2 = () => {
           </div>
           {/*----------- Navigation buttons: Previous and Next -------------*/}
           <div className='flex justify-end-safe mt-13 gap-4 mb-8'>
-            <Link to="/admin/message-1">
+            <Link to="/admin/messages">
             <button className="text-blue border-blue border-2  px-10 py-2">Previous </button>
             </Link>
             <Link to='/admin/mess_email'>
