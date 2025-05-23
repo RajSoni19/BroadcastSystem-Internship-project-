@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 
 //----------------------------------------------------------------- Importing components and icons -----------------------------------------
 import EntitySearch from '../../components/admin/EntitySearch';
+import arrow from '../../assets/icons/back.svg';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';

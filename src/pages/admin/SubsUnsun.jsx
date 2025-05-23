@@ -2,6 +2,7 @@ import {React , useState} from 'react'
 
 //----------------------------------------------------------------- Importing components and icons -----------------------------------------
 import Dropdown from '../../components/admin/Dropdown'
+import arrow from '../../assets/icons/back.svg';
 import EntitySearch from '../../components/admin/EntitySearch';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
