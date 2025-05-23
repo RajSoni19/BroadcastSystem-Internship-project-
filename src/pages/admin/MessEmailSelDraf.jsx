@@ -8,12 +8,15 @@ import cdot from '../../assets/icons/threedots.svg';
 import { Link } from 'react-router-dom';
 import DeleteDraft from '../../components/admin/models/DeleteDraft'
 import DropDownDraft from '../../components/admin/models/DropDownDraft';
+import EditDraft from '../../components/admin/models/EditDraftName'
+
 
 const MessEmailSelDraf = () => {
 
-   const [dropdownOpenIndex, setDropdownOpenIndex] = useState(null);
+  const [dropdownOpenIndex, setDropdownOpenIndex] = useState(null);
   const [deletes, setShowsdelete] = useState(false);
-   
+  const [showEditDraft, setShowsEdit] = useState(false);
+
 
   {/*--------------------------------------Dummy drafts data------------------------------------------*/ }
   const drafts = [
@@ -100,10 +103,13 @@ const MessEmailSelDraf = () => {
                           }
                         />
                         {dropdownOpenIndex === index && (
-                                            <DropDownDraft
-                                                
-                                            />
-                                        )}
+                          <DropDownDraft
+                            OnEditDraft={() => {
+                              setShowsEdit(true);
+                              setDropdownOpenIndex(null);
+                            }}
+                          />
+                        )}
                       </div>
                     </td>
 
@@ -112,12 +118,17 @@ const MessEmailSelDraf = () => {
                 ))}
               </tbody>
             </table>
+
+              {/*---Show EditDraft modal when showEditDraft is true---*/}
+              {showEditDraft && (
+                <EditDraft onClose={() => setShowsEdit(false)} />
+              )}
           </div>
           {/*--------------------------------------Pagination component------------------------------------------*/}
           <Pagination />
         </div>
 
-       
+
       </div>
     </>
   )

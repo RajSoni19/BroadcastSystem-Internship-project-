@@ -1,33 +1,34 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
-{/*----------DropDownViewBroadcast: Dropdown menu for broadcast permission actions------*/}
-const DropDownViewBroadcast = ({ onRevokeClick ,onPermit}) => {
+{/*---DropDownDraft: Dropdown menu for draft actions---*/}
+const DropDownDraft = ({ OnEditDraft }) => {
   return (
-    //{/*----------Dropdown container------*/}
+    //{/*---Dropdown container---*/}
     <div className="absolute right-0 mt-2 w-56 bg-white border border-white rounded shadow z-50">
       <ul className="text-sm text-grey">
-        {/*----------Revoke Permission option------*/}
-        <li
-          className="px-3 bg-midblue text-black py-1 cursor-pointer"
-          
-        >
-          Edit Message
+        {/*---Edit Message option with Link to editing page---*/}
+        <li className="border-t  border-grey px-3  bg-midblue text-black py-2 cursor-pointer">
+          <Link to="/admin/mess_email">
+            Edit Message
+          </Link>
         </li>
-        {/*----------Update Broadcast Permission option------*/}
-        <li className="px-3 py-1  bg-liteblue text-black  cursor-pointer"
-        onClick={onPermit}
+        <div ></div>
+        {/*---Edit Draft Name---*/}
+        <li
+          className="border-t  border-grey px-3 py-2 bg-liteblue text-black cursor-pointer"
+          onClick={OnEditDraft}
         >
           Edit Draft Name
         </li>
-        <li className="px-3 py-1  bg-liteblue text-black  cursor-pointer"
-        onClick={onPermit}
-        >
-          Delete Draf
+        {/*---Delete Draft---*/}
+        <li className="border-t border-grey px-3 py-2 bg-liteblue text-red cursor-pointer">
+          Delete Draft
         </li>
       </ul>
     </div>
   );
 };
 
-{/*----------Export DropDownViewBroadcast------*/}
-export default DropDownViewBroadcast;
+{/*---Export DropDownDraft---*/}
+export default DropDownDraft;
