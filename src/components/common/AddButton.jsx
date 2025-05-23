@@ -1,22 +1,8 @@
-// import React, { useState,useEffect,useRef } from 'react'
 import React from 'react'
 import Plusicon from '../../assets/icons/Plus.svg'
 import { Link } from 'react-router-dom'
 
 const AddButton = ({content,to,onClick}) => {
-//     const modalRef = useRef(null);
-// useEffect(() => {
-
-// const handleClickOutside = (event) => {
-// if (modalRef.current && !modalRef.current.contains(event.target)) {
-// onClose();
-// }
-// };
-// document.addEventListener("mousedown", handleClickOutside);
-// return () => {
-// document.removeEventListener("mousedown", handleClickOutside);
-// };
-// }, [onClose]);
 
     return (
         <div className='font-Montserrat'>
@@ -32,3 +18,4 @@ const AddButton = ({content,to,onClick}) => {
 }
 
 export default AddButton
+

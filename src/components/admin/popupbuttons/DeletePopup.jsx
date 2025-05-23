@@ -1,28 +1,11 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState } from 'react';
 import DustbinIcon from '../../../assets/icons/Dustbin.svg'
 
 const DeletePopup = ({ onCancel, onDelete }) => {
   const [isChecked, setIsChecked] = useState(false);
   const [confirmationText, setConfirmationText] = useState('');
-  const modalRef = useRef(null);
   
-  useEffect(() => {
-    const handleClickOutside = (event) => {
-      if (modalRef.current && !modalRef.current.contains(event.target)) {
-        onCancel();
-      }
-    };
-    
-    // Add a small delay to ensure the modal is fully rendered
-    const timer = setTimeout(() => {
-      document.addEventListener("mousedown", handleClickOutside);
-    }, 100);
-    
-    return () => {
-      clearTimeout(timer);
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, [onCancel]);
+  
 
   const handleDelete = () => {
     if (isChecked && confirmationText === 'DELETE') {
@@ -39,7 +22,7 @@ const DeletePopup = ({ onCancel, onDelete }) => {
         }
       }}
     >
-      <div ref={modalRef} className="bg-white w-[35%] p-6 rounded-lg font-Montserrat">
+      <div className="bg-white w-[35%] p-6 rounded-lg font-Montserrat">
         <div className="flex flex-col items-center">
           <img src={DustbinIcon} alt="Trash Icon" className="h-20 mb-4" />
           <p className="text-center font-ml text-xl mb-2">

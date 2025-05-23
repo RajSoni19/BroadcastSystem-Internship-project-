@@ -44,7 +44,7 @@ const Test1Table = () => {
                                     className={`px-4 py-2 ${header.isCheckbox ? "text-center" : ""}`}
                                 >
                                     {header.isCheckbox ? (
-                                        <input type="checkbox" className="mx-auto" />
+                                        <input type="checkbox" className="mx-auto " />
                                     ) : header.sortable ? (
                                         <div className="flex items-center gap-2">
                                             {header.label}

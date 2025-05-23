@@ -1,23 +1,9 @@
-import { useRef, useEffect } from 'react';
+import React from "react";
 
 const AddWhatsAppTemplate = ({ onClose }) => {
-  const modalRef = useRef(null);
-  
-  useEffect(() => {
-    const handleClickOutside = (event) => {
-      if (modalRef.current && !modalRef.current.contains(event.target)) {
-        onClose();
-      }
-    };
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, [onClose]);
-
-  return (
+ return (
     <>
-      <div ref={modalRef} className="font-Montserrat ">
+      <div className="font-Montserrat ">
         <div className="space-y-4">
           <div>
             {/* ------------------------------------------------Select Template Type---------------------------------------------------------- */}

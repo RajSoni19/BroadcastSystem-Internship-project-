@@ -15,7 +15,7 @@ const ManageContactsTest1 = () => {
        
         <p className='text-2xl '>Manage Contacts</p>
         
-        <Link to="/admin/contacts" className='flex gap-1.5 text-2xl ' >
+        <Link to="/admin/contacts" className='flex gap-1.5 text-lg ' >
           <img src={BackButton} alt="Back Button" />
           Back
         </Link>

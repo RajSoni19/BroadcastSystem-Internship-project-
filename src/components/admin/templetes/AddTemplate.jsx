@@ -28,8 +28,13 @@ const AddTemplate = () => {
 
       {/* ----------------------------------------------------------------- Add WhatsApp Template Popup-------------------------------------------------- */}
       {isPopupOpen && (
-        <div className="fixed inset-0 bg-black/30 bg-opacity-40 flex items-center justify-center z-50 w-full">
-          <div className="bg-white rounded-lg shadow-lg w-[959px]">
+ <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50"
+        onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            onClose();
+          }
+        }}
+      >          <div className="bg-white rounded-lg shadow-lg w-[959px]">
             <div className="flex justify-between items-center p-4">
               <h2 className="text-lg font-semibold">Add WhatsApp Template</h2>
               <button onClick={closePopup}
