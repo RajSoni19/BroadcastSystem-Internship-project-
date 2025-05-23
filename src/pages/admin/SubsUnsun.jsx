@@ -76,7 +76,7 @@ const SubsUnsun = () => {
                         <table className="w-full text-sm text-left text-black">
 
                             {/*----------------------------------------------------------------- Table headers with sort icons -----------------------------------------*/}
-                            <thead className="text-xs font-Montserrat font-light bg-gray text-black">
+                            <thead className="text-lg font-Montserrat font-light bg-gray text-black">
                                 <tr>
                                     <th className="p-4">
                                         <div className="flex items-center gap-1 whitespace-nowrap">

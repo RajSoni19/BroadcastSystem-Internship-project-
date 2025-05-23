@@ -91,19 +91,16 @@ const ManageUser = () => {
   const [showEnablePopup, setShowEnablePopup] = useState(false);
   const [showDisablePopup, setshowDisablePopup] = useState(false);
   const [showChannelPermission , setShowChannelPermission] = useState(false);
-  // const [isopen ,setIsOpen] =useState(true);
-  const iconRefs = useRef([]);
-
   return (
     <>
       {/*----------------------------------------------------------------- Outer container with gray background and padding -----------------------------------------*/}
-      <div className="w-full bg-gray p-6 font-Montserrat">
+      <div className="w-full bg-gray laptop:p-6 font-Montserrat">
 
         {/*----------------------------------------------------------------- Header with title and back button -----------------------------------------*/}
         <Header left='Manage Users' />
 
         {/*----------------------------------------------------------------- White container with scroll and shadow -----------------------------------------*/}
-        <div className="bg-white  rounded-xl shadow-md w-full  overflow-auto p-6">
+        <div className="bg-white  rounded-xl shadow-md w-full laptop:p-6">
 
           {/*----------------------------------------------------------------- Title and "Add User" button section -----------------------------------------*/}
           <div className="flex items-center justify-between mb-4">
@@ -126,17 +123,17 @@ const ManageUser = () => {
           <EntitySearch />
 
           {/*----------------------------------------------------------------- Table container -----------------------------------------*/}
-          <div className="relative w-full h-auto overflow-auto mt-4">
+          <div className="relative mt-4  overflow-scroll">
             <table className="w-full text-sm text-left text-black">
 
               {/*----------------------------------------------------------------- Table header with column titles and sort icons -----------------------------------------*/}
               <thead className="text-xs font-Montserrat font-light bg-gray text-black">
                 <tr>
-                  <th className="p-4">
-                    <input type="checkbox" />
+                  <th className="p-4  mobile:sticky">
+                    <input type="checkbox"/>
                   </th>
-                  <th className="p-4">
-                    <div className="flex items-center gap-1 whitespace-nowrap">
+                  <th className="p-4  mobile:sticky">
+                    <div className="flex items-center gap-1 whitespace-nowrap ">
                       Name
                       <img src={udarrow} className="w-3 h-3" alt="sort" />
                     </div>
@@ -185,12 +182,12 @@ const ManageUser = () => {
                     className="bg-white text-sm even:bg-tabrow"
                   >
                     {/* Checkbox column */}
-                    <td className="p-4">
+                    <td className="p-4 mobile:sticky">
                       <input type="checkbox" />
                     </td>
 
                     {/* User details columns */}
-                    <td className="p-[10px]">{user.name}</td>
+                    <td className="p-[10px]  mobile:sticky">{user.name}</td>
                     <td className="p-[10px]">{user.title}</td>
                     <td className="p-[10px]">{user.email}</td>
                     <td className="p-[10px]">{user.mobile}</td>

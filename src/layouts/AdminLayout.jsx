@@ -54,7 +54,7 @@ const AdminLayout = () => {
 
                 {/* ---------------------------------------------------------------- Page Content Outlet ---------------------------------------------------------------- */}
 
-                <div className="flex-1 px-6  overflow-y-auto min-h-0 w-full flex flex-col items-center pb-4 mobile:pb-6">
+                <div className="flex-1 laptop:px-6  overflow-y-auto min-h-0 w-full flex flex-col items-center pb-4 mobile:pb-6">
                     <Outlet />
                 </div>
 

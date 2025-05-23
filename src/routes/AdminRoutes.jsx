@@ -182,7 +182,7 @@ const AdminRoutes = () => {
                   {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
                 <Route path="message-2" element={<Message2/>} />
 
-                <Route path='demo' element={<Demo />} />
+                {/* <Route path='demo' element={<Demo />} /> */}
 
                   {/* -----------------------------------------------------------------------------Message Email Select Drat------------------------------------------------- */}
                   <Route path='sel_draft' element={<MessEmailSelDraf />} />
