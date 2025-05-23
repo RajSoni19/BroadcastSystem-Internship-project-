@@ -1,4 +1,5 @@
 import React from "react";
+import { useState } from "react";
 import Logo from "../../assets/icons/logo.svg";
 import { Link } from "react-router-dom";
 import longbluearrow from "../../assets/icons/longBlueArrow.svg";
@@ -11,12 +12,11 @@ import sms from "../../assets/icons/sms.svg";
 import fax from "../../assets/icons/fax.svg";
 
 
-
 const Header = () => {
   return (
     <>
       {/* ----------------- main section -------------------- */}
-      <div className="flex w-full justify-center  py-[15px] shadow-[0px_20px_50px_0px_rgba(19,23,61,0.08)]">
+      <div className="flex w-full justify-center  py-[15px] shadow-[0px_20px_50px_0px_rgba(19,23,61,0.08)] sticky top-0 bg-white">
         <div className="w-[calc(100%-240px)] flex justify-between items-center">
           {/* ----------------- logo section -------------------- */}
           <div>
@@ -26,11 +26,21 @@ const Header = () => {
           </div>
           {/* ----------------- page navigation----------------- */}
           <div className="flex gap-[50px] font-Montserrat font-medium text-xl text-black">
-            <Link>About Us</Link>
+                  <Link className="relative group inline-block cursor-pointer">
+                    <span className="group-hover:text-blue-500 transition-colors duration-300">
+                      About Us
+                    </span>
+                    <span className="absolute left-0 -bottom-1 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"></span>
+                  </Link>
             
              <div className="relative">
 
-             <Link>Platform</Link>
+             <Link className="relative group inline-block cursor-pointer">
+                    <span className="group-hover:text-blue-500 transition-colors duration-300">
+                      Platfrom
+                    </span>
+                    <span className="absolute left-0 -bottom-1 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"></span>
+                  </Link>
 
               <div className="hidden absolute w-[1100px] bg-white flex justify-center shadow-[0px_20px_50px_0px_rgba(23,15,73,0.05)] border-[1px] rounded-[22px] border-white">
                 <div className="w-[calc(100%-80px)]  flex bg-white">
@@ -130,11 +140,21 @@ const Header = () => {
               </div>
             </div>
             
-            <Link>Pricing</Link>
+            <Link className="relative group inline-block cursor-pointer">
+                    <span className="group-hover:text-blue-500 transition-colors duration-300">
+                      Pricing
+                    </span>
+                    <span className="absolute left-0 -bottom-1 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"></span>
+                  </Link>
 
             <div className="relative">
 
-              <Link>Help Portal</Link>
+              <Link className="relative group inline-block cursor-pointer">
+                    <span className="group-hover:text-blue-500 transition-colors duration-300">
+                      Help Portal
+                    </span>
+                    <span className="absolute left-0 -bottom-1 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"></span>
+                  </Link>
 
               <div className="hidden absolute w-[783px] bg-white flex justify-center shadow-[0px_20px_50px_0px_rgba(23,15,73,0.05)] border-[1px] rounded-[22px] border-white rounded-">
                 <div className="w-[calc(100%-80px)] flex bg-white justify-center">
@@ -148,7 +168,7 @@ const Header = () => {
                             Getting Started
                           </p>
                           <div>
-                            <span className="transition-transform duration-750 group- hover:translate-x-4 ">
+                            <span className="inline-block transform transition-transform duration-400 group-hover:translate-x-6 ">
                               <img src={longbluearrow} className=""></img>
                             </span>
                           </div>
@@ -169,7 +189,7 @@ const Header = () => {
                             Get in touch with an Advisor
                           </p>
                           <div>
-                            <span className="transition-transform duration-750 group- hover:translate-x-4 ">
+                            <span className="inline-block transform transition-transform duration-400 group-hover:translate-x-6 ">
                               <img src={longbluearrow} className=""></img>
                             </span>
                           </div>
@@ -190,7 +210,7 @@ const Header = () => {
                             Frequently Asked Questions
                           </p>
                           <div>
-                            <span className="transition-transform duration-750 group- hover:translate-x-4 ">
+                            <span className="inline-block transform transition-transform duration-400 group-hover:translate-x-6 ">
                               <img src={longbluearrow} className=""></img>
                             </span>
                           </div>
@@ -208,7 +228,12 @@ const Header = () => {
               </div>
             </div>
 
-            <Link>Contact Us</Link>
+            <Link className="relative group inline-block cursor-pointer">
+                    <span className="group-hover:text-blue-500 transition-colors duration-300">
+                      Contact Us
+                    </span>
+                    <span className="absolute left-0 -bottom-1 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"></span>
+                  </Link>
             {/* ------------------------------------------effects------------------------------- */}
           </div>
           {/* ----------------- buttons ----------------- */}
