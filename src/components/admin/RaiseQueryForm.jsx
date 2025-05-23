@@ -22,68 +22,71 @@ const RaiseQueryForm = () => {
         /*--------------------Code for Form creation --------------------*/
         <Form className="space-y-[3%]">
           {/*--------------------Row 1: Name, Email, User ID--------------------*/}
-          <div className="grid grid-cols-3 gap-[3%]">
+          <div className="grid grid-cols-3 gap-[1%] font-Montserrat">
             <div className='relative'>
               {/* Name Field */}
-              <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-sm text-grey duration-300">Name<span className="text-red">*</span></label>
-              <Field placeholder="Name" name="name" className="w-full border rounded px-[3%] py-[2%]" />
+              <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-s font-normal text-grey duration-300">Name<span className="text-red">*</span></label>
+              <Field placeholder="Tiana Levin" name="name" className="bg-gray w-full text-base font-normal border-litegray border-2 rounded px-[3%] py-[2%]" />
               <ErrorMessage name="name" component="div" className="text-red text-xs " />
             </div>
 
             <div className='relative'>
               {/* Email Field */}
-              <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-sm text-gray-500 duration-300">Email<span className="text-red">*</span></label>
-              <Field placeholder="Email" name="email" type="email" className="w-full border rounded px-[3%] py-[2%]" />
+              <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-s text-grey font-normal duration-300">Email<span className="text-red">*</span></label>
+              <Field placeholder="tiana@gmail.com" name="email" type="email" className="text-base font-normal bg-gray w-full border-litegray border-2 rounded px-[3%] py-[2%]" />
               <ErrorMessage name="email" component="div" className="text-red text-xs " />
             </div>
 
             <div className='relative'>
               {/* User ID Field */}
-              <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-sm text-grey duration-300">User ID<span className="text-red">*</span></label>
-              <Field placeholder="UserId" name="userId" className="w-full border rounded px-[3%] py-[2%]" />
+              <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-s font-normal text-grey duration-300">User ID<span className="text-red">*</span></label>
+              <Field placeholder="1234" name="userId" className="text-base font-normal bg-gray w-full border rounded px-[3%] py-[2%]" />
               <ErrorMessage name="userId" component="div" className="text-red text-xs " />
             </div>
           </div>
 
           {/*--------------------Row 2: Problem Type, Priority, Subject--------------------*/}
-          <div className="grid grid-cols-3 gap-[3%]">
+          <div className="grid grid-cols-3 gap-[1%]">
             <div className='relative'>
               {/* Problem Type Field */}
-              <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-sm text-gray-500 duration-300">Problem Type<span className="text-red">*</span></label>
-              <Field as="select" name="problemType" className="w-full border rounded px-[3%] py-[2%]">
-                <option value="">Select</option>
-                <option value="type1">Type 1</option>
-                <option value="type2">Type 2</option>
+              <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-s font-normal text-grey duration-300">Problem Type<span className="text-red">*</span></label>
+              <Field as="select" name="problemType" className="text-base font-normal w-full  border-litegray border-2 rounded px-[3%] py-[2.5%]">
+                <option value=""></option>
+                <option value="">General Question</option>
+                <option value="">Login Issue</option>
+                <option value="type2">Bug Report</option>
+                <option value="type2">My Account</option>
+                <option value="type2">Payment Issue</option>
               </Field>
               <ErrorMessage name="problemType" component="div" className="text-red text-xs " />
             </div>
 
             <div className='relative'>
               {/* Priority Field */}
-              <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-sm text-grey duration-300">Priority<span className="text-red">*</span></label>
-              <Field as="select" name="priority" className="w-full border rounded px-[3%] py-[2%]">
-                <option value="">Select</option>
-                <option value="low">Low</option>
-                <option value="medium">Medium</option>
-                <option value="high">High</option>
+              <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-s font-normal text-grey duration-300">Priority<span className="text-red">*</span></label>
+              <Field as="select" name="priority" className="text-base font-normal w-full border-litegray border-2 rounded px-[3%] py-[2.5%]">
+                <option value=""></option>
+                <option value="high">High Priority</option>
+                <option value="medium">Medium Priority</option>
+                <option value="low">Low Priority</option>
+                <option value="">General Priority</option>
               </Field>
-              <ErrorMessage name="priority" component="div" className="text-red- text-xs" />
+              <ErrorMessage name="priority" component="div" className="text-red text-xs" />
             </div>
 
             <div className="relative">
               {/* Subject Field */}
-              <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-sm text-grey duration-300">Subject<span className="text-red">*</span></label>
-              <Field placeholder="Subject" name="subject" className="w-full border rounded px-[3%] py-[2%]" />
+            
+              <Field placeholder="subject" name="subject" className="text-base font-normal w-full border-litegray border-2 rounded px-[3%] py-[2%]" />
               <ErrorMessage name="subject" component="div" className="text-red text-xs" />
             </div>
           </div>
 
           {/*--------------------Row 3: Description and File Upload--------------------*/}
-          <div className="grid grid-cols-2 gap-[2%]">
+          <div className="grid grid-cols-2 gap-[1.5%]">
             <div className='relative'>
               {/* Description Field */}
-              <label className=" absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-sm text-grey duration-300">Describe The Problem<span className="text-red">*</span></label>
-              <Field placeholder="Describe The Problem" as="textarea" name="description" rows={6} className="w-full border rounded px-[3%] py-[2%]" />
+              <Field placeholder="Describe The Problem" as="textarea" name="description" rows={6} className="text-base font-normal w-full border-litegray border-2 rounded px-[3%] py-[2%]" />
               <ErrorMessage name="description" component="div" className="text-red text-xs" />
             </div>
 
@@ -96,14 +99,14 @@ const RaiseQueryForm = () => {
                 }
               }} />
               <img src={upload} alt="" />
-              <span className="block text-xs mb-[1%]">jpg, .png, .bmp, .gif, .doc, .docx, .xls, .xlsx, .csv, .zip, .txt, .pdf, .mp3, .mp4</span>
-              <span className="font-bold">Drag & Drop or <span className="text-blue cursor-pointer">Browse</span></span>
+              <span className="block text-base font-normal mb-[1%] mt-[1.5%]">jpg, .png, .bmp, .gif, .doc, .docx, .xls, .xlsx, .csv, .zip, .txt, .pdf, .mp3, .mp4</span>
+              <span className="font-ml text-xl text-black ">Drag & Drop or <span className="text-blue font-ml text-xl cursor-pointer">Browse</span></span>
             </div>
           </div>
 
           {/*--------------------Submit Button--------------------*/}
-          <div className="flex justify-center mt-[4%]">
-            <button type="submit" className="bg-blue text-white px-[5%] py-[1%] rounded-lg font-medium hover:bg-blue transition-all min-w-[140px] text-base shadow">Submit</button>
+          <div className="flex justify-center mt-[1%]  mb-[5%]">
+            <button type="submit" className="bg-blue text-white  h-[50px] rounded-lg font-bold text-lg hover:bg-blue transition-all w-[149px]  shadow">Submit</button>
           </div>
         </Form>
       )}
