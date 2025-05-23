@@ -4,6 +4,7 @@ import ContactUsAddress from "../../components/admin/contact_us/ContactUsAddress
 import Map from "../../assets/images/Map.png";
 import LocationIcon from "../../assets/icons/location.svg";
 
+
 const ContactUs = () => {
   return (
     <>
@@ -11,9 +12,9 @@ const ContactUs = () => {
 
         {/*--------------------------Main White Page Container
         ---------------------------*/}
-        <div className="bg-white shadow-xl rounded-lg overflow-hidden w-full max-w-[95%] mx-auto">
+        <div className="bg-white shadow-xl rounded-lg overflow-hidden mobile:w-screen laptop:w-full  mx-auto">
           <div className="w-full p-10">
-            <div className="flex flex-col md:flex-row w-full border-gray-400 justify-center items-start gap-6">
+            <div className="flex mobile:flex-col tablet:flex-col laptop:flex-row w-full border-gray-400 justify-center items-start gap-6">
               {/*-----------------------------------Form Container-----------------------------------*/}
               <div className="w-full">
                 {/*-----------------------------------Form-----------------------------------*/}
@@ -22,13 +23,13 @@ const ContactUs = () => {
 
               {/*-----------------------------------Right image section-----------------------------------*/}
 
-              <div className="relative w-full md:w-1/2 flex justify-center items-center min-h-[300px] md:min-h-0">
-                <div className="absolute top-[-4%] right-[-3%] w-[50%] h-[50%] bg-gradient-to-br from-[#00DCF0] to-[#3221A1] z-0"></div>
-                <div className="relative w-full h-full p-4 z-10">
+              <div className="relative w-full py-6 flex justify-center items-center ">
+                <div className="absolute top-[-0.1%] right-[-3%] w-[50%] h-[50%] bg-gradient-to-br from-[#00DCF0] to-[#3221A1] z-0"></div>
+                <div className=" w-full h-full z-10">
                   <img
                     src={Map}
                     alt="Contact Us Map"
-                    className="w-full h-auto object-cover"
+                    className="w-full  object-cover"
                   />
                 </div>
               </div>
@@ -36,7 +37,7 @@ const ContactUs = () => {
 
             {/*-----------------------------------Bottom Address section-----------------------------------*/}
 
-            <div className="flex flex-col md:flex-row justify-around items-start mt-[2%] gap-6 w-full">
+            <div className="flex mobile:flex-col tablet:flex-col laptop:flex-row  items-start mt-[2%] gap-6 w-full">
               <ContactUsAddress
                 img={LocationIcon}
                 title="Param Consulting Services Inc. (USA) - Headquarters"

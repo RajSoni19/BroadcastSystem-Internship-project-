@@ -5,65 +5,8 @@ import greatarr from "../../../assets/icons/leftarr.svg";
 import EntitySearch from "../../../components/admin/EntitySearch";
 import TitleWithBackButton from "../../../components/common/TitleWithBackButton";
 import Pagination from "../../../components/common/Pagination";
+import { BillingPaymentHistoryData } from "../../../data/BillingData";
 
-const data = [
-  {
-    userId: "0158",
-    date: "2023-01-30",
-    amount: "$30.00",
-    status: { label: "Approved", color: "bg-green-500" },
-    type: "Recharge",
-  },
-  {
-    userId: "0156",
-    date: "2023-01-14",
-    amount: "$20.00",
-    status: { label: "Approved", color: "bg-green-500" },
-    type: "Recurring",
-  },
-  {
-    userId: "4895",
-    date: "2022-02-15",
-    amount: "$50.00",
-    status: { label: "Declined", color: "bg-[#FF8986]" },
-    type: "Recurring",
-  },
-  {
-    userId: "3658",
-    date: "2022-03-22",
-    amount: "$100.00",
-    status: { label: "Approved", color: "bg-green-500" },
-    type: "Recurring",
-  },
-  {
-    userId: "4589",
-    date: "2022-04-20",
-    amount: "$60.00",
-    status: { label: "Declined", color: "bg-[#FF8986]" },
-    type: "Recharge",
-  },
-  {
-    userId: "0364",
-    date: "2022-05-20",
-    amount: "$55.00",
-    status: { label: "Approved", color: "bg-green-500" },
-    type: "Recharge",
-  },
-  {
-    userId: "7895",
-    date: "2022-06-26",
-    amount: "$40.50",
-    status: { label: "Approved", color: "bg-green-500" },
-    type: "Recurring",
-  },
-  {
-    userId: "1365",
-    date: "2022-07-30",
-    amount: "$80.00",
-    status: { label: "Approved", color: "bg-green-500" },
-    type: "Recharge",
-  },
-];
 
 const BillingPaymentHistory = () => {
   return (
@@ -141,7 +84,7 @@ const BillingPaymentHistory = () => {
             </thead>
             {/*----------------------Table Body----------------------*/}
             <tbody>
-              {data.map((item, index) => (
+              {BillingPaymentHistoryData?.map((item, index) => (
                 <tr key={index} className="even:bg-tabrow hover:bg-gray-300 text-lg text-black-500">
                   <td className="p-4">{item.userId}</td>
                   <td className="p-4">{item.date}</td>

@@ -1,5 +1,5 @@
 import React from "react";
-import Chaticon from "../../../assets/icons/Chaticon.svg";
+import Chaticon from "../../../assets/icons/Chat.svg";
 import Infoicon from "../../../assets/icons/Infoicon.svg";
 import Whatsappicon from "../../../assets/icons/Whatsappicon.svg";
 import Mailicon from "../../../assets/icons/mailicon.svg";
@@ -25,7 +25,7 @@ const BillingPricing = () => {
 
             
             {/*----------------------Container1 Header----------------------*/}
-            <div className="flex gap-12 ">
+            <div className="flex gap-3 ">
               <div>
                 <img src={Chaticon} className=""></img>
               </div>

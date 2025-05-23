@@ -30,6 +30,7 @@
     --color-hoverblue: #CCECFE;
     --color-dgrey: #5E5E5E;
     --color-reddot: #FF5F00;
+    --color-litegreendot: #BCE372;
     --color-greendot: #2FA860;
     --color-graydot: #767676;
     --color-bluedot: #2464E4;
@@ -40,7 +41,7 @@
 
     /* ---------------------------------------------------------------- Custom Font Sizes ---------------------------------------------------------------- */
 
-    --text-xxs: 8px
+    --text-xxs: 8px;
     --text-xs: 12px;
     --text-s: 13px;
     --text-sm: 14px;
@@ -95,7 +96,10 @@
     --breakpoint-320: 320px;
     --breakpoint-tablet:640px;
     --breakpoint-700: 700px;
+    --breakpoint-875:875px;
+    --breakpoint-878:878px;
     --breakpoint-laptop:1024px;
+    --breakpoint-1275:1275px;
     --breakpoint-desktop:1280px;
     --breakpoint-lgscreen: 1920px;
     --breakpoint-1500:1500px;
@@ -104,6 +108,8 @@
     --breakpoint-1320: 1320px;
     --breakpoint-1562: 1562px;
     --breakpoint-1500: 1500px;
+    --breakpoint-1690: 1690px;
+    --breakpoint--1700: 1700px;
     --breakpoint-1920: 1920px;
     
     /*-----------------------------------------------------------------Pagination-------------------------------------------------------------------------------------*/

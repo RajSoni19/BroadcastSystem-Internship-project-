@@ -1,44 +1,7 @@
+//---------------------------------------ALL IMPORTS---------------------------------------------
 import React from "react";
 import udarrow from "../../../assets/icons/updown.svg";
-
-const data = [
-  {
-    date: "2023-01-30",
-    messageType: "SMS",
-    contactCategory: "Department",
-    name: "Gretchen Saris",
-  },
-  {
-    date: "2023-01-14",
-    messageType: "Email",
-    contactCategory: "Broadcast List",
-    name: "Lydia Curtis",
-  },
-  {
-    date: "2022-02-15",
-    messageType: "WhatsApp",
-    contactCategory: "Direct Message",
-    name: "Cheyenne Geidt",
-  },
-  {
-    date: "2022-03-22",
-    messageType: "SMS",
-    contactCategory: "All",
-    name: "Jordyn Rhiel Madsen",
-  },
-  {
-    date: "2022-02-15",
-    messageType: "WhatsApp",
-    contactCategory: "Direct Message",
-    name: "Cheyenne Geidt",
-  },
-  {
-    date: "2022-02-15",
-    messageType: "WhatsApp",
-    contactCategory: "Direct Message",
-    name: "Cheyenne Geidt",
-  },
-];
+import { activityData } from "../../../data/HomeDashboardData";
 
 const HomePageActivityTable = () => {
   return (
@@ -51,7 +14,7 @@ const HomePageActivityTable = () => {
             <tr>
               {/*-------------------------------------------------------All Columns---------------------------------------*/}
 
-              <th className="px-4 py-2  ">
+              <th className="px-4 py-2 mobile:sticky left-0 z-2 ">
                 Date
                 <img
                   src={udarrow}
@@ -90,10 +53,13 @@ const HomePageActivityTable = () => {
           </thead>
           {/*-------------------------------------------------------Table Body---------------------------------------*/}
           <tbody className="font-Montserrat">
-            {data.map((item, index) => (
-              <tr key={index} className="even:bg-tabrow text-[clamp(16px,2.5vw,18px)] text-black-500">
+            {activityData?.map((item, index) => (
+              <tr
+                key={index}
+                className="even:bg-tabrow text-[clamp(16px,2.5vw,18px)] text-black-500"
+              >
                 {/*-------------------------------------------------------Rows---------------------------------------*/}
-                <td className="p-4">{item.date}</td>
+                <td className="p-4 mobile:sticky left-0 z-2">{item.date}</td>
                 <td className="p-4">{item.messageType}</td>
                 <td className="p-4">{item.contactCategory}</td>
                 <td className="p-4">{item.name}</td>

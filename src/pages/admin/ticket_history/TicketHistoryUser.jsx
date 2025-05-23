@@ -10,58 +10,12 @@ import greatarr from "../../../assets/icons/leftarr.svg";
 import ThreeDot from "../../../assets/icons/threedots.svg";
 import Filter from "../../../components/common/FilterStatusAndSubmitted";
 import Pagination from "../../../components/common/Pagination";
+import { TicketHistoryUserData } from "../../../data/TicketHistoryData";
 
 {
   /*-----------------------Table Data-----------------------*/
 }
 
-const data = [
-  {
-    ticketId: "001",
-    problemType: "Login Issue",
-    priority: "High",
-    subject: "Billing and Pricing",
-    status: { label: "New", color: "bg-reddot" },
-    submitted: "2023-03-20 10:20 AM",
-    lastUpdate: "2023-03-23 12:30 PM",
-  },
-  {
-    ticketId: "002",
-    problemType: "Bug Report",
-    priority: "Low",
-    subject: "WhatsApp Media Template",
-    status: { label: "Open", color: "bg-greendot" },
-    submitted: "2023-03-20 10:20 AM",
-    lastUpdate: "2023-03-23 12:30 PM",
-  },
-  {
-    ticketId: "003",
-    problemType: "My Account",
-    priority: "Medium",
-    subject: "Official Business",
-    status: { label: "In-Progress", color: "bg-bluedot" },
-    submitted: "2023-03-20 10:20 AM",
-    lastUpdate: "2023-03-23 01:30 PM",
-  },
-  {
-    ticketId: "004",
-    problemType: "Payment Issue",
-    priority: "Low",
-    subject: "WhatsApp Template",
-    status: { label: "Pending", color: "bg-orangedot" },
-    submitted: "2023-03-20 10:20 AM",
-    lastUpdate: "2023-03-23 03:30 PM",
-  },
-  {
-    ticketId: "0045",
-    problemType: "Login Issue",
-    priority: "General",
-    subject: "WhatsApp Template",
-    status: { label: "Closed", color: "bg-graydot" },
-    submitted: "2023-03-20 10:20 AM",
-    lastUpdate: "2023-03-23 04:00 PM",
-  },
-];
 
 const TicketHistoryUser = () => {
   {
@@ -164,7 +118,7 @@ const TicketHistoryUser = () => {
               </thead>
               {/*----------------------Table Body----------------------*/}
               <tbody className="font-Montserrat">
-                {data.map((item, index) => (
+                {TicketHistoryUserData?.map((item, index) => (
                   <tr
                     key={index}
                     className="even:bg-tabrow hover:bg-gray-300 text-lg text-black-500"
