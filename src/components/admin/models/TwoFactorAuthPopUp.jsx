@@ -1,5 +1,5 @@
 import React from 'react';
-import Infoicon from '../../../assets/icons/Infoicon.svg';
+import Infoicon2 from '../../../assets/icons/Infoicon2.svg';
 
 
 const TwoFactorAuthPopUp = ({onClose}) => {
@@ -13,7 +13,7 @@ const TwoFactorAuthPopUp = ({onClose}) => {
           <div className='flex items-start gap-4 mb-[-80%]'> 
              {/*------------------------------Info image----------------------------*/}
 
-            <img src={Infoicon} className='w-8 h-8 '></img>
+            <img src={Infoicon2} className='w-8 h-8 '></img>
 
             <div className='flex flex-col gap-2'>
               <div className='font-Montserrat text-xl font-medium text-tertiary'>Information</div>

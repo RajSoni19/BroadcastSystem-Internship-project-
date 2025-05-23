@@ -5,6 +5,7 @@ import department from '../../assets/images/department.png'
 import broadcast from '../../assets/images/broadcast.png'
 import message from '../../assets/images/direct_msg.png'
 import all from '../../assets/images/all_sms.png'
+import { Link } from 'react-router-dom'
 
 // {/*----------- Message2 page: UI for selecting message recipients (Department, Broadcast, Direct, All) -------------*/}
 const Message2 = () => {
@@ -39,8 +40,12 @@ const Message2 = () => {
           </div>
           {/*----------- Navigation buttons: Previous and Next -------------*/}
           <div className='flex justify-end-safe mt-13 gap-4 mb-8'>
+            <Link to="/admin/message-1">
             <button className="text-blue border-blue border-2  px-10 py-2">Previous </button>
+            </Link>
+            <Link to='/admin/mess_email'>
             <button className='text-white bg-blue  px-10 py-2'>Next</button>
+            </Link>
           </div>
         </div>
       </div>

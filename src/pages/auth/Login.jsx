@@ -7,6 +7,7 @@ import { LoginInitialValues } from '../../Formik/initialValues/Auth.initialvalue
 import closeEye from "../../assets/icons/closeEye.svg";
 import openEye from "../../assets/icons/openEye.svg";
 import { useLoginMutation } from '../../services/apiQueries/authApiQueries';
+import { Link } from 'react-router-dom';
 
 const Login = () => {
 
@@ -93,13 +94,14 @@ const Login = () => {
 
         <p className="text-center font-medium text-base text-white mt-8">
           Don’t have an account?{' '}
-          <a href="#" className="font-semibold hover:underline">
+          <Link to={"/auth/signup"} className="font-semibold hover:underline">
             Sign Up
-          </a>
+          </Link>
         </p>
       </div>
     </div>
   );
+  2001
 };
 
 export default Login;

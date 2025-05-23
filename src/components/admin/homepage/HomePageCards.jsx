@@ -1,18 +1,24 @@
-import React from 'react';
+import React from "react";
+import playicon from "../../../assets/icons/playicon.svg"
 
 export const HomePageCards = ({ imageSrc, title, description }) => {
   return (
-    <li className='w-65 h-85 bg-white rounded-[10px] border-cardborder border-1'>
-      <div>
-        <div>
-          <img src={imageSrc} alt={title} />
-        </div>
-        <div className='font-Montserrat p-2 py-4'>
-          <p className='text-lg font-medium'>{title}</p>
-          <p className='text-base text-graydot'>{description}</p>
-        </div>
-      </div>
-    </li>
+    <>
+      <ul className="gap-6 mb-6">
+        <li className="w-65  bg-white rounded-[10px] border-cardborder border-1">
+            <div className="w-full flex justify-center relative">
+              <img src={imageSrc} alt={title} />
+              <div className="absolute top-[40%] cursor-pointer">
+                <img src={playicon}></img>
+              </div>
+            </div>
+            <div className="font-Montserrat px-4 py-6">
+              <p className="text-[clamp(16px,2.5vw,18px)] font-medium">{title}</p>
+              <p className="text-sm text-graydot">{description}</p>
+            </div>
+        </li>
+      </ul>
+    </>
   );
 };
 

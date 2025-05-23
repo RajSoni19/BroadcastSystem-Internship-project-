@@ -1,13 +1,21 @@
-import React from "react";
+import React, { useState } from 'react';
 import Dropdown from "../../admin/Dropdown";
 import Card from "./Card";
 import CardGrid from "./CardGrid";
 import Pagination from "../../common/Pagination";
 import add from "../../../assets/icons/add.svg";
+import AddEmailTempletesPopup from "../popupbuttons/AddEmailTemplatesPopup";
+import AddCategoryPop from '../popupbuttons/AddCategoryPopup';
+
 
 const TemplatesEmail = () => {
+   const [isModalOpen, setIsModalOpen] = useState(false);
+   const [showPopup, setShowPopup] = useState(false);
   return (
 
+<>
+    {showPopup && <AddCategoryPop onClose={() => setShowPopup(false)} />}
+    {isModalOpen && <AddEmailTempletesPopup onClose={() => setIsModalOpen(false)} />}
     <div className="h-full w-full font-Montserrat">
        {/* -------------------------------Main Header-------------------------------- */}
       <div className="pt-6 pb-4 font-medium text-2xl">Templates</div>
@@ -29,15 +37,21 @@ const TemplatesEmail = () => {
           </div>
           {/* ------------------------------------------------Two Buttons------------------------------------------------ */}
           <div className="gap-5 w-[60%] h-full flex justify-end mt-6">
-            <button className="flex items-center gap-3 bg-tertiary w-45 h-10 text-white font-bold text-base rounded px-3">
+            <button className="flex items-center gap-3 bg-tertiary w-45 h-10 text-white font-bold text-base rounded px-3"onClick={() => setShowPopup(true)} >
               <img src={add} alt="Add" className="h-5 w-5" />
               <span>Add Category</span>
             </button>
+           
+             
 
-            <button className="flex items-center gap-3 bg-tertiary w-45 h-10 text-white font-bold text-base rounded px-3">
+            <button className="flex items-center gap-3 bg-tertiary w-45 h-10 text-white font-bold text-base rounded px-3"onClick={() => setIsModalOpen(true)} >
               <img src={add} alt="Add" className="h-5 w-5" />
               <span>Add Template</span>
+              
             </button>
+            
+
+ 
           </div>
         </div>
 
@@ -51,7 +65,11 @@ const TemplatesEmail = () => {
         </div>
       </div>
     </div>
+</>
   );
 }
 
 export default TemplatesEmail;
+
+
+// {showPopup && <AddCategoryPop onClose={() => setShowPopup(false)} />}

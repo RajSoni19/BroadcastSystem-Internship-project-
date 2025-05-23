@@ -35,6 +35,8 @@
     --color-bluedot: #2464E4;
     --color-orangedot: #FFC700;
     --color-cardborder: #E0E0E0;
+    --color-midblue:#CCECFE;
+    --color-popborder: #DEDBE1;
 
     /* ---------------------------------------------------------------- Custom Font Sizes ---------------------------------------------------------------- */
 
@@ -47,6 +49,7 @@
     --font-size-2xl: 24px;
     --font-size-3xl: 30px;
     --text-40: 40px;
+    --font-size-header: 32px;
     --font-size-4xl: 36px;
     --font-size-5xl: 48px;
     --font-size-6xl: 60px;
@@ -54,6 +57,7 @@
     /* ---------------------------------------------------------------- Custom Font Families ---------------------------------------------------------------- */
 
     --font-Montserrat: Montserrat;
+
     /* ---------------------------------------------------------------- Custom Font Weights ---------------------------------------------------------------- */
 
     --font-weight-light: 300;
@@ -61,7 +65,7 @@
     --font-weight-medium: 500;
     --font-weight-ml: 600;
     --font-weight-bold: 700;
-    --font-weight-extrabold:800;
+    --font-weight-extrabold: 800;
     --font-weight-black: 900;
     --font-weight-semibold: 600;
 
@@ -69,7 +73,6 @@
 
     --gap-16: 16px;
     --gap-12: 12px;
-    /* --gap-5: 5px; */
     --gap-normal: 20px;
     --gap-5: 5px;
     --gap-22px: 22px;
@@ -77,16 +80,19 @@
     --gap-40px: 40px;
     --gap-50px: 50px;
 
-    /* ------------------------------------------------------------------Custom Border Radius Values--------------------------------------------------------- */
     /* ---------------------------------------------------------Custom Border Radius Values--------------------------------------------------------- */
     --rounded-s: 5px;
 
 
-    /* --breakpoint-mobile:0px; */
+    --breakpoint-mobile:0px;
     --breakpoint-tablet:640px;
     --breakpoint-laptop:1024px;
     --breakpoint-desktop:1280px;
+    --breakpoint-lgscreen: 1920px;
     --breakpoint-test:800px;
+    --breakpoint-1500:1500px;
+    --breakpoint-426:426px;
+    --breakpoint-1200:1200px;
     /*-----------------------------------------------------------------Pagination-------------------------------------------------------------------------------------*/
 
     --gap-20: 20px;
@@ -94,9 +100,11 @@
 
 
 }
+
 .clip-chevron {
     clip-path: polygon(0 0, 100% 50%, 0 100%);
 }
+
 .arrow-pointer-first-three {
     margin-left: auto;
     /* width: 493px; */
@@ -124,17 +132,20 @@
     border-color: transparent transparent transparent #456AB3;
     filter: drop-shadow(1px 0 0 #456AB3) drop-shadow(0 .5px 0 #456AB3);
 }
+
 .tabLayout {
     display: flex;
     justify-content: center;
     margin-top: 40px;
     padding: 40px 24px 0px 24px;
 }
+
 .backAndDeleteButton {
     margin-top: 48px;
     margin-left: 17px;
     margin-bottom: 135px;
 }
+
 .arrow-pointer-second-three {
     margin-left: 15px;
     /* width: 493px; */
@@ -148,6 +159,7 @@
     min-height: 50px;
     border-radius: 5px;
 }
+
 .arrow-pointer-second-three:before {
     border-radius: 3px;
     content: '';
@@ -162,6 +174,7 @@
     border-color: transparent transparent transparent white;
     filter: drop-shadow(1px 0 0 #456AB3) drop-shadow(0 .5px 0 #456AB3);
 }
+
 .PrimaryTextSecondThree {
     color: white;
     font-family: Montserrat;
@@ -170,6 +183,7 @@
     margin-left: 24px;
     margin-top: 3px;
 }
+
 .afterElementSix:after {
     border-radius: 3px;
     content: '';
@@ -185,6 +199,7 @@
     border-color: transparent transparent transparent #456AB3;
     filter: drop-shadow(1px 0 0 #456AB3) drop-shadow(0 .5px 0 #456AB3);
 }
+
 .arrow-pointer-second-three {
     margin-left: 15px;
     /* width: 493px; */
@@ -198,6 +213,7 @@
     min-height: 50px;
     border-radius: 5px;
 }
+
 .arrow-pointer-third-three {
     margin-left: 15px;
     margin-right: auto;
@@ -227,4 +243,17 @@
     border-width: 28px 0 26px 16px;
     border-color: transparent transparent transparent white;
     filter: drop-shadow(1px 0 0 #456AB3) drop-shadow(0 .5px 0 #456AB3);
+}
+
+.graphImage {
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.topTextReceived label {
+    display: block;
+    text-align: center;
+    font-weight: bold;
+    margin: 15px 0 10px;
 }

@@ -5,3 +5,16 @@ export const LoginInitialValues = {
     password: '',
     remember_me: false,
 };
+
+export const UserInitialValues = {
+    role: "",
+    org_account_id: "",
+    org_name: "",
+    first_name: "",
+    last_name: "",
+    mobile: "",
+    email: "",
+    job_title: "",
+    password: "",
+    confirm_password: "",
+}

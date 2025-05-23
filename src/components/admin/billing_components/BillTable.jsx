@@ -11,7 +11,7 @@ const BillTable = () => {
 
   const modalRef = useRef(null);
 
-  // ---------------------------------Close modal on outside click-------------------------------------
+  // ---------------------------------Close modal on outside click (Popup)-------------------------------------
   useEffect(() => {
     const handleClickOutside = (event) => {
       if (modalRef.current && !modalRef.current.contains(event.target)) {
@@ -26,7 +26,7 @@ const BillTable = () => {
   return (
       <div className="rounded-b-lg bg-white text-sm text-black overflow-hidden mt-8 font-Montserrat">
       {/* ----------------------------------------------------Table Header---------------------------------------- */}
-      <div className="grid grid-cols-4 bg-[#F5F5F5] px-4 py-3 font-semibold border-y border-gray-100 items-center">
+      <div className="grid grid-cols-4 bg-white px-4 py-3 font-semibold border-y border-gray-100 items-center">
         <div className="font-Montserrat font-medium">Services</div>
         <div className="font-Montserrat font-medium">Units</div>
         <div className="font-Montserrat font-medium">Quantity</div>
@@ -48,8 +48,7 @@ const BillTable = () => {
           Recurring Charges
           <img src={VectorIcon} alt="info" className="h-5 w-5 object-contain" />
         </div>
-        <div></div>
-        <div></div>
+        
         <div className="text-right font-Montserrat text-xl font-normal">$10.00</div>
       </div>
 

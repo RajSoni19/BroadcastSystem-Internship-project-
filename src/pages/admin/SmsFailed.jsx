@@ -1,43 +1,44 @@
 import React, { useState } from 'react';
 import EntitySearch from '../../components/admin/EntitySearch';
-import arrow from '../../assets/icons/Vector.svg';
+import arrow from '../../assets/icons/back.svg';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import dot from '../../assets/icons/threedots.svg';
-import Dropdown from'../../components/admin/Dropdown.jsx'
+import Dropdown from '../../components/admin/Dropdown.jsx'
 import exportIcon from '../../assets/icons/Export.svg';
+import ExportExcelPopupSent from '../../components/admin/models/ExportExcelPopupSent.jsx';
 
 // {/*-----------Array of objects for users in the failed SMS table-------------*/}
 const users = [
     {
         Name: 'Charlie Herwitz',
-        To: {label:'+11234567890',textColor:'text-red'},
+        To: { label: '+11234567890', textColor: 'text-red' },
         Whom: 'All',
-        Message:'Hello, draft message draft' ,
+        Message: 'Hello, draft message draft',
         Error_code: '21211',
         DateTime: 'Nov. 2, 2022, 4:45 pm',
         Status: { label: 'Failed', color: 'bg-red', textColor: 'text-grey' },
     },
     {
         Name: 'Marley Dorwart',
-         To: {label:'+11234567890',textColor:'text-black'},
+        To: { label: '+11234567890', textColor: 'text-black' },
         Whom: 'All',
-        Message:'Hello, draft message draft',
+        Message: 'Hello, draft message draft',
         Error_code: '14529',
         DateTime: 'Nov. 2, 2022, 4:45 pm',
-         Status: { label: 'Failed', color: 'bg-red', textColor: 'text-grey' },
+        Status: { label: 'Failed', color: 'bg-red', textColor: 'text-grey' },
     },
 ];
 
 // {/*-----------Main component for the SMS Failed page-------------*/}
 const SmsFailed = () => {
-   
-  return (
-   <div className="w-full bg-gray p-6 font-[Montserrat]">
+    const [showPopup, setShowPopup] = useState(false);
+    return (
+        <div className="w-full bg-gray p-6 font-[Montserrat]">
             {/*-----------Header with title and back button-------------*/}
             <div className="flex items-center justify-between mb-4">
-                <h2 className="text-xl font-semibold text-black">Sms Sent</h2>
+                <h2 className="text-xl font-semibold text-black">Sms Failed</h2>
                 <div className="flex items-center gap-2 cursor-pointer text-grey-700">
                     <img src={arrow} alt="Back" />
                     <p className="text-sm font-medium">Back</p>
@@ -45,17 +46,21 @@ const SmsFailed = () => {
             </div>
 
             {/*-----------White content container with shadow and rounded corners-------------*/}
-       <div className="bg-white rounded-xl shadow-md w-full p-6">
+            <div className="bg-white rounded-xl shadow-md w-full p-6">
                 {/*-----------Dropdown and Export Excel button row-------------*/}
                 <div className="flex items-center justify-between mb-4 ">
                     <Dropdown label="Whom to Send " />
-                    <div className=' text-primary border-1 p-2 bg-'><button className='flex px-0.5'><img  className="px-2"src={exportIcon}  alt="" />Export Excel</button></div>
+                    <button onClick={() => setShowPopup(true)}
+                        className="flex items-center gap-2 border border-blue text-blue text-sm px-4 py-2 rounded-md font-medium cursor-pointer">
+                        <img src={exportIcon} alt="export" className="w-4 h-4" />
+                        Export Excel
+                    </button>
                 </div>
 
                 {/*-----------Entity search dropdown and search bar-------------*/}
                 <div className='mt-9 '>
-                <EntitySearch />
-                 </div>
+                    <EntitySearch />
+                </div>
 
                 {/*-----------Table displaying failed SMS data-------------*/}
                 <div className=" relative flex flex-col w-full h-auto overflow-auto mt-4">
@@ -89,7 +94,7 @@ const SmsFailed = () => {
                                 </th>
                                 <th className="p-4">
                                     <div className="flex items-center gap-1">
-                                       Error Code
+                                        Error Code
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>
                                 </th>
@@ -105,7 +110,7 @@ const SmsFailed = () => {
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>
                                 </th>
-                               <th className='p-4'></th>
+                                <th className='p-4'></th>
                             </tr>
                         </thead>
                         <tbody>
@@ -164,8 +169,9 @@ const SmsFailed = () => {
                     </div>
                 </div>
             </div>
+            {showPopup && <ExportExcelPopupSent onClose={() => setShowPopup(false)} />}
         </div>
-  )
+    )
 }
 
 // {/*-----------Export the SmsFailed component as default-------------*/}
