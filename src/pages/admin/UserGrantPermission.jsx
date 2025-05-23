@@ -1,6 +1,6 @@
 import React from 'react'
 //----------------------------------------------------------------- Importing icons and components -----------------------------------------
-import arrow from '../../assets/icons/Vector.svg';
+import arrow from '../../assets/icons/back.svg';
 import EntitySearch from '../../components/admin/EntitySearch';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';

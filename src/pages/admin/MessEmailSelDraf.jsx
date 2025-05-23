@@ -1,6 +1,6 @@
 import React from 'react'
 import MessageHeaderFlow from '../../components/admin/messages/MessageHeaderFlow'
-import arrow from '../../assets/icons/Vector.svg';
+import arrow from '../../assets/icons/back.svg';
 import EntitySearch from '../../components/admin/EntitySearch';
 import Pagination from '../../components/common/Pagination';
 import udarrow from '../../assets/icons/updown.svg';
