@@ -25,7 +25,6 @@ const AddEmailTempletesPopup = ({ onClose = () => {} }) => {
   };
 
   const modalRef = useRef(null);
-
   useEffect(() => {
     const handleClickOutside = (event) => {
       if (modalRef.current && !modalRef.current.contains(event.target)) {
@@ -71,9 +70,9 @@ const AddEmailTempletesPopup = ({ onClose = () => {} }) => {
               Template Category
             </legend>
 
-            {/*----------------------------------------------- Dropdown Button--------------------------------------------- */}
+           
 
-            {/* ----------------------------------------Dropdown Content---------------------------------------------- */}
+            {/* ----------------------------------Dropdown Button and Content--------------------------------- */}
             <div
               onClick={() => setShowDropdown((prev) => !prev)}
               className=" flex justify-between text-grey-font border-grey-font"

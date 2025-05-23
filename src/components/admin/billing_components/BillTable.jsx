@@ -24,7 +24,7 @@ const BillTable = () => {
     };
   }, []);
   return (
-      <div className="rounded-b-lg bg-white text-sm text-black overflow-hidden mt-8 font-Montserrat">
+    <div className="rounded-b-lg bg-white text-sm text-black overflow-hidden mt-8 font-Montserrat">
       {/* ----------------------------------------------------Table Header---------------------------------------- */}
       <div className="grid grid-cols-4 bg-white px-4 py-3 font-semibold border-y border-gray-100 items-center">
         <div className="font-Montserrat font-medium">Services</div>
@@ -35,8 +35,12 @@ const BillTable = () => {
 
       {/* ---------------------------------------All Services Total------------------------------------------- */}
       <div className="flex px-5 py-6 font-bold border-y border-gray-100 items-center w-full justify-between">
-        <div className="font-Montserrat text-xl font-semibold">All Services Total</div>
-        <div className="text-right font-Montserrat text-xl font-semibold">$123.00</div>
+        <div className="font-Montserrat text-xl font-semibold">
+          All Services Total
+        </div>
+        <div className="text-right font-Montserrat text-xl font-semibold">
+          $123.00
+        </div>
       </div>
 
       {/* -------------------------------Recurring Charges---------------------------------------- */}
@@ -48,8 +52,10 @@ const BillTable = () => {
           Recurring Charges
           <img src={VectorIcon} alt="info" className="h-5 w-5 object-contain" />
         </div>
-        
-        <div className="text-right font-Montserrat text-xl font-normal">$10.00</div>
+
+        <div className="text-right font-Montserrat text-xl font-normal">
+          $10.00
+        </div>
       </div>
 
       {/* -----------------------------------------------Modal --------------------------------------------*/}
@@ -59,9 +65,11 @@ const BillTable = () => {
             ref={modalRef}
             className="bg-white rounded-lg p-6 max-w-md w-full shadow-lg"
           >
-            <h2 className="mb-4 font-Montserrat text-xl font-normal">Recurring Charges</h2>
+            <h2 className="mb-4 font-Montserrat text-xl font-normal">
+              Recurring Charges
+            </h2>
             <p className="mb-4 font-Montserrat text-xl font-normal">
-              We will be charging a sum of {" "}
+              We will be charging a sum of{" "}
               <span className="text-blue-600 font-Montserrat text-xl font-normal">
                 $10.00 every month
               </span>{" "}
@@ -121,7 +129,9 @@ const BillTable = () => {
           {showMessages && (
             <>
               <div className="grid grid-cols-4 px-4.5 py-6 border-y border-gray-100 items-center">
-                <div className="font-Montserrat text-xl font-normal">SMS/MMS Channel</div>
+                <div className="font-Montserrat text-xl font-normal">
+                  SMS/MMS Channel
+                </div>
 
                 <div className="relative flex items-center gap-1 cursor-pointer font-Montserrat text-xl font-normal">
                   Segments
@@ -137,17 +147,24 @@ const BillTable = () => {
                     </div>
                   </abbr>
                 </div>
-                
 
                 <div className="font-Montserrat text-xl font-normal">1300</div>
-                <div className="text-right font-Montserrat text-xl font-normal">$71.50</div>
+                <div className="text-right font-Montserrat text-xl font-normal">
+                  $71.50
+                </div>
               </div>
 
               <div className="grid grid-cols-4 px-4.5 py-6 border-y border-gray-100 items-center">
-                <div className="font-Montserrat text-xl font-normal">WhatsApp Channel</div>
-                <div className="font-Montserrat text-xl font-normal">Messages</div>
+                <div className="font-Montserrat text-xl font-normal">
+                  WhatsApp Channel
+                </div>
+                <div className="font-Montserrat text-xl font-normal">
+                  Messages
+                </div>
                 <div className="font-Montserrat text-xl font-normal">50</div>
-                <div className="text-right font-Montserrat text-xl font-normal">$1.50</div>
+                <div className="text-right font-Montserrat text-xl font-normal">
+                  $1.50
+                </div>
               </div>
             </>
           )}
@@ -169,16 +186,20 @@ const BillTable = () => {
 
           {showEmail && (
             <div className="grid grid-cols-4 px-4.5 py-6 border-y border-gray-100 items-center">
-              <div className="font-Montserrat text-xl font-normal">Email Channel</div>
+              <div className="font-Montserrat text-xl font-normal">
+                Email Channel
+              </div>
               <div className="font-Montserrat text-xl font-normal">Email</div>
               <div className="font-Montserrat text-xl font-normal">2000</div>
-              <div className="text-right font-Montserrat text-xl font-normal">$40.00</div>
+              <div className="text-right font-Montserrat text-xl font-normal">
+                $40.00
+              </div>
             </div>
           )}
         </>
       )}
     </div>
-  )
-}
+  );
+};
 
-export default BillTable
+export default BillTable;

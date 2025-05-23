@@ -1,9 +1,12 @@
-import React from 'react'
+import React, { useState } from 'react';
 import bigCircle from "../../../assets/images/bigCircle.png";
 import smallCircle from "../../../assets/images/smallCircle.png";
+import BillingOverviewPopup from '../popupbuttons/BillingOverviewPopup';
 const OrderSummery = () => {
+  const [showModal, setShowModal] = useState(false);
   return (
      <>
+     {showModal && <BillingOverviewPopup  onClose={() => setShowModal(false)}/>}
       <div className=" bg-liteblue relative w-full h-full  p-6 rounded-r-lg overflow-hidden ">
         {/* -------------------------------------Order Summary Header------------------------------------ */}
         <div className="mb-6 mt-3">
@@ -22,13 +25,13 @@ const OrderSummery = () => {
           </div>
 
           <div className="flex justify-between items-center">
-            <div className="flex items-center">
+            <div className="flex items-center" onClick={() => setShowModal(true)}>
               <p className="text-lg text-gray-700 font-Montserrat font-normal">
                 Recurring Charges
               </p>
               <a
                 href="#"
-                className="text-tertiary ml-2 text-lg font-Montserrat font-normal text-underline-offset-2"
+                className="text-tertiary ml-2 text-sm font-Montserrat font-medium underline"
               >
                 Learn More
               </a>
