@@ -52,11 +52,11 @@ const RaiseQueryForm = () => {
               <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-s font-normal text-grey duration-300">Problem Type<span className="text-red">*</span></label>
               <Field as="select" name="problemType" className="text-base font-normal w-full  border-litegray border-2 rounded px-[3%] py-[2.5%]">
                 <option value=""></option>
-                <option value="">General Question</option>
-                <option value="">Login Issue</option>
-                <option value="type2">Bug Report</option>
-                <option value="type2">My Account</option>
-                <option value="type2">Payment Issue</option>
+                <option className='bg-liteblue' value="">General Question</option>
+                <option className='bg-midblue' value="">Login Issue</option>
+                <option className='bg-liteblue' value="type2">Bug Report</option>
+                <option className='bg-liteblue' value="type2">My Account</option>
+                <option className='bg-liteblue' value="type2">Payment Issue</option>
               </Field>
               <ErrorMessage name="problemType" component="div" className="text-red text-xs " />
             </div>
@@ -66,10 +66,10 @@ const RaiseQueryForm = () => {
               <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-s font-normal text-grey duration-300">Priority<span className="text-red">*</span></label>
               <Field as="select" name="priority" className="text-base font-normal w-full border-litegray border-2 rounded px-[3%] py-[2.5%]">
                 <option value=""></option>
-                <option value="high">High Priority</option>
-                <option value="medium">Medium Priority</option>
-                <option value="low">Low Priority</option>
-                <option value="">General Priority</option>
+                <option className='bg-liteblue' value="high">High Priority</option>
+                <option className='bg-midblue' value="medium">Medium Priority</option>
+                <option  className='bg-liteblue' value="low">Low Priority</option>
+                <option  className='bg-liteblue' value="">General Priority</option>
               </Field>
               <ErrorMessage name="priority" component="div" className="text-red text-xs" />
             </div>
