@@ -31,11 +31,11 @@ const ExportExcelPopupSubsUnsu = ({ onClose }) => {
                 <p className='text-xl font-ml text-blue'>All Data</p>
             </div>
             <div className=' text-lg font-normal mt-[24px]'>
-                <div className='flex items-center justify-between'>
+                <div className='grid grid-cols-4 items-center mb-[10px]'>
                 <div className='flex items-center gap-2'>
                 <input type='checkbox' className='w-[24px] h-[24px]' ></input>
                 <p>First Name</p>
-                </div>                
+                </div>                 
                 <div className='flex items-center gap-2'>
                 <input type='checkbox' className='w-[24px] h-[24px]' ></input>
                 <p>Last Name</p>
@@ -49,7 +49,7 @@ const ExportExcelPopupSubsUnsu = ({ onClose }) => {
                 <p>Status</p>
                 </div>   
                 </div> 
-                <div className='grid grid-cols-3 items-center'>           
+                <div className='grid grid-cols-4 items-center'>           
                 <div className='flex items-center gap-2'>
                 <input type='checkbox' className='w-[24px] h-[24px]' ></input>
                 <p>Message SID</p>
