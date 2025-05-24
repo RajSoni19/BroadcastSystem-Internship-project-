@@ -19,7 +19,7 @@ const RaiseQuery = () => {
         {/*-----------Code for View Ticket Button-------------*/}
         <Link to="/admin/ticket-history-user">
         <button className="absolute  top-[26px]  right-[1.5%] border border-blue text-blue font-medium px-4 py-2 rounded hover:bg-blue-50 transition-all">
-          <p className='text-2xl font-medium'>View Ticket History</p>
+          <p className='text-lg font-medium'>View Ticket History</p>
         </button>
         </Link>
 
