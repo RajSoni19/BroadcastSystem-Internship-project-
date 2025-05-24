@@ -101,21 +101,23 @@ const ManageAdmin = () => {
     };
 
     return (
-        <div className="w-full bg-gray p-6 font-[Montserrat]">
+        <div className="w-full bg-gray  font-[Montserrat]">
             {/*-----------Header with title and back button-------------*/}
-            <div className="flex items-center justify-between mb-4">
-                <h2 className="text-xl font-semibold text-black">Manage Admin</h2>
+            <div className="relative h-18 ">
+                <p className="absolute text-2xl mt-7 font-medium">Manage Admin</p>
             </div>
 
             {/*-----------White content container with shadow and rounded corners-------------*/}
-            <div className="bg-white rounded-xl shadow-md w-full p-6">
+            <div className="bg-white shadow-md py-[2%]   relative rounded-[16px] border border-white">
                 {/*-----------Entity search dropdown and search bar-------------*/}
+                <div className='px-[2%] mb-[2.5%]'>
                 <EntitySearch />
+                </div>
 
                 {/*-----------Table displaying admin users-------------*/}
                 <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">
-                    <table className=" w-full text-sm text-left text-dgrey">
-                        <thead className=" text-xs uppercase bg-gray text-dgrey border-b">
+                    <table className=" w-full text-lg text-left text-dgrey">
+                        <thead className="font-medium  text-lg uppercase bg-gray text-dgrey border-b">
                             <tr>
                                 {/*-----------Table headings with up/down arrow icons-------------*/}
                                 <th className="p-4">
@@ -127,7 +129,7 @@ const ManageAdmin = () => {
                                     />
                                 </th>
                                 <th className="p-4 whitespace-nowrap">
-                                    <div className="flex items-center gap-1">
+                                    <div className=" flex items-center gap-1">
                                         Admin Name
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>
@@ -175,7 +177,7 @@ const ManageAdmin = () => {
                             {users.map((user, index) => (
                                 <tr
                                     key={index}
-                                    className="bg-white   text-sm even:bg-tabrow"
+                                    className="bg-white   font-normal  even:bg-tabrow"
                                 >
                                     {/*-----------Checkbox column-------------*/}
                                     <td className="p-4">
@@ -201,7 +203,7 @@ const ManageAdmin = () => {
                                     {/*-----------Status column-------------*/}
                                     <td className="p-[10px]">
                                         <span className={`flex items-center gap-2 ${user.status.textColor}`}>
-                                            <span className={`w-2 h-2 rounded-full ${user.status.color}`}></span>
+                                            <span className={`w-[16px] h-[16px] rounded-full ${user.status.color}`}></span>
                                             {user.status.label}
                                         </span>
                                     </td>
@@ -246,15 +248,15 @@ const ManageAdmin = () => {
                 </div>
 
                 {/*-----------Footer with pagination and entry count-------------*/}
-                <div className="flex justify-between items-center mt-6 text-sm text-dgrey p-4">
+                <div className="flex justify-between items-center mt-6 text-base font-normal text-dgrey p-4 px-8">
                     <div>Showing 1 to 5 of 5 entries</div>
-                    <div className="flex items-center gap-2">
+                    <div className="flex items-center gap-6">
                         <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-                        <button className="w-6 h-6 rounded bg-primary text-white text-sm">1</button>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-sm">2</button>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-sm">3</button>
+                        <button className="w-6 h-6 rounded bg-primary text-white text-base">1</button>
+                        <button className="w-6 h-6 rounded hover:bg-gray text-base">2</button>
+                        <button className="w-6 h-6 rounded hover:bg-gray text-base">3</button>
                         <span>...</span>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-sm">5</button>
+                        <button className="w-6 h-6 rounded hover:bg-gray text-base">5</button>
                         <img src={smallarr} className="w-4 h-4 cursor-pointer" />
                     </div>
                 </div>

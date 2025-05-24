@@ -20,7 +20,7 @@ const RaiseQueryForm = () => {
     >
       {() => (
         /*--------------------Code for Form creation --------------------*/
-        <Form className="space-y-[3%]">
+        <Form className="space-y-[2%]">
           {/*--------------------Row 1: Name, Email, User ID--------------------*/}
           <div className="grid grid-cols-3 gap-[1%] font-Montserrat">
             <div className='relative'>
