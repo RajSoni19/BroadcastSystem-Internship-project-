@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import EntitySearch from '../../components/admin/EntitySearch';
+import Header from '../../components/admin/header.jsx';
 import arrow from '../../assets/icons/back.svg';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
@@ -35,89 +36,83 @@ const users = [
 const SmsFailed = () => {
     const [showPopup, setShowPopup] = useState(false);
     return (
-        <div className="w-full bg-gray p-6 font-[Montserrat]">
+        <div className="w-full bg-gray font-[Montserrat]">
             {/*-----------Header with title and back button-------------*/}
-            <div className="flex items-center justify-between mb-4">
-                <h2 className="text-xl font-semibold text-black">Sms Failed</h2>
-                <div className="flex items-center gap-2 cursor-pointer text-grey-700">
-                    <img src={arrow} alt="Back" />
-                    <p className="text-sm font-medium">Back</p>
-                </div>
-            </div>
+            <Header left='SMS Failed' />
 
             {/*-----------White content container with shadow and rounded corners-------------*/}
-            <div className="bg-white rounded-xl shadow-md w-full p-6">
+            <div className="bg-white shadow-md py-[1%]   relative rounded-[16px] border border-white">
                 {/*-----------Dropdown and Export Excel button row-------------*/}
-                <div className="flex items-center justify-between mb-4 ">
+                <div className="flex items-center justify-between mb-11 px-6">
                     <Dropdown label="Whom to Send " />
                     <button onClick={() => setShowPopup(true)}
-                        className="flex items-center gap-2 border border-blue text-blue text-sm px-4 py-2 rounded-md font-medium cursor-pointer">
+                        className="flex items-center gap-2 border border-blue text-blue px-4 py-2 rounded-md font-medium cursor-pointer text-lg">
                         <img src={exportIcon} alt="export" className="w-4 h-4" />
                         Export Excel
                     </button>
                 </div>
 
                 {/*-----------Entity search dropdown and search bar-------------*/}
-                <div className='mt-9 '>
+                <div className='px-[1.5%] mb-[2%]'>
                     <EntitySearch />
                 </div>
 
                 {/*-----------Table displaying failed SMS data-------------*/}
                 <div className=" relative flex flex-col w-full h-auto overflow-auto mt-4">
-                    <table className=" w-full text-sm text-left text-dgrey">
-                        <thead className="  text-xs uppercase bg-gray text-dgrey border-b">
+                    <table className="w-full font-normal  text-lg text-left text-black">
+                        <thead className="font-medium  text-lg  bg-gray text-black border-b">
                             <tr>
                                 {/*-----------Table headings with up/down arrow icons-------------*/}
-                                <th className="p-4">
+                                <th className="px-4 py-1">
                                     <div className="flex items-center gap-1">
                                         Name
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4">
+                                <th className="px-4 py-1 ">
                                     <div className="flex items-center gap-1">
                                         To
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4 whitespace-nowrap">
+                                <th className="px-4 py-1 whitespace-nowrap">
                                     <div className="flex items-center gap-1">
                                         Whom To Send
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4">
+                                <th className="px-4 py-1  ">
                                     <div className="flex items-center gap-1">
                                         Message
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4">
+                                <th className="px-4 py-1">
                                     <div className="flex items-center gap-1">
                                         Error Code
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4">
+                                <th className="px-4 py-1">
                                     <div className="flex items-center gap-1">
                                         Date/Time
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4">
+                                <th className="px-4 py-1">
                                     <div className="flex items-center gap-1">
                                         Status
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className='p-4'></th>
+                                <th className='px-4 py-1'></th>
                             </tr>
                         </thead>
                         <tbody>
                             {users.map((user, index) => (
                                 <tr
                                     key={index}
-                                    className={`text-left text-sm ${index % 2 === 1 ? 'bg-liteblue' : 'bg-white'}`}
+                                    className={`text-left  ${index % 2 === 1 ? 'bg-liteblue' : 'bg-white'}`}
                                 >
                                     {/*-----------Name column-------------*/}
                                     <td className="px-4 py-3 align-middle whitespace-nowrap">{user.Name}</td>
@@ -143,7 +138,7 @@ const SmsFailed = () => {
                                     {/*-----------Status column-------------*/}
                                     <td className="px-4 py-3 align-middle">
                                         <span className={`flex items-center gap-2 ${user.Status.textColor}`}>
-                                            <span className={`w-2 h-2 rounded-full ${user.Status.color}`}></span>
+                                            <span className={`w-[16px] h-[16px] rounded-full ${user.Status.color}`}></span>
                                             {user.Status.label}
                                         </span>
                                     </td>
@@ -156,15 +151,15 @@ const SmsFailed = () => {
                 </div>
 
                 {/*-----------Footer with pagination and entry count-------------*/}
-                <div className=" flex justify-between items-center mt-6 text-sm text-dgrey p-5">
+                <div className="flex justify-between items-center mt-6 text-base font-normal text-dgrey p-4 px-8">
                     <div>Showing 1 to 5 of 5 entries</div>
-                    <div className="flex items-center gap-2">
+                    <div className="flex items-center gap-6">
                         <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-                        <button className="w-6 h-6 rounded bg-primary text-white text-sm">1</button>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-sm">2</button>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-sm">3</button>
+                        <button className="w-6 h-6 rounded bg-primary text-white text-base">1</button>
+                        <button className="w-6 h-6 rounded hover:bg-gray text-base">2</button>
+                        <button className="w-6 h-6 rounded hover:bg-gray text-base">3</button>
                         <span>...</span>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-sm">5</button>
+                        <button className="w-6 h-6 rounded hover:bg-gray text-base">5</button>
                         <img src={smallarr} className="w-4 h-4 cursor-pointer" />
                     </div>
                 </div>

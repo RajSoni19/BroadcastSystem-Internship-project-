@@ -116,8 +116,8 @@ const ManageAdmin = () => {
 
                 {/*-----------Table displaying admin users-------------*/}
                 <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">
-                    <table className=" w-full text-lg text-left text-dgrey">
-                        <thead className="font-medium  text-lg uppercase bg-gray text-dgrey border-b">
+                    <table className=" w-full font-normal  text-lg text-left text-black">
+                        <thead className="font-medium  text-lg uppercase bg-gray text-black border-b">
                             <tr>
                                 {/*-----------Table headings with up/down arrow icons-------------*/}
                                 <th className="p-4">
@@ -177,7 +177,7 @@ const ManageAdmin = () => {
                             {users.map((user, index) => (
                                 <tr
                                     key={index}
-                                    className="bg-white   font-normal  even:bg-tabrow"
+                                    className="bg-white even:bg-tabrow"
                                 >
                                     {/*-----------Checkbox column-------------*/}
                                     <td className="p-4">
