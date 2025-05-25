@@ -24,25 +24,19 @@ const AddEmailTempletesPopup = ({ onClose = () => {} }) => {
     );
   };
 
-  const modalRef = useRef(null);
-  useEffect(() => {
-    const handleClickOutside = (event) => {
-      if (modalRef.current && !modalRef.current.contains(event.target)) {
-        onClose();
-      }
-    };
-
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, [onClose]);
+ 
   return (
     <>
-      <div className="fixed inset-0 bg-black/20 flex justify-center items-center z-50">
+       <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50 mobile:px-6"
+        onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            onClose();
+          }
+        }}
+      >
         <div
-          ref={modalRef}
-          className="bg-white rounded-xl shadow-lg w-[50%] h-[60%] p-6 relative flex flex-col justify-between"
+          
+          className="bg-white rounded-xl shadow-lg laptop:w-[50%] laptop:h-[60%] p-6 relative flex flex-col justify-between  mobile:w-full mobile:h-[80%]"
         >
           <h2 className="text-2xl font-medium font-Montserrat mb-4">
             Add Email Template
@@ -118,15 +112,15 @@ const AddEmailTempletesPopup = ({ onClose = () => {} }) => {
 
           {/* ---------------------------------------------Upload Areas------------------------------------- */}
           <div>
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid laptop:grid-cols-2 mobile:gird-cols-1 gap-4">
               <p className="font-normal text-lg font-Montserrat">Template</p>
               <p className="font-normal text-lg font-Montserrat">
                 Thumbnail Image
               </p>
             </div>
-            <div className="grid grid-cols-2 gap-4 mb-4 ">
+            <div className="grid laptop:grid-cols-2 mobile:gid-cols-1 gap-4 mb-4 ">
               {/* ------------------------------------------Template File Upload------------------------------ */}
-              <div className="border-dashed border-2 border-grey-font rounded p-4 flex flex-col items-center justify-center text-center h-[220px]">
+              <div className="border-dashed border-2 border-grey-font rounded p-4 flex flex-col items-center justify-center text-center laptop:h-[220px] mobile:h-[200px]">
                 <span className="text-lg font-semibold mb-1 h-[50px] w-[70px]">
                   {" "}
                   <img src={upload} alt="" />
@@ -142,7 +136,7 @@ const AddEmailTempletesPopup = ({ onClose = () => {} }) => {
               </div>
 
               {/* -------------------------------------------Thumbnail Image Upload---------------------------------- */}
-              <div className="border-dashed border-2 border-grey-font rounded p-4 flex flex-col items-center justify-center text-center">
+              <div className="border-dashed border-2 border-grey-font rounded p-4 flex flex-col items-center justify-center text-center laptop:h-[220px] mobile:h-[200px]">
                 <span className="text-lg font-semibold mb-1 h-[50px] w-[70px]">
                   {" "}
                   <img src={upload} alt="" />
@@ -159,7 +153,7 @@ const AddEmailTempletesPopup = ({ onClose = () => {} }) => {
           </div>
 
           {/*------------------------------------------------ Action Buttons-------------------------------------- */}
-          <div className="flex justify-end gap-3">
+          <div className="flex laptop:justify-end mobile:justify-center gap-3">
             <button className="bg-tertiary text-white px-7 py-2 font-Montserrat text-lg font-bold rounded">
               Add Template
             </button>

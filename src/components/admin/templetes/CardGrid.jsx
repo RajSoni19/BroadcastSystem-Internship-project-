@@ -66,8 +66,8 @@ const cardData = [
 ];
 const CardGrid = () => {
   return (
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 ">
-      {cardData.map((card, index) => (
+      <div className="grid 1400:grid-cols-4 desktop:grid-cols-3 tablet:grid-cols-2 500:grid-cols-2 mobile-grid-cols-1 gap-6">
+      {cardData?.map((card, index) => (
         <Card key={index}
           image={card.image}
           title={card.title}

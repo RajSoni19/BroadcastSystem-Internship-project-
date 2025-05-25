@@ -100,11 +100,19 @@
     --breakpoint-lgscreen: 1920px;
     --breakpoint-1500:1500px;
     --breakpoint-426:426px;
+    --breakpoint-500:500px;
+    --breakpoint-550:550px;
+    --breakpoint-475:475px;
+    --breakpoint-668:668px;
     --breakpoint-1200:1200px;
     --breakpoint-1320: 1320px;
+    --breakpoint-1370: 1370px;
+    --breakpoint-1450: 1450px;
     --breakpoint-1562: 1562px;
     --breakpoint-1500: 1500px;
     --breakpoint-1920: 1920px;
+    --breakpoint-1400: 1400px;
+    --breakpoint-1585: 1585px;
     
     /*-----------------------------------------------------------------Pagination-------------------------------------------------------------------------------------*/
 

@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState } from "react";
 import editIcon from "../../../assets/icons/edit.svg";
 import deleteIcon from "../../../assets/icons/delete_red.svg";
 import closeIcon from "../../../assets/icons/close.svg";
@@ -25,26 +25,19 @@ const ViewCategoryPop = ({ categories: initialCategories, onClose }) => {
     setEditingIndex(null);
   };
 
-  const modalRef = useRef(null);
-
-  useEffect(() => {
-    const handleClickOutside = (event) => {
-      if (modalRef.current && !modalRef.current.contains(event.target)) {
-        onClose();
-      }
-    };
-
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, [onClose]);
+  
   return (
     <>
-      <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/30 bg-opacity-40">
+       <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50 mobile:px-6"
+        onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            onClose();
+          }
+        }}
+      >
         <div
-          ref={modalRef}
-          className="bg-white rounded-lg p-6 w-[45%] overflow-y-scroll relative shadow-xl"
+        
+          className="bg-white rounded-lg p-6 laptop:w-[45%] mobile:w-full tablet:w-[60%] overflow-y-scroll relative shadow-xl"
         >
           {/* ---------------------------------------Close Button-------------------------------------- */}
           <button

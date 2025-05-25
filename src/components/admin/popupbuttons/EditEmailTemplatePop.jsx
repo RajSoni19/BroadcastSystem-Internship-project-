@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState } from "react";
 const EditEmailTemplatePop = ({ currentName, onUpdate, onCancel }) => {
   const [categoryName, setCategoryName] = useState(currentName || "");
 
@@ -8,27 +8,21 @@ const EditEmailTemplatePop = ({ currentName, onUpdate, onCancel }) => {
     }
   };
   
-  const modalRef = useRef(null);
-  useEffect(() => {
-    const handleClickOutside = (event) => {
-      if (modalRef.current && !modalRef.current.contains(event.target)) {
-        onCancel();
-      }
-    };
-
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, [onCancel]);
+ 
 
   return (
     <>
-      <div className="fixed inset-0 bg-black/15 z-50 flex items-center justify-center">
+       <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50 mobile:px-6"
+        onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            onCancel();
+          }
+        }}
+      >
         {/* -------------------------------------Edit Category------------------------------------------ */}
         <div
-          ref={modalRef}
-          className="bg-white rounded-lg p-6 w-[30%] h-[25%] shadow-md flex flex-col justify-between"
+          
+          className="bg-white rounded-lg p-6 laptop:w-[30%] mobile:w-full tablet:w-[50%] h-[25%] shadow-md flex flex-col justify-between"
         >
           <h2 className="text-xl font-ml font-Montserrat mb-4">
             Edit Category

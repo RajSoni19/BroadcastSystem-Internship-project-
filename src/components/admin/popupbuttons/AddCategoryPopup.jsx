@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState} from "react";
 import ViewCategoryPop from "./ViewCategoryPop";
 
 const AddCategoryPop = ({ onClose }) => {
@@ -15,27 +15,20 @@ const AddCategoryPop = ({ onClose }) => {
   const handleSave = () => {
     onClose();
   };
-  const modalRef = useRef(null);
-
-  useEffect(() => {
-    const handleClickOutside = (event) => {
-      if (modalRef.current && !modalRef.current.contains(event.target)) {
-        onClose();
-      }
-    };
-
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, [onClose]);
+  
   return (
     <>
-      <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/30 bg-opacity-40">
+       <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50 mobile:px-6"
+        onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            onClose();
+          }
+        }}
+      >
         {/*--------------------------------------------- Add Category--------------------------------------------- */}
         <div
-          ref={modalRef}
-          className="bg-white rounded-lg p-6 w-[40%] h-[30%] shadow-lg relative flex flex-col justify-between"
+        
+          className="bg-white rounded-lg p-6 laptop:w-[40%] laptop:h-[30%] shadow-lg relative flex flex-col justify-between mobile:w-full mobile:h-[25%] tablet:w-[65%]"
         >
           <div className="flex justify-between items-center mb-6">
             <h2 className="text-xl font-ml font-Montserrat">Add Category</h2>

@@ -10,7 +10,7 @@ const Dropdown = ({ label = 'Broadcast List', options = ['Param Wellness', 'Heal
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className="relative w-100 mt-6">
+    <div className="relative w-[100%] mt-6">
       {/*--------------------------------------------------- Floating label -------------------------------------------------------------*/}
       <label className="absolute -top-2 left-3 bg-white px-1 text-xs text-gray-500 z-10">
         {label}
