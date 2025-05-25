@@ -45,8 +45,7 @@ const UserGrantPermission = () => {
       <div className="w-full bg-gray p-6 font-Montserrat">
 
         {/*----------------------------------------------------------------- Header with back button -----------------------------------------*/}
-        <Header left='Grant Broadcast List Permission' />
-
+        <Header left='Grant Broadcast List Permission' path={'manage_users'} />
 
 
         {/*----------------------------------------------------------------- White content container -----------------------------------------*/}
@@ -76,18 +75,18 @@ const UserGrantPermission = () => {
             <table className="min-w-full divide-y divide-gray-200 rounded-md mb-20">
 
               {/* Table headers */}
-              <thead className="bg-gray text-sm text-black font-medium">
+              <thead className="bg-gray text-lg text-black font-medium">
                 <tr>
-                  <th className="px-6 py-3 text-left whitespace-nowrap">
+                  <th className="px-9 py-3 text-left whitespace-nowrap">
                     <div className="flex items-center gap-2">
                       Broadcast List Name
-                      <span className="text-xs">⇅</span>
+                      <img src={udarrow}/>
                     </div>
                   </th>
-                  <th className="px-6 py-3 text-left whitespace-nowrap">
+                  <th className="px-4 text-left whitespace-nowrap">
                     <div className="flex items-center gap-2">
                       Recipients
-                      <span className="text-xs">⇅</span>
+                      <img src={udarrow}/>
                     </div>
                   </th>
                 </tr>
@@ -95,18 +94,19 @@ const UserGrantPermission = () => {
               {/*----------------------------------------------------------------- Table body with mapped data rows -----------------------------------------*/}
               <tbody>
                 {data.map((item, idx) => (
-                  <tr key={idx} className={idx % 2 === 0 ? 'bg-white' : 'bg-tabrow'}>
+                  <tr key={idx} className='even:bg-tabrow text-lg font-normal'>
                     <td className="px-4 py-2">
-                      <div className="flex items-center gap-2">
+                      <div className="flex items-center gap-4">
                         <input
                           type="checkbox"
                           checked={!!selectedRows[idx]}
                           onChange={() => toggleCheckbox(idx)}
+                          className='w-5 h-5'
                         />
                         {item.name}
                       </div>
                     </td>
-                    <td className="px-4 py-2">{item.recipients}</td>
+                    <td className="px-10 py-2 ">{item.recipients}</td>
                   </tr>
                 ))}
               </tbody>

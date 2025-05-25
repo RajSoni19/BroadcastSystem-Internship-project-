@@ -98,7 +98,7 @@ const ManageUser = () => {
       <div className="w-full bg-gray laptop:p-6 font-Montserrat">
 
         {/*----------------------------------------------------------------- Header with title and back button -----------------------------------------*/}
-        <Header left='Manage Users' />
+        <Header left='Manage Users' path={'manage_admin'} />
 
         {/*----------------------------------------------------------------- White container with scroll and shadow -----------------------------------------*/}
         <div className="bg-white  rounded-xl shadow-md w-full laptop:p-6">
@@ -132,7 +132,7 @@ const ManageUser = () => {
               <thead className="text-lg font-Montserrat font-medium  bg-gray text-black">
                 <tr>
                   <th className="p-4  mobile:sticky">
-                    <input type="checkbox"/>
+                    <input type="checkbox" className='w-5 h-5'/>
                   </th>
                   <th className="p-4  mobile:sticky">
                     <div className="flex items-center gap-1 whitespace-nowrap ">
@@ -181,11 +181,11 @@ const ManageUser = () => {
                 {users.map((user, index) => (
                   <tr
                     key={index}
-                    className="bg-white   text-lg even:bg-tabrow"
+                    className="bg-white text-lg even:bg-tabrow"
                   >
                     {/* Checkbox column */}
                     <td className="p-4 mobile:sticky">
-                      <input type="checkbox" />
+                      <input type="checkbox" className='w-5 h-5'/>
                     </td>
 
                     {/* User details columns */}

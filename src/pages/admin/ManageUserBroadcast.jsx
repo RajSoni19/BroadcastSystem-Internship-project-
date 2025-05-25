@@ -64,7 +64,7 @@ const ManageUserBroadcast = () => {
         /*--- Outer container for the page----*/
         <div className="w-full bg-gray p-6 font-[Montserrat]">
             {/* Header with title and back button */}
-            <Header left='View Permission'/>
+            <Header left='View Permission' path={'manage_users'}/>
 
             {/* White content container with shadow and rounded corners */}
             <div className="bg-white rounded-xl shadow-md w-full p-6">
