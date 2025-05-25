@@ -59,7 +59,7 @@ const UserGrantPermission = () => {
             {isAnySelected && (
               <button
                 onClick={() => setShowPopup(true)}
-                className="flex items-center bg-white text-blue border border-blue px-4 py-2 rounded-md gap-1 cursor-pointer"
+                className="flex items-center bg-white text-lg text-blue border border-blue px-4 py-2 rounded-md gap-1 cursor-pointer font-medium"
               >
                 <img src={key} alt='key' />
                 Grant Permission

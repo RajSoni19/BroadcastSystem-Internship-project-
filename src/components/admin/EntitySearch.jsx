@@ -25,7 +25,7 @@ const EntitySearch = () => {
           </span>
         </div>
         {isOpen && (
-          <ul className="absolute z-20 w-full bg-white border border-grey-400 rounded-md mt-1 shadow-md">
+          <ul className="absolute z-20 w-full bg-white rounded-md mt-1 shadow-md">
             {options.map((option) => (
               <li
                 key={option}

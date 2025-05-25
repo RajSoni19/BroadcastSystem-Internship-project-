@@ -49,20 +49,18 @@ const SubsUnsun = () => {
                         {/* Top Row: Dropdowns and Export Button */}
                         <div className="flex justify-between items-start flex-wrap gap-4">
 
-                            {/* Dropdowns */}
-                            <div className=" gap-4">
-                                <div className="w-[240px]">
+                            {/* --------------------------------------------------------------Dropdowns-------------------------------------------------------------------------- */}
+                            <div>
                                     <Dropdown label="Broadcast List" />
-                                </div>
-                                <div className="w-[240px]">
+                                <div className="mt-[20px]">
                                     <Dropdown label="Status" />
                                 </div>
                             </div>
 
-                            {/* Export Button */}
+                            {/* ---------------------------------------------------------------Export Button------------------------------------------------------------------ */}
                             <button onClick={() => setShowPopup(true)} 
-                                    className="flex items-center gap-2 border border-blue text-blue text-sm px-4 py-2 rounded-md font-medium cursor-pointer">
-                                <img src={exp} alt="export" className="w-4 h-4" />
+                                    className="flex items-center gap-2 border border-blue text-blue text-lg px-4 py-2 rounded-md font-medium cursor-pointer">
+                                <img src={exp} alt="export" className="w-[23.08px] h-5" />
                                 Export Excel
                             </button>
                         </div>
@@ -73,7 +71,7 @@ const SubsUnsun = () => {
 
                     {/*----------------------------------------------------------------- Table wrapper container -----------------------------------------*/}
                     <div className="relative w-full h-auto overflow-auto mt-4">
-                        <table className="w-full text-sm text-left text-black">
+                        <table className="w-full">
 
                             {/*----------------------------------------------------------------- Table headers with sort icons -----------------------------------------*/}
                             <thead className="text-lg font-Montserrat font-light bg-gray text-black">
@@ -114,7 +112,7 @@ const SubsUnsun = () => {
                             {/*----------------------------------------------------------------- Table body with mapped user rows -----------------------------------------*/}
                             <tbody>
                                 {users.map((user, index) => (
-                                    <tr key={index} className="bg-white text-sm border-b">
+                                    <tr key={index} className="bg-white text-lg font-normal even:bg-tabrow">
                                         <td className="p-4">{user.name}</td>
                                         <td className="p-4">{user.from}</td>
                                         <td className="p-4">{user.broad_list}</td>
@@ -123,12 +121,12 @@ const SubsUnsun = () => {
                                             {/*----------------------------------------------------------------- Status badge with colored dot -----------------------------------------*/}
                                             {user.status === "Subscribe" ? (
                                                 <div className="flex items-center">
-                                                    <span className="w-2 h-2 rounded-full bg-orange-500 mr-2"></span>
+                                                    <span className="w-4 h-4 rounded-full bg-orange-500 mr-2"></span>
                                                     <span>Subscribe</span>
                                                 </div>
                                             ) : (
                                                 <div className="flex items-center">
-                                                    <span className="w-2 h-2 rounded-full bg-purple-700 mr-2"></span>
+                                                    <span className="w-4 h-4 rounded-full bg-purple-700 mr-2"></span>
                                                     <span>Unsubscribe</span>
                                                 </div>
                                             )}

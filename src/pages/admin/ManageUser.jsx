@@ -9,6 +9,7 @@ import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/threedots.svg';
+import add from'../../assets/icons/addicon.svg';
 import Pagination from '../../components/common/Pagination';
 import Header from '../../components/admin/header';
 import ManageUsersPopup from '../../components/admin/models/ManageUsersPopup';
@@ -112,8 +113,9 @@ const ManageUser = () => {
               to="/admin/add_users"
               onClick={() => setIsOpen(false)}
             >
-              <button className="bg-tertiary text-white text-sm px-5 py-2 rounded-[5px] font-medium cursor-pointer">
-                + Add User
+              <button className="bg-tertiary flex gap-1.5   text-white text-lg px-5 py-2 rounded-[5px] font-bold cursor-pointer">
+                <img src={add}/>
+                 Add User
               </button>
             </Link>
 
@@ -124,10 +126,10 @@ const ManageUser = () => {
 
           {/*----------------------------------------------------------------- Table container -----------------------------------------*/}
           <div className="relative mt-4  overflow-scroll">
-            <table className="w-full text-sm text-left text-black">
+            <table className="w-full">
 
               {/*----------------------------------------------------------------- Table header with column titles and sort icons -----------------------------------------*/}
-              <thead className="text-xs font-Montserrat font-light bg-gray text-black">
+              <thead className="text-lg font-Montserrat font-medium  bg-gray text-black">
                 <tr>
                   <th className="p-4  mobile:sticky">
                     <input type="checkbox"/>
@@ -179,7 +181,7 @@ const ManageUser = () => {
                 {users.map((user, index) => (
                   <tr
                     key={index}
-                    className="bg-white text-sm even:bg-tabrow"
+                    className="bg-white   text-lg even:bg-tabrow"
                   >
                     {/* Checkbox column */}
                     <td className="p-4 mobile:sticky">
@@ -196,7 +198,7 @@ const ManageUser = () => {
                     {/* Status column with colored dot and label */}
                     <td className="p-[10px]">
                       <span className={`flex items-center gap-2 ${user.status.textColor}`}>
-                        <span className={`w-2 h-2 rounded-full ${user.status.color}`}></span>
+                        <span className={`w-4 h-4 rounded-full ${user.status.color}`}></span>
                         {user.status.label}
                       </span>
                     </td>
