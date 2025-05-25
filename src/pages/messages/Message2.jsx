@@ -12,8 +12,8 @@ const Message2 = () => {
   return (
     <>
       {/*----------- Page container with background and font styling -------------*/}
-      <div className='w-full bg-gray p-6 font-[Montserrat]'>
-        <div className="bg-white rounded-xl shadow-md w-full p-6">
+       <div className='w-full bg-gray py-9 font-[Montserrat]'>
+       <div className="bg-white shadow-md  p-4.5  relative rounded-[16px] border border-white">
           {/*----------- Stepper header for message flow -------------*/}
           <MesasageHeaderFlow
             Howsend="Email"
@@ -28,23 +28,23 @@ const Message2 = () => {
           />
 
           {/*----------- Recipient selection prompt -------------*/}
-          <div className='flex justify-center mt-8'>
-            <p>Please Select Whom to Send</p>
-          </div>
+        <div className='flex justify-center mt-9 text-xl font-normal'>
+        <p>Please Select Platform</p>
+      </div>
           {/*----------- Recipient cards (Department, Broadcast, Direct, All) -------------*/}
-          <div className='flex  justify-center gap-10 mt-11'>
+          <div className='flex  justify-center gap-[55px] mt-12'>
             <MessageCard imgs={department} title={"Department"} />
             <MessageCard imgs={broadcast} title={"Broadcast List"} />
             <MessageCard imgs={message} title={"Direct Message"} />
-            <MessageCard imgs={all} title={"All"} />
+            <MessageCard imgs={all} title={"All"} border='border-2 border-blue' />
           </div>
           {/*----------- Navigation buttons: Previous and Next -------------*/}
-          <div className='flex justify-end-safe mt-13 gap-4 mb-8'>
+          <div className='flex justify-end-safe  mt-18 mb-10 gap-4 '>
             <Link to="/admin/messages">
-            <button className="text-blue border-blue border-2  px-10 py-2">Previous </button>
+            <button className="text-blue border-blue border-2  text-lg font-bold w-[125px] h-[50px]">Previous </button>
             </Link>
             <Link to='/admin/mess_email'>
-            <button className='text-white bg-blue  px-10 py-2'>Next</button>
+            <button className='text-white bg-blue  text-lg font-bold w-[125px] h-[50px]'>Next</button>
             </Link>
           </div>
         </div>
