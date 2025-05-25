@@ -27,9 +27,9 @@ const BillingPaymentHistory = () => {
             <div className="flex gap-4 items-center">
 
               
-              <div className="flex gap-4">
+              <div className="flex items-center gap-4">
                 {/*----------------------Start Date----------------------*/}
-                <fieldset className="border rounded px-3 pt-1 pb-2 w-90">
+                <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-100">
                 <legend className="text-s text-gray-500 px-1">
                   Start Date
                 </legend>
@@ -37,14 +37,14 @@ const BillingPaymentHistory = () => {
                 </fieldset>
 
                 {/*----------------------End Date----------------------*/}
-                <fieldset className="border rounded px-3 pt-1 pb-2 w-90">
+                <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-100">
                 <legend className="text-s text-gray-500 px-1">End Date</legend>
                 <input type="date" className="w-full outline-none uppercase text-base text-grey-font " />
                 </fieldset>
               </div>
 
               {/*----------------------Apply Button----------------------*/}
-              <button className="bg-blue text-white px-5 py-[1.2%] mt-[12px] rounded text-lg ">
+              <button className="bg-blue text-white px-10 font-bold py-[1%] mt-[9px] flex items-center rounded text-lg ">
                 Apply Filters
               </button>
             </div>
@@ -60,7 +60,7 @@ const BillingPaymentHistory = () => {
         {/*----------------------Continer3 (Table)----------------------*/}
         <div>
           <table className="w-full text-sm text-left mt-6">
-            <thead className="text-lg bg-gray-100 text-black-500">
+            <thead className="text-lg bg-gray text-black font-medium font-Montserrat">
               <tr>
 
                 {/*----------------------Table Column Name----------------------*/}
@@ -85,7 +85,7 @@ const BillingPaymentHistory = () => {
             {/*----------------------Table Body----------------------*/}
             <tbody>
               {BillingPaymentHistoryData?.map((item, index) => (
-                <tr key={index} className="even:bg-tabrow hover:bg-gray-300 text-lg text-black-500">
+                <tr key={index} className="font-Montserrat even:bg-tabrow hover:bg-gray text-lg text-black-500">
                   <td className="p-4">{item.userId}</td>
                   <td className="p-4">{item.date}</td>
                   <td className="p-4">{item.amount}</td>

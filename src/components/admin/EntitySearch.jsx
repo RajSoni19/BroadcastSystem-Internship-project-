@@ -12,12 +12,12 @@ const EntitySearch = () => {
     <div className="w-full flex justify-between items-center   mt-[30px]">
       {/* ---------------------------------------------------------------- Entity dropdown on the left----------------------------------------------------------------- */}
       <div className="relative">
-        <label className="absolute -top-7  px-1 text-lg text-dgrey  font-normal">
+        <label className="absolute -top-7  px-1 text-lg text-grey  font-normal">
           Entities:
         </label>
         <div
           onClick={() => setIsOpen(!isOpen)}
-          className="border border-grey rounded-md px-4 py-2 w-42 cursor-pointer flex justify-between items-center bg-white"
+          className="border border-bordercolor rounded-md px-4 py-2 w-42 cursor-pointer flex justify-between items-center bg-white"
         >
           <span>{selected}</span>
           <span className="text-gray-500">

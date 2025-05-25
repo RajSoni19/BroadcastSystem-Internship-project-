@@ -40,65 +40,55 @@ const ContactUsForm = () => {
         >
           <Form className="flex flex-col gap-4">
             {/*--------------------Name----------------------------*/}
-            <div className="flex mobile:flex-col  tablet:flex-row tablet:gap-4 laptop:flex-col"> 
-              <div className="flex flex-col mobile:w-full tablet:w-[50%] laptop:w-full ">
-              <label
-                htmlFor="name"
-                className="font-medium mb-1 font-family-montserrat"
-              >
-                Name <span className="text-red-500 ">*</span>
-              </label>
-              <Field
-                type="text"
-                id="name"
-                name="name"
-                className="p-2 border border-bordercolor rounded bg-gray focus:outline-none focus:ring-1 focus:ring-blue-500 font-family-montserrat "
-                placeholder="Enter your name"
-              />
+            <div className="flex mobile:flex-col  tablet:flex-row tablet:gap-4 laptop:flex-col">
+              <fieldset className="border border-bordercolor rounded bg-gray px-3 pt-1 pb-2 w-full">
+                <legend className="text-s text-black px-1">
+                  Name <span className="text-red-500 ">*</span>
+                </legend>
+                <Field
+                  type="text"
+                  id="name"
+                  name="name"
+                  className="w-full outline-none text-base text-black  font-Montserrat"
+                  placeholder="Enter your name"
+                />
+              </fieldset>
               <ErrorMessage
                 name="name"
                 component="div"
                 className="text-red-500 text-sm mt-1"
               />
-            </div>
 
-            {/*-----------------------------------Email-----------------------------------*/}
-            <div className="flex flex-col mobile:w-full tablet:w-[50%] laptop:w-full">
-              <label
-                htmlFor="email"
-                className=" font-medium mb-1 font-Montserrat"
-              >
-                Email <span className="text-red-500">*</span>
-              </label>
-              <Field
-                type="email"
-                id="email"
-                name="email"
-                className="p-2 border border-bordercolor rounded bg-gray focus:outline-none focus:ring-1 focus:ring-tertiary font-Montserrat"
-                placeholder="Enter your email"
-              />
+              {/*-----------------------------------Email-----------------------------------*/}
+              <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 bg-gray mobile:w-full tablet:w-[50%] laptop:w-full">
+                <legend className="text-s text-black px-1">
+                  Email <span className="text-red-500">*</span>
+                </legend>
+                <Field
+                  type="email"
+                  id="email"
+                  name="email"
+                  className="w-full outline-none text-base text-black font-Montserrat"
+                  placeholder="Enter your email"
+                />
+              </fieldset>
               <ErrorMessage
                 name="email"
                 component="div"
                 className="text-red-500 text-sm mt-1"
               />
-            </div>
             </div>
 
             {/*-----------------------------------Contact Number-----------------------------------*/}
-            <div className="flex flex-col">
-              <label
-                htmlFor="number"
-                className="text-sm font-medium mb-1 font-Montserrat"
-              >
+            <fieldset className="border border-bordercolor rounded px-3  pb-2 bg-gray flex flex-col">
+              <legend className="text-s text-black px-1">
                 Contact No. <span className="text-red-500">*</span>
-              </label>
-              <div className="flex relative">
-                <div className="flex items-center px-3 bg-gray border border-r-0 gap-3 border-bordercolor rounded-l cursor-pointer justify-between">
-                  <img src={usflag} />
-
+              </legend>
+              <div className="flex relative items-center w-full">
+                <div className="flex items-center px-1 bg-gray gap-3 cursor-pointer justify-between h-full">
+                  <img src={usflag} alt="US Flag" />
                   {/*-----------------------------------Dropdown Arrow-----------------------------------*/}
-                  <img src={down}></img>
+                  <img src={down} alt="Dropdown Arrow" />
                 </div>
 
                 {/*-----------------------------------Phone Number Input-----------------------------------*/}
@@ -106,23 +96,22 @@ const ContactUsForm = () => {
                   type="tel"
                   id="number"
                   name="number"
-                  className="flex-1 p-2 border border-bordercolor rounded-r bg-gray focus:outline-none focus:ring-1 focus:ring-tertiary font-Montserrat"
+                  className="flex-1 px-1 bg-gray focus:outline-none focus:ring-1 focus:ring-tertiary font-Montserrat"
                 />
               </div>
-              <ErrorMessage
-                name="number"
-                component="div"
-                className="text-red-500 text-sm mt-1"
-              />
-            </div>
+            </fieldset>
+            <ErrorMessage
+              name="number"
+              component="div"
+              className="text-red-500 text-sm mt-1"
+            />
 
             {/*---------------------------------------Message----------------------------------------*/}
             <div className="flex flex-col mb-[5%]">
               <label
                 htmlFor="message"
                 className="text-sm font-medium mb-1 font-Montserrat"
-              >
-              </label>
+              ></label>
               <Field
                 as="textarea"
                 id="message"

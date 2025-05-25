@@ -29,8 +29,12 @@ function BillDetails() {
           <Link to="/admin/billing-usage-summary">
             <Buttons content="Usage Summary" className="font-medium text-lg" />
           </Link>
-          <Buttons content="Pricing" className="font-medium text-lg" />
-          <Buttons content="Payment History" className="font-medium text-lg" />
+          <Link to="/admin/billing-pricing">
+            <Buttons content="Pricing" className="font-medium text-lg" />
+          </Link>
+          <Link to="/admin/billing-payment-history">
+            <Buttons content="Payment History" className="font-medium text-lg" />
+          </Link>
         </div>
 
         {/* -----------------------------Current Balance-------------------------------- */}

@@ -47,8 +47,8 @@ const TicketHistoryUser = () => {
   ];
   const filteredData =
     selected === "All"
-      ? data
-      : data.filter((item) => item.status.label === selected);
+      ? TicketHistoryUserData
+      : TicketHistoryUserData.filter((item) => item.status.label === selected);
 
   return (
     <>
@@ -83,7 +83,7 @@ const TicketHistoryUser = () => {
           {/*----------------------Continer3 (Table)----------------------*/}
           <div>
             <table className="w-full text-sm text-left mt-4">
-              <thead className="text-lg bg-gray-100 text-black-500 font-Montserrat">
+              <thead className="text-lg bg-gray text-black font-mediumfont-Montserrat">
                 <tr>
                   {/*----------------------Table Column Name----------------------*/}
                   <th className="p-4 pr-2">
@@ -121,13 +121,13 @@ const TicketHistoryUser = () => {
                 {TicketHistoryUserData?.map((item, index) => (
                   <tr
                     key={index}
-                    className="even:bg-tabrow hover:bg-gray-300 text-lg text-black-500"
+                    className="even:bg-tabrow hover:bg-gray text-lg text-black-500"
                   >
                     <td className="p-4 text-tertiary underline">{item.ticketId}</td>
                     <td className="p-4">{item.problemType}</td>
                     <td className="p-4">
                       <span
-                        className={`font-[500] ${item.priority === "High"
+                        className={`font-medium ${item.priority === "High"
                             ? "text-reddot"
                             : item.priority === "Medium"
                               ? "text-orangedot"
@@ -165,8 +165,8 @@ const TicketHistoryUser = () => {
                       </button>
 
                       {openDropdown === index && (
-                        <div className="absolute right-2  z-10 w-40 bg-[#ECF7FE] border rounded">
-                          <button className="w-full text-left px-4 py-2 text-xs font-Montserrat hover:bg-[#CCECFE]">
+                        <div className="absolute right-2  z-10 w-46 bg-tabrow ">
+                          <button className="w-full text-left text-sm px-4 py-2  font-Montserrat hover:bg-liteblue hover:w-43">
                             View Attachments
                           </button>
                         </div>
