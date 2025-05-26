@@ -19,7 +19,7 @@ const ExportContact = ({ onClose }) => {
           }
         }}
       >
-      <div  className="bg-white w rounded-lg p-8 shadow-xl font-Montserrat" >
+      <div className="bg-white w rounded-lg p-8 shadow-xl font-Montserrat" >
         <div className="flex justify-between items-start mb-6">
           <h2 className="text-2xl font-semibold">Export Contact Information</h2>
           <button onClick={onClose} className="text-gray-400 hover:text-black text-2xl font-bold">

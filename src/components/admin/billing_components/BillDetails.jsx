@@ -17,32 +17,41 @@ const billingSchema = Yup.object().shape({
 
 function BillDetails() {
   const [showModal, setShowModal] = useState(false);
+  const [focused, setFocused] = useState(false);
 
   return (
     <>
       {showModal && (
         <BillingOverviewPopup onClose={() => setShowModal(false)} />
       )}
-      <div className="w-full rounded-l-lg bg-white p-4.5 flex flex-col gap-10 h-full">
+      <div className="w-full h-full rounded-l-lg bg-white p-4.5 flex flex-col laptop:gap-10 mobile:gap-6">
         {/* --------------------------------------Three Button Navigation-------------------------- */}
-        <div className="flex gap-4 font-Montserrat font-normal text">
-          <Link to="/admin/billing-usage-summary">
-            <Buttons content="Usage Summary" className="font-medium text-lg" />
-          </Link>
-          <Link to="/admin/billing-pricing">
+
+        <div className="flex gap-4 font-Montserrat font-normal text 1370:justify-start mobile:justify-end 500:flex-row mobile:flex-col">
+          <div className="flex gap-4">
+            <Link to="/admin/billing-usage-summary">
+              <Buttons
+                content="Usage Summary"
+                className="font-medium text-lg"
+              />
+            </Link>
             <Buttons content="Pricing" className="font-medium text-lg" />
-          </Link>
-          <Link to="/admin/billing-payment-history">
-            <Buttons content="Payment History" className="font-medium text-lg" />
-          </Link>
+          </div>
+          <div className="flex mobile:justify-center">
+            {" "}
+            <Buttons
+              content="Payment History"
+              className="font-medium text-lg"
+            />
+          </div>
         </div>
 
         {/* -----------------------------Current Balance-------------------------------- */}
         <div>
-          <h2 className="text-2xl font-medium font-Montserrat">
+          <h2 className="text-[clamp(20px,2.2vw,24px)] font-medium font-Montserrat">
             Current Balance
           </h2>
-          <p className="text-[32px] font-bold text-litegreen font-Montserrat">
+          <p className="text-[clamp(24px,2.1vw,32px)] font-bold text-litegreen font-Montserrat">
             $ 5.00
           </p>
         </div>
@@ -59,30 +68,33 @@ function BillDetails() {
             {({ values, errors, touched, handleChange, handleBlur }) => (
               <div>
                 <div className="relative">
-                  {/* ----------------------------Floating Label ----------------------------------*/}
+                  {/* Floating Label */}
                   <label
                     htmlFor="balance"
-                    className={`absolute left-3 transition-all duration-200 font-Montserrat text-black bg-white z-10
-${values.balance ? "text-xs -top-2 px-1" : "top-3.5 text-lg"}`}
+                    className={`absolute left-3 transition-all duration-200 font-Montserrat text-black bg-white z-10 
+      ${focused || values.balance ? "text-xs -top-2 px-1" : "top-3.5 text-lg"}`}
                   >
                     Add Account Balance
                   </label>
 
-                  {/* {/------------------------------------- Sign ---------------------------------------/} */}
-                  <div className="absolute left-3 top-1/2 -translate-y-1/2 text-black text-lg pointer-events-none">
+                  {/* -------------------------------$ Sign--------------------------------------- */}
+                  <div className="absolute left-3 top-1/2 -translate-y-1/2 text-black text-lg ">
                     $
                   </div>
 
-                  {/* -------------------------------------Input Field------------------------------------- */}
+                  {/* ------------------------------------Input Field------------------------------- */}
                   <input
                     type="text"
                     name="balance"
                     id="balance"
                     value={values.balance}
                     onChange={handleChange}
-                    onBlur={handleBlur}
-                    // --------------------------------padding for content------------------------------------------------
-                    className="w-full h-[48px] pl-8 pr-3 pt-1 pb-1 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-tertiary text-lg font-family-montserrat"
+                    onFocus={() => setFocused(true)}
+                    onBlur={(e) => {
+                      setFocused(false);
+                      handleBlur(e);
+                    }}
+                    className="w-full h-[48px] pl-8 pr-3 pt-1 pb-1 border border-litegray rounded focus:outline-none text-lg font-Montserrat"
                   />
                 </div>
 
@@ -92,7 +104,7 @@ ${values.balance ? "text-xs -top-2 px-1" : "top-3.5 text-lg"}`}
 
                 {/* ---------------------Validation Error----------------- */}
                 {errors.balance && touched.balance && (
-                  <div className="text-red-500 text-sm mt-1">
+                  <div className="text-red-500 text-sm mt-1 font-Montserrat">
                     {errors.balance}
                   </div>
                 )}
