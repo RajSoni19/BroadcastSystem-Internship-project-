@@ -10,16 +10,18 @@ import TitleWithBackButton from "../../../components/common/TitleWithBackButton"
 const BillingPricing = () => {
   return (
     <>
-      <div className="p-[1.6%] w-screen laptop:w-full">
+      <div className=" py-10 laptop:px-[1.6%]  w-full">
         {/*--------------------------Billing Title---------------------------*/}
-        <div className="flex flex-col justify-start text-2xl font-family-montserrat font-medium ">  
-          <div className="">
-       
-            <TitleWithBackButton title="Pricing"/>
-          </div>
+        <div className="flex flex-col  justify-start text-2xl font-family-montserrat gap- font-medium ">  
+  
+            <div className="mobile:px-[1%] tablet:px-[1%] laptop:px-[0%]">
+              <TitleWithBackButton title="Pricing"/>
+
+            </div>
+         
           
         {/*--------------------------Main White Page Container---------------------------*/}
-        <div className="w-screen bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg p-[1%]  flex mobile:flex-col mobile:justify-center  tablet:flex-col laptop:flex-row gap-6 h-[calc(100% - 26vh)] overflow-y-auto">
+        <div className="mobile:w-screen laptop:w-full bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg mobile:p-8 laptop:p-6 flex mobile:flex-col mobile:justify-center  tablet:flex-col laptop:flex-row gap-6 h-[calc(100% - 26vh)] overflow-y-auto mt-6">
           
           <div className=" laptop:w-[50%] border border-bordercolor rounded  p-[2%] flex flex-col gap-6">
 

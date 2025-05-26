@@ -43,7 +43,7 @@ const HomePage = () => {
   return (
     <>
       {/*------------------------------------------------Main Cotainer---------------------------------------*/}
-      <div className=" mobile:w-screen laptop:w-full h-full tablet:py-[8%] laptop:py-[8%] mb-[5%] ">
+      <div className=" w-full mobile:w-screen laptop:w-full h-full tablet:py-[8%] laptop:py-[8%] mb-[5%] ">
         {/*--------------------------------------------------Container 1---------------------------------------*/}
         <div className=" w-full flex py-2">
           <div className="bg-gradient-to-r from-[#464274] to-[#8377AF] w-full laptop:rounded-[10px] flex justify-between items-baseline">
