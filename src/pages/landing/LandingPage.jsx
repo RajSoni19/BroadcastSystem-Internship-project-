@@ -9,7 +9,7 @@ const LandingPage = () => {
     <>
       <Header/>
       <LandingPageComponent/>
-      <Footer/>
+      {/* <Footer/> */}
     </>
   )
 }
