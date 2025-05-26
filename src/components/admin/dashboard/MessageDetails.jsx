@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 
 const MessageDetails = () => {
   return (
-    <div className=' pt-10 gap-4 grid laptop:grid-cols-4 mobile:grid-cols-2   '>
+    <div className=' pt-10 gap-4 grid laptop:grid-cols-4 428:grid-cols-2  mobile:grid-cols-4 '>
       
       <MessageDetailsCard linkto=''/>
 

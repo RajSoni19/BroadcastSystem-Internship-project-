@@ -4,7 +4,7 @@ const ActivityCard = ({ title, legends }) => {
   return (
     <div className="font-Montserrat p-4 rounded  ">
       <h2 className="text-lg font-medium  " >{title}</h2>
-      <div className="flex  gap-4">
+      <div className="grid grid-cols-2  ">
         {legends.map((legend, index) => (
           <div className="flex items-center gap-2" key={index}>
             <span

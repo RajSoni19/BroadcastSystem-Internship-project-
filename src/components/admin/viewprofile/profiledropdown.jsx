@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 
 const ProfileDropdown = () => {
   return (
-    <div className=" rounded-lg bg-[#ECF7FE]  divide-gray-200 font-Montserra w-[187px]">
+    <div className="relative rounded-lg bg-[#ECF7FE]  divide-gray-200 font-Montserra w-[187px] z-50">
       <div className="py-[8px]">
         <Link
           to="/admin/view_profile" className="block px-4 py-2 text-blue-600 font-medium hover:bg-blue-100">

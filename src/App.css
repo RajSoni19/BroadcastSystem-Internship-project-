@@ -93,9 +93,8 @@
     /* ---------------------------------------------------------Custom Border Radius Values--------------------------------------------------------- */
     --rounded-s: 5px;
 
-
+    
     --breakpoint-mobile:0px;
-    /* --breakpoint-mobile:0px; */
     --breakpoint-320: 320px;
     --breakpoint-tablet:640px;
     --breakpoint-700: 700px;
@@ -135,8 +134,19 @@
     --breakpoint-1585: 1585px;
     --breakpoint-1200: 1200px;
     --breakpoint-1150: 1150px;
-    
+    --breakpoint-428: 428px;
+    --breakpoint-1616: 1616px;
+    --breakpoint-1637: 1637px;
+    --breakpoint-1333: 1333px;
+    --breakpoint-1250: 1250px;
+    --breakpoint-1100: 1100px;
+    --breakpoint-1457: 1458px;
+    --breakpoint-1042: 1042px;
     --breakpoint-768:768px;
+    --breakpoint-300:300px;
+    
+    --breakpoint-878: 878px;
+    
     /*-----------------------------------------------------------------Pagination-------------------------------------------------------------------------------------*/
 
     --gap-20: 20px;

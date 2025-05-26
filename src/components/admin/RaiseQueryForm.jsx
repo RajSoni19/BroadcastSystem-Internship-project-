@@ -22,7 +22,8 @@ const RaiseQueryForm = () => {
         /*--------------------Code for Form creation --------------------*/
         <Form className="space-y-[2%]">
           {/*--------------------Row 1: Name, Email, User ID--------------------*/}
-          <div className="grid grid-cols-3 gap-[1%] font-Montserrat">
+          <div className='grid grid-rows-3'>
+          <div className=" gap-[1%] font-Montserrat">
             <div className='relative'>
               {/* Name Field */}
               <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-s font-normal text-grey duration-300">Name<span className="text-red">*</span></label>
@@ -46,7 +47,7 @@ const RaiseQueryForm = () => {
           </div>
 
           {/*--------------------Row 2: Problem Type, Priority, Subject--------------------*/}
-          <div className="grid grid-cols-3 gap-[1%]">
+          <div className=" gap-[1%]">
             <div className='relative'>
               {/* Problem Type Field */}
               <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-s font-normal text-grey duration-300">Problem Type<span className="text-red">*</span></label>
@@ -80,6 +81,7 @@ const RaiseQueryForm = () => {
               <Field placeholder="subject" name="subject" className="text-base font-normal w-full border-litegray border-2 rounded px-[3%] py-[2%]" />
               <ErrorMessage name="subject" component="div" className="text-red text-xs" />
             </div>
+          </div>
           </div>
 
           {/*--------------------Row 3: Description and File Upload--------------------*/}
