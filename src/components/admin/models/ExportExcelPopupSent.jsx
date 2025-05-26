@@ -17,7 +17,7 @@ const ExportExcelPopupSent = ({ onClose }) => {
         {/*---------------------------------------------------------------------Header---------------------------------------------*/}
         <div className="flex justify-between items-center mb-2">
           <p className="text-2xl font-medium font-Montserrat">Export Sent SMS Data</p>
-          <img src={cross} />
+          <img src={cross} onClick={onClose}/>
         </div>
 
         {/*---------------------------------------------------------------------Checkboxes for export options---------------------------------------------*/}
@@ -63,15 +63,9 @@ const ExportExcelPopupSent = ({ onClose }) => {
         {/*---------------------------------------------------------------------Action Buttons---------------------------------------------*/}
         <div className="mt-auto flex justify-end gap-4">
           <button
-            className="px-4 py-2 bg-blue text-white hover:bg-primary-dark rounded text-sm"
+            className="px-8 py-2.5 bg-blue text-white hover:bg-primary-dark rounded text-lg font-bold"
           >
-            Done
-          </button>
-          <button
-            onClick={onClose}
-            className="px-4 py-2 bg-white text-blue border-blue border-2 rounded text-sm"
-          >
-            Cancel
+            Export
           </button>
         </div>
       </div>

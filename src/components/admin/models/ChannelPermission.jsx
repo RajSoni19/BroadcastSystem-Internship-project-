@@ -41,26 +41,26 @@ const ChannelPermission = ({ onClose }) => {
         {/*---------------------------------------------------------------------Duration Section---------------------------------------------*/}
         <div>
           <label className="text-xl text-black font-normal">Duration</label>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
+          <div className="grid grid-cols-2 gap-4 mt-2">
             <div>
               <label className="block text-xs mb-1">Start Date</label>
-              <input type="datetime-local" className="w-full border border-gray-300 rounded px-3 py-2 text-sm" />
+              <input type="datetime-local" className="w-full border border-gray-300 rounded px-3 py-2 text-s" />
             </div>
             <div>
               <label className="block text-xs mb-1">End Date</label>
-              <input type="datetime-local" className="w-full border border-gray-300 rounded px-3 py-2 text-sm" />
+              <input type="datetime-local" className="w-full border border-gray-300 rounded px-3 py-2 text-s" />
             </div>
           </div>
         </div>
 
         {/*---------------------------------------------------------------------Action Buttons---------------------------------------------*/}
         <div className="mt-auto flex justify-end gap-4">
-          <button className="px-4 py-2 bg-blue text-white hover:bg-primary-dark rounded text-sm">
-            Done
+          <button className="px-[32px] py-[10px] bg-blue text-white hover:bg-primary-dark rounded text-lg font-bold">
+            Update
           </button>
           <button
             onClick={onClose}
-            className="px-4 py-2 bg-white text-blue border-blue border-2 rounded text-sm"
+            className="px-[32px] py-[10px] bg-white text-blue border-blue border-2 rounded text-lg font-medium"
           >
             Cancel
           </button>

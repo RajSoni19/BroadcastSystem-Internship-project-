@@ -1,4 +1,4 @@
-import {React , useState} from 'react'
+import { React, useState } from 'react'
 
 //----------------------------------------------------------------- Importing components and icons -----------------------------------------
 import Dropdown from '../../components/admin/Dropdown'
@@ -45,29 +45,39 @@ const SubsUnsun = () => {
 
                     {/*----------------------------------------------------------------- Top section with dropdowns and export button -----------------------------------------*/}
 
-                    <div className="flex flex-col gap-4 mb-6">
-                        {/* Top Row: Dropdowns and Export Button */}
-                        <div className="flex justify-between items-start flex-wrap gap-4">
+                    <div className="relative w-full mb-6">
 
-                            {/* --------------------------------------------------------------Dropdowns-------------------------------------------------------------------------- */}
-                            <div>
-                                    <Dropdown label="Broadcast List" />
-                                <div className="mt-[20px]">
-                                    <Dropdown label="Status" />
-                                </div>
-                            </div>
-
-                            {/* ---------------------------------------------------------------Export Button------------------------------------------------------------------ */}
-                            <button onClick={() => setShowPopup(true)} 
-                                    className="flex items-center gap-2 border border-blue text-blue text-lg px-4 py-2 rounded-md font-medium cursor-pointer">
+                        {/* Export Button - absolute to top right */}
+                        <div className="absolute right-0 top-0 z-10">
+                            <button
+                                onClick={() => setShowPopup(true)}
+                                className="flex items-center gap-2 border border-blue text-blue text-lg px-4 py-2 rounded-md font-medium cursor-pointer"
+                            >
                                 <img src={exp} alt="export" className="w-[23.08px] h-5" />
                                 Export Excel
                             </button>
                         </div>
+
+                        {/* Dropdowns - allow full width minus space for button */}
+                        <div className="flex flex-col gap-4 w-full">
+                            <Dropdown
+                                label="Broadcast List"
+                                dropdownwidth="w-[calc(100%-1058px)]"
+                            />
+                            <Dropdown
+                                label="Status"
+                                dropdownwidth="w-[calc(100%-1058px)]"
+                            />
+                        </div>
+
                     </div>
 
+
+
                     {/*----------------------------------------------------------------- Entity search component -----------------------------------------*/}
+                    <div className='mt-[174px]'>
                     <EntitySearch />
+                    </div>
 
                     {/*----------------------------------------------------------------- Table wrapper container -----------------------------------------*/}
                     <div className="relative w-full h-auto overflow-auto mt-4">

@@ -23,15 +23,15 @@ const GrantPermissionPopup = ({ onClose }) => {
             <span className="text-sm text-red-500 ml-2">(*Only for broadcast list)</span>
           </label>
           <div className="flex gap-6 mt-4">
-            <label className="flex items-center gap-2 text-sm">
+            <label className="flex items-center gap-2">
               <input type="checkbox" className='w-[24px] h-[24px] border border-blue' />
               <p className='text-lg font-normal'>SMS</p>
             </label>
-            <label className="flex items-center gap-2 text-sm">
+            <label className="flex items-center gap-2">
               <input type="checkbox" className='w-[24px] h-[24px] border border-blue' />
               <p className='text-lg font-normal'>Email</p>
             </label>
-            <label className="flex items-center gap-2 text-sm">
+            <label className="flex items-center gap-2">
               <input type="checkbox" className='w-[24px] h-[24px] border border-blue' />
               <p className='text-lg font-normal'>Whatsapp</p>
             </label>
@@ -41,14 +41,14 @@ const GrantPermissionPopup = ({ onClose }) => {
 
         {/*---------------------------------------------------------------------Broadcast List Permission Section---------------------------------------------*/}
         <div className='mt-[32px]'>
-          <label className="text-lg font-medium">Broadcast List Permission</label>
+          <label className="text-xl font-normal">Broadcast List Permission</label>
           <div className="flex gap-6 mt-3">
-            <label className="flex items-center gap-2 text-sm">
-              <input type="radio" name="broadcast_permission" defaultChecked />
+            <label className="flex items-center gap-2 text-lg font-normal">
+              <input type="radio" name="broadcast_permission"  className='w-6 h-6' />
               View only list name
             </label>
-            <label className="flex items-center gap-2 text-sm">
-              <input type="radio" name="broadcast_permission" />
+            <label className="flex items-center gap-2 text-lg font-normal">
+              <input type="radio" name="broadcast_permission" className='w-6 h-6' />
               Show column data
             </label>
           </div>
@@ -57,7 +57,7 @@ const GrantPermissionPopup = ({ onClose }) => {
 
         {/*---------------------------------------------------------------------Duration Section---------------------------------------------*/}
         <div>
-          <label className="text-lg font-medium">Duration</label>
+          <label className="text-xl font-normal">Duration</label>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
             <div>
               <label className="block text-xs mb-1">Start Date</label>
@@ -73,19 +73,14 @@ const GrantPermissionPopup = ({ onClose }) => {
         {/*---------------------------------------------------------------------Action Buttons---------------------------------------------*/}
         <div className="mt-auto flex justify-end gap-4">
           <button
-            onClick={() => {
-              // You can add actual update logic here
-              alert('Permission Updated!');
-              onClose();
-            }}
-            className="px-4 py-2 bg-blue text-white hover:bg-primary-dark rounded text-sm"
+            className="px-[32px] py-[10px] bg-blue text-white hover:bg-primary-dark rounded text-lg font-bold"
           >
             Done
           </button>
 
           <button
             onClick={onClose}
-            className="px-4 py-2 bg-white text-blue border-blue border-2 rounded text-sm"
+            className="px-[32px] py-[10px] bg-white text-blue border-blue border-2 rounded text-lg"
           >
             Cancel
           </button>

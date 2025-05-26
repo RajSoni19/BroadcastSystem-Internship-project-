@@ -12,12 +12,12 @@ const EntitySearch = () => {
     <div className="w-full flex justify-between items-center mt-[30px]">
       {/* ---------------------------------------------------------------- Entity dropdown on the left----------------------------------------------------------------- */}
       <div className="relative">
-        <label className="absolute -top-7  px-1 text-lg text-dgrey  font-normal">
+        <label className="absolute -top-7  px-1 text-lg text-dgrey  font-normal font-Lato">
           Entities:
         </label>
         <div
           onClick={() => setIsOpen(!isOpen)}
-          className="border border-grey rounded-md px-4 py-2 w-[167px] cursor-pointer flex justify-between items-center bg-white"
+          className="border border-grey rounded-md px-4 py-2 w-[190px] h-[50px] cursor-pointer flex justify-between items-center bg-white"
         >
           <span>{selected}</span>
           <span className="text-grey">
@@ -47,7 +47,7 @@ const EntitySearch = () => {
         <input
           type="text"
           placeholder="Search"
-          className=" bg-gray  rounded-full px-4 py-3 text-lg font-normal  outline-none"
+          className=" bg-gray  rounded-full px-4 py-3 text-lg font-normal  outline-none w-[422px]"
         />
         <img src={search} className='absolute right-4 pt-3 '/>
       </div>

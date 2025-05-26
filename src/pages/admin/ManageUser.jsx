@@ -181,7 +181,7 @@ const ManageUser = () => {
                 {users.map((user, index) => (
                   <tr
                     key={index}
-                    className="bg-white text-lg even:bg-tabrow"
+                    className="bg-white text-lg even:bg-tabrow font-normal"
                   >
                     {/* Checkbox column */}
                     <td className="p-4 mobile:sticky">

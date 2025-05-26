@@ -53,8 +53,9 @@ const UserGrantPermission = () => {
 
           {/*----------------------------------------------------------------- Permission dropdown -----------------------------------------*/}
           <div className='flex justify-between items-center'>
-            <Dropdown label='Permission' />
-
+            
+            <Dropdown label='Permission'/>
+            
             {isAnySelected && (
               <button
                 onClick={() => setShowPopup(true)}
@@ -65,10 +66,14 @@ const UserGrantPermission = () => {
               </button>
             )}
 
+            
+
           </div>
 
           {/*----------------------------------------------------------------- Entity search component -----------------------------------------*/}
+          <div className='mt-6'>
           <EntitySearch />
+          </div>
 
           {/*----------------------------------------------------------------- Table section -----------------------------------------*/}
           <div className="pt-4 w-full">

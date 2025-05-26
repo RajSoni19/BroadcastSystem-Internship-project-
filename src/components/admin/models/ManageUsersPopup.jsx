@@ -6,7 +6,7 @@ const ManageUsersPopup = ({ isOpen, onClose, onEnableAdmin, onDisableAdmin, onCh
     return (
 
         <div
-            className=" absolute right-0 z-10 w-[240px] rounded-md bg-white shadow-md"
+            className=" absolute right-0 z-10 w-[240px] rounded-md bg-white shadow-md "
         >
             {/*---------------------------------------------------------------------Popup options container---------------------------------------------*/}
             <div className="py-1 text-sm text-black">
