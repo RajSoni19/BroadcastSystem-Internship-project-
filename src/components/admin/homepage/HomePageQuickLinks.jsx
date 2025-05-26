@@ -12,13 +12,13 @@ const HomePageQuickLinks = ({ title }) => {
           </div>
           <div className="flex flex-col items-center mt-4 gap-6 font-Montserrat text-base font-medium">
             {/*------------------------------------------------------- buttons---------------------------------------*/}
-            <button className="border-tertiary border-1 rounded text-tertiary px-3 py-1">
+            <button className="border-tertiary border-1 rounded text-tertiary px-3 py-1 cursor-pointer">
               Email
             </button>
-            <button className="border-tertiary border-1 rounded text-tertiary px-3 py-1">
+            <button className="border-tertiary border-1 rounded text-tertiary px-3 py-1 cursor-pointer">
               SMS/MMS
             </button>
-            <button className="border-tertiary border-1 rounded text-tertiary px-4 py-1">
+            <button className="border-tertiary border-1 rounded text-tertiary px-4 py-1 cursor-pointer">
               WhatsApp
             </button>
           </div>
