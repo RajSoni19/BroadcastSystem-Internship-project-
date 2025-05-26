@@ -5,65 +5,8 @@ import greatarr from "../../../assets/icons/leftarr.svg";
 import EntitySearch from "../../../components/admin/EntitySearch";
 import TitleWithBackButton from "../../../components/common/TitleWithBackButton";
 import Pagination from "../../../components/common/Pagination";
+import { BillingPaymentHistoryData } from "../../../data/BillingData";
 
-const data = [
-  {
-    userId: "0158",
-    date: "2023-01-30",
-    amount: "$30.00",
-    status: { label: "Approved", color: "bg-green-500" },
-    type: "Recharge",
-  },
-  {
-    userId: "0156",
-    date: "2023-01-14",
-    amount: "$20.00",
-    status: { label: "Approved", color: "bg-green-500" },
-    type: "Recurring",
-  },
-  {
-    userId: "4895",
-    date: "2022-02-15",
-    amount: "$50.00",
-    status: { label: "Declined", color: "bg-[#FF8986]" },
-    type: "Recurring",
-  },
-  {
-    userId: "3658",
-    date: "2022-03-22",
-    amount: "$100.00",
-    status: { label: "Approved", color: "bg-green-500" },
-    type: "Recurring",
-  },
-  {
-    userId: "4589",
-    date: "2022-04-20",
-    amount: "$60.00",
-    status: { label: "Declined", color: "bg-[#FF8986]" },
-    type: "Recharge",
-  },
-  {
-    userId: "0364",
-    date: "2022-05-20",
-    amount: "$55.00",
-    status: { label: "Approved", color: "bg-green-500" },
-    type: "Recharge",
-  },
-  {
-    userId: "7895",
-    date: "2022-06-26",
-    amount: "$40.50",
-    status: { label: "Approved", color: "bg-green-500" },
-    type: "Recurring",
-  },
-  {
-    userId: "1365",
-    date: "2022-07-30",
-    amount: "$80.00",
-    status: { label: "Approved", color: "bg-green-500" },
-    type: "Recharge",
-  },
-];
 
 const BillingPaymentHistory = () => {
   return (
@@ -84,9 +27,9 @@ const BillingPaymentHistory = () => {
             <div className="flex gap-4 items-center">
 
               
-              <div className="flex gap-4">
+              <div className="flex items-center gap-4">
                 {/*----------------------Start Date----------------------*/}
-                <fieldset className="border rounded px-3 pt-1 pb-2 w-90">
+                <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-100">
                 <legend className="text-s text-gray-500 px-1">
                   Start Date
                 </legend>
@@ -94,14 +37,14 @@ const BillingPaymentHistory = () => {
                 </fieldset>
 
                 {/*----------------------End Date----------------------*/}
-                <fieldset className="border rounded px-3 pt-1 pb-2 w-90">
+                <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-100">
                 <legend className="text-s text-gray-500 px-1">End Date</legend>
                 <input type="date" className="w-full outline-none uppercase text-base text-grey-font " />
                 </fieldset>
               </div>
 
               {/*----------------------Apply Button----------------------*/}
-              <button className="bg-blue text-white px-5 py-[1.2%] mt-[12px] rounded text-lg ">
+              <button className="bg-blue text-white px-10 font-bold py-[1%] mt-[9px] flex items-center rounded text-lg ">
                 Apply Filters
               </button>
             </div>
@@ -117,7 +60,7 @@ const BillingPaymentHistory = () => {
         {/*----------------------Continer3 (Table)----------------------*/}
         <div>
           <table className="w-full text-sm text-left mt-6">
-            <thead className="text-lg bg-gray-100 text-black-500">
+            <thead className="text-lg bg-gray text-black font-medium font-Montserrat">
               <tr>
 
                 {/*----------------------Table Column Name----------------------*/}
@@ -141,8 +84,8 @@ const BillingPaymentHistory = () => {
             </thead>
             {/*----------------------Table Body----------------------*/}
             <tbody>
-              {data.map((item, index) => (
-                <tr key={index} className="even:bg-tabrow hover:bg-gray-300 text-lg text-black-500">
+              {BillingPaymentHistoryData?.map((item, index) => (
+                <tr key={index} className="font-Montserrat even:bg-tabrow hover:bg-gray text-lg text-black-500">
                   <td className="p-4">{item.userId}</td>
                   <td className="p-4">{item.date}</td>
                   <td className="p-4">{item.amount}</td>

@@ -3,33 +3,18 @@
 }
 import React, { useState } from "react";
 import uparrow from "../../../assets/icons/uparrow.svg";
+import { faqData } from "../../../data/HomeDashboardData";
 
 {
   /*------------------------------------------------FAQ DATA---------------------------------------*/
 }
 
-const faqData = [
-  {
-    id: 1,
-    question: "How do I signup for UChatGlobal?",
-    answer:
-      "Worem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.",
-  },
-  {
-    id: 2,
-    question: "How do I signup for UChatGlobal?",
-    answer:
-      "Worem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.",
-  },
-  {
-    id: 3,
-    question: "How do I signup for UChatGlobal?",
-    answer: "Worem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.",
-  },
-];
-
 const HomePageFAQ = () => {
   const [openFAQ, setOpenFAQ] = useState(null);
+
+  {
+    /*-------------------------------------------Toggle function---------------------------------------*/
+  }
 
   const toggleFAQ = (id) => {
     setOpenFAQ(openFAQ === id ? null : id);
@@ -40,7 +25,7 @@ const HomePageFAQ = () => {
       {/*-------------------------------------------Main Content---------------------------------------*/}
       <div className="w-full font-Montserrat">
         <div className="flex flex-col px-6 py-2 items-start text-lg">
-          {faqData.map((faq) => (
+          {faqData?.map((faq) => (
             <div
               key={faq.id}
               className="flex flex-col w-full border-b border-bordercolor py-4 gap-4"
@@ -50,7 +35,9 @@ const HomePageFAQ = () => {
                 onClick={() => toggleFAQ(faq.id)}
               >
                 {/*---------------------------------------------Questions---------------------------------------*/}
-                <div className="text-[clamp(16px,2.5vw,18px)] font-medium">{faq.question}</div>
+                <div className="text-[clamp(16px,2.5vw,18px)] font-medium">
+                  {faq.question}
+                </div>
                 {/*------------------------------------------------Arrow Image---------------------------------------*/}
                 <img
                   src={uparrow}
@@ -62,7 +49,9 @@ const HomePageFAQ = () => {
               </div>
               {/*------------------------------------------------Answers---------------------------------------*/}
               {openFAQ === faq.id && (
-                <div className="text-[clamp(14px,2.5vw,16px)] mb-4">{faq.answer}</div>
+                <div className="text-[clamp(14px,2.5vw,16px)] mb-4">
+                  {faq.answer}
+                </div>
               )}
             </div>
           ))}

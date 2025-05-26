@@ -93,11 +93,11 @@ const Filter = ({
             <li>
               <div className="flex gap-5.5 font-Montserrat mt-[30px]">
                 {/*----------------------Apply Button----------------------*/}
-                <button className="bg-blue text-white px-6 py-1.5  font-[700] rounded text-lg">
+                <button className="bg-tertiary text-white px-6 py-1.5  font-[700] rounded text-lg">
                   Apply Filters
                 </button>
                 {/*----------------------Clear All Button----------------------*/}
-                <button className="border-primary border-2 text-primary px-5 py-[1.2%]  rounded text-lg">
+                <button className="border-tertiary border-2 text-tertiary px-5 py-[1.2%]  rounded text-lg">
                   Clear
                 </button>
               </div>

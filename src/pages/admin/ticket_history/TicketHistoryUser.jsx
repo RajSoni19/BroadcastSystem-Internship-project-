@@ -10,58 +10,12 @@ import greatarr from "../../../assets/icons/leftarr.svg";
 import ThreeDot from "../../../assets/icons/threedots.svg";
 import Filter from "../../../components/common/FilterStatusAndSubmitted";
 import Pagination from "../../../components/common/Pagination";
+import { TicketHistoryUserData } from "../../../data/TicketHistoryData";
 
 {
   /*-----------------------Table Data-----------------------*/
 }
 
-const data = [
-  {
-    ticketId: "001",
-    problemType: "Login Issue",
-    priority: "High",
-    subject: "Billing and Pricing",
-    status: { label: "New", color: "bg-reddot" },
-    submitted: "2023-03-20 10:20 AM",
-    lastUpdate: "2023-03-23 12:30 PM",
-  },
-  {
-    ticketId: "002",
-    problemType: "Bug Report",
-    priority: "Low",
-    subject: "WhatsApp Media Template",
-    status: { label: "Open", color: "bg-greendot" },
-    submitted: "2023-03-20 10:20 AM",
-    lastUpdate: "2023-03-23 12:30 PM",
-  },
-  {
-    ticketId: "003",
-    problemType: "My Account",
-    priority: "Medium",
-    subject: "Official Business",
-    status: { label: "In-Progress", color: "bg-bluedot" },
-    submitted: "2023-03-20 10:20 AM",
-    lastUpdate: "2023-03-23 01:30 PM",
-  },
-  {
-    ticketId: "004",
-    problemType: "Payment Issue",
-    priority: "Low",
-    subject: "WhatsApp Template",
-    status: { label: "Pending", color: "bg-orangedot" },
-    submitted: "2023-03-20 10:20 AM",
-    lastUpdate: "2023-03-23 03:30 PM",
-  },
-  {
-    ticketId: "0045",
-    problemType: "Login Issue",
-    priority: "General",
-    subject: "WhatsApp Template",
-    status: { label: "Closed", color: "bg-graydot" },
-    submitted: "2023-03-20 10:20 AM",
-    lastUpdate: "2023-03-23 04:00 PM",
-  },
-];
 
 const TicketHistoryUser = () => {
   {
@@ -93,8 +47,8 @@ const TicketHistoryUser = () => {
   ];
   const filteredData =
     selected === "All"
-      ? data
-      : data.filter((item) => item.status.label === selected);
+      ? TicketHistoryUserData
+      : TicketHistoryUserData.filter((item) => item.status.label === selected);
 
   return (
     <>
@@ -129,7 +83,7 @@ const TicketHistoryUser = () => {
           {/*----------------------Continer3 (Table)----------------------*/}
           <div>
             <table className="w-full text-sm text-left mt-4">
-              <thead className="text-lg bg-gray-100 text-black-500 font-Montserrat">
+              <thead className="text-lg bg-gray text-black font-mediumfont-Montserrat">
                 <tr>
                   {/*----------------------Table Column Name----------------------*/}
                   <th className="p-4 pr-2">
@@ -164,16 +118,16 @@ const TicketHistoryUser = () => {
               </thead>
               {/*----------------------Table Body----------------------*/}
               <tbody className="font-Montserrat">
-                {data.map((item, index) => (
+                {TicketHistoryUserData?.map((item, index) => (
                   <tr
                     key={index}
-                    className="even:bg-tabrow hover:bg-gray-300 text-lg text-black-500"
+                    className="even:bg-tabrow hover:bg-gray text-lg text-black-500"
                   >
                     <td className="p-4 text-tertiary underline">{item.ticketId}</td>
                     <td className="p-4">{item.problemType}</td>
                     <td className="p-4">
                       <span
-                        className={`font-[500] ${item.priority === "High"
+                        className={`font-medium ${item.priority === "High"
                             ? "text-reddot"
                             : item.priority === "Medium"
                               ? "text-orangedot"
@@ -211,8 +165,8 @@ const TicketHistoryUser = () => {
                       </button>
 
                       {openDropdown === index && (
-                        <div className="absolute right-2  z-10 w-40 bg-[#ECF7FE] border rounded">
-                          <button className="w-full text-left px-4 py-2 text-xs font-Montserrat hover:bg-[#CCECFE]">
+                        <div className="absolute right-2  z-10 w-46 bg-tabrow ">
+                          <button className="w-full text-left text-sm px-4 py-2  font-Montserrat hover:bg-liteblue hover:w-43">
                             View Attachments
                           </button>
                         </div>

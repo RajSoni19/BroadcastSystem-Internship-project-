@@ -13,7 +13,7 @@ import UsersIcon from '../assets/icons/UsersIcon.svg';
 //---------------------------------------------------------------- Navigation items array with their respective labels, icons, and paths----------------------------------------------------------------
 
 export const AdminNavItems = [
-    { label: 'Home', icon: HomeIcon, path: '/admin/home' },
+    { label: 'Home', icon: HomeIcon, path: '/admin/homepage' },
     { label: 'Contacts', icon: UsersIcon, path: '/admin/contacts' },
     { label: 'Messages', icon: MessageIcon, path: '/admin/messages' },
     { label: 'Dashboard', icon: DashboardIcon, path: '/admin/dashboard' },
