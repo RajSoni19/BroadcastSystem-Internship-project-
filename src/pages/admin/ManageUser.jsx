@@ -9,6 +9,7 @@ import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/threedots.svg';
+import add from'../../assets/icons/addicon.svg';
 import Pagination from '../../components/common/Pagination';
 import Header from '../../components/admin/header';
 import ManageUsersPopup from '../../components/admin/models/ManageUsersPopup';
@@ -91,19 +92,16 @@ const ManageUser = () => {
   const [showEnablePopup, setShowEnablePopup] = useState(false);
   const [showDisablePopup, setshowDisablePopup] = useState(false);
   const [showChannelPermission , setShowChannelPermission] = useState(false);
-  // const [isopen ,setIsOpen] =useState(true);
-  const iconRefs = useRef([]);
-
   return (
     <>
       {/*----------------------------------------------------------------- Outer container with gray background and padding -----------------------------------------*/}
-      <div className="w-full bg-gray p-6 font-Montserrat">
+      <div className="w-full bg-gray laptop:p-6 font-Montserrat">
 
         {/*----------------------------------------------------------------- Header with title and back button -----------------------------------------*/}
-        <Header left='Manage Users' />
+        <Header left='Manage Users' path={'manage_admin'} />
 
         {/*----------------------------------------------------------------- White container with scroll and shadow -----------------------------------------*/}
-        <div className="bg-white  rounded-xl shadow-md w-full  overflow-auto p-6">
+        <div className="bg-white  rounded-xl shadow-md w-full laptop:p-6">
 
           {/*----------------------------------------------------------------- Title and "Add User" button section -----------------------------------------*/}
           <div className="flex items-center justify-between mb-4">
@@ -115,8 +113,9 @@ const ManageUser = () => {
               to="/admin/add_users"
               onClick={() => setIsOpen(false)}
             >
-              <button className="bg-tertiary text-white text-sm px-5 py-2 rounded-[5px] font-medium cursor-pointer">
-                + Add User
+              <button className="bg-tertiary flex gap-1.5   text-white text-lg px-5 py-2 rounded-[5px] font-bold cursor-pointer">
+                <img src={add}/>
+                 Add User
               </button>
             </Link>
 
@@ -126,17 +125,17 @@ const ManageUser = () => {
           <EntitySearch />
 
           {/*----------------------------------------------------------------- Table container -----------------------------------------*/}
-          <div className="relative w-full h-auto overflow-auto mt-4">
-            <table className="w-full text-sm text-left text-black">
+          <div className="relative mt-4  overflow-scroll">
+            <table className="w-full">
 
               {/*----------------------------------------------------------------- Table header with column titles and sort icons -----------------------------------------*/}
-              <thead className="text-xs font-Montserrat font-light bg-gray text-black">
+              <thead className="text-lg font-Montserrat font-medium  bg-gray text-black">
                 <tr>
-                  <th className="p-4">
-                    <input type="checkbox" />
+                  <th className="p-4  mobile:sticky">
+                    <input type="checkbox" className='w-5 h-5'/>
                   </th>
-                  <th className="p-4">
-                    <div className="flex items-center gap-1 whitespace-nowrap">
+                  <th className="p-4  mobile:sticky">
+                    <div className="flex items-center gap-1 whitespace-nowrap ">
                       Name
                       <img src={udarrow} className="w-3 h-3" alt="sort" />
                     </div>
@@ -182,15 +181,15 @@ const ManageUser = () => {
                 {users.map((user, index) => (
                   <tr
                     key={index}
-                    className="bg-white text-sm even:bg-tabrow"
+                    className="bg-white text-lg even:bg-tabrow font-normal"
                   >
                     {/* Checkbox column */}
-                    <td className="p-4">
-                      <input type="checkbox" />
+                    <td className="p-4 mobile:sticky">
+                      <input type="checkbox" className='w-5 h-5'/>
                     </td>
 
                     {/* User details columns */}
-                    <td className="p-[10px]">{user.name}</td>
+                    <td className="p-[10px]  mobile:sticky">{user.name}</td>
                     <td className="p-[10px]">{user.title}</td>
                     <td className="p-[10px]">{user.email}</td>
                     <td className="p-[10px]">{user.mobile}</td>
@@ -199,7 +198,7 @@ const ManageUser = () => {
                     {/* Status column with colored dot and label */}
                     <td className="p-[10px]">
                       <span className={`flex items-center gap-2 ${user.status.textColor}`}>
-                        <span className={`w-2 h-2 rounded-full ${user.status.color}`}></span>
+                        <span className={`w-4 h-4 rounded-full ${user.status.color}`}></span>
                         {user.status.label}
                       </span>
                     </td>

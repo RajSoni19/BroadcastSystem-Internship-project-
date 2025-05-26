@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import down from '../../assets/icons/downarrow.svg';
 
 
-const Dropdown = ({ label = 'Broadcast List', options = ['Param Wellness', 'Health First', 'Zen Life'], defaultSelected }) => {
+const Dropdown = ({ label = 'Broadcast List', options = ['Param Wellness', 'Health First', 'Zen Life'], defaultSelected , dropdownwidth="w-[calc(100%-806px)]" }) => {
   /*----------------------------------------------------- State for selected option -----------------------------------------------------*/
   const [selected, setSelected] = useState(defaultSelected || options[0]);
 
@@ -10,7 +10,8 @@ const Dropdown = ({ label = 'Broadcast List', options = ['Param Wellness', 'Heal
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className="relative w-100 mt-6">
+    <div className='w-full'>
+    <div className={`relative ${dropdownwidth}`}>
       {/*--------------------------------------------------- Floating label -------------------------------------------------------------*/}
       <label className="absolute -top-2 left-3 bg-white px-1 text-xs text-gray-500 z-10">
         {label}
@@ -42,6 +43,7 @@ const Dropdown = ({ label = 'Broadcast List', options = ['Param Wellness', 'Heal
           ))}
         </ul>
       )}
+    </div>
     </div>
   );
 };

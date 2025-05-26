@@ -6,6 +6,7 @@ import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/table_three_dot.svg';
 import Pagination from '../../components/common/Pagination';
+import add from'../../assets/icons/addicon.svg';
 import { Link } from 'react-router-dom';
 
 
@@ -27,7 +28,7 @@ const SmsSchedule = () => {
             {/* -------------------------------------------------Main container---------------------------------------------*/}
             <div className="w-full bg-gray p-6 font-Montserrat ">
                 {/* -------------------------------------------------Header with title and back button---------------------------------------------*/}
-                <Header left='SMS Schedule'/>
+                <Header left='SMS Schedule' path='sms_failed'/>
 
                 {/* -------------------------------------------------White card container---------------------------------------------*/}
                 <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
@@ -36,9 +37,10 @@ const SmsSchedule = () => {
                     <div className='flex justify-end'>
                         <Link 
                         to={'/admin/message-1'}>
-                        <button className='text-lg font-bold font-Montserrat text-white px-[40px] py-[13px] bg-tertiary rounded-[5px] cursor-pointer'>
-                            + New Schedule
-                        </button>
+                        <button className="bg-tertiary flex gap-1.5   text-white text-lg px-5 py-2 rounded-[5px] font-bold cursor-pointer">
+                                        <img src={add}/>
+                                         New Schedule
+                                      </button>
                         </Link>
                     </div>
 
@@ -47,7 +49,7 @@ const SmsSchedule = () => {
                     <div className=" relative flex flex-col w-full mt-4">
                         {/* -------------------------------------------------Table for SMS schedules---------------------------------------------*/}
                         <table className=" w-full text-sm text-left overflow-hidden text-gray-700">
-                            <thead className="  text-xs uppercase bg-gray text-gray-700 border-b">
+                            <thead className="  text-lg font-medium uppercase bg-gray text-gray-700 border-b">
                                 <tr>
                                     {/* -------------------------------------------------Table headers with sort icons---------------------------------------------*/}
                                     <th className="p-4">
@@ -97,7 +99,7 @@ const SmsSchedule = () => {
                                 {users.map((user, index) => (
                                     <tr
                                         key={index}
-                                        className={`text-left text-sm ${index % 2 === 1 ? 'bg-[#F5FAFF]' : 'bg-white'}`}
+                                        className={`text-left text-lg font-normal ${index % 2 === 1 ? 'bg-[#F5FAFF]' : 'bg-white'}`}
                                     >
                                         <td className="px-4 py-3 align-middle whitespace-nowrap">{user.Name}</td>
                                         <td className="px-4 py-3 align-middle whitespace-nowrap">{user.To}</td>
@@ -114,7 +116,7 @@ const SmsSchedule = () => {
                                         <td className="px-4 py-3 align-middle">
                                             {/* -------------------------------------------------Status indicator with color---------------------------------------------*/}
                                             <span className={`flex items-center gap-2 ${user.Status.textColor}`}>
-                                                <span className={`w-2 h-2 rounded-full ${user.Status.color}`}></span>
+                                                <span className={`w-5 h-5 rounded-full ${user.Status.color}`}></span>
                                                 {user.Status.label}
                                             </span>
                                         </td>
