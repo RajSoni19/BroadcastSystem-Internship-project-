@@ -20,7 +20,7 @@ const AddTemplate = () => {
       <div className="py-[34px] w-full ">
         <button
           onClick={openPopup}
-          className="flex items-center gap-2 border cursor-pointer  bg-blue-600 px-[24px] py-[10px] text-white text-[16px] rounded-[5px]">
+          className="flex items-center gap-2 border cursor-pointer  bg-blue px-[24px] py-[10px] text-white text-[16px] rounded-[5px]">
           <img src={Plusicon} alt='plus' className="w-4 h-4" />
           Add Template
         </button>
@@ -28,8 +28,13 @@ const AddTemplate = () => {
 
       {/* ----------------------------------------------------------------- Add WhatsApp Template Popup-------------------------------------------------- */}
       {isPopupOpen && (
-        <div className="fixed inset-0 bg-black/30 bg-opacity-40 flex items-center justify-center z-50 w-full">
-          <div className="bg-white rounded-lg shadow-lg w-[959px]">
+ <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50"
+        onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            onClose();
+          }
+        }}
+      >          <div className="bg-white rounded-lg shadow-lg w-[959px]">
             <div className="flex justify-between items-center p-4">
               <h2 className="text-lg font-semibold">Add WhatsApp Template</h2>
               <button onClick={closePopup}

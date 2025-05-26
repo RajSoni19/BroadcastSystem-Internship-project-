@@ -1,24 +1,19 @@
-import React, { useRef, useEffect } from 'react';
+import React from 'react';
 import ImportExcel from '../../../assets/icons/ImportContact.svg'
 
 const ImportPopup = ({ onClose }) => {
-    const modalRef = useRef(null);
     
-    useEffect(() => {
-        const handleClickOutside = (event) => {
-            if (modalRef.current && !modalRef.current.contains(event.target)) {
-                onClose();
-            }
-        };
-        document.addEventListener("mousedown", handleClickOutside);
-        return () => {
-            document.removeEventListener("mousedown", handleClickOutside);
-        };
-    }, [onClose]);
+    
 
     return (
-        <div className="fixed inset-0 bg-black/30  flex justify-center h-auto items-center z-50 font-Montserrat">
-            <div ref={modalRef} className="bg-white w-[50%] rounded-md p-8  font-Montserrat">
+         <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50"
+        onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            onClose();
+          }
+        }}
+      >
+            <div className="bg-white w-[50%] rounded-md p-8  font-Montserrat">
                 <h2 className="text-[32px] pb-8 ">Import Contacts</h2>
         {/* -----------------------------------------------------------------------------------------Country Code div-------------------------------------------------------------- */}
                 <div>

@@ -13,7 +13,7 @@ const validationSchema = Yup.object({
   sms1: Yup.string().required('Please Enter Number'),
   sms2: Yup.string(),
   email: Yup.string().email('Invalid email').required('Enter Email'),
-  whatsapp: Yup.string(),
+  whatsapp: Yup.string().required('Whatsapp Number is Required'),
   department: Yup.string().required('Department is Required'),
   broadcastList: Yup.string(),
   subscribe: Yup.object({

@@ -4,7 +4,7 @@
 @theme {
 
     /* ---------------------------------------------------------------- Custom Colors ---------------------------------------------------------------- */
-
+    
     --color-primary: #3221A1;
     --color-secondary: #00DCF0;
     --color-tertiary: #2464E4;
@@ -20,7 +20,7 @@
     --color-red: #FF0000;
     --color-grey: #808080;
     --color-blue: #2464E4;
-    --color-graypagination: #2C2C2C;
+    --color-graypagination: #2C2C2C; 
     --color-liteblue: #ECF7FE;
     --color-litegreen: #2FA860;
     --color-bordercolor: #C4C4C4;
@@ -37,6 +37,7 @@
     --color-cardborder: #E0E0E0;
     --color-midblue:#CCECFE;
     --color-popborder: #DEDBE1;
+    
 
     /* ---------------------------------------------------------------- Custom Font Sizes ---------------------------------------------------------------- */
 
@@ -103,9 +104,9 @@
     --breakpoint-1200:1200px;
     --breakpoint-1320: 1320px;
     --breakpoint-1562: 1562px;
-    --breakpoint-1500: 1500px;
     --breakpoint-1920: 1920px;
     
+    --breakpoint-768:768px;
     /*-----------------------------------------------------------------Pagination-------------------------------------------------------------------------------------*/
 
     --gap-20: 20px;
