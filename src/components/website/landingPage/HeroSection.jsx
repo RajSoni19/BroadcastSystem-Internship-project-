@@ -3,6 +3,7 @@ import whietArrow from '../../../assets/icons/whiteArrow.svg'
 import blueArrow from '../../../assets/icons/blueArrow.svg'
 import MessageDetailsCard from '../../admin/dashboard/MessageDetailsCard'
 
+
 const HeroSeection = () => {
   return (
     <>
@@ -10,6 +11,7 @@ const HeroSeection = () => {
     <div className='relatitive h-[100vh] flex flex-col gap-[40px] bg-[url(/Users/yash/Documents/GitHub/uchatglobalfrontend/src/assets/images/heroBg.svg)] bg-no-repeat bg-cover'>
       <div className='w-full flex justify-center'>
         <div className="w-[calc(100%-576px)] pt-[70px]">
+          {/* <img src={ Logo } /> */}
           <p className='font-Montserrat font-ml text-5xl text-center' >
               We provide the best customer engagement using the world’s most admired communications brand.
           </p>
@@ -35,10 +37,7 @@ const HeroSeection = () => {
               {/* <img src='src/assets/images/macbook.svg' alt='image'></img> */}
             {/* <img src='src/assets/images/sms.svg' alt='sms image' className='absolute bottom-0 '></img> */}
             
-            <div className='absolute right-0 flex' >
-              <MessageDetailsCard/>
-
-            </div>
+          
             </div>
 
     </div>
