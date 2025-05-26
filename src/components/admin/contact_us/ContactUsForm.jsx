@@ -1,7 +1,12 @@
+{
+  /*-----------------------------------All imports -----------------------------------*/
+}
 import { ErrorMessage, Field, Form, Formik } from "formik";
 import { useEffect, useRef, useState } from "react";
 import { initialValues } from "../../../Formik/initialValues/ContactUs.intialValues.js";
 import { validationSchema } from "../../../Formik/validationSchema/ContactUs.validation.js";
+import usflag from "../../../assets/icons/usflag.svg";
+import down from "../../../assets/icons/caret--down.svg";
 
 const countries = [
   { code: "+1", country: "United States", flag: "🇺🇸" },
@@ -12,44 +17,19 @@ const countries = [
   { code: "+49", country: "Germany", flag: "🇩🇪" },
 ];
 
+const handleSubmit = async () => {
+  console.log("Submiited");
+};
+
 const ContactUsForm = () => {
-  const [isDropdownOpen, setIsDropdownOpen] = useState(false);
-
-  const [selectedCountry, setSelectedCountry] = useState(countries.find(c => c.code === initialValues.countryCode) || countries[0]);
-
-  const dropdownRef = useRef(null);
-
-
-  useEffect(() => {
-    const handleClickOutside = (event) => {
-      if (dropdownRef.current && !dropdownRef.current.contains(event.target)) {
-        setIsDropdownOpen(false);
-      }
-    };
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, []);
-
-  const handleSubmit = (values, { resetForm }) => {
-    const fullPhoneNumber = `${selectedCountry.code}${values.number}`;
-
-    resetForm();
-    setSelectedCountry(countries.find(c => c.code === initialValues.countryCode) || countries[0]);
-  };
-
-  const handleCountrySelect = (country, setFieldValue) => {
-    setSelectedCountry(country);
-    setIsDropdownOpen(false);
-
-  };
-
   return (
     <>
-      <div className="px-8 pt-6 pb-8 w-full max-w-xl mx-auto">
-        <h1 className="text-2xl font-semibold mb-1 font-Montserrat">Contact Us</h1>
-        <h2 className="text-base font-normal text-gray-font mb-4 font-Montserrat">
+      {/*--------------------Main Container----------------------------*/}
+      <div className=" pt- pb-8 w-full ">
+        <h1 className="text-[clamp(20px,2.8vw,24px)] font-semibold mb-1 font-Montserrat">
+          Contact Us
+        </h1>
+        <h2 className="text-[clamp(16px,2.8vw,18px)] font-normal text-graydot mb-4 font-Montserrat">
           Any question or remark? Just write us a message!
         </h2>
 
@@ -58,111 +38,103 @@ const ContactUsForm = () => {
           validationSchema={validationSchema}
           onSubmit={handleSubmit}
         >
-
           <Form className="flex flex-col gap-4">
             {/*--------------------Name----------------------------*/}
-            <div className="flex flex-col">
-              <label htmlFor="name" className="font-medium mb-1 font-family-montserrat">
-                Name <span className="text-red-500 ">*</span>
-              </label>
-              <Field
-                type="text"
-                id="name"
+            <div className="flex mobile:flex-col  tablet:flex-row tablet:gap-4 laptop:flex-col">
+              <fieldset className="border border-bordercolor rounded bg-gray px-3 pt-1 pb-2 w-full">
+                <legend className="text-s text-black px-1">
+                  Name <span className="text-red-500 ">*</span>
+                </legend>
+                <Field
+                  type="text"
+                  id="name"
+                  name="name"
+                  className="w-full outline-none text-base text-black  font-Montserrat"
+                  placeholder="Enter your name"
+                />
+              </fieldset>
+              <ErrorMessage
                 name="name"
-                className="p-2 border border-gray-400 rounded bg-gray focus:outline-none focus:ring-2 focus:ring-blue-500 font-family-montserrat "
-                placeholder="Enter your name"
+                component="div"
+                className="text-red-500 text-sm mt-1"
               />
-              <ErrorMessage name="name" component="div" className="text-red-500 text-sm mt-1" />
-            </div>
 
-            {/*-----------------------------------Email-----------------------------------*/}
-            <div className="flex flex-col">
-              <label htmlFor="email" className="text-sm font-medium mb-1 font-Montserrat">
-                Email <span className="text-red-500">*</span>
-              </label>
-              <Field
-                type="email"
-                id="email"
+              {/*-----------------------------------Email-----------------------------------*/}
+              <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 bg-gray mobile:w-full tablet:w-[50%] laptop:w-full">
+                <legend className="text-s text-black px-1">
+                  Email <span className="text-red-500">*</span>
+                </legend>
+                <Field
+                  type="email"
+                  id="email"
+                  name="email"
+                  className="w-full outline-none text-base text-black font-Montserrat"
+                  placeholder="Enter your email"
+                />
+              </fieldset>
+              <ErrorMessage
                 name="email"
-                className="p-2 border border-gray-400 rounded bg-gray focus:outline-none focus:ring-2 focus:ring-blue-500 font-Montserrat"
-                placeholder="Enter your email"
+                component="div"
+                className="text-red-500 text-sm mt-1"
               />
-              <ErrorMessage name="email" component="div" className="text-red-500 text-sm mt-1" />
             </div>
 
             {/*-----------------------------------Contact Number-----------------------------------*/}
-            <div className="flex flex-col">
-              <label htmlFor="number" className="text-sm font-medium mb-1 font-Montserrat">
+            <fieldset className="border border-bordercolor rounded px-3  pb-2 bg-gray flex flex-col">
+              <legend className="text-s text-black px-1">
                 Contact No. <span className="text-red-500">*</span>
-              </label>
-              <div className="flex relative" ref={dropdownRef}>
-                <div
-                  className="flex items-center px-3 bg-gray border border-r-0 border-gray-400 rounded-l cursor-pointer min-w-[80px] justify-between"
-                  onClick={() => setIsDropdownOpen(!isDropdownOpen)}
-                >
-                  <span className="font-Montserrat text-sm flex items-center">
-                    {selectedCountry.flag} {selectedCountry.code}
-                  </span>
-
+              </legend>
+              <div className="flex relative items-center w-full">
+                <div className="flex items-center px-1 bg-gray gap-3 cursor-pointer justify-between h-full">
+                  <img src={usflag} alt="US Flag" />
                   {/*-----------------------------------Dropdown Arrow-----------------------------------*/}
-                  <svg className={`w-4 h-4 ml-1 transition-transform ${isDropdownOpen ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7"></path>
-                  </svg>
+                  <img src={down} alt="Dropdown Arrow" />
                 </div>
-
-                {/*-----------------------------------Dropdown List-----------------------------------*/}
-                {isDropdownOpen && (
-                  <div className="absolute z-10 mt-12 w-full bg-white border border-gray-400 rounded shadow-lg max-h-60 overflow-y-auto">
-                    {countries.map((country, index) => (
-                      <div
-                        key={index}
-                        className="flex items-center px-3 py-2 cursor-pointer hover:bg-gray-200"
-                        onClick={() => handleCountrySelect(country, setFieldValue)}
-                      >
-                        <span className="mr-2">{country.flag}</span>
-                        <span>{country.country} ({country.code})</span>
-                      </div>
-                    ))}
-                  </div>
-                )}
-
 
                 {/*-----------------------------------Phone Number Input-----------------------------------*/}
                 <Field
                   type="tel"
                   id="number"
                   name="number"
-                  className="flex-1 p-2 border border-gray-400 rounded-r bg-gray focus:outline-none focus:ring-2 focus:ring-blue-500 font-Montserrat"
+                  className="flex-1 px-1 bg-gray focus:outline-none focus:ring-1 focus:ring-tertiary font-Montserrat"
                 />
               </div>
-              <ErrorMessage name="number" component="div" className="text-red-500 text-sm mt-1" />
-            </div>
+            </fieldset>
+            <ErrorMessage
+              name="number"
+              component="div"
+              className="text-red-500 text-sm mt-1"
+            />
 
             {/*---------------------------------------Message----------------------------------------*/}
             <div className="flex flex-col mb-[5%]">
-              <label htmlFor="message" className="text-sm font-medium mb-1 font-Montserrat">
-                Message <span className="text-red-500">*</span>
-              </label>
+              <label
+                htmlFor="message"
+                className="text-sm font-medium mb-1 font-Montserrat"
+              ></label>
               <Field
                 as="textarea"
                 id="message"
                 name="message"
                 rows="4"
-                className="p-2 border bg-gray border-gray-400 rounded resize-none font-Montserrat focus:outline-none focus:ring-1 focus:tertiary"
-                placeholder="Your message"
+                className="p-2 border bg-white border-bordercolor rounded resize-none font-Montserrat focus:outline-none focus:ring-1 focus:ring-tertiary"
+                placeholder="Message *"
               />
-              <ErrorMessage name="message" component="div" className="text-red-500 text-sm mt-1" />
+              <ErrorMessage
+                name="message"
+                component="div"
+                className="text-red-500 text-sm mt-1"
+              />
             </div>
 
             {/*-----------------------------------Send-----------------------------------*/}
             <button
               type="submit"
-              className="bg-tertiary text-white font-semibold py-2 font-Montserrat rounded transition-all"
+              className="bg-tertiary text-[clamp(16px,2vw,18px)] text-white font-semibold py-2 font-Montserrat rounded transition-all"
             >
               Send
             </button>
           </Form>
-
         </Formik>
       </div>
     </>
@@ -170,4 +142,3 @@ const ContactUsForm = () => {
 };
 
 export default ContactUsForm;
-

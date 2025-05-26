@@ -12,7 +12,6 @@ const Contacts = () => {
   const [isDeletePopupOpen, setIsDeletePopupOpen] = useState(false);
   const [listName, setListName] = useState('');
   const [showDelete, setShowDelete] = useState(false);
-    const [showModal, setShowModal] = React.useState(false);
 
 
   const openPopup = (name = '') => {
@@ -62,8 +61,13 @@ const Contacts = () => {
       </div>
 
       {isPopupOpen && (
-        <div className="fixed inset-0 bg-black/30 flex items-center justify-center z-50">
-          <div className="bg-white w-[30%] p-6 rounded-lg font-Montserrat">
+ <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50"
+        onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            onClose();
+          }
+        }}
+      >          <div className="bg-white w-[30%] p-6 rounded-lg font-Montserrat">
             <CreateList
               value={listName}
               onChange={setListName}

@@ -2,29 +2,17 @@ import React, { useEffect, useRef } from 'react';
 
 const UpdateBroadcastPermission = ({ onClose }) => {
 
-    {/*---Close  when clicking outside---*/}
-const modalRef = useRef(null);
- 
-
-  useEffect(() => {
-  
-    const handleClickOutside = (event) => {
-      if (modalRef.current && !modalRef.current.contains(event.target)) {
-        onClose();
-      }
-    };
-
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, [onClose]);
-
 
   return (
-    <div className="fixed inset-0 bg-black/30 flex items-center justify-center z-50">
+    <div className="fixed inset-0 bg-black/30 flex items-center justify-center z-50"
+     onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            onClose();
+          }
+        }}
+    >
       <div 
-      ref={modalRef}
+  
       className="bg-white rounded-lg shadow-lg w-[40%] h-[75%] p-6 flex flex-col gap-5 overflow-y-auto">
         {/* Header */}
         <div className="flex justify-between items-center mb-2">

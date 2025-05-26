@@ -3,28 +3,50 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import closeEye from "../../assets/icons/closeEye.svg";
 import openEye from "../../assets/icons/openEye.svg";
-import { UserInitialValues } from '../../Formik/initialValues/Auth.initialvalues';
-import { UserValidationSchema } from '../../Formik/validationSchema/Auth.ValidationSchema';
+import { AdminInitialValues, UserInitialValues } from '../../Formik/initialValues/Auth.initialvalues';
+import { AdminValidationSchema, UserValidationSchema } from '../../Formik/validationSchema/Auth.ValidationSchema';
 import TooltipErrorIcon from '../../utils/TooltipErrorIcon';
-const Admin_Signup = () => {
+import { useSignupMutation } from '../../services/apiQueries/authApiQueries';
+import toast from 'react-hot-toast';
+const Admin_Signup = ( {selectedRole} ) => {
     const [showPassword, setShowPassword] = useState(false);
     const [showConfirmPassword, setShowConfirmPassword] = useState(false);
 
     // ---------------------------------------------------------------- Form Submission Handler ----------------------------------------------------------------
-    const handleSubmit = (values) => {
-        console.log("Form Submitted:", values);
+    const signupMuataion = useSignupMutation();
+
+    const handleSubmit = async(values) => {
+        const payload = {
+            role: selectedRole,
+            organizationName: values.org_name,
+            firstname: values.first_name,
+            lastname: values.last_name,
+            number: values.mobile,
+            jobtitle: values.job_title,
+            email: values.email,
+            password: values.password,
+            cnfpassword: values.confirm_password,
+        }
+        // console.log("Form Submitted:", payload);
+        try {
+            await signupMuataion.mutateAsync(payload);
+            toast.success("Signup successfully.")
+        } catch (error) {
+            console.log("----------- signup error", error)
+            toast.error("signup failed.")
+        }
     };
 
     // ---------------------------------------------------------------- JSX ----------------------------------------------------------------
     return (
         <div className="w-full p-8 font-Montserrat rounded-lg text-white">
 
-            <Formik initialValues={UserInitialValues} validationSchema={UserValidationSchema} onSubmit={handleSubmit}>
+            <Formik initialValues={AdminInitialValues} validationSchema={AdminValidationSchema} onSubmit={handleSubmit}>
                 {({ errors, touched }) => (
                     <Form className="space-y-4">
                         {/* Fields */}
                         {[
-                            { name: "org_account_id", placeholder: "Organization Account ID" },
+                            // { name: "org_account_id", placeholder: "Organization Account ID" },
                             { name: "org_name", placeholder: "Organization Name" },
                             { name: "first_name", placeholder: "First Name" },
                             { name: "last_name", placeholder: "Last Name" },

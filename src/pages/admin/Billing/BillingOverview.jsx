@@ -7,8 +7,8 @@ function BillingOverview() {
     <>
       <div className="h-full w-full">
         <div className="w-full h-full flex flex-col gap-5">
-          <p className="flex justify-start font-Montserrat text-black pt-2 text-2xl mt-2">Billing</p>
-          <div className="flex w-full h-full">
+          <p className="flex justify-start font-Montserrat text-black pt-2 text-[clamp(18px,2.1vw,24px)] mt-2 mobile:ml-4 laptop:ml-0">Billing</p>
+          <div className="flex w-full mobile:h-[calc(100%-18vh)] laptop:h-full 1370:flex-row mobile:flex-col">
             <div className="h-full w-full"><BillDetails /></div>
             <div className="w-full h-full"><OrderSummery /></div>
           </div>

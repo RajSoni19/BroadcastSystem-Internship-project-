@@ -1,4 +1,4 @@
-import React, { useRef, useEffect } from 'react';
+import React from 'react';
 import CrossIcon from '../../../assets/icons/Cross.svg'
 
 // -----------------------------------------------------------------CheckBox Fields-----------------------------------------------------------------------
@@ -10,23 +10,16 @@ const fields = [
 ];
 
 const ExportContact = ({ onClose }) => {
-  const modalRef = useRef(null);
-  
-  useEffect(() => {
-    const handleClickOutside = (event) => {
-      if (modalRef.current && !modalRef.current.contains(event.target)) {
-        onClose();
-      }
-    };
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, [onClose]);
 
   return (
-    <div className="fixed inset-0 bg-black/30 flex justify-center items-center z-50 font-Montserrat">
-      <div ref={modalRef} className="bg-white w rounded-lg p-8 shadow-xl font-Montserrat" >
+     <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50"
+        onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            onClose();
+          }
+        }}
+      >
+      <div className="bg-white w rounded-lg p-8 shadow-xl font-Montserrat" >
         <div className="flex justify-between items-start mb-6">
           <h2 className="text-2xl font-semibold">Export Contact Information</h2>
           <button onClick={onClose} className="text-gray-400 hover:text-black text-2xl font-bold">

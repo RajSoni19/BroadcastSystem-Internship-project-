@@ -6,25 +6,25 @@ import { Link } from 'react-router-dom'
 
 const RaiseQuery = () => {
   return (
-    <div className='w-full'>
+    <div className='w-full font-Montserrat'>
       {/*-----------Code for Heading-------------*/}
-      <div className="relative h-20 flex items-center">
-        <h2 className="absolute left-[calc(17px+13px)] text-lg font-bold">
+      <div className="relative h-18  ">
+        <p className="absolute text-2xl mt-7 font-medium">
           Raise Query
-        </h2>
+        </p>
       </div>
 
-      <div className="bg-white shadow-md px-[5%] py-[6%] ml-[2%] mr-[2%] mb-[2%] relative rounded-[16px] border border-white">
+      <div className="bg-white shadow-md px-[1.5%] py-[6%]  mb-[2%] relative rounded-[16px] border border-white">
       
         {/*-----------Code for View Ticket Button-------------*/}
         <Link to="/admin/ticket-history-user">
-        <button className="absolute top-[24px] right-[3%] border border-blue text-blue font-medium px-4 py-2 rounded hover:bg-blue-50 transition-all">
-          View Ticket History
+        <button className="absolute  top-[26px]  right-[1.5%] border border-blue text-blue font-medium px-4 py-2 rounded hover:bg-blue-50 transition-all">
+          <p className='text-lg font-medium'>View Ticket History</p>
         </button>
         </Link>
 
         {/*-----------Code for Form-------------*/}
-        <div className="mt-[2%]">
+        <div className="mt-[1%]">
           <RaiseQueryForm />
         </div>
       </div>

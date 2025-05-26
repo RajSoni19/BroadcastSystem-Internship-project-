@@ -1,25 +1,19 @@
-import React, { useState,useEffect,useRef } from 'react'
+import React, { useState } from 'react'
 import deleteicon from "../../../assets/icons/delete_blue.svg"
 const DeleteEmailTemplatePopup = ({ onClose }) => {
   
-const modalRef = useRef(null);
-useEffect(() => {
 
-const handleClickOutside = (event) => {
-if (modalRef.current && !modalRef.current.contains(event.target)) {
-onClose();
-}
-};
-document.addEventListener("mousedown", handleClickOutside);
-return () => {
-document.removeEventListener("mousedown", handleClickOutside);
-};
-}, [onClose]);
   
   return (
    <>
-    <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50">
-      <div ref={modalRef} className="bg-white rounded-lg shadow-lg p-6 w-[20%] h-[30%] flex flex-col justify-between">
+     <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50 mobile:px-6"
+        onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            onClose();
+          }
+        }}
+      >
+      <div  className="bg-white rounded-lg shadow-lg p-6 laptop:w-[20%] mobile:w-full tablet:w-[50%] laptop:h-[30%] mobile:h-[25%] flex flex-col justify-between">
         <img src={deleteicon} alt="Revoke Icon" className=" h-[80px] w-[68px] mx-auto" />
         <h2 className="text-xl font-ml text-center font-Montserrat text-black">
           Are you sure you want to Delete this category?

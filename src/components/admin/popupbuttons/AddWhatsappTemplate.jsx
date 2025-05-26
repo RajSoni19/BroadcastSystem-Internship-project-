@@ -1,23 +1,9 @@
-import { useRef, useEffect } from 'react';
+import React from "react";
 
 const AddWhatsAppTemplate = ({ onClose }) => {
-  const modalRef = useRef(null);
-  
-  useEffect(() => {
-    const handleClickOutside = (event) => {
-      if (modalRef.current && !modalRef.current.contains(event.target)) {
-        onClose();
-      }
-    };
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, [onClose]);
-
-  return (
+ return (
     <>
-      <div ref={modalRef} className="font-Montserrat ">
+      <div className="font-Montserrat ">
         <div className="space-y-4">
           <div>
             {/* ------------------------------------------------Select Template Type---------------------------------------------------------- */}
@@ -63,12 +49,12 @@ const AddWhatsAppTemplate = ({ onClose }) => {
           </div>
            {/* -----------------------------------------------------------------------Add Template Button---------------------------------------------------------------------------------- */}
           <div className="flex justify-end space-x-4  mt-6 pt-4">
-            <button className="bg-blue-600 text-white rounded px-4 py-2 hover:bg-blue-700">
+            <button className="bg-blue text-white rounded px-4 py-2 ">
               Add Template
             </button>
             <button
               onClick={onClose}
-              className="border border-blue-600 text-blue-600 rounded px-4 py-2 cursor-pointer hover:bg-blue-50"
+              className="border border-blue text-blue-600 rounded px-4 py-2 cursor-pointer hover:bg-blue-50"
             >
               Cancel
             </button>

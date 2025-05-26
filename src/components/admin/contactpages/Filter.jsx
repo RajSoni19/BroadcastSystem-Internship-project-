@@ -78,7 +78,7 @@ const Filter = () => {
       </div>
 
       <div>
-        <button className="border border-blue-600 px-[24px] py-[10px] text-blue-600 text-[16px] rounded-[5px]">
+        <button className="border border-blue px-[24px] py-[10px] text-blue text-[16px] rounded-[5px]">
           Apply Filter
         </button>
       </div>

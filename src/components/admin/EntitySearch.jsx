@@ -9,23 +9,23 @@ const EntitySearch = () => {
   const options = ['50', '100', '200'];
 
   return (
-    <div className="w-full flex justify-between items-center   mt-[30px]">
+    <div className="w-full flex justify-between items-center mt-[30px]">
       {/* ---------------------------------------------------------------- Entity dropdown on the left----------------------------------------------------------------- */}
       <div className="relative">
-        <label className="absolute -top-7  px-1 text-lg text-dgrey  font-normal">
+        <label className="absolute -top-7  px-1 text-lg text-dgrey  font-normal font-Lato">
           Entities:
         </label>
         <div
           onClick={() => setIsOpen(!isOpen)}
-          className="border border-grey rounded-md px-4 py-2 w-42 cursor-pointer flex justify-between items-center bg-white"
+          className="border border-grey rounded-md px-4 py-2 w-[190px] h-[50px] cursor-pointer flex justify-between items-center bg-white"
         >
           <span>{selected}</span>
-          <span className="text-gray-500">
-            <img src={down} alt="" />
+          <span className="text-grey">
+            <img src={down} alt = " "/>
           </span>
         </div>
         {isOpen && (
-          <ul className="absolute z-20 w-full bg-white border border-grey-400 rounded-md mt-1 shadow-md">
+          <ul className="absolute z-20 w-full bg-white rounded-md mt-1 shadow-md">
             {options.map((option) => (
               <li
                 key={option}
@@ -47,7 +47,7 @@ const EntitySearch = () => {
         <input
           type="text"
           placeholder="Search"
-          className=" bg-gray  rounded-full px-4 py-2 text-lg font-normal w-[422px] h-[50px] outline-none"
+          className=" bg-gray  rounded-full px-4 py-3 text-lg font-normal  outline-none w-[422px]"
         />
         <img src={search} className='absolute right-4 pt-3 '/>
       </div>

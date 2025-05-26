@@ -1,25 +1,19 @@
-import React, { useState, useRef, useEffect } from "react";
+import React, { useState } from "react";
 
 const BillingOverviewPopup = ({onClose}) => {
     const [showModal, setShowModal] = useState(false);
-    const modalRef = useRef(null);
-    useEffect(() => {
-    
-    const handleClickOutside = (event) => {
-    if (modalRef.current && !modalRef.current.contains(event.target)) {
-    onClose();
-    }
-    };
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-    document.removeEventListener("mousedown", handleClickOutside);
-    };
-    }, [onClose]);
+ 
   return (
-        <div className="fixed inset-0 z-50 bg-black/30 bg-opacity-50 flex justify-center items-center">
+        <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50 mobile:px-6"
+        onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            onClose();
+          }
+        }}
+      >
           <div
-            ref={modalRef}
-            className="bg-white rounded-lg p-6 w-[30%] h-[35%] shadow-lg flex flex-col justify-between"
+           
+            className="bg-white rounded-lg p-6 laptop:w-[30%] mobile:w-full tablet:w-[70%] mobile:gap-3 shadow-lg flex flex-col justify-between"
           >
             <h2 className="font-Montserrat text-2xl font-medium">Recurring Charges</h2>
             <p className="font-Montserrat text-lg font-normal">

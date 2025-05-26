@@ -12,7 +12,7 @@ const AddUsers = () => {
         <div className="w-full bg-gray p-6 font-Montserrat">
 
             {/*----------------------------------------------------------------- This is the header section with title and back button -----------------------------------------*/}
-            <Header left='Add Users'/>
+            <Header left='Add Users' path={'manage_users'}/>
               
             {/*----------------------------------------------------------------- This is the white container that holds the form and footer buttons -----------------------------------------*/}
             <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
@@ -42,7 +42,7 @@ const AddUsers = () => {
                 </div>
 
                 {/*----------------------------------------------------------------- Action buttons for Add and Cancel -----------------------------------------*/}
-                <div className='fixed justify-end right-18 bottom-6 flex gap-[20px]'>
+                <div className='fixed items-end right-18 bottom-6 flex gap-[20px]'>
                   <button className='text-lg font-bold font-Montserrat text-white px-[40px] py-[13px] bg-tertiary rounded-[5px]'>
                     Add User
                   </button>

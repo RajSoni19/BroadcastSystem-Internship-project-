@@ -1,5 +1,5 @@
 import React from "react";
-import Chaticon from "../../../assets/icons/Chaticon.svg";
+import Chaticon from "../../../assets/icons/Chat.svg";
 import Infoicon from "../../../assets/icons/Infoicon.svg";
 import Whatsappicon from "../../../assets/icons/Whatsappicon.svg";
 import Mailicon from "../../../assets/icons/mailicon.svg";
@@ -25,11 +25,11 @@ const BillingPricing = () => {
 
             
             {/*----------------------Container1 Header----------------------*/}
-            <div className="flex gap-12 ">
+            <div className="flex gap-3 ">
               <div>
                 <img src={Chaticon} className=""></img>
               </div>
-              <div className=" font-family-montserrat font-[600] text-2xl">
+              <div className=" font-family-montserrat font-ml text-2xl">
                 SMS/MMS
               </div>
             </div>
@@ -75,13 +75,13 @@ const BillingPricing = () => {
                   </div>
                 </li>
                 <li>
-                  <div className="flex font-Montserrat text-[22px] text-blue font-[600] gap-3">
+                  <div className="flex font-Montserrat text-[22px] text-blue font-ml gap-3">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-2 "></img>
                     <h1>Inbound Price: Always Free</h1>
                   </div>
                 </li>
                 <li>
-                  <div className="flex font-Montserrat text-[22px] text-blue text-lg gap-3 font-[600] ">
+                  <div className="flex font-Montserrat text-[22px] text-blue text-lg gap-3 font-ml ">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-2 "></img>
                     <h1>Outbound Price: $0.0550 / Per Message</h1>
                   </div>
@@ -106,7 +106,7 @@ const BillingPricing = () => {
                 <div>
                   <img src={Whatsappicon} className=""></img>
                 </div>
-                <div className=" font-family-montserrat font-[600] text-2xl">
+                <div className=" font-family-montserrat font-ml text-2xl">
                   WhatsApp
                 </div>
               </div>
@@ -125,13 +125,13 @@ const BillingPricing = () => {
                     </div>
                   </li>
                   <li>
-                  <div className="flex font-Montserrat text-[22px] text-blue font-[600] gap-3">
+                  <div className="flex font-Montserrat text-[22px] text-blue font-ml gap-3">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-2 "></img>
                     <h1>Inbound Price: Always Free</h1>
                   </div>
                 </li>
                 <li>
-                  <div className="flex font-Montserrat text-[22px] text-blue text-lg gap-3 font-[600] ">
+                  <div className="flex font-Montserrat text-[22px] text-blue text-lg gap-3 font-ml ">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-2 "></img>
                     <h1>Outbound Price: $0.0300 / Per WhatsApp Message</h1>
                   </div>
@@ -155,7 +155,7 @@ const BillingPricing = () => {
                 <div>
                   <img src={Mailicon} className="mt-1.5"></img>
                 </div>
-                <div className=" font-family-montserrat font-[600] text-2xl">
+                <div className=" font-family-montserrat font-ml text-2xl">
                   Email
                 </div>
               </div>
@@ -185,13 +185,13 @@ const BillingPricing = () => {
                     </div>
                   </li>
                   <li>
-                  <div className="flex font-Montserrat text-[22px] text-blue font-[600] gap-3">
+                  <div className="flex font-Montserrat text-[22px] text-blue font-ml gap-3">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-2 "></img>
                     <h1>Inbound Price: Always Free</h1>
                   </div>
                 </li>
                 <li>
-                  <div className="flex font-Montserrat text-[22px] text-blue text-lg gap-3 font-[600] ">
+                  <div className="flex font-Montserrat text-[22px] text-blue text-lg gap-3 font-ml ">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-2 "></img>
                     <h1>Outbound Price: $0.0200 / Per Email</h1>
                   </div>

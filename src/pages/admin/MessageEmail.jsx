@@ -51,9 +51,10 @@ const MessageEmail = () => {
         <SearchDropdown />
       </div>
 
-      <div className='flex flex-col w-1/2'>
+      <div className='mt-[32px] mb-[40px]'>
         <Dropdown />
-      </div>
+       </div>
+      
       <div>
         <CardGrid />
       </div>

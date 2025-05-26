@@ -62,27 +62,29 @@ const ManageUserBroadcast = () => {
 
     return (
         /*--- Outer container for the page----*/
-        <div className="w-full bg-gray p-6 font-[Montserrat]">
+        <div className="w-full   font-[Montserrat]">
             {/* Header with title and back button */}
-            <Header left='View Permission'/>
+            <Header left='View Permission' path={'manage_users'}/>
 
             {/* White content container with shadow and rounded corners */}
-            <div className="bg-white rounded-xl shadow-md w-full p-6">
+            <div className="bg-white shadow-md py-[1%]   relative rounded-[16px] border border-white">
                 {/* User info and permission dropdown row */}
-                <div className="flex items-center justify-between mb-4">
-                    <p className="text-base text-dgrey">
+                <div className="flex items-center justify-between mb-16 px-6">
+                    <p className="text-lg text-black font-medium ">
                         User Name: Paityn Culhane
                     </p>
                     <Dropdown label="Permisssion" />
                 </div>
 
                 {/* Entity search dropdown and search bar */}
+                <div className='px-[1.5%] mb-[2%]'>
                 <EntitySearch />
+                </div>
 
                 {/* Table displaying broadcast permissions */}
-                <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">
-                    <table className="w-full text-sm text-left text-dgrey">
-                        <thead className="text-xs uppercase bg-gray text-dgrey border-b">
+                <div className="relative flex flex-col w-full h-auto  mt-4">
+                    <table className="w-full font-normal  text-lg text-left text-black">
+                        <thead className="font-medium  text-lg  bg-gray text-black border-b">
                             <tr>
                                 {/* Table headings with up/down arrow icons */}
                                 <th className="p-4">
@@ -93,34 +95,34 @@ const ManageUserBroadcast = () => {
                                         onChange={handleSelectAll}
                                     />
                                 </th>
-                                <th className="p-4">
-                                    <div className="flex items-center gap-1">
+                                <th className="p-4 mobile:">
+                                    <div className="flex items-center gap-1 ">
                                         BroadCast Permission
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="p-4">
-                                    <div className="flex items-center gap-1">
+                                    <div className="flex items-center gap-1 ">
                                         Channel Permission
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="p-4">
                                     <div className="flex items-center gap-1">
                                         Start Date
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="p-4">
                                     <div className="flex items-center gap-1">
                                         End Date
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="p-4">
                                     <div className="flex items-center gap-1">
                                         Access Status
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="p-4 bg-gray"> </th>
@@ -130,7 +132,7 @@ const ManageUserBroadcast = () => {
                             {users.map((user, index) => (
                                 <tr
                                     key={index}
-                                    className="bg-white text-sm even:bg-tabrow"
+                                    className="bg-white  even:bg-tabrow"
                                 >
                                     {/* Checkbox column */}
                                     <td className="p-4">
@@ -152,7 +154,7 @@ const ManageUserBroadcast = () => {
                                     {/* Access Status column */}
                                     <td className="p-[10px]">
                                         <span className={`flex items-center gap-2 ${user.Access_Status.textColor}`}>
-                                            <span className={`w-2 h-2 rounded-full ${user.Access_Status.color}`}></span>
+                                            <span className={`w-[16px] h-[16px] rounded-full ${user.Access_Status.color}`}></span>
                                             {user.Access_Status.label}
                                         </span>
                                     </td>
@@ -194,18 +196,18 @@ const ManageUserBroadcast = () => {
                 </div>
 
                 {/* Footer with pagination and entry count */}
-                <div className="flex justify-between items-center mt-6 text-sm text-dgrey p-5">
-                    <div>Showing 1 to 5 of 5 entries</div>
-                    <div className="flex items-center gap-2">
-                        <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-                        <button className="w-6 h-6 rounded bg-primary text-white text-sm">1</button>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-sm">2</button>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-sm">3</button>
-                        <span>...</span>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-sm">5</button>
-                        <img src={smallarr} className="w-4 h-4 cursor-pointer" />
-                    </div>
-                </div>
+               <div className="flex justify-between items-center mt-6 text-base font-normal text-dgrey p-4 px-8">
+                                  <div>Showing 1 to 5 of 5 entries</div>
+                                  <div className="flex items-center gap-6">
+                                      <img src={greatarr} className="w-4 h-4 cursor-pointer" />
+                                      <button className="w-6 h-6 rounded bg-primary text-white text-base">1</button>
+                                      <button className="w-6 h-6 rounded hover:bg-gray text-base">2</button>
+                                      <button className="w-6 h-6 rounded hover:bg-gray text-base">3</button>
+                                      <span>...</span>
+                                      <button className="w-6 h-6 rounded hover:bg-gray text-base">5</button>
+                                      <img src={smallarr} className="w-4 h-4 cursor-pointer" />
+                                  </div>
+                              </div>
             </div>
         </div>
     );

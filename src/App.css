@@ -1,10 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Mina:wght@400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import "tailwindcss";
 
 @theme {
 
     /* ---------------------------------------------------------------- Custom Colors ---------------------------------------------------------------- */
-
+    
     --color-primary: #3221A1;
     --color-secondary: #00DCF0;
     --color-tertiary: #2464E4;
@@ -20,7 +21,7 @@
     --color-red: #FF0000;
     --color-grey: #808080;
     --color-blue: #2464E4;
-    --color-graypagination: #2C2C2C;
+    --color-graypagination: #2C2C2C; 
     --color-liteblue: #ECF7FE;
     --color-litegreen: #2FA860;
     --color-bordercolor: #C4C4C4;
@@ -30,6 +31,7 @@
     --color-hoverblue: #CCECFE;
     --color-dgrey: #5E5E5E;
     --color-reddot: #FF5F00;
+    --color-litegreendot: #BCE372;
     --color-greendot: #2FA860;
     --color-graydot: #767676;
     --color-bluedot: #2464E4;
@@ -37,10 +39,11 @@
     --color-cardborder: #E0E0E0;
     --color-midblue:#CCECFE;
     --color-popborder: #DEDBE1;
+    
 
     /* ---------------------------------------------------------------- Custom Font Sizes ---------------------------------------------------------------- */
 
-    --text-xxs: 8px
+    --text-xxs: 8px;
     --text-xs: 12px;
     --text-s: 13px;
     --text-sm: 14px;
@@ -62,6 +65,7 @@
     /* ---------------------------------------------------------------- Custom Font Families ---------------------------------------------------------------- */
 
     --font-Montserrat: Montserrat;
+    --font-Lato: Lato;
 
     /* ---------------------------------------------------------------- Custom Font Weights ---------------------------------------------------------------- */
 
@@ -95,7 +99,10 @@
     --breakpoint-320: 320px;
     --breakpoint-tablet:640px;
     --breakpoint-700: 700px;
+    --breakpoint-875:875px;
+    --breakpoint-878:878px;
     --breakpoint-laptop:1024px;
+    --breakpoint-1275:1275px;
     --breakpoint-desktop:1280px;
     --breakpoint-lgscreen: 1920px;
     --breakpoint-1500:1500px;
@@ -106,12 +113,27 @@
     --breakpoint-1700:1700px;
     --breakpoint-1200:1200px;
     --breakpoint-1250: 1250px;
+    --breakpoint-426:426px;
+    --breakpoint-500:500px;
+    --breakpoint-550:550px;
+    --breakpoint-475:475px;
+    --breakpoint-668:668px;
+    --breakpoint-1200:1200px;
+    --breakpoint-1320: 1320px;
+    --breakpoint-1408: 1408px;
+    --breakpoint-1370: 1370px;
+    --breakpoint-1450: 1450px;
     --breakpoint-1562: 1562px;
     --breakpoint-1500: 1500px;
+    --breakpoint-1690: 1690px;
+    --breakpoint-1864: 1864px;
+    --breakpoint--1700: 1700px;
     --breakpoint-1920: 1920px;
     --breakpoint-1400: 1400px;
     --breakpoint-1100: 1100px;
+    --breakpoint-1585: 1585px;
     
+    --breakpoint-768:768px;
     /*-----------------------------------------------------------------Pagination-------------------------------------------------------------------------------------*/
 
     --gap-20: 20px;

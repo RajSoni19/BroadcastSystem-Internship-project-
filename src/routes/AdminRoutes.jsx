@@ -9,7 +9,7 @@ import AdminLayout from '../layouts/AdminLayout';
 
 // ----------------------------------------------- Pages ----------------------------------------------------------
 
-import BillingOverview from '../pages/admin/Billing/BillingOverview';
+import BillingOverview from '../pages/admin/billing/BillingOverview';
 import BillingPricing from '../pages/admin/billing/BillingPricing';
 import BillingPaymentHistory from '../pages/admin/billing/BillingPaymentHistory';
 import ContactUs from '../pages/admin/ContactUs';
@@ -170,7 +170,7 @@ const AdminRoutes = () => {
                 {/* ------------------------------------------------------------------------------SMS Dashboard------------------------------------------------------------------------- */}
                 <Route path='SmsDashboard' element={<SmsDashboard/> } />
                   {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
-                <Route path="message-1" element={<Message1/>} />
+                <Route path="messages" element={<Message1/>} />
 
                 {/* -----------------------------Unauthorized Access------------------------------------- */}
                  <Route path='unauthorizedaccess' element={<UnauthorizedAccess/>} />
@@ -182,7 +182,6 @@ const AdminRoutes = () => {
                   {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
                 <Route path="message-2" element={<Message2/>} />
 
-                <Route path='demo' element={<Demo />} />
 
                   {/* -----------------------------------------------------------------------------Message Email Select Drat------------------------------------------------- */}
                   <Route path='sel_draft' element={<MessEmailSelDraf />} />

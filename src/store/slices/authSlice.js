@@ -16,8 +16,8 @@ const authSlice = createSlice({
     initialState,
     reducers: {
         setUser(state, action) {
-            console.log("---------------slice", action)
             state.user = action.payload;
+            console.log("---------------slice", state.user);
             state.isAuthenticated = true;
         },
         logout(state) {

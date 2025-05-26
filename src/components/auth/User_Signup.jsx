@@ -7,13 +7,25 @@ import { UserInitialValues } from '../../Formik/initialValues/Auth.initialvalues
 import { UserValidationSchema } from '../../Formik/validationSchema/Auth.ValidationSchema';
 import TooltipErrorIcon from '../../utils/TooltipErrorIcon';
 
-const User_Signup = () => {
+const User_Signup = ({selectedRole}) => {
     const [showPassword, setShowPassword] = useState(false);
     const [showConfirmPassword, setShowConfirmPassword] = useState(false);
 
     // ---------------------------------------------------------------- Form Submission Handler ----------------------------------------------------------------
     const handleSubmit = (values) => {
-        console.log("Form Submitted:", values);
+        const payload = {
+            role: selectedRole,
+            account_id: values.org_account_id,
+            organizationName: values.org_name,
+            firstname: values.first_name,
+            lastname: values.last_name,
+            number: values.mobile,
+            jobtitle: values.job_title,
+            email: values.email,
+            password: values.password,
+            cnfpassword: values.confirm_password,
+        }
+        console.log("Form Submitted: user", payload);
     };
 
     // ---------------------------------------------------------------- JSX ----------------------------------------------------------------

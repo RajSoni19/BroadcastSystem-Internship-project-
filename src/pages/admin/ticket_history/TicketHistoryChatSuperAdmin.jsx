@@ -94,7 +94,7 @@ const TicketHistoryChatSuperAdmin = () => {
             </div>
             {/*----------------------Update Button---------------------*/}
             <div className="flex w-full justify-center">
-              <button className="bg-white text-tertiary justify-center border-tertiary w-[30%]  border-2 py-1 rounded font-[500]">
+              <button className="bg-white text-tertiary justify-center border-tertiary w-[30%]  border-2 py-1 rounded font-medium">
                 Update
               </button>
             </div>
@@ -110,7 +110,7 @@ const TicketHistoryChatSuperAdmin = () => {
                 <div className="self-end bg-hoverblue text-black rounded-lg p-3 w-[48%] mb-4">
                   <div className="text-base mb-4">
                     <ul className="flex justify-between font-Montserrat">
-                      <li className="font-[600]">You</li>
+                      <li className="font-ml">You</li>
                       <li>2023-03-20 9:00 AM</li>
                     </ul>
                   </div>
@@ -122,7 +122,7 @@ const TicketHistoryChatSuperAdmin = () => {
                     Class aptent taciti sociosqu ad litora torquent per conubia
                     nostra, per inceptos himenaeos.
                   </div>
-                  <button className="mt-4 rounded border-tertiary border-2 bg-white p-1.5 cursor-pointer text-sm font-Montserrat">
+                  <button className="mt-4 rounded border-tertiary border-1 bg-white p-1.5 px-4 cursor-pointer text-sm font-Montserrat">
                     1. image.jpg
                   </button>
                 </div>
@@ -131,7 +131,7 @@ const TicketHistoryChatSuperAdmin = () => {
                 <div className="bg-gray text-black rounded-lg p-3 max-w-[48%]">
                   <div className="text-base mb-2">
                     <ul className="flex justify-between font-Montserrat">
-                      <li className="font-[600]">UChat Team</li>
+                      <li className="font-ml">UChat Team</li>
                       <li>2023-03-20 9:00 AM</li>
                     </ul>
                   </div>

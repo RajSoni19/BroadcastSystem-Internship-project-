@@ -8,7 +8,7 @@ import User_Signup from "../../components/auth/User_Signup";
 // ---------------------------------------------------------------- Component ----------------------------------------------------------------
 const Signup = () => {
     const [selectedRole, setSelectedRole] = useState("admin"); // default to admin
-
+// console.log("-----------", selectedRole)
     // ---------------------------------------------------------------- JSX ----------------------------------------------------------------
     return (
         <div className="flex font-Montserrat w-full items-center justify-center px-4 flex-col">
@@ -45,7 +45,7 @@ const Signup = () => {
             </label>
 
             {/* ------------------------- Conditional Form ------------------------- */}
-            {selectedRole === "admin" ? <Admin_Signup /> : <User_Signup />}
+            {selectedRole === "admin" ? <Admin_Signup selectedRole={selectedRole} /> : <User_Signup selectedRole={selectedRole} />}
         </div>
     );
 };
