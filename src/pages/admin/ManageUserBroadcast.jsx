@@ -70,16 +70,17 @@ const ManageUserBroadcast = () => {
             <div className="bg-white shadow-md py-[1%]   relative rounded-[16px] border border-white">
                 {/* User info and permission dropdown row */}
                 <div className="flex items-center justify-between mb-16 px-6">
-                    <p className="text-lg text-black font-medium ">
+                    <p className="text-lg text-black font-medium  ">
                         User Name: Paityn Culhane
                     </p>
-                    <Dropdown label="Permisssion" />
+                    <Dropdown label="Permisssion"/>
                 </div>
 
                 {/* Entity search dropdown and search bar */}
                 <div className='px-[1.5%] mb-[2%]'>
                 <EntitySearch />
                 </div>
+                
 
                 {/* Table displaying broadcast permissions */}
                 <div className="relative flex flex-col w-full h-auto  mt-4">
