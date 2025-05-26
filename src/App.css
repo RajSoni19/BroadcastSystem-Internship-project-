@@ -89,12 +89,15 @@
     --breakpoint-tablet:640px;
     --breakpoint-700: 700px;
     --breakpoint-laptop:1024px;
+    --breakpoint-1050:1050px;
     --breakpoint-desktop:1280px;
     --breakpoint-1320: 1320px;
     --breakpoint-1562: 1562px;
     --breakpoint-test:800px;
     --breakpoint-1500: 1500px;
     --breakpoint-1920: 1920px;
+    --breakpoint-1200: 1200px;
+    --breakpoint-1150: 1150px;
     
     /*-----------------------------------------------------------------Pagination-------------------------------------------------------------------------------------*/
 
