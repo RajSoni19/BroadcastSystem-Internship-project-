@@ -9,15 +9,15 @@ const EntitySearch = () => {
   const options = ['50', '100', '200'];
 
   return (
-    <div className="w-full flex justify-between items-center mt-[30px]">
+    <div className="flex justify-between items-center mt-[30px]">
       {/* ---------------------------------------------------------------- Entity dropdown on the left----------------------------------------------------------------- */}
-      <div className="relative">
-        <label className="absolute -top-7  px-1 text-lg text-dgrey  font-normal font-Lato">
+      <div className="relative w-screen ">
+        <label className="absolute -top-7  px-1 text-lg text-dgrey  font-normal font-Lato ">
           Entities:
         </label>
         <div
           onClick={() => setIsOpen(!isOpen)}
-          className="border border-grey rounded-md px-4 py-2 w-[190px] h-[50px] cursor-pointer flex justify-between items-center bg-white"
+          className="border border-grey rounded-md px-4 py-3 cursor-pointer  flex justify-between items-center bg-white mobile:w-[164px] 768:w-[196px]"
         >
           <span>{selected}</span>
           <span className="text-grey">
@@ -43,11 +43,11 @@ const EntitySearch = () => {
       </div>
 
       {/* {/---------------------------------------------------------------------- Search box on the right -----------------------------------------------------------------------------/} */}
-      <div className="  flex relative ">
+      <div className="  flex relative">
         <input
           type="text"
           placeholder="Search"
-          className=" bg-gray  rounded-full px-4 py-3 text-lg font-normal  outline-none w-[422px]"
+          className=" bg-gray  rounded-full px-4 py-3 text-lg font-normal  outline-none mobile:w-[189px] 640:w-[345px] tablet:w-[422px]"
         />
         <img src={search} className='absolute right-4 pt-3 '/>
       </div>

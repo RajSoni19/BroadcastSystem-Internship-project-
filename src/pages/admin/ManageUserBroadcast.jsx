@@ -73,7 +73,9 @@ const ManageUserBroadcast = () => {
                     <p className="text-lg text-black font-medium ">
                         User Name: Paityn Culhane
                     </p>
+                    
                     <Dropdown label="Permisssion" />
+                    
                 </div>
 
                 {/* Entity search dropdown and search bar */}

@@ -11,7 +11,7 @@ import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/threedots.svg';
 import add from'../../assets/icons/addicon.svg';
 import Pagination from '../../components/common/Pagination';
-import Header from '../../components/admin/header';
+import Header from '../../components/admin/header'
 import ManageUsersPopup from '../../components/admin/models/ManageUsersPopup';
 import EnableAdmin from '../../components/admin/models/EnableAdmin';
 import DisableAdmin from '../../components/admin/models/DisableAdmin';
@@ -98,7 +98,7 @@ const ManageUser = () => {
       <div className="w-full bg-gray laptop:p-6 font-Montserrat">
 
         {/*----------------------------------------------------------------- Header with title and back button -----------------------------------------*/}
-        <Header left='Manage Users' path={'manage_admin'} />
+        <Header path='manage_admin'/>
 
         {/*----------------------------------------------------------------- White container with scroll and shadow -----------------------------------------*/}
         <div className="bg-white  rounded-xl shadow-md w-full laptop:p-6">
@@ -112,6 +112,7 @@ const ManageUser = () => {
             <Link
               to="/admin/add_users"
               onClick={() => setIsOpen(false)}
+              className='mobile:hidden 768:block'
             >
               <button className="bg-tertiary flex gap-1.5   text-white text-lg px-5 py-2 rounded-[5px] font-bold cursor-pointer">
                 <img src={add}/>
@@ -131,11 +132,10 @@ const ManageUser = () => {
               {/*----------------------------------------------------------------- Table header with column titles and sort icons -----------------------------------------*/}
               <thead className="text-lg font-Montserrat font-medium  bg-gray text-black">
                 <tr>
-                  <th className="p-4  mobile:sticky">
+                  <th className="p-4  bg-gray flex gap-[15px] sticky z-10 left-0">
                     <input type="checkbox" className='w-5 h-5'/>
-                  </th>
-                  <th className="p-4  mobile:sticky">
-                    <div className="flex items-center gap-1 whitespace-nowrap ">
+                    
+                    <div className="flex items-center gap-1 ">
                       Name
                       <img src={udarrow} className="w-3 h-3" alt="sort" />
                     </div>
@@ -184,12 +184,12 @@ const ManageUser = () => {
                     className="bg-white text-lg even:bg-tabrow font-normal"
                   >
                     {/* Checkbox column */}
-                    <td className="p-4 mobile:sticky">
+                    <td className={`p-4 gap-[20px] flex sticky left-0 z-10 ${
+                    index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                  }`}>
                       <input type="checkbox" className='w-5 h-5'/>
+                      {user.name}
                     </td>
-
-                    {/* User details columns */}
-                    <td className="p-[10px]  mobile:sticky">{user.name}</td>
                     <td className="p-[10px]">{user.title}</td>
                     <td className="p-[10px]">{user.email}</td>
                     <td className="p-[10px]">{user.mobile}</td>
