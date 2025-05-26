@@ -99,9 +99,13 @@
     --breakpoint-desktop:1280px;
     --breakpoint-lgscreen: 1920px;
     --breakpoint-1500:1500px;
+    --breakpoint-2560:2560px;
+    --breakpoint-1396:1396px;
     --breakpoint-426:426px;
+    --breakpoint-1800:1800px;
+    --breakpoint-1700:1700px;
     --breakpoint-1200:1200px;
-    --breakpoint-1320: 1320px;
+    --breakpoint-1250: 1250px;
     --breakpoint-1562: 1562px;
     --breakpoint-1500: 1500px;
     --breakpoint-1920: 1920px;
