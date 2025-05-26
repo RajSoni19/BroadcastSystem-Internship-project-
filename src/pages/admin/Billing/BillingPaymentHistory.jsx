@@ -19,7 +19,7 @@ const BillingPaymentHistory = () => {
       </div>
 
       {/*----------------------Main white page----------------------*/}
-      <div className="bg-white shadow-xl rounded-lg  w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
+      <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg  w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
         <div className="flex flex-col">
 
           {/*----------------------Container1----------------------*/}
@@ -30,15 +30,15 @@ const BillingPaymentHistory = () => {
               <div className="flex items-center gap-4">
                 {/*----------------------Start Date----------------------*/}
                 <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-100">
-                <lable className="text-s text-gray-500 px-1">
+                <legend className="text-s text-gray-500 px-1">
                   Start Date
-                </lable>
+                </legend>
                 <input type="date" className="w-full uppercase outline-none text-base text-grey-font " />
                 </fieldset>
 
                 {/*----------------------End Date----------------------*/}
                 <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-100">
-                <lable className="text-s text-gray-500 px-1">End Date</lable>
+                <legend className="text-s text-gray-500 px-1">End Date</legend>
                 <input type="date" className="w-full outline-none uppercase text-base text-grey-font " />
                 </fieldset>
               </div>

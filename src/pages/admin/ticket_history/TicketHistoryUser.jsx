@@ -59,7 +59,7 @@ const TicketHistoryUser = () => {
         </div>
 
         {/*----------------------Main white page----------------------*/}
-        <div className="bg-white shadow-xl rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
+        <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
           <div className="flex flex-col">
             {/*----------------------Container1----------------------*/}
             <Filter

@@ -10,7 +10,7 @@ import TitleWithBackButton from "../../../components/common/TitleWithBackButton"
 const BillingPricing = () => {
   return (
     <>
-      <div className="p-[1.6%] w-full">
+      <div className="p-[1.6%] w-screen laptop:w-full">
         {/*--------------------------Billing Title---------------------------*/}
         <div className="flex flex-col justify-start text-2xl font-family-montserrat font-medium ">  
           <div className="">
@@ -19,9 +19,9 @@ const BillingPricing = () => {
           </div>
           
         {/*--------------------------Main White Page Container---------------------------*/}
-        <div className="bg-white shadow-xl rounded-lg p-[1%] mt-[1%] w-full flex gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
+        <div className="w-screen bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg p-[1%]  flex mobile:flex-col mobile:justify-center  tablet:flex-col laptop:flex-row gap-6 h-[calc(100% - 26vh)] overflow-y-auto">
           
-          <div className=" w-[50%] border border-[#C4C4C4] rounded h-[130%] p-[2%] flex flex-col gap-6">
+          <div className=" laptop:w-[50%] border border-bordercolor rounded  p-[2%] flex flex-col gap-6">
 
             
             {/*----------------------Container1 Header----------------------*/}
@@ -99,8 +99,8 @@ const BillingPricing = () => {
             </div>
           </div>
           {/*----------------------Container2&3----------------------*/}
-          <div className=" w-[50%] flex flex-col  gap-3 ">
-            <div className="w-auto h-[75%] border rounded border-[#C4C4C4] p-[4%]">
+          <div className=" laptop:w-[50%] flex flex-col  gap-6 ">
+            <div className="w-auto h-[75%]  border rounded border-bordercolor p-[4%]">
               {/*----------------------Container2 Header----------------------*/}
               <div className="flex gap-3">
                 <div>
@@ -114,7 +114,7 @@ const BillingPricing = () => {
               <div>
                 <ul className="flex flex-col gap-3 pt-[3.75%]">
                   <li>
-                    <div className="flex font-Montserrat font-[400] text-lg gap-3">
+                    <div className="flex font-Montserrat font-normal text-lg gap-3">
                       <img
                         src={Tickmarkicon}
                         className="w-4 h-3.5 mt-1.5 "
@@ -149,7 +149,7 @@ const BillingPricing = () => {
               </div>
             </div>
             {/*----------------------Container3----------------------*/}
-            <div className="w-auto h-[80%] border rounded border-[#C4C4C4] p-[4%]">
+            <div className="w-auto h-[80%] border rounded border-bordercolor p-[4%]">
               {/*----------------------Container3 Header----------------------*/}
               <div className="flex gap-3">
                 <div>

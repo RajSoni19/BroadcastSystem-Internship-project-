@@ -17,7 +17,7 @@ const TicketHistoryChatSuperAdmin = () => {
         </div>
 
         {/*------------------Main page------------------*/}
-        <div className="bg-white shadow-xl rounded-lg w-full flex gap-4 h-[calc(100% - 26vh)]; overflow-hidden">
+        <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg w-full flex gap-4 h-[calc(100% - 26vh)]; overflow-hidden">
           {/*----------------------Left Section---------------------*/}
           <div className="w-[49%] bg-liteblue flex flex-col p-6 relative font-Montserrat">
             {/*----------------------2 Circle Images---------------------*/}
