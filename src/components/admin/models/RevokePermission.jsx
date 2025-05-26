@@ -4,26 +4,18 @@ import React, { useEffect, useRef } from 'react';
 {/*---RevokePermission ---*/}
 const RevokePermission = ({ onClose }) => {
 
-  const modalRef = useRef(null);
-  useEffect(() => {
-    //{/*---Close  when clicking outside---*/}
-    const handleClickOutside = (event) => {
-      if (modalRef.current && !modalRef.current.contains(event.target)) {
-        onClose();
-      }
-    };
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, [onClose]);
 
   return (
     //{/*---overlay---*/}
-    <div className="fixed inset-0 bg-black/30 bg-opacity-30 flex justify-center items-center z-50">
+    <div className="fixed inset-0 bg-black/30 bg-opacity-30 flex justify-center items-center z-50"
+     onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            onClose();
+          }
+        }}
+    >
       {/*---content box---*/}
       <div 
-        ref={modalRef}
         className="bg-white rounded-lg shadow-lg p-6 w-[550px]">
         {/*---Revoke icon---*/}
         <img src={revoke} alt="Revoke Icon" className="mx-auto mb-4" />

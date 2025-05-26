@@ -47,7 +47,7 @@ const EntitySearch = () => {
         <input
           type="text"
           placeholder="Search"
-          className=" bg-gray  rounded-full px-4 py-2 text-lg font-normal w-[422px] h-[50px] outline-none"
+          className=" bg-gray  rounded-full px-4 py-2 text-lg font-normal  h-[50px] outline-none mobile:w-[189px] tablet:w-[345px] desktop:w-[422px]"
         />
         <img src={search} className='absolute right-4 pt-3 '/>
       </div>

@@ -170,7 +170,7 @@ const AdminRoutes = () => {
                 {/* ------------------------------------------------------------------------------SMS Dashboard------------------------------------------------------------------------- */}
                 <Route path='SmsDashboard' element={<SmsDashboard/> } />
                   {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
-                <Route path="message-1" element={<Message1/>} />
+                <Route path="messages" element={<Message1/>} />
 
                 {/* -----------------------------Unauthorized Access------------------------------------- */}
                  <Route path='unauthorizedaccess' element={<UnauthorizedAccess/>} />
