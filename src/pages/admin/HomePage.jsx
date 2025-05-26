@@ -16,9 +16,9 @@ import { quickLinks } from "../../data/HomeDashboardData";
 const HomePage = () => {
   const [index, setIndex] = useState(0);
   const [carouselTransform, setCarouselTransform] = useState(0);
-  const cardsPerPage = 5;
+  const cardsPerPage =2;
 
-  useEffect(() => {
+  useEffect(() => { 
     const cardWidth = 260; 
     const newTransform = -index * cardWidth;
     setCarouselTransform(newTransform);
@@ -69,9 +69,9 @@ const HomePage = () => {
         <div className=" grid lgscreen:grid-cols-2 1500:grid-cols-1 1690:grid-cols-2  tablet:grid-cols-1 gap-x-normal w-full gap-6 py-[8px]">
           {/*-------------------------------------------------------Quick Links Column---------------------------------------*/}
           <div className="bg-white laptop:rounded-[10px] ">
-            <div className="text-[clamp(16px,2.34vw,20px)] font-ml font-Montserrat py-6 px-4">
+            <p className="text-[clamp(16px,2.34vw,20px)] font-ml font-Montserrat py-6 px-4">
               Quick Links
-            </div>
+            </p>
             <div
               className="grid mobile:grid-cols-2 tablet:grid-cols-4 
             laptop:grid-cols-4 px-2 divide-x divide-bordercolor"
@@ -85,25 +85,23 @@ const HomePage = () => {
 
           <div className=" bg-white laptop:rounded-[10px]">
             <div className="flex justify-between py-6 px-4 ">
-              <div className="text-[clamp(16px,2.34vw,20px)] font-ml font-Montserrat">
+              <p className="text-[clamp(16px,2.34vw,20px)] font-ml font-Montserrat">
                 FAQ
-              </div>
-              <div className="text-base font-medium font-Montserrat text-tertiary underline">
+              </p>
+              <p className="text-base font-medium font-Montserrat text-tertiary underline">
                 See More
-              </div>
+              </p>
             </div>
-            <div>
-              <HomePageFAQ />
-            </div>
+            <HomePageFAQ />
           </div>
         </div>
         {/*-------------------------------------------------------Container 4 Section----------------------------------------*/}
         <div className=" w-full flex py-3">
           <div className="bg-white font-ml w-full rounded-[10px] flex flex-col p-4 py-5 ">
             <div className="flex justify-between">
-              <div className="mb-8 font-Montserrat font-ml text-[clamp(16px,2.34vw,20px)] ">
+              <p className="mb-8 font-Montserrat font-ml text-[clamp(16px,2.34vw,20px)] ">
                 Tutorials
-              </div>
+              </p>
               <div className="flex gap-5">
                 <div className="flex gap-5">
                   <img
@@ -119,9 +117,9 @@ const HomePage = () => {
                 </div>
               </div>
             </div>
-            <div className="w-full px-6 overflow-hidden">
+            <div className="w-full px-6 overflow-x-scroll scrol">
               <div
-                className="flex gap-6 cards-carousel" 
+                className="flex gap-6 cards-carousel w-max" 
                 style={{ transform: `translateX(${carouselTransform}px)` }}
               >
                 {Cardsdata?.map((card) => (

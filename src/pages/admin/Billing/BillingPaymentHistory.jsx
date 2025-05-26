@@ -30,15 +30,15 @@ const BillingPaymentHistory = () => {
               <div className="flex items-center gap-4">
                 {/*----------------------Start Date----------------------*/}
                 <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-100">
-                <legend className="text-s text-gray-500 px-1">
+                <lable className="text-s text-gray-500 px-1">
                   Start Date
-                </legend>
+                </lable>
                 <input type="date" className="w-full uppercase outline-none text-base text-grey-font " />
                 </fieldset>
 
                 {/*----------------------End Date----------------------*/}
                 <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-100">
-                <legend className="text-s text-gray-500 px-1">End Date</legend>
+                <lable className="text-s text-gray-500 px-1">End Date</lable>
                 <input type="date" className="w-full outline-none uppercase text-base text-grey-font " />
                 </fieldset>
               </div>

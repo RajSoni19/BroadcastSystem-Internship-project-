@@ -42,9 +42,9 @@ const ContactUsForm = () => {
             {/*--------------------Name----------------------------*/}
             <div className="flex mobile:flex-col  tablet:flex-row tablet:gap-4 laptop:flex-col">
               <fieldset className="border border-bordercolor rounded bg-gray px-3 pt-1 pb-2 w-full">
-                <legend className="text-s text-black px-1">
+                <lable className="text-s text-black px-1">
                   Name <span className="text-red-500 ">*</span>
-                </legend>
+                </lable>
                 <Field
                   type="text"
                   id="name"
@@ -61,9 +61,9 @@ const ContactUsForm = () => {
 
               {/*-----------------------------------Email-----------------------------------*/}
               <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 bg-gray mobile:w-full tablet:w-[50%] laptop:w-full">
-                <legend className="text-s text-black px-1">
+                <lable className="text-s text-black px-1">
                   Email <span className="text-red-500">*</span>
-                </legend>
+                </lable>
                 <Field
                   type="email"
                   id="email"
@@ -81,9 +81,9 @@ const ContactUsForm = () => {
 
             {/*-----------------------------------Contact Number-----------------------------------*/}
             <fieldset className="border border-bordercolor rounded px-3  pb-2 bg-gray flex flex-col">
-              <legend className="text-s text-black px-1">
+              <lable className="text-s text-black px-1">
                 Contact No. <span className="text-red-500">*</span>
-              </legend>
+              </lable>
               <div className="flex relative items-center w-full">
                 <div className="flex items-center px-1 bg-gray gap-3 cursor-pointer justify-between h-full">
                   <img src={usflag} alt="US Flag" />

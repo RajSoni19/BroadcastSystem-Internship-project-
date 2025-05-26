@@ -3,18 +3,17 @@ import ContactUsForm from "../../components/admin/contact_us/ContactUsForm";
 import ContactUsAddress from "../../components/admin/contact_us/ContactUsAddress";
 import Map from "../../assets/images/Map.png";
 import LocationIcon from "../../assets/icons/location.svg";
-
+import { addressData } from "../../data/ContactUsData";
 
 const ContactUs = () => {
   return (
     <>
       <div className="p-[2%]">
-
         {/*--------------------------Main White Page Container
         ---------------------------*/}
-        <div className="bg-white shadow-xl rounded-lg overflow-hidden mobile:w-screen laptop:w-full  mx-auto">
+        <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg overflow-hidden mobile:w-screen laptop:w-full  mx-auto">
           <div className="w-full p-10">
-            <div className="flex mobile:flex-col tablet:flex-col laptop:flex-row w-full border-gray-400 justify-center items-start gap-6">
+            <div className="flex mobile:flex-col desktop:flex-row laptop:flex-col w-full border-gray-400 justify-center items-start gap-6">
               {/*-----------------------------------Form Container-----------------------------------*/}
               <div className="w-full">
                 {/*-----------------------------------Form-----------------------------------*/}
@@ -38,31 +37,14 @@ const ContactUs = () => {
             {/*-----------------------------------Bottom Address section-----------------------------------*/}
 
             <div className="flex mobile:flex-col tablet:flex-col laptop:flex-row  items-start mt-[2%] gap-6 w-full">
-              <ContactUsAddress
-                img={LocationIcon}
-                title="Param Consulting Services Inc. (USA) - Headquarters"
-                details={`200 MIDDLESEX ESSEX TPK., SUITE 110, ISELIN, NJ. 08830
-Telephone: +1 732 404 0466
-FAX: +1 732 404 0422
-Email: info@pcsionweb.com`}
-              />
-              <ContactUsAddress
-                img={LocationIcon}
-                title="Param Consulting Services Inc. (INDIA)"
-                details={`707-710 Everest Onyx, Nr. Sterling Hospital, Opp.
-INOX Multiplex, Race Course, Vadodara - 390 007
-Telephone: +91-265-2466950
-Email: info@pcsionweb.com`}
-              />
-              <ContactUsAddress
-                img={LocationIcon}
-                title="Param Consulting Services Inc. (Canada)"
-                details={`84 REDKEY DR. , MARKHAM, ONTARIO
-CANADA, L3S 4R6
-Telephone:(C) : 647-833-7205
-Telephone:(R) : 905-604-0647
-Email: info@pcsionweb.com`}
-              />
+              {addressData.map((address, index) => (
+                <ContactUsAddress
+                  key={index}
+                  img={address.img}
+                  title={address.title}
+                  details={address.details}
+                />
+              ))}
             </div>
           </div>
         </div>
