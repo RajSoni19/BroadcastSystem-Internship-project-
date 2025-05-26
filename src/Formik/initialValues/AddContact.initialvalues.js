@@ -15,9 +15,9 @@ const initialValues = {
   department: '',
   broadcastList: 'Test 1',
   subscribe: {
-    sms: true,
-    email: true,
-    whatsapp: false,
+    sms: false/true,
+    email: false/true,
+    whatsapp: false/true,
   }
 };
 

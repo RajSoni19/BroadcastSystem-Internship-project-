@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import ThreedotIcon from "../../../assets/icons/threedots.svg";
 import sorticon from "../../../assets/icons/SortIcon.svg";
+import infoIcon from "../../../assets/icons/Infoicon2.svg"; 
 
 const tableHeaders = [
   { label: "", isCheckbox: true },
@@ -38,12 +39,7 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
 
     setSelectedLists(updatedList);
 
-    
-    if (updatedList.includes("Test 1")) {
-      setShowDelete(true);
-    } else {
-      setShowDelete(false);
-    }
+    setShowDelete(updatedList.length > 0);
   };
 
   const handleEditClick = () => {
@@ -51,7 +47,7 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
   };
 
   return (
-    <div className="font-Montserrat py-[32px]">
+    <div className="font-Montserrat text-lg py-[32px]">
       <div className="overflow-x-auto">
         <table className="w-full text-sm text-left">
           <thead className="bg-[#F5F5F5] text-gray-700">
@@ -59,10 +55,10 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
               {tableHeaders.map((header, index) => (
                 <th
                   key={index}
-                  className={`px-4 py-2 ${header.isCheckbox ? "text-center" : ""}`}
+                  className={`px-2 py-2 text-lg text-black font-medium ${header.isCheckbox ? "text-center" : ""}`}
                 >
                   {header.isCheckbox ? (
-                    <input type="checkbox"  className="mx-auto" />
+                    <input type="checkbox" className="mx-auto w-5 h-5" />
                   ) : header.sortable ? (
                     <div className="flex items-center gap-2">
                       {header.label}
@@ -77,50 +73,74 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
             </tr>
           </thead>
           <tbody>
-            {tableData.map((row, index) => (
-              <tr key={index} className="hover:bg-gray-50 even:bg-blue-50 relative">
-                <td className="text-center">
-                  <input
-                    type="checkbox"
-                    checked={selectedLists.includes(row.name)}
-                    onChange={() => handleCheckboxChange(row.name)}
-                  />
-                </td>
-                <td className="px-4 py-2">{row.name}</td>
-                <td className="px-4 py-2">{row.text}</td>
-                <td className="px-4 py-2 relative">
-                  <button onClick={() => toggleDropdown(index)}>
-                    <img src={ThreedotIcon} alt="Menu icon" />
-                  </button>
+            {tableData.map((row, index) => {
+              const isInfoRow =
+                row.name === "MBS Demo 1" || row.name === "MBS Demo 2";
+              const tooltipText =
+                row.name === "MBS Demo 1"
+                  ? "Assign by Admin (View List)"
+                  : row.name === "MBS Demo 2"
+                  ? "Assign by Admin"
+                  : "";
 
-                  {openDropdown === index && (
-                    <div className="absolute right-0 mt-2 rounded-lg bg-[#ECF7FE] w-[187px] shadow-lg z-10">
-                      <div className="py-2 divide-y divide-gray-200">
-                        <Link
-                          to="/admin/ManageContactsTest1"
-                          className="block px-4 py-2 text-blue-600 font-medium hover:bg-blue-100"
-                        >
-                          View Contact
-                        </Link>
-
-                        <button
-                          onClick={handleEditClick}
-                          className="px-4 py-2 w-full flex justify-start text-blue-600 hover:bg-[#CCECFE] cursor-pointer"
-                        >
-                          Edit List Name
-                        </button>
-                        <Link
-                          to="#"
-                          className="block px-4 py-2 text-[#D02F44] hover:bg-[#CCECFE]"
-                        >
-                          Delete List
-                        </Link>
+              return (
+                <tr key={index} className=" even:bg-[#F3FAFF] text-lg relative">
+                  <td className="text-center px-2">
+                    {!isInfoRow && (
+                      <input
+                        type="checkbox"
+                        className="w-5 h-5 border-blue "
+                        checked={selectedLists.includes(row.name)}
+                        onChange={() => handleCheckboxChange(row.name)}
+                      />
+                    )}
+                  </td>
+                  <td className="px-2 py-2 flex items-center gap-2">
+                    {isInfoRow && (
+                      <div className="relative group">
+                        <img src={infoIcon} alt="Info" className="h-4 w-4" />
+                        <div className="absolute z-10 hidden group-hover:block text-white text-xs bg-black rounded px-2 py-1 left-6 top-0 whitespace-nowrap">
+                          {tooltipText}
+                        </div>
                       </div>
-                    </div>
-                  )}
-                </td>
-              </tr>
-            ))}
+                    )}
+                    {row.name}
+                  </td>
+                  <td className="px-4 py-2 text-lg ">{row.text}</td>
+                  <td className="px-2 py-2 relative">
+                    <button onClick={() => toggleDropdown(index)}>
+                      <img src={ThreedotIcon} alt="Menu icon" />
+                    </button>
+
+                    {openDropdown === index && (
+                      <div className="absolute right-0 mt-2 rounded-lg bg-[#ECF7FE] w-[187px] shadow-lg z-10">
+                        <div className="py-2 divide-y text-sm divide-gray-200">
+                          <Link
+                            to="/admin/ManageContactsTest1"
+                            className="block px-4 py-2 text-blue font-medium hover:bg-blue-100"
+                          >
+                            View Contact
+                          </Link>
+
+                          <button
+                            onClick={handleEditClick}
+                            className="px-4 py-2 w-full flex justify-start text-blue hover:bg-[#CCECFE] cursor-pointer"
+                          >
+                            Edit List Name
+                          </button>
+                          <Link
+                            to="#"
+                            className="block px-4 py-2 text-[#D02F44] hover:bg-[#CCECFE]"
+                          >
+                            Delete List
+                          </Link>
+                        </div>
+                      </div>
+                    )}
+                  </td>
+                </tr>
+              );
+            })}
           </tbody>
         </table>
       </div>

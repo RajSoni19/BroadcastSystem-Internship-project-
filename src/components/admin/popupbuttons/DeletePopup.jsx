@@ -46,14 +46,14 @@ const DeletePopup = ({ onCancel, onDelete }) => {
                 placeholder="Keyword"
                 value={confirmationText}
                 onChange={(e) => setConfirmationText(e.target.value)}
-                className="w-full border border-gray-300 p-2 rounded outline-none"
+                className=" flex align-center border border-bordercolor w-full p-2 rounded outline-none"
               />
               <p className="text-xs text-red-600 mt-1">
                 Note: Enter the keyword <strong>"DELETE"</strong> to delete the broadcast list
               </p>
             </div>
           )}
-          <div className="flex justify-end gap-4 w-full">
+          <div className="flex justify-center gap-4 w-full">
             <button onClick={handleDelete}
               disabled={!isChecked || confirmationText !== 'DELETE'}
               className={`px-4 py-2 rounded-lg text-white cursor-pointer

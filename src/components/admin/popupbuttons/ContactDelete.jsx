@@ -18,10 +18,10 @@ const ContactDelete = ({ onClose, onConfirm }) => {
         <img src={TrashIcon} alt="trash" className="mx-auto mb-4 w-12" />
         <p className="text-lg  mb-6">Are you sure you want to delete selected contacts?</p>
         <div className="flex justify-center space-x-4">
-          <button onClick={onConfirm} className="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 cursor-pointer">
+          <button onClick={onConfirm} className="bg-blue text-white px-6 py-2 rounded cursor-pointer">
             Delete
           </button>
-          <button onClick={onClose} className="border border-blue-600 text-blue-600 px-6 py-2 rounded hover:bg-blue-50 cursor-pointer">
+          <button onClick={onClose} className="border border-blue text-blue px-6 py-2 rounded hover:bg-blue-50 cursor-pointer">
             Cancel
           </button>
         </div>

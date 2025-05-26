@@ -23,7 +23,7 @@ const ButtonsTest1 = () => {
                 <div className=" w-full flex justify-end space-x-[20px] ">
                     <AddButton content="Add Contacts" to="/admin/AddContact" />
 
-                    <button className="border border-blue-600 px-[24px] py-[10px] text-blue-600 text-[16px] rounded-[5px] flex">
+                    <button className="border border-blue px-[24px] py-[10px] text-blue text-[16px] rounded-[5px] flex">
                         <Link to="/admin/OtherListContact" className='flex'>
                             <img src={Blueplus} alt='plus' className=' pr-5' />
                             Other List Contact
@@ -31,7 +31,7 @@ const ButtonsTest1 = () => {
                     </button>
 
                     <button
-                        className="cursor-pointer border border-blue-600 px-[24px] py-[10px] text-blue-600 text-[16px] rounded-[5px] flex"
+                        className="cursor-pointer border border-blue px-[24px] py-[10px] text-blue text-[16px] rounded-[5px] flex"
                         onClick={() => setShowImportPopup(true)}
                     >
                         <img src={ImportIcon} alt='plus' className=' pr-5' />
@@ -39,7 +39,7 @@ const ButtonsTest1 = () => {
                     </button>
 
                     <button
-                        className="cursor-pointer border border-blue-600 px-[24px] py-[10px] text-blue-600 text-[16px] rounded-[5px] flex"
+                        className="cursor-pointer border border-blue px-[24px] py-[10px] text-blue text-[16px] rounded-[5px] flex"
                         onClick={() => setShowExportPopup(true)} // 
                     >
                         <img src={ExportIcon} alt='plus' className=' pr-5' />
@@ -47,7 +47,7 @@ const ButtonsTest1 = () => {
                     </button>
 
                     <button
-                        className="border border-blue-600 px-[24px] py-[10px] text-blue-600 text-[16px] rounded-[5px] cursor-pointer flex"
+                        className="border border-blue px-[24px] py-[10px] text-blue text-[16px] rounded-[5px] cursor-pointer flex"
                         onClick={() => setShowDeletePopup(true)}
                     >
                         <img src={DeleteIcon} alt='plus' className=' pr-5' />
