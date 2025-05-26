@@ -1,7 +1,7 @@
 // ---------------------------------------------------------------- TanStack API Queries ----------------------------------------------------------------
 
 import { useMutation, useQuery } from '@tanstack/react-query';
-import { getAllUsersApi, loginApi, twoFactorAuthOtpApi } from '../apiEndpoints/auth';
+import { getAllUsersApi, loginApi, signUpApi, twoFactorAuthOtpApi } from '../apiEndpoints/auth';
 import axiosInstance from '../axiosInstance';
 import { setCookie } from '../cookies';
 import { encrypt } from '../crypto';
@@ -25,6 +25,7 @@ export const useLoginMutation = () => {
             console.log("pppppppppppppppppppppppp", userData)
 
             if (token) {
+                console.log("TOKEN")
                 const encrypted = encrypt(token);
                 setCookie(TOKEN_KEY, encrypted);
                 dispatch(setUser(userData));
@@ -45,6 +46,20 @@ export const useSendOtpMutation = () => {
             const res = await twoFactorAuthOtpApi(credentials);
             console.log("--------------- res", res);
             return res.data
+        }
+    });
+};
+
+//---------------------------------------------------------------- Mutation: Signup  ----------------------------------------------------------------
+
+export const useSignupMutation = () => {
+
+    return useMutation({
+        mutationFn: async (credentials) => {
+            console.log("=========== muatation signup", credentials)
+            const res = await signUpApi(credentials);
+            console.log("=========== mutation response", res);
+            return res.data;
         }
     });
 };

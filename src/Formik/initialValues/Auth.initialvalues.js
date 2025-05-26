@@ -18,3 +18,15 @@ export const UserInitialValues = {
     password: "",
     confirm_password: "",
 }
+
+export const AdminInitialValues = {
+    role: "",
+    org_name: "",
+    first_name: "",
+    last_name: "",
+    mobile: "",
+    email: "",
+    job_title: "",
+    password: "",
+    confirm_password: "",
+}

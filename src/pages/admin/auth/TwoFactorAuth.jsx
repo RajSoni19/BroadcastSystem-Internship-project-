@@ -15,7 +15,7 @@ import toast from "react-hot-toast";
 const TwoFactorAuth = () => {
 // ---------------------------------------------------------------- Integration code ------------------------------------------------------
 
-  const user = useSelector((state) => state.auth.user);
+  const user  = useSelector((state) => state.auth.user);
   console.log("pppppppppp", user)
 
   const sendOTPMutation = useSendOtpMutation();
