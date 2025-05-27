@@ -29,35 +29,33 @@ const ContactForm = ({ text, link }) => {
                             </Link>
                         </div>
 
-                        <Form className="mx-auto p-6 space-y-6 bg-white rounded shadow font-Montserrat ">
+                        <Form className="mx-auto p-6 space-y-6 bg-white rounded shadow font-Montserrat  ">
+                            <div className='grid laptop:grid-cols-3 768:grid-cols-2 300:grid-cols-1  gap-4'>
                             {/* ---------------------------------------------------------------------------Name and Category -------------------------------------------- */}
-                            <div className="grid laptop:grid-cols-3 768:grid-cols-2 300:grid-cols-1 gap-4 ">
-                                <div>
-                                    <fieldset className=' border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
+                                 <div className='pb-8'>
+                                    <fieldset className=' border-[1.5px]  border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
                                         <legend>First Name <span className='text-red'>*</span></legend>
-                                        <Field name="firstName" className="w-full text-lg  outline-none  " />
+                                        <Field name="firstName" placeholder="First Name" className="w-full text-lg  outline-none  " />
                                     </fieldset>
                                     <ErrorMessage name="firstName" component="div" className="text-red text-sm" />
                                 </div>
-                                <div>
+                                <div className='pb-8'>
                                     <fieldset className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
                                         <legend>Last Name <span className='text-red'>*</span></legend>
                                         <Field name="lastName" placeholder="Last Name" className="w-full text-lg outline-none " />
                                     </fieldset>
                                     <ErrorMessage name="lastName" component="div" className="text-red text-sm" />
                                 </div>
-                                <div>
+                                <div className='pb-8'>
                                     <fieldset className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
                                         <legend>Category <span className='text-red'>*</span></legend>
                                         <Field name="cetegory" placeholder="Category" className="w-full text-lg outline-none " />
                                     </fieldset>
                                     <ErrorMessage name="category" component="div" className="text-red text-sm" />
                                 </div>
-                            </div>
 
                             {/* ------------------------------------------------------------------Address 1, Address 2, Zipcode -----------------------------------------------*/}
-                            <div className="grid laptop:grid-cols-3 768:grid-cols-2 300:grid-cols-1 gap-4">
-                                <div>
+                                <div className='pb-8'>
                                     <fieldset className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
                                         <legend>Address Line 1 <span className='text-red'>*</span></legend>
                                         <Field name="address1" placeholder="Address Line 1" className="w-full text-lg outline-none " />
@@ -65,25 +63,23 @@ const ContactForm = ({ text, link }) => {
                                     <ErrorMessage name="address1" component="div" className="text-red text-sm" />
                                 </div>
 
-                                <div>
+                                <div className='pb-8'>
                                     <fieldset className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
                                         <legend>Address Line 2 <span className='text-red'>*</span></legend>
                                     <Field name="address2" placeholder="Address Line 2" className="w-full text-lg outline-none " />
                                     </fieldset>
                                 </div>
 
-                                <div>
+                                <div className='pb-8'>
                                     <fieldset className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
                                         <legend>Zipcode <span className='text-red'>*</span></legend> 
                                     <Field name="zipcode" placeholder="Zipcode" className=" w-full text-lg outline-none" />
                                     </fieldset>
                                     <ErrorMessage name="zipcode" component="div" className="text-red text-sm" />
                                 </div>
-                            </div>
 
                             {/* ----------------------------------------------------------------------- City, State, Country --------------------------------------------------------------------------*/}
-                            <div className="grid laptop:grid-cols-3 768:grid-cols-2 300:grid-cols-1 gap-4">
-                                <div>
+                                <div className='pb-8'>
                                     <fieldset className=' border-[1.5px] border-[#C4C4C4] px-3 rounded-lg text-[13px]'>
                                         <legend className=''>Country</legend>
                                         <select name="" id="" className='outline-none w-full text-[#232323] py-[8px] px-[16px] flex justify-center text-[16px]'>
@@ -94,7 +90,8 @@ const ContactForm = ({ text, link }) => {
                                     <ErrorMessage name="country" component="div" className="text-red-500 text-sm" />
                                 </div>
 
-                                <div>
+                                
+                                <div className='pb-8'>
                                     <fieldset className=' border-[1.5px] border-[#C4C4C4] px-3 rounded-lg text-[13px]'>
                                         <legend className=''>State</legend>
                                         <select name="" id="" className='outline-none w-full text-[#232323] py-[8px] px-[16px] flex justify-center text-[16px]'>
@@ -104,7 +101,7 @@ const ContactForm = ({ text, link }) => {
                                     </fieldset>
                                     <ErrorMessage name="state" component="div" className="text-red-500 text-sm" />
                                 </div>
-                                <div>
+                                <div className='pb-8'>
                                     <fieldset className=' border-[1.5px] border-[#C4C4C4] px-3 rounded-lg text-[13px]'>
                                         <legend className=''>City</legend>
                                         <select name="" id="" className='outline-none w-full text-[#232323] py-[8px] px-[16px] flex justify-center text-[16px]'>
@@ -114,12 +111,12 @@ const ContactForm = ({ text, link }) => {
                                     </fieldset>
                                     <ErrorMessage name="city" component="div" className="text-red-500 text-sm" />
                                 </div>
-                            </div>
+                                </div>
 
                             {/* --------------------------------------------------------------------------- SMS 1, SMS 2 ---------------------------------------------------------------------------------*/}
-                            <div className="grid laptop:grid-cols-2 768:grid-cols-2 300:grid-cols-1 gap-4">
-                                <div>
-                                    <fieldset className=' border-[1.5px] py-3.5 border-[#C4C4C4]  px-3 rounded-lg text-[13px]'>
+                                <div className='grid 768:grid-cols-2 300:grid-cols-1 gap-4'>
+                                <div className='pb-8'>
+                                    <fieldset className=' border-[1.5px] py-3 border-[#C4C4C4]  px-3 rounded-lg text-[13px]'>
                                         <legend className=''>SMS No. 1 <span className='text-red'>*</span></legend>
                                         <div className="flex items-center rounded  w-full   outline-none">
                                             <img src={USIcon} alt="US Flag" className="w-6 h-4 mr-2" />
@@ -131,8 +128,8 @@ const ContactForm = ({ text, link }) => {
                                     <ErrorMessage name="sms1" component="div" className="text-red-500 text-sm" />
                                 </div>
 
-                                <div>
-                                    <fieldset className=' border-[1.5px] py-3.5 border-[#C4C4C4]  px-3 rounded-lg text-[13px]'>
+                                <div className='pb-8'>
+                                    <fieldset className=' border-[1.5px] py-3 border-[#C4C4C4]  px-3 rounded-lg text-[13px]'>
                                         <legend className=''>SMS No. 2 </legend>
                                         <div className="flex items-center rounded  w-full   outline-none">
                                             <img src={USIcon} alt="US Flag" className="w-6 h-4 mr-2" />
@@ -142,19 +139,19 @@ const ContactForm = ({ text, link }) => {
                                         </div>
                                     </fieldset>
                                 </div>
-                            </div>
+                                
 
                             {/* -----------------------------------------------------------------------------Email, WhatsApp---------------------------------------------------------------------- */}
-                            <div className="grid laptop:grid-cols-2 768:grid-cols-2 300:grid-cols-1 gap-4">
-                                <div >
+                                {/* <div className='grid grid-cols-2'> */}
+                                <div className='pb-8' >
                                     <fieldset className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
                                         <legend>Email <span className='text-red'>*</span></legend> 
                                     <Field name="email" type="email" placeholder="Email" className=" w-full text-lg outline-none" />
                                     </fieldset>
                                     <ErrorMessage name="email" component="div" className="text-red-500 text-sm" />
                                 </div>
-                                <div>
-                                    <fieldset className=' border-[1.5px] py-3.5 border-[#C4C4C4]  px-3 rounded-lg text-[13px]'>
+                                <div className='pb-8'>
+                                    <fieldset className=' border-[1.5px] py-3  border-[#C4C4C4]  px-3 rounded-lg text-[13px]'>
                                         <legend className=''>WhatsApp No. <span className='text-red'>*</span></legend>
                                         <div className="flex items-center rounded  w-full   outline-none">
                                             <img src={USIcon} alt="US Flag" className="w-6 h-4 mr-2" />
@@ -165,11 +162,10 @@ const ContactForm = ({ text, link }) => {
                                     </fieldset>
                                     <ErrorMessage name="whatsapp" component="div" className="text-red-500 text-sm" />
                                 </div>
-                            </div>
+                                {/* </div> */}
 
                             {/* --------------------------------------------------------------------------------Department, Broadcast----------------------------------------------------------------------- */}
-                            <div className="grid laptop:grid-cols-2 768:grid-cols-2 300:grid-cols-1 gap-4">
-                                <div>
+                                <div className='pb-8'>
                                     <fieldset className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
                                         <legend>Department <span className='text-red'>*</span></legend> 
                                     <Field name="department" placeholder="Department name" className=" w-full text-lg outline-none" />
@@ -177,7 +173,7 @@ const ContactForm = ({ text, link }) => {
                                     <ErrorMessage name="department" component="div" className="text-red-500 text-sm" />
                                 </div>
 
-                                <div>
+                                <div className='pb-8'>
                                     <fieldset className=' border-[1.5px]  bg-gray-100 border-[#C4C4C4]  px-3 rounded-lg text-[13px]'>
                                         <legend className=''>Broadcast List</legend>
                                         <div className="flex items-center rounded  w-full   outline-none">
@@ -185,7 +181,7 @@ const ContactForm = ({ text, link }) => {
                                         </div>
                                     </fieldset>
                                 </div>
-                            </div>
+                                </div>
 
                             {/*------------------------------------------------------------------------------Subscriptions ---------------------------------------------------*/}
                             <div className="">
@@ -197,7 +193,7 @@ const ContactForm = ({ text, link }) => {
                                             name="subscribe.sms"
                                             checked={values.subscribe?.sms || false}
                                             onChange={(e) => setFieldValue('subscribe.sms', e.target.checked)}
-                                            className="cursor-pointer"
+                                            className="cursor-pointer w-5 h-5"
                                         />
                                         <span>SMS</span>
                                     </label>
@@ -207,7 +203,7 @@ const ContactForm = ({ text, link }) => {
                                             name="subscribe.email"
                                             checked={values.subscribe?.email || false}
                                             onChange={(e) => setFieldValue('subscribe.email', e.target.checked)}
-                                            className="cursor-pointer"
+                                            className="cursor-pointer w-5 h-5"
                                         />
                                         <span>Email</span>
                                     </label>
@@ -217,7 +213,7 @@ const ContactForm = ({ text, link }) => {
                                             name="subscribe.whatsapp"
                                             checked={values.subscribe?.whatsapp || false}
                                             onChange={(e) => setFieldValue('subscribe.whatsapp', e.target.checked)}
-                                            className="cursor-pointer"
+                                            className="cursor-pointer w-5 h-5"
                                         />
                                         <span>WhatsApp</span>
                                     </label>
@@ -230,6 +226,7 @@ const ContactForm = ({ text, link }) => {
                                     {text}
                                 </button>
                             </div>
+                            
                         </Form>
                     </div>
                 )}

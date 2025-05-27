@@ -65,7 +65,7 @@ const Test1Table = () => {
                             >
                                 <td className="text-center px-2">
                                     {row.hasCheckbox ? (
-                                        <input type="checkbox" className="w-5 h-5 border-blue sticky" />
+                                        <input type="checkbox" className="w-5 h-5 border-blue sticky left-0" />
                                     ) : (
                                         row.checkbox
                                     )}

@@ -40,7 +40,6 @@ const ButtonsTest1 = () => {
                             Import Contact
                         </button>
 
-                        {/* <div className='flex justify-center laptop:gap-5 428:gap-4 text-[clamp(16px,3vw,18px)]'> */}
                         <button
                             className="text-[clamp(16px,3vw,18px)] cursor-pointer px-2 py-2 border border-blue  text-blue  rounded-[5px] flex justify-center items-center gap-2"
                             onClick={() => setShowExportPopup(true)} // 
@@ -57,7 +56,6 @@ const ButtonsTest1 = () => {
                             Delete Contacts
                         </button>
                     </div>
-                    {/* </div> */}
                 </div>
             </div>
 
