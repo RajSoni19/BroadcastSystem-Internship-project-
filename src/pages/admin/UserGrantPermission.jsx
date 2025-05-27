@@ -53,7 +53,7 @@ const UserGrantPermission = () => {
 
           {/*----------------------------------------------------------------- Permission dropdown -----------------------------------------*/}
           <div className='p-5 flex justify-items-end-safe  mobile:flex-wrap mobile:justify-end mobile:justify-items-end-safe tablet:flex-row desktop:flex-row'>
-            <Dropdown label='Permission' dropdownwidth='laptop:w-[calc(100%-540px)] tablet:w-[calc(100%-560px)] mobile:w-full ' />
+            <Dropdown label='Permission' dropdownwidth='laptop:w-[calc(100%-540px)] tablet:w-[calc(100%-560px)] 500:w-[calc(100%-560px)] mobile:w-full ' />
 
             {isAnySelected && (
               <button
