@@ -10,11 +10,11 @@ const HomePageActivityTable = () => {
       <div className="w-full tablet: laptop:h-[81.95%] overflow-y-auto rounded-b-[10px]">
         <table className="w-full  text-left ">
           {/*-------------------------------------------------------Table Header---------------------------------------*/}
-          <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray-100 text-black font-medium font-Montserrat">
+          <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray text-black font-medium font-Montserrat">
             <tr>
               {/*-------------------------------------------------------All Columns---------------------------------------*/}
 
-              <th className="px-4 py-2 mobile:sticky left-0 z-2 ">
+              <th className="px-4 py-2 mobile:sticky left-0 z-2 bg-gray ">
                 Date
                 <img
                   src={udarrow}
@@ -52,14 +52,21 @@ const HomePageActivityTable = () => {
             </tr>
           </thead>
           {/*-------------------------------------------------------Table Body---------------------------------------*/}
-          <tbody className="font-Montserrat">
+          <tbody className="font-Montserrat text-[clamp(16px,2.5vw,18px)]">
             {activityData?.map((item, index) => (
               <tr
                 key={index}
-                className="even:bg-tabrow text-[clamp(16px,2.5vw,18px)] text-black-500"
+                className="even:bg-tabrow odd:bg-white text-[clamp(16px,2.5vw,18px)] text-black"
               >
                 {/*-------------------------------------------------------Rows---------------------------------------*/}
-                <td className="p-4 mobile:sticky left-0 z-2">{item.date}</td>
+                <td
+                  className={`p-4 sticky left-0 z-10 ${
+                    index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                  }`}
+                >
+                  {item.date}
+                </td>
+
                 <td className="p-4">{item.messageType}</td>
                 <td className="p-4">{item.contactCategory}</td>
                 <td className="p-4">{item.name}</td>

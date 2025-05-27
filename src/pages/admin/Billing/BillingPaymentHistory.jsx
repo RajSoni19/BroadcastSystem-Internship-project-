@@ -7,107 +7,114 @@ import TitleWithBackButton from "../../../components/common/TitleWithBackButton"
 import Pagination from "../../../components/common/Pagination";
 import { BillingPaymentHistoryData } from "../../../data/BillingData";
 
-
 const BillingPaymentHistory = () => {
   return (
     <>
-    <div className="p-4 w-full">
+      <div className="py-4 w-full">
+        {/*----------------------Payement History Title----------------------*/}
+        <div className="text-2xl font-medium mb-4">
+          <TitleWithBackButton title="Payment History" />
+        </div>
 
-      {/*----------------------Payement History Title----------------------*/}
-      <div className="text-2xl font-medium mb-4">
-        <TitleWithBackButton title="Payment History"/>
-      </div>
-
-      {/*----------------------Main white page----------------------*/}
-      <div className="bg-white shadow-xl rounded-lg  w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
-        <div className="flex flex-col">
-
-          {/*----------------------Container1----------------------*/}
-          <div className="flex flex-wrap items-center justify-between p-[1%] gap-4 w-full">
-            <div className="flex gap-4 items-center">
-
-              
-              <div className="flex items-center gap-4">
+        {/*----------------------Main white page----------------------*/}
+        <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg mobile:w-screen laptop:w-full overflow-hidden flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
+          <div className="flex flex-col">
+            {/*----------------------Container1----------------------*/}
+            <div className="flex mobile:flex-col tablet:flex-col laptop:flex-row gap-4 w-full">
+              <div className="flex  mobile:flex-col tablet:flex-row gap-4 w-full">
                 {/*----------------------Start Date----------------------*/}
-                <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-100">
-                <legend className="text-s text-gray-500 px-1">
-                  Start Date
-                </legend>
-                <input type="date" className="w-full uppercase outline-none text-base text-grey-font " />
+                <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-[30%] ">
+                  <legend className="text-s text-gray px-1">
+                    Start Date
+                  </legend>
+                  <input
+                    type="date"
+                    className="w-full uppercase outline-none text-base text-grey-font "
+                  />
                 </fieldset>
 
                 {/*----------------------End Date----------------------*/}
-                <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-100">
-                <legend className="text-s text-gray-500 px-1">End Date</legend>
-                <input type="date" className="w-full outline-none uppercase text-base text-grey-font " />
+                <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-[30%]">
+                  <legend className="text-s text-gray px-1">
+                    End Date
+                  </legend>
+                  <input
+                    type="date"
+                    className="w-full outline-none uppercase text-base text-grey-font "
+                  />
                 </fieldset>
               </div>
 
               {/*----------------------Apply Button----------------------*/}
-              <button className="bg-blue text-white px-10 font-bold py-[1%] mt-[9px] flex items-center rounded text-lg ">
+              <button className="bg-blue text-white text-center font-bold py-[1%] flex items-center rounded text-[clamp(16px,2vw,18px)] px-10 ">
                 Apply Filters
               </button>
             </div>
+
+            {/*----------------------Container2-----------------------*/}
+            <div className="mt-2 p-[1%]">
+              <EntitySearch />
+            </div>
           </div>
 
-          {/*----------------------Container2-----------------------*/}
-          <div className="mt-2 p-[1%]">
-            <EntitySearch />
-          </div>
-
-        </div>
-
-        {/*----------------------Continer3 (Table)----------------------*/}
-        <div>
-          <table className="w-full text-sm text-left mt-6">
-            <thead className="text-lg bg-gray text-black font-medium font-Montserrat">
-              <tr>
-
-                {/*----------------------Table Column Name----------------------*/}
-                <th className="p-4 pr-2">
-                  User ID <img src={udarrow} className="inline w-3 h-3 ml-1" />
-                </th>
-                <th className="p-4">
-                  Date of Payment{" "}
-                  <img src={udarrow} className="inline w-3 h-3 ml-1" />
-                </th>
-                <th className="p-4">
-                  Amount <img src={udarrow} className="inline w-3 h-3 ml-1" />
-                </th>
-                <th className="p-4">
-                  Status <img src={udarrow} className="inline w-3 h-3 ml-1" />
-                </th>
-                <th className="p-4">
-                  Type <img src={udarrow} className="inline w-3 h-3 ml-1" />
-                </th>
-              </tr>
-            </thead>
-            {/*----------------------Table Body----------------------*/}
-            <tbody>
-              {BillingPaymentHistoryData?.map((item, index) => (
-                <tr key={index} className="font-Montserrat even:bg-tabrow hover:bg-gray text-lg text-black-500">
-                  <td className="p-4">{item.userId}</td>
-                  <td className="p-4">{item.date}</td>
-                  <td className="p-4">{item.amount}</td>
-                  <td className="p-4">
-                    <span className="flex items-center gap-2">
-                      <span
-                        className={`w-3 h-3 rounded-full ${item.status.color}`}
-                      ></span>
-                      {item.status.label}
-                    </span>
-                  </td>
-                  <td className="p-4">{item.type}</td>
+          {/*----------------------Continer3 (Table)----------------------*/}
+          <div>
+            <table className="w-full text-sm text-left mt-6">
+              <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray text-black font-medium font-Montserrat">
+                <tr>
+                  {/*----------------------Table Column Name----------------------*/}
+                  <th className="p-4 pr-2 tablet:sticky mobile:sticky left-0 z-2 bg-gray">
+                    User ID{" "}
+                    <img src={udarrow} className="inline w-3 h-3 ml-1" />
+                  </th>
+                  <th className="p-4 tablet:sticky left-0 z-2 bg-gray">
+                    Date of Payment{" "}
+                    <img src={udarrow} className="inline w-3 h-3 ml-1" />
+                  </th>
+                  <th className="p-4">
+                    Amount <img src={udarrow} className="inline w-3 h-3 ml-1" />
+                  </th>
+                  <th className="p-4">
+                    Status <img src={udarrow} className="inline w-3 h-3 ml-1" />
+                  </th>
+                  <th className="p-4">
+                    Type <img src={udarrow} className="inline w-3 h-3 ml-1" />
+                  </th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+              </thead>
+              {/*----------------------Table Body----------------------*/}
+              <tbody>
+                {BillingPaymentHistoryData?.map((item, index) => (
+                  <tr
+                    key={index}
+                    className="font-Montserrat even:bg-tabrow hover:bg-gray text-[clamp(16px,2.5vw,18px)] text-black"
+                  >
+                    <td className={`p-4 mobile:sticky tablet:sticky left-0 z-10 ${
+                    index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                  }`}>{item.userId}</td>
+                    <td className={`p-4 tablet:sticky left-0 z-10 ${
+                    index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                  }`}>{item.date}</td>
+                    <td className="p-4">{item.amount}</td>
+                    <td className="p-4">
+                      <span className="flex items-center gap-2">
+                        <span
+                          className={`w-3 h-3 rounded-full ${item.status.color}`}
+                        ></span>
+                        {item.status.label}
+                      </span>
+                    </td>
+                    <td className="p-4">{item.type}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
 
-        {/*----------------------White page footer section----------------------*/}
-        <Pagination/>
+          {/*----------------------White page footer section----------------------*/}
+          <Pagination />
+        </div>
       </div>
-    </div>
     </>
   );
 };
