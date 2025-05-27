@@ -52,15 +52,15 @@ const TicketHistoryUser = () => {
 
   return (
     <>
-      <div className="py-10 w-full">
-        {/*----------------------Payement History Title----------------------*/}
-        <div className="text-2xl font-medium mb-4">
+      <div className="mobile:w-screen laptop:w-full mobile:py-8 laptop:py-10">
+        {/*----------------------Ticket History Title----------------------*/}
+        <div className="text-2xl font-medium mb-4 mobile:px-4 laptop:px-5 tablet:px-8">
           <TitleWithBackButton title="Ticket History" />
         </div>
 
         {/*----------------------Main white page----------------------*/}
         <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
-          <div className="flex flex-col">
+          <div className="flex flex-col px-4">
             {/*----------------------Container1----------------------*/}
             <Filter
               selected={selected}
@@ -75,14 +75,14 @@ const TicketHistoryUser = () => {
             />
 
             {/*----------------------Container2-----------------------*/}
-            <div className=" p-[2%]">
+            <div className="px-2 py-6">
               <EntitySearch />
             </div>
           </div>
 
           {/*----------------------Continer3 (Table)----------------------*/}
-          <div>
-            <table className="w-full text-sm text-left mt-4">
+          <div className="overflow-x-auto">
+            <table className=" text-sm text-left mt-4 w-full">
               <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray text-black font-mediumfont-Montserrat">
                 <tr>
                   {/*----------------------Table Column Name----------------------*/}

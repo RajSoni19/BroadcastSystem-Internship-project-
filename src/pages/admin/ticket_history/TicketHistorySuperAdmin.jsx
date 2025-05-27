@@ -1,4 +1,6 @@
-{/*-----------------------All imports-----------------------*/}
+{
+  /*-----------------------All imports-----------------------*/
+}
 import React, { useState } from "react";
 import TitleWithBackButton from "../../../components/common/TitleWithBackButton";
 import EntitySearch from "../../../components/admin/EntitySearch";
@@ -10,21 +12,25 @@ import Filter from "../../../components/common/FilterStatusAndSubmitted";
 import Pagination from "../../../components/common/Pagination";
 import { TicketHistorySuperAdminData } from "../../../data/TicketHistoryData";
 
-
 const TicketHistorySuperAdmin = () => {
-  
-  {/*-----------------------Three dot button drop down-----------------------*/}
+  {
+    /*-----------------------Three dot button drop down-----------------------*/
+  }
   const [openDropdown, setOpenDropdown] = useState(null);
   const toggleDropdown = (index) => {
     setOpenDropdown(openDropdown === index ? null : index);
   };
 
-  {/*-----------------------Sttus button useState-----------------------*/}
+  {
+    /*-----------------------Sttus button useState-----------------------*/
+  }
 
   const [selected, setSelected] = useState("All");
   const [isOpen, setIsOpen] = useState(false);
   const options = ["All", "New", "Open", "In-Progress", "Pending", "Closed"];
-  {/*-----------------------Sybmitted button useState-----------------------*/}
+  {
+    /*-----------------------Sybmitted button useState-----------------------*/
+  }
   const [selected1, setSelected1] = useState("All");
   const [isOpen1, setIsOpen1] = useState(false);
   const optionsSubmitted = [
@@ -38,18 +44,20 @@ const TicketHistorySuperAdmin = () => {
   const filteredData =
     selected === "All"
       ? TicketHistorySuperAdminData
-      : TicketHistorySuperAdminData.filter((item) => item.status.label === selected);
+      : TicketHistorySuperAdminData.filter(
+          (item) => item.status.label === selected
+        );
 
   return (
     <>
-      <div className="p-10 w-full">
+      <div className=" mobile:w-screen laptop:w-full mobile:py-8 laptop:py-10 ">
         {/*----------------------Ticket History Title----------------------*/}
-        <div className="text-2xl font-medium mb-4">
+        <div className="text-2xl font-medium mb-4 mobile:px-4 laptop:px-5 tablet:px-8">
           <TitleWithBackButton title="Ticket History" />
         </div>
 
         {/*----------------------Main white page----------------------*/}
-        <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
+        <div className="mobile:w-screen bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
           <div className="flex flex-col">
             {/*----------------------Container1----------------------*/}
             <Filter
@@ -65,29 +73,28 @@ const TicketHistorySuperAdmin = () => {
             />
 
             {/*----------------------Container2-----------------------*/}
-            <div className="p-[2%]">
+            <div className="p-6">
               <EntitySearch />
             </div>
           </div>
 
           {/*----------------------Continer3 (Table)----------------------*/}
-          <div>
-            <table className="w-full text-sm text-left ">
-              <thead className="text-lg bg-gray text-black font-medium font-Montserrat">
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm text-left mt-4">
+              <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray text-black font-medium font-Montserrat">
                 <tr>
                   {/*----------------------Table Column Name----------------------*/}
-                  <th className="p-4 pr-2">
+                  <th className="p-4 pr-2 sticky left-0 z-10 bg-gray">
                     User ID
                     <img src={udarrow} className="inline w-3 h-3 ml-1" />
                   </th>
-                  <th className="p-4 pr-2 ">
+                  <th className="p-4">
                     Ticket ID
                     <img src={udarrow} className="inline w-3 h-3 ml-1" />
                   </th>
                   <th className="p-4">
                     Name <img src={udarrow} className="inline w-3 h-3 ml-1" />
                   </th>
-
                   <th className="p-4">
                     Problem Type
                     <img src={udarrow} className="inline w-3 h-3 ml-1" />
@@ -115,18 +122,37 @@ const TicketHistorySuperAdmin = () => {
                 </tr>
               </thead>
               {/*----------------------Table Body----------------------*/}
-              <tbody className="font-Montserrat">
-                {TicketHistorySuperAdminData?.map((item, index) => (
+              <tbody className="font-Montserrat text-[clamp(16px,2.5vw,18px)]">
+                {filteredData?.map((item, index) => (
                   <tr
                     key={index}
-                    className="even:bg-tabrow hover:bg-gray text-lg text-black"
+                    className="even:bg-tabrow hover:bg-gray text-[clamp(16px,2.5vw,18px)] text-black"
                   >
-                    <td className="p-4">{item.userId}</td>
-                    <td className="p-4 text-tertiary underline">{item.ticketId}</td>
+                    <td className={`p-4 text-tertiary underline sticky left-0 z-10 ${
+                        index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                      }`}>{item.userId}</td>
+                    <td className="p-4"
+  
+                    >
+                      {item.ticketId}
+                    </td>
                     <td className="p-4">{item.name}</td>
-
                     <td className="p-4">{item.problemType}</td>
-                    <td className="p-4">{item.priority}</td>
+                    <td className="p-4">
+                      <span
+                        className={`font-medium ${
+                          item.priority === "High"
+                            ? "text-reddot"
+                            : item.priority === "Medium"
+                            ? "text-orangedot"
+                            : item.priority === "Low"
+                            ? "text-greendot"
+                            : "text-graydot"
+                        }`}
+                      >
+                        {item.priority}
+                      </span>
+                    </td>
                     <td className="p-4">{item.subject}</td>
                     <td className="p-4">
                       <span className="flex items-center gap-2">
@@ -138,7 +164,6 @@ const TicketHistorySuperAdmin = () => {
                     </td>
                     <td className="p-4">{item.submitted}</td>
                     <td className="p-4">{item.lastUpdate}</td>
-
                     <td className="px-2 py-1">
                       <button
                         className="cursor-pointer"
@@ -146,14 +171,14 @@ const TicketHistorySuperAdmin = () => {
                       >
                         <img
                           src={ThreeDot}
-                          className="w-7 h-6"
+                          className="laptop:w-7 laptop:h-6 tablet:w-20 tablet:h-15"
                           alt="Vector icon"
                         />
                       </button>
 
                       {openDropdown === index && (
-                        <div className="absolute right-2  z-10 w-46 bg-tabrow ">
-                          <button className="w-full text-left text-sm px-4 py-2  font-Montserrat hover:bg-liteblue hover:w-43">
+                        <div className="absolute right-2 z-10 w-46 bg-tabrow">
+                          <button className="w-full text-left text-sm px-4 py-2 font-Montserrat hover:bg-liteblue hover:w-43">
                             View Attachments
                           </button>
                         </div>
@@ -166,7 +191,7 @@ const TicketHistorySuperAdmin = () => {
           </div>
 
           {/*----------------------White page footer section----------------------*/}
-          <Pagination/>
+          <Pagination />
         </div>
       </div>
     </>

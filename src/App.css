@@ -96,8 +96,11 @@
     
     --breakpoint-mobile:0px;
     --breakpoint-320: 320px;
+    --breakpoint-375:375px;
+    --breakpoint-425:425px;
     --breakpoint-tablet:640px;
     --breakpoint-700: 700px;
+    --breakpoint-742: 742px;
     --breakpoint-875:875px;
     --breakpoint-878:878px;
     --breakpoint-laptop:1024px;
@@ -115,9 +118,12 @@
     --breakpoint-1200:1200px;
     --breakpoint-1320: 1320px;
     --breakpoint-1408: 1408px;
+    --breakpoint-1445: 1445px;
+    --breakpoint-1462: 1462px;
     --breakpoint-1370: 1370px;
     --breakpoint-1450: 1450px;
     --breakpoint-1500:1500px;
+    --breakpoint-1732:1732px;
     --breakpoint-2560:2560px;
     --breakpoint-1396:1396px;
     --breakpoint-426:426px;
