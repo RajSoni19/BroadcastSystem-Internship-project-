@@ -1,5 +1,5 @@
 import React from 'react'
-import Header from '../../components/admin/header'
+import Header from '../../components/admin/header';
 import EntitySearch from '../../components/admin/EntitySearch'
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';

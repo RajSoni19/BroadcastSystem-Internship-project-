@@ -111,24 +111,22 @@ const ManageAdmin = () => {
             <div className="bg-white shadow-md py-[2%]   relative rounded-[16px] border border-white">
                 {/*-----------Entity search dropdown and search bar-------------*/}
                 <div className='px-[2%] mb-[2.5%]'>
-                <EntitySearch />
+                    <EntitySearch />
                 </div>
 
                 {/*-----------Table displaying admin users-------------*/}
                 <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">
                     <table className=" w-full font-normal  text-lg text-left text-black">
-                        <thead className="font-medium  text-lg uppercase bg-gray text-black border-b">
+                        <thead className="font-medium  text-lg uppercase bg-gray text-black">
                             <tr>
                                 {/*-----------Table headings with up/down arrow icons-------------*/}
-                                <th className="p-4">
+                                <th className="p-4 flex gap-[15px] sticky z-10 left-0 bg-gray">
                                     <input
                                         type="checkbox"
                                         className="accent-primary border-2 border-primary rounded focus:ring-primary"
                                         checked={allSelected}
                                         onChange={handleSelectAll}
                                     />
-                                </th>
-                                <th className="p-4 whitespace-nowrap">
                                     <div className=" flex items-center gap-1">
                                         Admin Name
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
@@ -180,16 +178,17 @@ const ManageAdmin = () => {
                                     className="bg-white even:bg-tabrow"
                                 >
                                     {/*-----------Checkbox column-------------*/}
-                                    <td className="p-4">
+                                    <td className={`p-4 gap-[20px] flex sticky left-0 z-10 ${index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                                        }`}>
                                         <input
                                             type="checkbox"
                                             className="accent-primary border-2 border-primary rounded focus:ring-primary"
                                             checked={selected.includes(index)}
                                             onChange={() => handleSelect(index)}
                                         />
+                                        {user.Admin_Name}
                                     </td>
                                     {/*-----------Admin Name column-------------*/}
-                                    <td className="p-[10px]">{user.Admin_Name}</td>
                                     {/*-----------Organization Name column-------------*/}
                                     <td className="p-[10px]">{user.Organization_Name}</td>
                                     {/*-----------Job Title column-------------*/}
