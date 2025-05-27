@@ -12,14 +12,14 @@ const fields = [
 const ExportContact = ({ onClose }) => {
 
   return (
-     <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50"
-        onClick={(e) => {
-          if (e.target === e.currentTarget) {
-            onClose();
-          }
-        }}
-      >
-      <div className="bg-white w rounded-lg p-8 shadow-xl font-Montserrat" >
+    <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50"
+      onClick={(e) => {
+        if (e.target === e.currentTarget) {
+          onClose();
+        }
+      }}
+    >
+      <div className="bg-white w-[60%] rounded-lg p-8 shadow-xl font-Montserrat" >
         <div className="flex justify-between items-start mb-6">
           <h2 className="text-2xl font-semibold">Export Contact Information</h2>
           <button onClick={onClose} className="text-gray-400 hover:text-black text-2xl font-bold">
@@ -27,21 +27,21 @@ const ExportContact = ({ onClose }) => {
           </button>
         </div>
 
-        <div className="grid grid-cols-5 gap-y-4 gap-x-6 mb-4">
-          <label className="flex items-center space-x-2 col-span-4">
-            <input type="checkbox" className="form-checkbox text-blue-600 w-4 h-4" />
-            <span className="text-blue-600 font-medium">Contact Data</span>
+        <div className="grid 1450:grid-cols-5 laptop:grid-cols-4 768:grid-cols-3  gap-y-4 gap-x-6 mb-6 text-[clamp(16px,1.5vw,18px)] overflow-x-scroll ">
+          <label className="flex items-center space-x-2 col-span-full">
+            <input type="checkbox" className="form-checkbox text-blue w-4 h-4" />
+            <span className="text-blue font-medium">Contact Data</span>
           </label>
-          <div></div>
           {fields.map((field, index) => (
-            <label key={index} className="flex items-center space-x-2">
-              <input type="checkbox" className="form-checkbox text-blue-600 w-4 h-4" />
+            <label key={index} className="flex items-center  space-x-2">
+              <input type="checkbox" className="form-checkbox text-blue w-4 h-4" />
               <span>{field}</span>
             </label>
           ))}
         </div>
 
-        <p className="text-red-600 text-sm mb-4">
+
+        <p className="text-red-600 text-[clamp(0px,2vw,18px)] mb-4">
           Note: All fields must be selected to import the same file.
         </p>
 

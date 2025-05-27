@@ -34,10 +34,35 @@ const Contacts = () => {
   };
 
   return (
-    <div className='w-full  font-Montserrat relative z-0'>
+    <>
+       {isPopupOpen && (
+ <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50"
+        onClick={(e) => {
+          if (e.target === e.currentTarget) {
+            onClose();
+          }
+        }}
+      >          <div className='p-4 laptop:w-[35%] mobile:w-[75%] bg-white  rounded  font-Montserrat' >
+            <CreateList
+              value={listName}
+              onChange={setListName}
+              onUpdate={handleUpdate}
+              onCancel={handleCancel}
+            />
+          </div>
+        </div>
+      )}
+
+      {isDeletePopupOpen && (
+        <DeletePopup
+          onCancel={() => setIsDeletePopupOpen(false)}
+          onDelete={handleDeleteConfirm}
+        />
+      )}
+      <div className='w-full  font-Montserrat relative z-0'>
       <p className='pt-10 pb-6 text-2xl'>Manage Contacts</p>
       <div className='bg-white rounded-lg'>
-        <div className='py-[34px] w-full flex justify-end pr-4 gap-4'>
+        <div className='py-[34px] pl-6 flex 428:flex-row mobile:flex-col justify-end pr-6 gap-4'>
           {showDelete && (
             <button
               className='border border-blue text-blue cursor-pointer px-4 py-2 flex gap-2 justify-center items-center rounded-lg hover:bg-blue-50'
@@ -55,36 +80,14 @@ const Contacts = () => {
           <EntitySearch />
         </div>
         <BroadcastTable openEditPopup={openPopup} setShowDelete={setShowDelete} />
-        <div className='pb-[96px] pr-6'>
+        <div className=' pr-6'>
           <Pagination />
         </div>
       </div>
 
-      {isPopupOpen && (
- <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50"
-        onClick={(e) => {
-          if (e.target === e.currentTarget) {
-            onClose();
-          }
-        }}
-      >          <div className="bg-white w-[30%] p-6 rounded-lg font-Montserrat">
-            <CreateList
-              value={listName}
-              onChange={setListName}
-              onUpdate={handleUpdate}
-              onCancel={handleCancel}
-            />
-          </div>
-        </div>
-      )}
-
-      {isDeletePopupOpen && (
-        <DeletePopup
-          onCancel={() => setIsDeletePopupOpen(false)}
-          onDelete={handleDeleteConfirm}
-        />
-      )}
+   
     </div>
+    </>
   );
 };
 

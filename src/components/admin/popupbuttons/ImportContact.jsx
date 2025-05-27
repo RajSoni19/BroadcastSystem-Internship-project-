@@ -15,7 +15,7 @@ const ImportPopup = ({ onClose }) => {
             <div className="bg-white w-[50%] rounded-md p-8  font-Montserrat">
                 <h2 className="text-[32px] pb-8 ">Import Contacts</h2>
         {/* -----------------------------------------------------------------------------------------Country Code div-------------------------------------------------------------- */}
-                <div>
+                <div>  
                     <fieldset className=' border-[1.5px] border-bordercolor px-3 rounded-lg text-[13px]  '>
                         <legend className=''>Country Code</legend>
                         <select name="" id="" className='outline-none w-full text-[#232323] py-[8px] px-[16px] flex justify-center text-[16px]'>
@@ -44,7 +44,7 @@ const ImportPopup = ({ onClose }) => {
               <span className="block text-[clamp(14px,2.1vw,16px)] mb-[1%]">.xslv and .csv only</span>
               <span className="font-bold text-black text-[clamp(16px,2.1vw,20px)]">Drag & Drop or <span className="text-blue cursor-pointer">Browse</span></span>
             </div>
-                <div className="flex  700:justify-end mobile:justify-center 550:flex-row mobile:flex-col space-x-4 pt-11 text-[clamp(16px,2.1vw,18px)]">
+                <div className="flex  700:justify-end mobile:justify-center 550:flex-row mobile:flex-col gap-4 pt-11 text-[clamp(16px,2.1vw,18px)]">
                     <button className="bg-blue text-white px-6 py-2 rounded-md">Upload</button>
                     <button onClick={onClose} className="border border-blue text-blue px-6 py-2 rounded-md cursor-pointer">Cancel</button>
                 </div>

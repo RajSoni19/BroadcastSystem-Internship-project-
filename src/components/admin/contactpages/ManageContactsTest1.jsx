@@ -13,7 +13,7 @@ const ManageContactsTest1 = () => {
 
       <div className='flex justify-between pt-10 pb-6 '>
        
-        <p className='text-2xl '>Manage Contacts</p>
+        <p className='text-[clamp(18px,2.1vw,24px)]'>Manage Contacts</p>
         
         <Link to="/admin/contacts" className='flex gap-2 text-lg ' >
           <img src={BackButton} alt="Back Button" className='w-1.5 h-3 mt-[5px]'  />
@@ -30,7 +30,7 @@ const ManageContactsTest1 = () => {
         <EntitySearch />
         </div>
         <Test1Table />
-        <div className='pr-6 pb-6'>
+        <div className='pr-6 '>
         <Pagination/>
         </div>
       </div>

@@ -25,7 +25,7 @@ const ButtonsTest1 = () => {
                     <div className=' gap-5 grid  1637:grid-cols-5 1457:grid-cols-5 1250:grid-cols-4 1042:grid-cols-3 laptop:grid-cols-3 878:grid-cols-4 768:grid-cols-3 475:grid-cols-2 300:grid-cols-1 text-[clamp(16px,1vw,18px)] '>
                         <AddButton content="Add Contacts" to="/admin/AddContact" />
 
-                        <button className="border border-blue  justify-center items-center  gap-5 text-blue  rounded-[5px] flex">
+                        <button className="border border-blue  justify-center items-center  px-2 py-2  gap-5 text-blue  rounded-[5px] flex">
                             <Link to="/admin/OtherListContact" className='flex'>
                                 <img src={Blueplus} alt='plus' className='  h-5 w-6' />
                                 Other List Contact
@@ -49,10 +49,9 @@ const ButtonsTest1 = () => {
                         </button>
 
                         <button
-                            className="border border-blue  text-blue justify-center items-center px-2 py-2 gap-2 rounded-[5px] cursor-pointer flex"
-                            onClick={() => setShowDeletePopup(true)}
-                        >
-                            <img src={DeleteIcon} alt='plus' className='h-5 w-6' />
+                            className="border border-blue   text-blue justify-center items-center px-2 py-2 gap-2 rounded-[5px] cursor-pointer flex"
+                            onClick={() => setShowDeletePopup(true)}>
+                            <img src={DeleteIcon} alt='Delete' className='h-5 w-6' />
                             Delete Contacts
                         </button>
                     </div>
