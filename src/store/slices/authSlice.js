@@ -6,18 +6,18 @@ import { createSlice } from '@reduxjs/toolkit';
 
 const initialState = {
     isAuthenticated: false,
-    user: null,
+    user: {},
 };
 
 // ---------------------------------------------------------------- Auth Slice ----------------------------------------------------------------
 
 const authSlice = createSlice({
     name: 'auth',
-    initialState,
+    initialState: initialState,
     reducers: {
         setUser(state, action) {
             state.user = action.payload;
-            console.log("---------------slice", state.user);
+            console.log("---------------slice", action.payload);
             state.isAuthenticated = true;
         },
         logout(state) {

@@ -22,13 +22,13 @@ export const useLoginMutation = () => {
             console.log(res,"--------------------res")
             const token = res.data.access_token;
             const userData = res.data.user;
-            console.log("pppppppppppppppppppppppp", userData)
+            console.log("pppppppppppppppppppppppp", token)
 
             if (token) {
                 console.log("TOKEN")
+                dispatch(setUser(userData));
                 const encrypted = encrypt(token);
                 setCookie(TOKEN_KEY, encrypted);
-                dispatch(setUser(userData));
             }
 
             return res.data;
