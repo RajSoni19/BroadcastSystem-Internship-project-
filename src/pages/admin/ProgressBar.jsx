@@ -1,18 +1,21 @@
-import React from 'react'
-import Buttons from '../../components/admin/billing_components/Buttons';
+import React from 'react';
 import { Link } from 'react-router-dom';
 
 const ProgressBar = ({ percentage = 70 }) => {
-  const degree = (percentage / 100) * 360;
+  const radius = 180;
+  const strokeWidth = 40;
+  const circumference = 2 * Math.PI * radius;
+  const offset = circumference * (1 - percentage / 100);
+
   return (
-    <div className="bg-white h-[calc(100%-17vh)] w-full mt-[40px] rounded-2xl drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]">
-      <div className="flex flex-col justify-center items-center gap-[108px] mt-[80px]">
-        <div className="relative h-[400px] w-[400px] flex items-center justify-center">
-          {/* -------------------------- Circle  ----------------------------- */}
+    <div className="bg-white mt-10 h-[calc(100vh-18vh)] w-full laptop:rounded-2xl flex items-center justify-center px-4 drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]">
+      <div className="flex flex-col items-center justify-center gap-16 py-10">
+        {/* ------------------------------Progress Circle------------------------------ */}
+        <div className="relative mobile:h-[300px] mobile:w-[300px] tablet:h-[400px] tablet:w-[400px] flex items-center justify-center">
           <svg
             className="absolute top-0 left-0"
-            width="400"
-            height="400"
+            width="100%"
+            height="100%"
             viewBox="0 0 400 400"
           >
             <circle
@@ -20,7 +23,7 @@ const ProgressBar = ({ percentage = 70 }) => {
               cy="200"
               r="180"
               stroke="#CCECFE80"
-              strokeWidth="40"
+              strokeWidth={strokeWidth}
               fill="none"
             />
             <circle
@@ -28,33 +31,33 @@ const ProgressBar = ({ percentage = 70 }) => {
               cy="200"
               r="180"
               stroke="#2563eb"
-              strokeWidth="40"
+              strokeWidth={strokeWidth}
               fill="none"
-              strokeDasharray={2 * Math.PI * 180}
-              strokeDashoffset={2 * Math.PI * 180 * (1 - percentage / 100)}
+              strokeDasharray={circumference}
+              strokeDashoffset={offset}
               strokeLinecap="round"
               transform="rotate(-90 200 200)"
             />
           </svg>
 
-          {/* ----------------------------- Inner Circle Content --------------------------- */}
-          <div className="h-[300px] w-[300px] bg-white rounded-full flex items-center justify-center z-10 font-Montserrat">
-            <span className="text-[120px] font-semibold text-black">
+          {/* -------------------------------------------Inner Circle----------------------------------------- */}
+          <div className=" mobile:h-[220px] mobile:w-[220px] tablet:h-[300px] tablet:w-[300px] bg-white rounded-full flex items-center justify-center z-10 font-Montserrat">
+            <span className="mobile:text-[64px] tablet:text-[120px] font-ml text-black">
               {percentage}%
             </span>
           </div>
         </div>
 
-        <div>
-         <Link to="/admin/messages">
-          <button className="bg-tertiary text-white rounded border border-tertiary h-[50px] w-[132px] font-Montserrat text-lg font-bold">
+        {/* -------------------------------------------Close Button----------------------------- */}
+        <Link to="/admin/messages">
+          <button className="bg-tertiary text-white rounded border border-tertiary h-[45px] w-[120px] mobile:h-[50px] mobile:w-[132px] font-Montserrat text-base mobile:text-lg font-bold">
             Close
           </button>
-          </Link>
-        </div>
+        </Link>
       </div>
     </div>
   );
 };
 
 export default ProgressBar;
+
