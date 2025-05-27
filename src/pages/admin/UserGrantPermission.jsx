@@ -9,7 +9,7 @@ import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/table_three_dot.svg';
 import Pagination from '../../components/common/Pagination';
-import Header from '../../components/admin/header';
+import Header from '../../components/admin/Header';
 import Dropdown from '../../components/admin/Dropdown'
 import GrantPermissionPopup from '../../components/admin/models/GrantPermissionPopup';
 
@@ -52,8 +52,8 @@ const UserGrantPermission = () => {
         <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto ">
 
           {/*----------------------------------------------------------------- Permission dropdown -----------------------------------------*/}
-          <div className='p-5 flex justify-items-end-safe  mobile:flex-wrap mobile:justify-end mobile:justify-items-end-safe tablet:flex-row desktop:flex-row'>
-            <Dropdown label='Permission' dropdownwidth='laptop:w-[calc(100%-540px)] tablet:w-[calc(100%-560px)] 500:w-[calc(100%-560px)] mobile:w-full ' />
+           <div className='p-5 flex justify-items-end-safe  mobile:flex-wrap mobile:justify-end mobile:justify-items-end-safe mobile:space-y-5 tablet:flex-row desktop:flex-row'>
+            <Dropdown label='Permission' dropdownwidth='lgscreen:w-[calc(100%-850px)]  tablet:w-[calc(100%-360px)]  mobile:w-full ' />
 
             {isAnySelected && (
               <button

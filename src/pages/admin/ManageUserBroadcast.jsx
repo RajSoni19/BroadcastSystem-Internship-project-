@@ -9,7 +9,7 @@ import Dropdown from '../../components/admin/Dropdown';
 import DropDownViewBroadcast from '../../components/admin/models/DropDownViewBroadcast'
 import RevokePermission from '../../components/admin/models/RevokePermission';
 import UpdateBroadcastPermission from '../../components/admin/models/UpdateBroadcastPermission';
-import Header from '../../components/admin/header';
+import Header from '../../components/admin/Header';
 
 /*--------- This is the array of objects of users in the table------------*/
 const users = [

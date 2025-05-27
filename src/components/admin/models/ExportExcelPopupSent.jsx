@@ -26,7 +26,7 @@ const ExportExcelPopupSent = ({ onClose }) => {
             <input type='checkbox' className='w-[24px] h-[24px]' ></input>
             <p className='text-xl font-ml text-blue'>SMS Data</p>
           </div>
-          <div className='grid grid-cols-4 text-lg font-normal mt-[24px] mb-[10pxgi]'>
+          <div className='grid mobile:grid-cols-1 550:grid-cols-2  1275:grid-cols-4 text-lg font-normal mt-[24px] mb-[10pxgi]'>
             <div className='flex items-center gap-2'>
               <input type='checkbox' className='w-[24px] h-[24px]' ></input>
               <p>Name</p>
@@ -44,7 +44,7 @@ const ExportExcelPopupSent = ({ onClose }) => {
               <p>Whom To Send</p>
             </div>
           </div>
-          <div className='grid grid-cols-4 text-lg font-normal'>
+          <div className='grid mobile:grid-cols-1 550:grid-cols-2  1275:grid-cols-4 text-lg font-normal'>
             <div className='flex items-center gap-2'>
               <input type='checkbox' className='w-[24px] h-[24px]' ></input>
               <p>Message SID</p>
