@@ -67,60 +67,62 @@ const ManageUserBroadcast = () => {
             <Header left='View Permission' path={'manage_users'}/>
 
             {/* White content container with shadow and rounded corners */}
-            <div className="bg-white shadow-md py-[1%]   relative rounded-[16px] border border-white">
+            <div className="bg-white shadow-md py-[1%]   relative rounded-[16px] border border-white ">
                 {/* User info and permission dropdown row */}
-                <div className="flex items-center justify-between mb-16 px-6">
-                    <p className="text-lg text-black font-medium ">
+                <div className="flex items-center justify-between mb-16 w-full px-6">
+                    <p className="text-lg text-black font-medium w-full  ">
                         User Name: Paityn Culhane
                     </p>
-                    <Dropdown label="Permisssion" />
+                    <Dropdown label="Permisssion" dropdownwidth='w-full'/>
                 </div>
 
                 {/* Entity search dropdown and search bar */}
                 <div className='px-[1.5%] mb-[2%]'>
                 <EntitySearch />
                 </div>
+                
 
                 {/* Table displaying broadcast permissions */}
-                <div className="relative flex flex-col w-full h-auto  mt-4">
+                <div className="relative mt-4 overflow-scroll">
                     <table className="w-full font-normal  text-lg text-left text-black">
                         <thead className="font-medium  text-lg  bg-gray text-black border-b">
                             <tr>
                                 {/* Table headings with up/down arrow icons */}
-                                <th className="p-4">
+                               <th className="p-4  bg-gray flex gap-[15px] sticky z-10 left-0">
+
                                     <input
                                         type="checkbox"
-                                        className="accent-primary border-2 border-primary rounded focus:ring-primary"
+                                        className="accent-primary border-2 border-primary rounded focus:ring-primary w-5 h-5"
                                         checked={allSelected}
                                         onChange={handleSelectAll}
                                     />
-                                </th>
-                                <th className="p-4 mobile:">
+                                
+                               
                                     <div className="flex items-center gap-1 ">
                                         BroadCast Permission
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="p-4">
-                                    <div className="flex items-center gap-1 ">
+                                    <div className="flex items-center gap-1 whitespace-nowrap ">
                                         Channel Permission
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="p-4">
-                                    <div className="flex items-center gap-1">
+                                    <div className="flex items-center gap-1 whitespace-nowrap">
                                         Start Date
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="p-4">
-                                    <div className="flex items-center gap-1">
+                                    <div className="flex items-center gap-1 whitespace-nowrap">
                                         End Date
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="p-4">
-                                    <div className="flex items-center gap-1">
+                                    <div className="flex items-center gap-1 whitespace-nowrap">
                                         Access Status
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
@@ -135,16 +137,19 @@ const ManageUserBroadcast = () => {
                                     className="bg-white  even:bg-tabrow"
                                 >
                                     {/* Checkbox column */}
-                                    <td className="p-4">
+                                   <td className={`p-4 gap-[20px] flex sticky left-0 z-10 ${index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                      }`}>
+
                                         <input
                                             type="checkbox"
                                             className="accent-primary border-2 border-primary rounded focus:ring-primary"
                                             checked={selected.includes(index)}
                                             onChange={() => handleSelect(index)}
                                         />
+                                        {user.Broadcast_Channel}
                                     </td>
-                                    {/* Broadcast Channel column */}
-                                    <td className="p-[10px]">{user.Broadcast_Channel}</td>
+                                   
+                                    
                                     {/* Channel Permission column */}
                                     <td className="p-[10px]">{user.Channel_Permission}</td>
                                     {/* Start Date column */}

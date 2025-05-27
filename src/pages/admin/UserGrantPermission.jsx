@@ -42,36 +42,36 @@ const UserGrantPermission = () => {
   return (
     <>
       {/*----------------------------------------------------------------- Outer container wrapping the page -----------------------------------------*/}
-      <div className="w-full bg-gray  font-Montserrat laptop:p-4">
+      <div className="w-full bg-gray  font-Montserrat ">
 
         {/*----------------------------------------------------------------- Header with back button -----------------------------------------*/}
         <Header left='Grant Broadcast List Permission' path={'manage_users'} />
 
 
         {/*----------------------------------------------------------------- White content container -----------------------------------------*/}
-        <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
+        <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto ">
 
           {/*----------------------------------------------------------------- Permission dropdown -----------------------------------------*/}
-          <div className='flex justify-between items-center mobile:flex-wrap mobile:justify-end mobile:justify-items-end-safe tablet:flex-row desktop:flex-row'>
-            <Dropdown label='Permission' />
+          <div className='p-5 flex justify-items-end-safe  mobile:flex-wrap mobile:justify-end mobile:justify-items-end-safe tablet:flex-row desktop:flex-row'>
+            <Dropdown label='Permission' dropdownwidth='laptop:w-[calc(100%-540px)] tablet:w-[calc(100%-560px)] 500:w-[calc(100%-560px)] mobile:w-full ' />
 
             {isAnySelected && (
               <button
                 onClick={() => setShowPopup(true)}
-                className="flex items-center bg-white text-lg text-blue border border-blue px-4 py-2 rounded-md gap-1 cursor-pointer font-medium"
+                className="flex justify-end  bg-white text-lg text-blue border border-blue px-4 py-2 rounded-md gap-1 cursor-pointer font-medium"
               >
                 <img src={key} alt='key' />
                 Grant Permission
               </button>
             )}
 
-            
+
 
           </div>
 
           {/*----------------------------------------------------------------- Entity search component -----------------------------------------*/}
-          <div className='mt-6'>
-          <EntitySearch />
+          <div className='mt-6 px-5'>
+            <EntitySearch />
           </div>
 
           {/*----------------------------------------------------------------- Table section -----------------------------------------*/}
@@ -84,13 +84,13 @@ const UserGrantPermission = () => {
                   <th className="px-9 py-3 text-left whitespace-nowrap">
                     <div className="flex items-center gap-2">
                       Broadcast List Name
-                      <img src={udarrow}/>
+                      <img src={udarrow} />
                     </div>
                   </th>
                   <th className="px-4 text-left whitespace-nowrap">
                     <div className="flex items-center gap-2">
                       Recipients
-                      <img src={udarrow}/>
+                      <img src={udarrow} />
                     </div>
                   </th>
                 </tr>
