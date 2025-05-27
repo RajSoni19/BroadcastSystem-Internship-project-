@@ -2,11 +2,11 @@
   /*-----------------------------------All imports -----------------------------------*/
 }
 import { ErrorMessage, Field, Form, Formik } from "formik";
-import { useEffect, useRef, useState } from "react";
 import { initialValues } from "../../../Formik/initialValues/ContactUs.intialValues.js";
 import { validationSchema } from "../../../Formik/validationSchema/ContactUs.validation.js";
 import usflag from "../../../assets/icons/usflag.svg";
 import down from "../../../assets/icons/caret--down.svg";
+import { useSelector } from "react-redux";
 
 const countries = [
   { code: "+1", country: "United States", flag: "🇺🇸" },
@@ -17,11 +17,15 @@ const countries = [
   { code: "+49", country: "Germany", flag: "🇩🇪" },
 ];
 
-const handleSubmit = async () => {
-  console.log("Submiited");
+const handleSubmit = async (values) => {
+  console.log("Submiited", values);
 };
 
 const ContactUsForm = () => {
+
+  const user  = useSelector((state) => state.auth.user)
+  console.log("------------", user)
+
   return (
     <>
       {/*--------------------Main Container----------------------------*/}
@@ -34,7 +38,7 @@ const ContactUsForm = () => {
         </h2>
 
         <Formik
-          initialValues={initialValues}
+          initialValues={initialValues(user)}
           validationSchema={validationSchema}
           onSubmit={handleSubmit}
         >
