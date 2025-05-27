@@ -9,7 +9,7 @@ import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/threedots.svg';
-import add from'../../assets/icons/addicon.svg';
+import add from '../../assets/icons/addicon.svg';
 import Pagination from '../../components/common/Pagination';
 import Header from '../../components/admin/header'
 import ManageUsersPopup from '../../components/admin/models/ManageUsersPopup';
@@ -91,14 +91,37 @@ const ManageUser = () => {
   const [openIndex, setOpenIndex] = useState(null);
   const [showEnablePopup, setShowEnablePopup] = useState(false);
   const [showDisablePopup, setshowDisablePopup] = useState(false);
-  const [showChannelPermission , setShowChannelPermission] = useState(false);
+  const [showChannelPermission, setShowChannelPermission] = useState(false);
+
+  const [selected, setSelected] = useState([]);
+
+
+  const allSelected = selected.length === users.length;
+
+
+  const handleSelectAll = (e) => {
+    if (e.target.checked) {
+      setSelected(users.map((_, idx) => idx));
+    } else {
+      setSelected([]);
+    }
+  };
+
+
+  const handleSelect = (idx) => {
+    setSelected((prev) =>
+      prev.includes(idx)
+        ? prev.filter((i) => i !== idx)
+        : [...prev, idx]
+    );
+  };
   return (
     <>
       {/*----------------------------------------------------------------- Outer container with gray background and padding -----------------------------------------*/}
       <div className="w-full bg-gray laptop:p-6 font-Montserrat">
 
         {/*----------------------------------------------------------------- Header with title and back button -----------------------------------------*/}
-        <Header path='manage_admin'/>
+        <Header path='manage_admin' />
 
         {/*----------------------------------------------------------------- White container with scroll and shadow -----------------------------------------*/}
         <div className="bg-white  rounded-xl shadow-md w-full laptop:p-6">
@@ -115,8 +138,8 @@ const ManageUser = () => {
               className='mobile:hidden 768:block'
             >
               <button className="bg-tertiary flex gap-1.5   text-white text-lg px-5 py-2 rounded-[5px] font-bold cursor-pointer">
-                <img src={add}/>
-                 Add User
+                <img src={add} />
+                Add User
               </button>
             </Link>
 
@@ -133,8 +156,10 @@ const ManageUser = () => {
               <thead className="text-lg font-Montserrat font-medium  bg-gray text-black">
                 <tr>
                   <th className="p-4  bg-gray flex gap-[15px] sticky z-10 left-0">
-                    <input type="checkbox" className='w-5 h-5'/>
-                    
+                    <input type="checkbox" className='w-5 h-5'
+                      checked={allSelected}
+                      onChange={handleSelectAll} />
+
                     <div className="flex items-center gap-1 ">
                       Name
                       <img src={udarrow} className="w-3 h-3" alt="sort" />
@@ -184,10 +209,11 @@ const ManageUser = () => {
                     className="bg-white text-lg even:bg-tabrow font-normal"
                   >
                     {/* Checkbox column */}
-                    <td className={`p-4 gap-[20px] flex sticky left-0 z-10 ${
-                    index % 2 === 0 ? "bg-white" : "bg-tabrow"
-                  }`}>
-                      <input type="checkbox" className='w-5 h-5'/>
+                    <td className={`p-4 gap-[20px] flex sticky left-0 z-10 ${index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                      }`}>
+                      <input type="checkbox" className='w-5 h-5'
+                      checked={selected.includes(index)}
+                      onChange={() => handleSelect(index)} />
                       {user.name}
                     </td>
                     <td className="p-[10px]">{user.title}</td>
@@ -246,7 +272,7 @@ const ManageUser = () => {
               <DisableAdmin title={"user"} onClose={() => setshowDisablePopup(false)} />
             )}
             {showChannelPermission && (
-              <ChannelPermission onClose={() => setShowChannelPermission(false)}/>
+              <ChannelPermission onClose={() => setShowChannelPermission(false)} />
             )}
           </div>
 
