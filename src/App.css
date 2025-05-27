@@ -93,9 +93,8 @@
     /* ---------------------------------------------------------Custom Border Radius Values--------------------------------------------------------- */
     --rounded-s: 5px;
 
-
+    
     --breakpoint-mobile:0px;
-    /* --breakpoint-mobile:0px; */
     --breakpoint-320: 320px;
     --breakpoint-tablet:640px;
     --breakpoint-700: 700px;
@@ -103,6 +102,7 @@
     --breakpoint-878:878px;
     --breakpoint-laptop:1024px;
     --breakpoint-1275:1275px;
+    --breakpoint-1050:1050px;
     --breakpoint-desktop:1280px;
     --breakpoint-lgscreen: 1920px;
     --breakpoint-1500:1500px;
@@ -123,6 +123,14 @@
     --breakpoint-1408: 1408px;
     --breakpoint-1370: 1370px;
     --breakpoint-1450: 1450px;
+    --breakpoint-1500:1500px;
+    --breakpoint-2560:2560px;
+    --breakpoint-1396:1396px;
+    --breakpoint-426:426px;
+    --breakpoint-1800:1800px;
+    --breakpoint-1700:1700px;
+    --breakpoint-1200:1200px;
+    --breakpoint-1250: 1250px;
     --breakpoint-1562: 1562px;
     --breakpoint-1500: 1500px;
     --breakpoint-1690: 1690px;
@@ -140,7 +148,22 @@
     --breakpoint-1088: 1088px;
     --breakpoint-1350: 1350px;
     
+    --breakpoint-1200: 1200px;
+    --breakpoint-1150: 1150px;
+    --breakpoint-428: 428px;
+    --breakpoint-1616: 1616px;
+    --breakpoint-1637: 1637px;
+    --breakpoint-1333: 1333px;
+    --breakpoint-1250: 1250px;
+    --breakpoint-1100: 1100px;
+    --breakpoint-1457: 1458px;
+    --breakpoint-1042: 1042px;
     --breakpoint-768:768px;
+    --breakpoint-300:300px;
+    --breakpoint-1836: 1836px;
+    
+    --breakpoint-878: 878px;
+    
     /*-----------------------------------------------------------------Pagination-------------------------------------------------------------------------------------*/
 
     --gap-20: 20px;

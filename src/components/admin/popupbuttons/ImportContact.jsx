@@ -11,8 +11,7 @@ const ImportPopup = ({ onClose }) => {
           if (e.target === e.currentTarget) {
             onClose();
           }
-        }}
-      >
+        }} >
             <div className="bg-white w-[50%] rounded-md p-8  font-Montserrat">
                 <h2 className="text-[32px] pb-8 ">Import Contacts</h2>
         {/* -----------------------------------------------------------------------------------------Country Code div-------------------------------------------------------------- */}
@@ -26,9 +25,9 @@ const ImportPopup = ({ onClose }) => {
                     </fieldset>
                 </div>
         {/* ---------------------------------------------------------------------------------------File Input Box---------------------------------------------------------------------- */}
-                <div className="flex justify-between items-center gap-5 pb-4 pt-10 text-[20px]">
-                    <p className="">Please download the sample excel file to upload your contacts.</p>
-                    <button className="border border-blue-600 text-blue-600 px-4 py-2 rounded-md ">
+                <div className="flex justify-between 1836:flex-row mobile:flex-col items-center gap-5 pb-4 pt-10 text-[clamp(16px,2.1vw,20px)] ">
+                    <p className="flex 1836:justify-start mobile:justify-center ">Please download the sample excel file to upload your contacts.</p>
+                    <button className="border border-blue text-blue px-4 py-2 rounded-md w-auto ">
                         Sample Excel File
                     </button>
                 </div>
@@ -42,10 +41,10 @@ const ImportPopup = ({ onClose }) => {
                 }
               }} />
               <img src={ImportExcel} alt="" className='pb-4'/>
-              <span className="block text-4 mb-[1%]">.xslv and .csv only</span>
-              <span className="font-bold text-black text-[16px]">Drag & Drop or <span className="text-blue cursor-pointer">Browse</span></span>
+              <span className="block text-[clamp(14px,2.1vw,16px)] mb-[1%]">.xslv and .csv only</span>
+              <span className="font-bold text-black text-[clamp(16px,2.1vw,20px)]">Drag & Drop or <span className="text-blue cursor-pointer">Browse</span></span>
             </div>
-                <div className="flex justify-end space-x-4 pt-11 text-[18px]">
+                <div className="flex  700:justify-end mobile:justify-center 550:flex-row mobile:flex-col space-x-4 pt-11 text-[clamp(16px,2.1vw,18px)]">
                     <button className="bg-blue text-white px-6 py-2 rounded-md">Upload</button>
                     <button onClick={onClose} className="border border-blue text-blue px-6 py-2 rounded-md cursor-pointer">Cancel</button>
                 </div>

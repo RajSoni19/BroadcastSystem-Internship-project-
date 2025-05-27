@@ -34,7 +34,7 @@ const Contacts = () => {
   };
 
   return (
-    <div className='w-full font-Montserrat relative'>
+    <div className='w-full  font-Montserrat relative z-0'>
       <p className='pt-10 pb-6 text-2xl'>Manage Contacts</p>
       <div className='bg-white rounded-lg'>
         <div className='py-[34px] w-full flex justify-end pr-4 gap-4'>

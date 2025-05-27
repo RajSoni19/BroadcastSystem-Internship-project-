@@ -47,9 +47,9 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
   };
 
   return (
-    <div className="font-Montserrat text-lg py-[32px]">
+    <div className="font-Montserrat  text-lg py-[32px]">
       <div className="overflow-x-auto">
-        <table className="w-full text-sm text-left">
+        <table className="w-full text-sm text-left text-[clamp(16px,1.5vw,18px)]">
           <thead className="bg-[#F5F5F5] text-gray-700">
             <tr>
               {tableHeaders.map((header, index) => (

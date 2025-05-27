@@ -11,24 +11,48 @@ import CopyRight from "../assets/icons/CopyRightIcon.svg";
 const Footer = () => {
   return (
     <>
-      <div className="relative w-full flex items-center justify-center pb-[66px] pt-[97px]">
+      <div className="relative w-full flex items-center justify-center pb-[66px] laptop:pt-[97px]">
         {/* <div className='w-full'> */}
-        <img src={Icon} alt="" className="absolute right-0  top-0 flex 700: " />
+        <img src={Icon} alt="" className="absolute right-0  top-0 flex " />
         {/* </div> */}
-        <div className="w-[calc(100%-240px)] flex flex-col gap-40px">
+        <div className="1500:w-[calc(100%-240px)] laptop:w-[calc(100%-120px)] flex flex-col gap-40px">
+          <div className="1150:hidden 320:flex 320:flex-col 320:gap-[24px] ">
+            <div className="w-full flex items-center justify-center">
+              <img className="w-[96px] h-[100px] " src={Logo} alt="logo" />
+            </div>
+            <div className="flex-col flex items-center gap-[24px]">
+              <p className="flex items-center text-2xl font-medium font-Montserrat">
+                Empowering Your Future with Innovative IT Solutions
+              </p>
+              <p className="w-[50%] flex items-center text-center text-xl font-normal font-Montserrat">
+                Uchat Global -Connecting You with Your Audience. Broadcast Your
+                Messages, Engage with Clients, and Expand Your Impact
+                effortlessly. Your platform for seamless communication and
+                connection.
+              </p>
+              <div className="flex items-center gap-[24px]">
+                <img src={FaceBook} alt="facebook" />
+                <img src={Instagram} alt="instagram" />
+              </div>
+            </div>
+          </div>
           <div className="flex flex-col gap-[32px]">
-            <div className="laptop: flex items-center justify-center">
-              <img className="h-[125px] w-[120px] " src={Logo} alt="logo" />
+            <div>
+              <img
+                className="320:hidden 1150:h-[125px] 1150:w-[120px] 1150:flex"
+                src={Logo}
+                alt="logo"
+              />
             </div>
 
-            <div className="flex justify-between gap-[89px] display:block flex-wrap 1320:gap-[32px]">
-              <div className="w-[25%] flex display:block flex-col flex-wrap gap-[32px] 1320:w-[100%] items-center justify-center">
-                <div className="flex flex-col gap-[8px] 1320: items-center justify-center w-[100%] ">
-                  <p className="font-medium text-2xl font-Montserrat leading-[40px] tracking-[1px]" >
+            <div className="320:w-full flex justify-between 1500:gap-[89px] 1150:gap-[60px]">
+              <div className="320:hidden laptop:w-[25%] 1150:flex 1150:flex-col 1150:gap-[32px]">
+                <div className="flex flex-col gap-[8px]">
+                  <p className="font-medium 1500:text-2xl 320:text-[clamp(20px,1.6vw,24px)] font-Montserrat leading-[40px] tracking-[1px]">
                     Empowering Your Future with Innovative IT Solutions
                   </p>
 
-                  <p className="font-normal text-lg font-Montserrat leading-[30px] tracking-[1px]">
+                  <p className="font-normal 1500:text-lg 320:text-[clamp(16px,1.6vw,18px)] font-Montserrat leading-[30px] tracking-[1px]">
                     Uchat Global -Connecting You with Your Audience. Broadcast
                     Your Messages, Engage with Clients, and Expand Your Impact
                     effortlessly. Your platform for seamless communication and
@@ -40,30 +64,36 @@ const Footer = () => {
                   <img src={Instagram} alt="instagram" />
                 </div>
               </div>
-              <div className="w-[70%] flex gap-[100px] 1320:[80px] font-Montserrat">
-                <div className="flex flex-col gap-[32px] font-normal text-xl">
-                  <p className="font-ml text-3xl font-Montserrat">Platform</p>
+              <div className="laptop:w-[100%] 320:w-[calc(100%-64px)] flex 320:gap-[100px] 1200:gap-[70px] laptop:gap-[50px] 1500:gap-[100px] font-Montserrat 320:gap[32px]">
+                <div className="flex flex-col gap-[32px] font-normal 1500:text-xl 320:text-[clamp(16px,1.6vw,20px)] ">
+                  <p className="font-ml 1500:text-3xl font-Montserrat 320:text-[clamp(20px,2vw,30px)]">
+                    Platform
+                  </p>
                   <p className="">SMS</p>
                   <p className="">Email</p>
                   <p className="">Fax</p>
                   <p className="">Whatsapp</p>
                 </div>
-                <div className="flex flex-col gap-[32px] font-Montserrat font-normal text-xl">
-                  <p className="font-ml text-3xl font-Montserrat">
+                <div className="flex flex-col gap-[32px] font-Montserrat font-normal 1500:text-xl 320:text-[clamp(16px,1.6vw,20px)]">
+                  <p className="font-ml 1500:text-3xl 320:text-[clamp(20px,2vw,30px)] font-Montserrat">
                     Information
                   </p>
                   <p>About Us</p>
                   <p>Pricing</p>
                   <p>Getting Started</p>
                 </div>
-                <div className="flex flex-col gap-[32px] font-Montserrat font-normal text-xl">
-                  <p className="font-ml text-3xl">Help</p>
+                <div className="flex flex-col gap-[32px] font-Montserrat font-normal 1500:text-xl 320:text-[clamp(16px,1.6vw,20px)]">
+                  <p className="font-ml 1500:text-3xl 320:text-[clamp(20px,2vw,30px)]">
+                    Help
+                  </p>
                   <p>FAQ</p>
                   <p>Talk To Advisor</p>
                 </div>
-                <div className="flex flex-col gap-[32px] font-Montserrat">
-                  <p className="font-ml text-3xl">Contact</p>
-                  <p className="font-normal text-xl">
+                <div className="flex flex-col gap-[32px] font-Montserrat font-normal 320:text-[clamp(16px,1.6vw,20px)]">
+                  <p className="font-ml 1500:text-3xl 320:text-[clamp(20px,2vw,30px)]">
+                    Contact
+                  </p>
+                  <p className="font-normal 1500:text-xl)]">
                     200 Middlesex Turnpike #110, Iselin, NJ 08830, United States
                   </p>
                   <div className="flex items-center gap-[16px]">
@@ -72,7 +102,7 @@ const Footer = () => {
                   </div>
                   <div className="flex items-center gap-[16px]">
                     <img src={EmailLogo} alt="email" />
-                    <p> info@pcsionweb.com </p>
+                    <p> info@pcsionweb. com </p>
                   </div>
                 </div>
               </div>
@@ -80,26 +110,31 @@ const Footer = () => {
           </div>
 
           <hr className="color-litegray" />
-          <div className="flex justify-between">
-            <div className="flex flex-row gap-[8px]">
+          <div className="flex justify-between 320:items-center 320:flex ">
+            <div className="1500:flex 1500:flex-row 1500:gap-[8px] 320:hidden ">
               <img src={CopyRight} alt="copyright" />
-              <p className="font-normal text-lg font-Montserrat">
-                {" "}
+              <p className="font-normal 1500:text-lg font-Montserrat 320:text-[clamp(14px,1.5vw,18px)]">
                 2023 Param Group of Companies
               </p>
             </div>
-            <div className="flex flex-row gap-[24px] font-weight:400 text-lg">
-              <p className="font-normal text-lg font-Montserrat">
+            <div className="320:flex 320:flex-row 1500:flex 1500:flex-row 1500:justify-center 1500:items-center gap-[24px] font-weight:400 text-lg">
+              <p className="font-normal 1500:text-lg font-Montserrat 320:text-[clamp(14px,1.5vw,18px)]">
                 Terms And Conditions
               </p>
               <img src={Dot1} alt="" />
-              <p className="font-normal text-lg font-Montserrat">
+              <p className="font-normal 1500:text-lg font-Montserrat 320:text-[clamp(14px,1.5vw,18px)]">
                 Privacy Policy
               </p>
               <img src={Dot1} alt="" />
-              <p className="font-normal text-lg underline font-Montserrat">
+              <p className="font-normal text-lg underline font-Montserrat 320:text-[clamp(14px,1.5vw,18px)]">
                 Images by storyset on Freepik
               </p>
+              <div className="320:flex 320:flex-row 320:gap-[8px] 1500:hidden ">
+                <img src={CopyRight} alt="copyright" />
+                <p className="font-normal 1500:text-lg font-Montserrat 320:text-[clamp(14px,1.5vw,18px)]">
+                  2023 Param Group of Companies
+                </p>
+              </div>
             </div>
           </div>
         </div>

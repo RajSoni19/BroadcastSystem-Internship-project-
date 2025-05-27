@@ -33,20 +33,20 @@ const Test1Table = () => {
     };
 
     return (
-        <div className="font-Montserrat text-lg py-[32px]">
+        <div className="font-Montserrat text-lg py-[32px] overflow-y-auto ">
             <div className="overflow-x-auto">
                 <table className="w-full text-sm text-left">
-                    <thead className="bg-[#F5F5F5] text-gray-700">
+                    <thead className="bg-gray text-gray-700">
                         <tr>
                             {tableHeaders.map((header, index) => (
                                 <th
                                     key={index}
-                                    className={`px-2 py-2 text-lg ${header.isCheckbox ? "text-center" : ""}`}
+                                    className={`px-2 py-2 sticky text-lg ${header.isCheckbox ? "text-center" : ""}`}
                                 >
                                     {header.isCheckbox ? (
-                                        <input type="checkbox" className="mx-auto w-5 h-5" />
+                                        <input type="checkbox" className="mx-auto w-5 h-5 sticky" />
                                     ) : header.sortable ? (
-                                        <div className="flex items-center gap-2">
+                                        <div className="flex items-center gap-2 ">
                                             {header.label}
                                             <img src={SortIcon} alt="Sort Icon" className="h-[20px] w-[20px]" />
                                         </div>
@@ -65,12 +65,12 @@ const Test1Table = () => {
                             >
                                 <td className="text-center px-2">
                                     {row.hasCheckbox ? (
-                                        <input type="checkbox" className="w-5 h-5 border-blue" />
+                                        <input type="checkbox" className="w-5 h-5 border-blue sticky left-0" />
                                     ) : (
                                         row.checkbox
                                     )}
                                 </td>
-                                <td className="px-2 py-2">{row.name}</td>
+                                <td className="px-2 py-2 mobile:sticky">{row.name}</td>
                                 <td className="px-4 py-2 text-lg">{row.text}</td>
                                 <td className="px-4 py-2 text-lg">{row.type}</td>
                                 <td className="px-4 py-2 text-lg">{row.email || "---"}</td>

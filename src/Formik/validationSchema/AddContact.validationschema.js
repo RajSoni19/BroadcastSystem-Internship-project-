@@ -10,10 +10,10 @@ const validationSchema = Yup.object({
   state: Yup.string().required('Please Enter State'),
   zipcode: Yup.string().required('Zipcode is Required'),
   country: Yup.string().required('Enter Country'),
-  sms1: Yup.string().required('Please Enter Number'),
-  sms2: Yup.string(),
+  sms1: Yup.string().required('Please Enter Number').matches(/^[0-9]{10}$/, "Must be a valid 10-digit number"),
+  sms2: Yup.string().matches(/^[0-9]{10}$/, "Must be a valid 10-digit number"),
   email: Yup.string().email('Invalid email').required('Enter Email'),
-  whatsapp: Yup.string().required('Whatsapp Number is Required'),
+  whatsapp: Yup.string().required('Whatsapp Number is Required').matches(/^[0-9]{10}$/, "Must be a valid 10-digit number"),
   department: Yup.string().required('Department is Required'),
   broadcastList: Yup.string(),
   subscribe: Yup.object({

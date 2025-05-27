@@ -6,9 +6,9 @@ const Filterdiv = () => {
     return (
         <>
         {/* --------------------------------------------------------------------------------Filter Dashboard------------------------------------------------------------------ */}
-        <div className='bg-white  rounded-lg font-Montserrat pr-6 pl-6'>
-            <p className='text-[clamp(12px,1.5vw,20px)] pt-6'>Filter</p>
-            <div className="grid grid-cols-3 pt-8 space-x-5">
+        <div className='bg-white  rounded-lg font-Montserrat text-[clamp(12px,1.5vw,20px)] pr-6 pl-6'>
+            <p className=' pt-6'>Filter</p>
+            <div className="grid laptop:grid-cols-3 pt-8 space-x-5 428:grid-cols-2 mobile:grid-cols-1 ">
                 <div className='w-auto'>
                     <fieldset className=' border-[1.5px] border-[#C4C4C4] w-[100%] h-[50px]  px-3 pb-2 rounded-lg text-[13px]'>
                         <legend className=''>Dashboard Type</legend>
@@ -45,18 +45,18 @@ const Filterdiv = () => {
                  
         </div>
         {/* ----------------------------------------------------------------------------------------Buttons-------------------------------------------------------- */}
-        <div className="flex justify-end gap-5  pb-8 pt-8 ">
-            <Link to="/admin/sub_uns" >
-                <button className="border border-blue text-blue px-4 py-2 rounded-md text-sm hover:bg-blue-50 transition">
+        <div className="flex flex-wrap justify-end gap-5 pb-8 pt-8 ">
+                <Link to="/admin/sub_uns" >
+                <button className="border border-blue text-blue px-4 py-2 rounded-md text-sm hover:bg-blue-50 ">
                      View Subscribe/Unsubscribe Data
                  </button>
                  </Link>
                  <Link to="/admin/sms_schedule">
-                 <button className="border border-blue text-blue px-4 py-2 rounded-md text-sm hover:bg-blue-50 transition">
+                 <button className="border border-blue text-blue px-4 py-2 rounded-md text-sm hover:bg-blue-50 ">
                      View Scheduled Data
                  </button>
                  </Link>
-                 <button className="bg-blue text-white px-4 py-2 rounded-md text-sm transition">
+                 <button className="bg-blue text-white px-4 py-2 rounded-md text-sm ">
                      Apply Filters
                  </button>
              </div>

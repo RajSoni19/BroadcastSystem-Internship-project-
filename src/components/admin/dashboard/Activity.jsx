@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 const Activity = () => {
     return (
         <>
-            <div className=" pt-10 flex laptop:flex-row 426:flex-col gap-6 rounded-lg font-Montserrat">
+            <div className=" pt-10 grid laptop:grid-cols-2 768:grid-cols-1 gap-6 rounded-lg font-Montserrat">
                 <div className="bg-white flex-1 rounded-lg">
                     
                     <ActivityCard title="Activities"
@@ -17,8 +17,8 @@ const Activity = () => {
                     
                 </div>
 
-                <div className="flex laptop:flex-col mobile:flex-col gap-6 ">
-                    <div className="h-[] w-full bg-white  rounded-lg">
+                <div className="grid laptop:grid-cols-1 768:grid-cols-2 mobile:grid-cols-1 mobile:grid-cols-1 gap-6 ">
+                    <div className=" w-full bg-white rounded-lg">
                         <ActivityCard title="SMS Sent/Received"
                             legends={[
                                 { label: "Sent", color: "#7E22CE" },
