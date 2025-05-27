@@ -2,7 +2,7 @@ import React from 'react'
 import arrow from '../../assets/icons/back.svg';
 import { Link } from 'react-router-dom';
 
-const header = ({ left = "Manage Users", right = "Back" ,path="users" }) => {
+const Header = ({ left = "Manage Users", right = "Back" ,path="users" }) => {
     return (
         <>
                 <div className="flex items-center justify-between mb-4 mt-[40px]">
@@ -18,4 +18,4 @@ const header = ({ left = "Manage Users", right = "Back" ,path="users" }) => {
     );
 }
 
-export default header;
+export default Header;

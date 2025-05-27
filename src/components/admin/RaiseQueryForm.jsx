@@ -17,7 +17,7 @@ const RaiseQueryForm = () => {
         <Form className="space-y-[2%]">
           {/* Row 1: Name, Email, User ID */}
 
-          <div className="grid laptop:grid-cols-3 tablet:grid-cols-2 tablet:space-y-5 tablet:mt-10 mobile:grid-cols-1 mobile:space-y-5 mobile:mt-15 gap-[1%] font-Montserrat">
+          <div className="grid laptop:grid-cols-3 tablet:grid-cols-2 tablet:space-y-5 tablet:mt-10 mobile:grid-cols-1 mobile:space-y-5 mobile:mt-15 gap-[1%] font-Montserrat ">
            <div className='relative'>
               {/* Name Field */}
               <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-s font-normal text-grey duration-300">
@@ -60,7 +60,7 @@ const RaiseQueryForm = () => {
          
 
           {/*--------------------Row 2: Problem Type, Priority, Subject--------------------*/}
-          <div className=" gap-[1%]">
+         
           {/* Row 2: Problem Type, Priority, Subject */}
          
             <div className='relative'>
@@ -114,7 +114,7 @@ const RaiseQueryForm = () => {
               />
               <ErrorMessage name="subject" component="div" className="text-red text-xs mt-1" />
             </div>
-          </div>
+        
           </div>
           
 
@@ -122,15 +122,15 @@ const RaiseQueryForm = () => {
           <div className="grid laptop:grid-cols-2  tablet:mt-5 mobile:grid-cols-1 mobile:space-y-3 mobile:mt-11 mb-8 gap-[1.5%]">
             <div className='relative'>
               {/* Description Field */}
-              <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-s font-normal text-grey duration-300">
+              {/* <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2  text-clamp[(14px,2.1vw,18px)] font-normal text-grey duration-300">
                 Describe The Problem<span className="text-red">*</span>
-              </label>
+              </label> */}
               <Field 
                 placeholder="Describe The Problem" 
                 as="textarea" 
                 name="description" 
                 rows={6} 
-                className="text-base font-normal w-full bg-gray border-litegray border-2 rounded px-[3%] py-[2%] focus:border-black focus:outline-none resize-none" 
+                className="text-clamp[(14px,2.1vw,18px)] font-normal w-full bg-gray border-litegray border-2 rounded px-[3%] py-[2%] focus:border-black focus:outline-none resize-none" 
               />
               <ErrorMessage name="description" component="div" className="text-red text-xs mt-1" />
             </div>
@@ -150,7 +150,7 @@ const RaiseQueryForm = () => {
                 multiple
                 accept=".jpg,.jpeg,.png,.bmp,.gif,.doc,.docx,.xls,.xlsx,.csv,.zip,.txt,.pdf,.mp3,.mp4"
               />
-              <img src={upload} alt="Upload" className="mb-[1%]" />
+              <img src={upload} alt="Upload" className="mb-[1%] desktop:h-50px desktop:w-77.78px tablet:h-40px tablet:w-62.22px mobile:h-40px mobile:w-62.22px" />
               <span className="block text-base font-normal mb-[1%] mt-[1.5%] text-grey">
                 .jpg, .png, .bmp, .gif, .doc, .docx, .xls, .xlsx, .csv, .zip, .txt, .pdf, .mp3, .mp4
               </span>
@@ -164,7 +164,7 @@ const RaiseQueryForm = () => {
           <div className="flex justify-center mt-[1%] mb-[5%]">
             <button 
               type="submit" 
-              className="bg-blue text-white h-[50px] rounded-lg font-bold text-lg hover:opacity-90 transition-all w-[149px] shadow"
+              className="bg-blue text-white h-[50px] rounded-lg font-bold text-clamp[(16px,2.1vw,18px)] hover:opacity-90 transition-all w-[149px] shadow "
             >
               Submit
             </button>

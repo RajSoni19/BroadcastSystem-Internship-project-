@@ -60,7 +60,7 @@ const SmsFailed = () => {
                 {/*-----------Table displaying failed SMS data-------------*/}
                 <div className=" relative flex flex-col w-full h-auto overflow-auto mt-4">
                     <table className="w-full font-normal  text-lg text-left text-black">
-                        <thead className="font-medium  text-lg  bg-gray text-black border-b">
+                        <thead className="font-medium  text-lg  bg-gray text-black ">
                             <tr>
                                 {/*-----------Table headings with up/down arrow icons-------------*/}
                                 <th className="px-4 py-1">
