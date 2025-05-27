@@ -4,12 +4,14 @@ import Header from '../../components/website/Header'
 import Footer from '../../components/Footer'
 
 
+
 const LandingPage = () => {
   return (
     <>
       <Header/>
       <LandingPageComponent/>
-      {/* <Footer/> */}
+      <Footer/>
+      
     </>
   )
 }

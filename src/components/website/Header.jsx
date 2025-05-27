@@ -23,22 +23,25 @@ const Header = () => {
   return (
     <>
       {/* ----------------- main section -------------------- */}
-      <div className="relative flex w-full justify-center items-center py-[15px] shadow-[0px_20px_50px_0px_rgba(19,23,61,0.08)] sticky top-0 bg-white">
+      <div className="relative flex w-full justify-center items-center py-[15px] shadow-[0px_20px_50px_0px_rgba(19,23,61,0.08)] sticky top-0 bg-white z-50">
         <div className="1400:w-[calc(100%-240px)] 1200:w-[calc(100%-160px)] 1100:w-[calc(100%-125px)] 700:w-[calc(100%-64px)] 320:w-[calc(100%-32px)] flex justify-between items-center">
           {/* ----------------- logo section -------------------- */}
           <div className="flex items-center gap-[20px]">
             <img
               src={hemburge}
-              className="laptop:hidden 320:block cursor-pointer"
+              className="1100:hidden 320:block cursor-pointer"
               onClick={handleToggleOpen}
               />
-            <Link>
-              <img src={Logo} alt="" className="" />
+            <Link >
+            <div className="laptop:flex 320:hidden">
+
+              <img src={Logo} alt="" className=" " />
+            </div>
             </Link>
           </div>
           {/* ----------------- page navigation----------------- */}
           {/* -----------------------------------------------------------about us------------------------------------------------------------- */}
-          <div className=" laptop:flex 320:hidden 1400:gap-[50px] 1200:gap-[30px] laptop:gap-[20px] font-Montserrat font-medium text-xl text-black">
+          <div className=" 1100:flex 320:hidden 1400:gap-[50px] 1200:gap-[30px] laptop:gap-[20px] font-Montserrat font-medium text-xl text-black ">
             <Link className="relative group inline-block cursor-pointer">
               <span className="group-hover:text-blue-500 transition-colors duration-300">
                 About Us
@@ -246,11 +249,16 @@ const Header = () => {
           </div>
           {/* ----------------- buttons ----------------- */}
           <div className="flex gap-[20px]">
-            <button className="border-tertiary border rounded-[5px] text-tertiary py-[13px] px-[40px] decoration-blue-600 font-semibold cursor-pointer">
+            <button className="border-tertiary border rounded-[5px] text-tertiary laptop:py-[13px] laptop:px-[40px] 768:py-[12px] 768:px-[24px] 320:py-[8px] 320:px-[16px] decoration-blue-600 font-semibold cursor-pointer transform transition-transform duration-300 ">
+             <p className="text-[clamp(16px,1.5vw,20px)]">
+
               Sign In
+             </p>
             </button>
-            <button className="border-tertiary border rounded-[5px] text-white bg-tertiary font-semibold py-[13px] px-[40px] cursor-pointer">
+            <button className="border-tertiary border rounded-[5px] text-white bg-tertiary font-semibold laptop:px-[40px] 768:py-[12px] 768:px-[24px] 320:py-[8px] 320:px-[16px] cursor-pointer">
+              <p className="text-[clamp(16px,1.5vw,20px)] ">
               Sign Up
+             </p>
             </button>
           </div>
         </div>
