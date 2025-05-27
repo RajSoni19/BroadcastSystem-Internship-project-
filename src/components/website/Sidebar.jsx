@@ -13,9 +13,10 @@ const Sidebar = ({ close }) => {
       [menuId]: !prev[menuId],
     }));
   };
+
   return (
     <div className="flex items-center flex-col bg-white w-[300px] bg-[url(/src/assets/images/bgsidebar.svg)] bg-no-repeat bg-cover h-screen gap-[50px] w-[556px]">
-      <div className=" ">
+      <div className="pt-[40px]">
         <img src={Logo} alt="logo" className="flex " />
         <div
           className="absolute top-[20px] right-[20px] cursor-pointer"
@@ -32,7 +33,7 @@ const Sidebar = ({ close }) => {
           </span>
         </Link>
 
-        <div className="relative group cursor-pointer flex flex-col ">
+        <div className="relative group cursor-pointer flex flex-col " onClick={() => toggleMenu('platform')}>
             <div>
               <span
                 className="group-hover:text-blue-500 transition-colors duration-300 "
@@ -77,7 +78,7 @@ const Sidebar = ({ close }) => {
         </Link>
 
         
-          <div className="relative group cursor-pointer flex flex-col ">
+          <div className="relative group cursor-pointer flex flex-col " onClick={() => toggleMenu('helpPortal')}>
             <div>
               <span
                 className="group-hover:text-blue-500 transition-colors duration-300 "

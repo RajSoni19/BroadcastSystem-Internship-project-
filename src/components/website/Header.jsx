@@ -1,4 +1,4 @@
-import React from "react";
+import React, { use } from "react";
 import { useState } from "react";
 import Logo from "../../assets/icons/logo.svg";
 import { Link } from "react-router-dom";
@@ -12,10 +12,10 @@ import sms from "../../assets/icons/sms.svg";
 import fax from "../../assets/icons/fax.svg";
 import hemburge from "../../assets/icons/hemburge.svg";
 import Sidebar from "./Sidebar";
-
+// -------------------------------------------------------------useState-------------------------------------------------------------
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
-
+// -----------------------------------------------------------------------isOpen-------------------------------------------------------------
   const handleToggleOpen = () => {
     setIsOpen(!isOpen);
   };
@@ -29,7 +29,7 @@ const Header = () => {
           <div className="flex items-center gap-[20px]">
             <img
               src={hemburge}
-              className="1100:hidden 320:block cursor-pointer"
+              className="laptop:hidden 320:block cursor-pointer"
               onClick={handleToggleOpen}
               />
             <Link>
@@ -37,14 +37,15 @@ const Header = () => {
             </Link>
           </div>
           {/* ----------------- page navigation----------------- */}
-          <div className=" 1100:flex 320:hidden 1400:gap-[50px] 1200:gap-[30px] 1100:gap-[20px] font-Montserrat font-medium text-xl text-black">
+          {/* -----------------------------------------------------------about us------------------------------------------------------------- */}
+          <div className=" laptop:flex 320:hidden 1400:gap-[50px] 1200:gap-[30px] laptop:gap-[20px] font-Montserrat font-medium text-xl text-black">
             <Link className="relative group inline-block cursor-pointer">
               <span className="group-hover:text-blue-500 transition-colors duration-300">
                 About Us
               </span>
               <span className="absolute left-0 -bottom-1 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"></span>
             </Link>
-
+          {/* -------------------------------------------------------------platfrom------------------------------------------------------------- */}
             <div className="relative group">
               <div className="relative inline-block cursor-pointer">
                 <span className="group-hover:text-blue-500 transition-colors duration-300">
@@ -147,7 +148,7 @@ const Header = () => {
                 </div>
               </div>
             </div>
-
+            {/* -------------------------------------------------------------pricing------------------------------------------------------------- */}   
             <Link className="relative group inline-block cursor-pointer">
               <span className="group-hover:text-blue-500 transition-colors duration-300">
                 Pricing
@@ -234,7 +235,7 @@ const Header = () => {
                 </div>
               </div>
             </div>
-
+            {/* -------------------------------------------------------------contact us------------------------------------------------------------- */}  
             <Link className="relative group inline-block cursor-pointer">
               <span className="group-hover:text-blue-500 transition-colors duration-300">
                 Contact Us
