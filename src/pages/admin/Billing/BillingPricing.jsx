@@ -31,7 +31,7 @@ const BillingPricing = () => {
               <div>
                 <img src={Chaticon} className=""></img>
               </div>
-              <div className=" font-family-montserrat font-ml text-2xl">
+              <div className=" font-family-montserrat font-ml text-[clamp(20px,4vw,24px)]">
                 SMS/MMS
               </div>
             </div>
@@ -39,7 +39,7 @@ const BillingPricing = () => {
             <div>
               <ul className="flex flex-col gap-3">
                 <li>
-                  <div className="flex font-Montserrat font-[400] text-lg gap-3">
+                  <div className="flex font-Montserrat  font-normal text-[clamp(16px,5vw,18px)] gap-3">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-1.5 "></img>
                     <h1>
                       The maximum number of character in one message is 160.
@@ -47,19 +47,19 @@ const BillingPricing = () => {
                   </div>
                 </li>
                 <li>
-                  <div className="flex font-Montserrat font-[400] text-lg gap-3">
+                  <div className="flex font-Montserrat  font-normal text-[clamp(16px,5vw,18px)] gap-3">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-1.5 "></img>
                     <h1>All emoji’s consist of 4 characters.</h1>
                   </div>
                 </li>
                 <li>
-                  <div className="flex font-Montserrat font-[400] text-lg gap-3">
+                  <div className="flex font-Montserrat  font-normal text-[clamp(16px,5vw,18px)] gap-3">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-1.5 "></img>
                     <h1>A space is also considered a character.</h1>
                   </div>
                 </li>
                 <li>
-                  <div className="flex font-Montserrat font-[400] text-lg gap-3">
+                  <div className="flex font-Montserrat  font-normal text-[clamp(16px,5vw,18px)] gap-3">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-1.5 "></img>
                     <h1>
                       Various characters like alphanumerical, symbols and
@@ -68,7 +68,7 @@ const BillingPricing = () => {
                   </div>
                 </li>
                 <li>
-                  <div className="flex font-Montserrat font-[400] text-lg gap-3">
+                  <div className="flex font-Montserrat  font-normal text-[clamp(16px,4vw,18px)] gap-3">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-1.5 "></img>
                     <h1>
                       Once your message reaches the maximum limit, message will
@@ -77,19 +77,19 @@ const BillingPricing = () => {
                   </div>
                 </li>
                 <li>
-                  <div className="flex font-Montserrat text-[22px] text-blue font-ml gap-3">
+                  <div className="flex font-Montserrat text-[clamp(18px,2.61vw,22px)] font-medium laptop:font-ml text-blue gap-3">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-2 "></img>
                     <h1>Inbound Price: Always Free</h1>
                   </div>
                 </li>
                 <li>
-                  <div className="flex font-Montserrat text-[22px] text-blue text-lg gap-3 font-ml ">
+                  <div className="flex font-Montserrat text-[clamp(18px,2.61vw,22px)] font-medium laptop:font-ml  text-blue  gap-3  ">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-2 "></img>
                     <h1>Outbound Price: $0.0550 / Per Message</h1>
                   </div>
                 </li>
                 <li>
-                  <div className="flex font-Montserrat font-[400] text-lg gap-3">
+                  <div className="flex font-Montserrat font-normal text-[clamp(16px,5vw,18px)]  gap-3">
                     <img src={Infoicon} className="w-4 h-4 mt-1 "></img>
                     <h1>
                       Please note these charges are per messages, not per
@@ -106,9 +106,9 @@ const BillingPricing = () => {
               {/*----------------------Container2 Header----------------------*/}
               <div className="flex gap-3">
                 <div>
-                  <img src={Whatsappicon} className=""></img>
+                  <img src={Whatsappicon}></img>
                 </div>
-                <div className=" font-family-montserrat font-ml text-2xl">
+                <div className=" font-family-montserrat font-ml text-[clamp(20px,4vw,24px)]">
                   WhatsApp
                 </div>
               </div>
@@ -116,7 +116,7 @@ const BillingPricing = () => {
               <div>
                 <ul className="flex flex-col gap-3 pt-[3.75%]">
                   <li>
-                    <div className="flex font-Montserrat font-normal text-lg gap-3">
+                    <div className="flex font-Montserrat font-normal text-[clamp(16px,5vw,18px)] gap-3">
                       <img
                         src={Tickmarkicon}
                         className="w-4 h-3.5 mt-1.5 "
@@ -127,19 +127,19 @@ const BillingPricing = () => {
                     </div>
                   </li>
                   <li>
-                  <div className="flex font-Montserrat text-[22px] text-blue font-ml gap-3">
+                  <div className="flex font-Montserrat text-[clamp(18px,2.61vw,22px)] font-medium laptop:font-ml  text-blue  gap-3">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-2 "></img>
                     <h1>Inbound Price: Always Free</h1>
                   </div>
                 </li>
                 <li>
-                  <div className="flex font-Montserrat text-[22px] text-blue text-lg gap-3 font-ml ">
+                  <div className="flex font-Montserrat text-[clamp(18px,2.61vw,22px)]  font-medium laptop:font-ml text-blue text-lg gap-3 ">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-2 "></img>
                     <h1>Outbound Price: $0.0300 / Per WhatsApp Message</h1>
                   </div>
                 </li>
                 <li>
-                  <div className="flex font-Montserrat font-[400] text-lg gap-3">
+                  <div className="flex font-Montserrat font-normal text-[clamp(16px,5vw,18px)] gap-3">
                     <img src={Infoicon} className="w-4 h-4 mt-1 "></img>
                     <h1>
                       Please note these charges are per messages, not per
@@ -157,7 +157,7 @@ const BillingPricing = () => {
                 <div>
                   <img src={Mailicon} className="mt-1.5"></img>
                 </div>
-                <div className=" font-family-montserrat font-ml text-2xl">
+                <div className=" font-family-montserrat font-ml text-[clamp(20px,4vw,24px)]">
                   Email
                 </div>
               </div>
@@ -176,7 +176,7 @@ const BillingPricing = () => {
                     </div>
                   </li>
                   <li>
-                    <div className="flex font-Montserrat font-[400] text-lg gap-3">
+                    <div className="flex font-Montserrat text-[clamp(16px,5vw,18px)] font-normal gap-3">
                       <img
                         src={Tickmarkicon}
                         className="w-4 h-3.5 mt-1.5 "
@@ -187,19 +187,19 @@ const BillingPricing = () => {
                     </div>
                   </li>
                   <li>
-                  <div className="flex font-Montserrat text-[22px] text-blue font-ml gap-3">
+                  <div className="flex font-Montserrat text-[clamp(18px,2.61vw,22px)] font-medium laptop:font-ml text-blue gap-3">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-2 "></img>
                     <h1>Inbound Price: Always Free</h1>
                   </div>
                 </li>
                 <li>
-                  <div className="flex font-Montserrat text-[22px] text-blue text-lg gap-3 font-ml ">
+                  <div className="flex font-Montserrat text-[clamp(18px,2.61vw,22px)] font-medium laptop:font-ml text-blue gap-3 ">
                     <img src={Tickmarkicon} className="w-4 h-3.5 mt-2 "></img>
                     <h1>Outbound Price: $0.0200 / Per Email</h1>
                   </div>
                 </li>
                 <li>
-                  <div className="flex font-Montserrat font-[400] text-lg gap-3">
+                  <div className="flex font-Montserrat font-normal text-[clamp(16px,5vw,18px)] gap-3">
                     <img src={Infoicon} className="w-4 h-4 mt-1 "></img>
                     <h1>
                       Please note these charges are per messages, not per

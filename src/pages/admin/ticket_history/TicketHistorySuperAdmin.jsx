@@ -119,7 +119,7 @@ const TicketHistorySuperAdmin = () => {
                 {TicketHistorySuperAdminData?.map((item, index) => (
                   <tr
                     key={index}
-                    className="even:bg-tabrow hover:bg-gray text-lg text-black-500"
+                    className="even:bg-tabrow hover:bg-gray text-lg text-black"
                   >
                     <td className="p-4">{item.userId}</td>
                     <td className="p-4 text-tertiary underline">{item.ticketId}</td>

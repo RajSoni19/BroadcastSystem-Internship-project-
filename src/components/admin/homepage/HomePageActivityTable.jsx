@@ -52,11 +52,11 @@ const HomePageActivityTable = () => {
             </tr>
           </thead>
           {/*-------------------------------------------------------Table Body---------------------------------------*/}
-          <tbody className="font-Montserrat">
+          <tbody className="font-Montserrat text-[clamp(16px,2.5vw,18px)]">
             {activityData?.map((item, index) => (
               <tr
                 key={index}
-                className="even:bg-tabrow odd:bg-white text-[clamp(16px,2.5vw,18px)] text-black-500"
+                className="even:bg-tabrow odd:bg-white text-[clamp(16px,2.5vw,18px)] text-black"
               >
                 {/*-------------------------------------------------------Rows---------------------------------------*/}
                 <td

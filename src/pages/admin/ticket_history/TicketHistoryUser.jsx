@@ -83,10 +83,10 @@ const TicketHistoryUser = () => {
           {/*----------------------Continer3 (Table)----------------------*/}
           <div>
             <table className="w-full text-sm text-left mt-4">
-              <thead className="text-lg bg-gray text-black font-mediumfont-Montserrat">
+              <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray text-black font-mediumfont-Montserrat">
                 <tr>
                   {/*----------------------Table Column Name----------------------*/}
-                  <th className="p-4 pr-2">
+                  <th className={`p-4 pr-2 sticky left-0 z-10 bg-gray`}>
                     Ticket ID
                     <img src={udarrow} className="inline w-3 h-3 ml-1" />
                   </th>
@@ -117,13 +117,15 @@ const TicketHistoryUser = () => {
                 </tr>
               </thead>
               {/*----------------------Table Body----------------------*/}
-              <tbody className="font-Montserrat">
+              <tbody className="font-Montserrat text-[clamp(16px,2.5vw,18px)]">
                 {TicketHistoryUserData?.map((item, index) => (
                   <tr
                     key={index}
-                    className="even:bg-tabrow hover:bg-gray text-lg text-black-500"
+                    className="even:bg-tabrow hover:bg-gray text-[clamp(16px,2.5vw,18px)]text-black"
                   >
-                    <td className="p-4 text-tertiary underline">{item.ticketId}</td>
+                    <td className={`p-4 text-tertiary underline sticky left-0 z-10 ${
+                    index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                  }`}>{item.ticketId}</td>
                     <td className="p-4">{item.problemType}</td>
                     <td className="p-4">
                       <span

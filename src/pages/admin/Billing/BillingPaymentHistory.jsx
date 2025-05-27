@@ -10,21 +10,21 @@ import { BillingPaymentHistoryData } from "../../../data/BillingData";
 const BillingPaymentHistory = () => {
   return (
     <>
-      <div className="p-4 w-full">
+      <div className="py-4 w-full">
         {/*----------------------Payement History Title----------------------*/}
         <div className="text-2xl font-medium mb-4">
           <TitleWithBackButton title="Payment History" />
         </div>
 
         {/*----------------------Main white page----------------------*/}
-        <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg  w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
+        <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg mobile:w-screen laptop:w-full overflow-hidden flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
           <div className="flex flex-col">
             {/*----------------------Container1----------------------*/}
             <div className="flex mobile:flex-col tablet:flex-col laptop:flex-row gap-4 w-full">
               <div className="flex  mobile:flex-col tablet:flex-row gap-4 w-full">
                 {/*----------------------Start Date----------------------*/}
                 <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-[30%] ">
-                  <legend className="text-s text-gray-500 px-1">
+                  <legend className="text-s text-gray px-1">
                     Start Date
                   </legend>
                   <input
@@ -35,7 +35,7 @@ const BillingPaymentHistory = () => {
 
                 {/*----------------------End Date----------------------*/}
                 <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-[30%]">
-                  <legend className="text-s text-gray-500 px-1">
+                  <legend className="text-s text-gray px-1">
                     End Date
                   </legend>
                   <input
@@ -60,14 +60,14 @@ const BillingPaymentHistory = () => {
           {/*----------------------Continer3 (Table)----------------------*/}
           <div>
             <table className="w-full text-sm text-left mt-6">
-              <thead className="text-lg bg-gray text-black font-medium font-Montserrat">
+              <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray text-black font-medium font-Montserrat">
                 <tr>
                   {/*----------------------Table Column Name----------------------*/}
-                  <th className="p-4 pr-2">
+                  <th className="p-4 pr-2 tablet:sticky mobile:sticky left-0 z-2 bg-gray">
                     User ID{" "}
                     <img src={udarrow} className="inline w-3 h-3 ml-1" />
                   </th>
-                  <th className="p-4">
+                  <th className="p-4 tablet:sticky left-0 z-2 bg-gray">
                     Date of Payment{" "}
                     <img src={udarrow} className="inline w-3 h-3 ml-1" />
                   </th>
@@ -87,10 +87,14 @@ const BillingPaymentHistory = () => {
                 {BillingPaymentHistoryData?.map((item, index) => (
                   <tr
                     key={index}
-                    className="font-Montserrat even:bg-tabrow hover:bg-gray text-lg text-black-500"
+                    className="font-Montserrat even:bg-tabrow hover:bg-gray text-[clamp(16px,2.5vw,18px)] text-black"
                   >
-                    <td className="p-4">{item.userId}</td>
-                    <td className="p-4">{item.date}</td>
+                    <td className={`p-4 mobile:sticky tablet:sticky left-0 z-10 ${
+                    index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                  }`}>{item.userId}</td>
+                    <td className={`p-4 tablet:sticky left-0 z-10 ${
+                    index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                  }`}>{item.date}</td>
                     <td className="p-4">{item.amount}</td>
                     <td className="p-4">
                       <span className="flex items-center gap-2">
