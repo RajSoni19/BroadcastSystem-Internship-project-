@@ -3,7 +3,6 @@ import CeoImage from "../../../assets/images/ceoImage.jpg";
 import AboutUsBg from "../../../assets/icons/aboutUsBg.svg";
 
 const AboutUs = () => {
-
   return (
     <>
       <div className="w-full flex flex-col items-center justify-center">
@@ -12,7 +11,7 @@ const AboutUs = () => {
             <div className="1600:w-[100px] 1600:border-[5px] 320:w-[50px] 320:border-[3px] text-tertiary">
               <hr />
             </div>
-            <div className="font-Montserrat 1600:font-ml 1600:text-5xl laptop:text-[clamp(20px,1.6vw,48px)] 320:text-[clamp(20px,1.6vw,24px)] laptop:font-bold 320:font-bold text-tertiary">
+            <div className="font-Montserrat 1600:font-ml 1600:text-5xl laptop:text-[clamp(24px,3vw,48px)] 320:text-[clamp(20px,3vw,24px)] laptop:font-bold 320:font-bold text-tertiary">
               <p>About Us</p>
             </div>
           </div>
@@ -61,7 +60,13 @@ const AboutUs = () => {
           {/* </div> */}
 
           <div className="">
-            <p className="font-Montserrat 1600:font-ml 1600:text-3xl laptop:text-[clamp(20px,1.6vw,30px)] laptop:font-ml text-[black]">
+            <p className="laptop:hidden font-Montserrat text-[#232323] font-medium text-xl ">
+              Mr. Vipul Amin
+            </p>
+            <p className="laptop:hidden font-Montserrat 320:text-base 320:font-ml text-[#37474F] ">
+              CEO
+            </p>
+            <p className="font-Montserrat laptop:hidden 320:hidden 1600:font-ml 1600:text-3xl laptop:text-[clamp(20px,1.6vw,30px)] laptop:font-ml text-[black]">
               Our CEO
             </p>
             <p className="font-Montserrat text-[#767676] 1600:font-normal laptop:font-normal laptop:text-[clamp(16px,1.6vw,24px)] 320:text-[clamp(16px,1.6vw,18px)] 1600:text-2xl">
