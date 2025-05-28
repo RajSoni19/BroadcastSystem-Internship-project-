@@ -15,8 +15,8 @@ const Sidebar = ({ close }) => {
   };
 
   return (
-    <div className="flex items-center flex-col bg-white w-[300px] bg-[url(/src/assets/images/bgsidebar.svg)] bg-no-repeat bg-cover h-screen gap-[50px] w-[556px]">
-      <div className="pt-[40px]">
+    <div className="flex items-center flex-col bg-white w-[300px] bg-[url(/src/assets/images/bgsidebar.svg)] bg-no-repeat bg-cover h-screen gap-[50px] w-[556px] z-50">
+      <div className="pt-[40pxq]">
         <img src={Logo} alt="logo" className="flex " />
         <div
           className="absolute top-[20px] right-[20px] cursor-pointer"
@@ -39,7 +39,7 @@ const Sidebar = ({ close }) => {
                 className="group-hover:text-blue-500 transition-colors duration-300 "
                 onClick={() => toggleMenu('platform')}
               >
-                platform
+                Platform
                 <img
                   src={Arrowg}
                   alt="arrow"
