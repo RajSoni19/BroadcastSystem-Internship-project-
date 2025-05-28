@@ -66,16 +66,16 @@ const Technology = () => {
                 Technology
               </p>
               <div className="flex flex-col gap-[50px]">
-                <p className="font-Montserrat text-4xl font-ml ">
+                <p className="font-Montserrat text-4xl font-ml text-[clamp(18px,1.7vw,36px)]">
                   With our cutting-edge AI technology, which personalizes your
                   user portal and makes it easier for you to use.
                 </p>
-                <div className="flex flex-col gap-[24px] text-grey-font">
-                  <p className="font-Montserrat text-2xl font-normal">
+                <div className="flex flex-col gap-[24px] text-grey-font ">
+                  <p className="font-Montserrat text-2xl font-normal text-[clamp(16px,1.5vw,24px)]">
                     Programmatically enabling and integrating cloud API, which
                     assists in conversationally communicating with the customer.
                   </p>
-                  <p className="font-Montserrat text-2xl font-normal">
+                  <p className="font-Montserrat text-2xl font-normal text-[clamp(16px,1.5vw,24px)]">
                     Our technology includes certified development resources and
                     provides solutions to modernize the global communication
                     system with high speed and reach out to broader and desired
@@ -96,16 +96,16 @@ const Technology = () => {
           <img src={desktop} alt="desktop" />
         </div>
         <div className="flex flex-col gap-[20px] w-[40%]" ref={consultText}>
-          <p className="text-blue font-Montserrat text-4xl font-ml ">
+          <p className="text-blue font-Montserrat text-4xl font-ml text-[clamp(20px,1.8vw,36px)]">
             Customer Consultation
           </p>
           <div className="flex flex-col gap-[50px]">
-            <p className="font-Montserrat text-4xl font-ml">
+            <p className="font-Montserrat text-4xl font-ml text-[clamp(16px,1.5vw,24px)]">
               We increase revenue and customer’s desired outcomes while reducing
               the customer’s efforts.
             </p>
             <div className="flex flex-col gap-[24px] text-grey-font">
-              <p className="font-Montserrat text-2xl font-normal">
+              <p className="font-Montserrat text-2xl font-normal text-[clamp(16px,1.5vw,24px)]">
                 Empower the customers by improving the contentment by reducing
                 their endeavors.
               </p>
