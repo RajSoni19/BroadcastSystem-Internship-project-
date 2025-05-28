@@ -1,19 +1,26 @@
-import React from 'react';
-import LeftarrowBackButton from '../../assets/icons/LeftarrowBackButton.svg';
+import React from "react";
+import LeftarrowBackButton from "../../assets/icons/LeftarrowBackButton.svg";
 
-const TitleWithBackButton = ({title}) => {
+const TitleWithBackButton = ({ title }) => {
   return (
     <>
-    <div className='w-full'>
-        <ul className="flex justify-between  font-Montserrat font-medium text-2xl">
-            <li>{title}</li>
-            <li>
-                <button className="text-lg flex gap-2 w-full cursor-pointer"> <img src={LeftarrowBackButton} className="w-2 h-3 mt-2"></img>Back</button>
-            </li>
+      <div className="w-full mobile:px-4 laptop:px-5 tablet:px-8">
+        <ul className="flex justify-between font-Montserrat font-medium items-center">
+          <li className="text-[clamp(18px,2.61vw,24px)]">{title}</li>
+          <li>
+            <button className="text-[clamp(18px,2.61vw,24px)] flex items-center mobile:gap-1 tablet:gap-2 cursor-pointer">
+              <img
+                src={LeftarrowBackButton}
+                className="w-3 h-3 object-contain"
+                alt="Back"
+              />
+              Back
+            </button>
+          </li>
         </ul>
-    </div>
+      </div>
     </>
-  )
-}
+  );
+};
 
 export default TitleWithBackButton;
