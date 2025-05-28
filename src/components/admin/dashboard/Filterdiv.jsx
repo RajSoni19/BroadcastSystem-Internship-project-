@@ -10,9 +10,9 @@ const Filterdiv = () => {
             <p className=' pt-6'>Filter</p>
             <div className="grid laptop:grid-cols-3 pt-8 space-x-5 428:grid-cols-2 mobile:grid-cols-1 ">
                 <div className='w-auto'>
-                    <fieldset className=' border-[1.5px] border-[#C4C4C4] w-[100%] h-[50px]  px-3 pb-2 rounded-lg text-[13px]'>
+                    <fieldset className=' border-[1.5px] border-bordercolor  h-[50px]  px-3 pb-2 rounded-lg text-[13px]'>
                         <legend className=''>Dashboard Type</legend>
-                        <select name="" id="" className='outline-none w-full text-[#232323]  flex justify-center text-[16px]'>
+                        <select name="" id="" className='outline-none w-full text-black  flex justify-center text-[16px]'>
                             <option value="Whatsapp Template" className='w-3' >SMS Dashboard</option>
                             <option value="1" className='w-3'>Email Dashboard</option>
                             <option value="1" className='w-3'>Option</option>
@@ -21,24 +21,24 @@ const Filterdiv = () => {
                     </fieldset>
                 </div>
                 <div className="w-auto">
-                    <fieldset className="border border-gray-300 rounded px-3 pb-2 w-[100%]">
-                        <legend className="text-xs text-gray-500">
+                    <fieldset className="border border-litegray rounded px-3 pb-2 ">
+                        <legend className="text-xs text-grey-font">
                             Start Date
                         </legend>
                         <input
-                            type="date"
-                            className="w-full outline-none text-sm text-gray-500"
+                            type="datetime-local"
+                            className="w-full outline-none text-sm text-grey-font"
                             placeholder="YYYY-MM-DD"
                         />
                     </fieldset>
                 </div>
                  <div className="w-auto">
-                    <fieldset className="border border-gray-300 rounded px-3 pb-2 w-[100%]">
-                        <legend className="text-xs text-gray-500">
+                    <fieldset className="border border-litegray rounded px-3 pb-2 ">
+                        <legend className="text-xs text-grey-font">
                             End Date
                         </legend>
-                        <input type="date"
-                            className="w-full outline-none text-sm text-gray-500"
+                        <input type="datetime-local"
+                            className="w-full outline-none text-sm text-grey-font"
                             placeholder="YYYY-MM-DD" />
                     </fieldset>
                 </div>
