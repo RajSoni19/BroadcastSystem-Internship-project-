@@ -26,3 +26,70 @@ Telephone: +91-265-2466950
 Email: info@pcsionweb.com`,
   },
 ];
+
+export const ContactUsInquiryData = [
+  {
+    name: "Paityn Culhane",
+    email: "troff@gmail.com",
+    mobile: "+11234567890",
+    message:
+      "Hello, draft message draft Hello, draft message draft Hello, draft message draft Hello, draft message draft",
+   
+  },
+  {
+    name: "Gretchen Dias",
+    email: "botosh@yahoo.com",
+    mobile: "+11234567890",
+    message:
+      "Hello, draft message draft Hello, draft message draft Hello, draft message draft Hello, draft message draft",
+ 
+  },
+  {
+    name: "Tatiana Lubin",
+    email: "talan@gmail.com",
+    mobile: "+11234567890",
+    message:
+      "Hello, draft message draft Hello, draft message draft Hello, draft message draft Hello, draft message draft",
+   
+  },
+  {
+    name: "Gretchen Dias",
+    email: "botosh@yahoo.com",
+    mobile: "+11234567890",
+    message:
+      "Hello, draft message draft Hello, draft message draft Hello, draft message draft Hello, draft message draft",
+
+  },
+  {
+    name: "Kierra Dorwart",
+    email: "nolan@gmail.com",
+    mobile: "+11234567890",
+    message:
+      "Hello, draft message draft Hello, draft message draft Hello, draft message draft Hello, draft message draft",
+
+  },
+  {
+    name: "Livia Philips",
+    email: "james@gmail.com",
+    mobile: "+11234567890",
+    message:
+      "Hello, draft message draft Hello, draft message draft Hello, draft message draft Hello, draft message draft",
+  
+  },
+  {
+    name: "Paityn Gouse",
+    email: "cooper@gmail.com",
+    mobile: "+11234567890",
+    message:
+      "Hello, draft message draft Hello, draft message draft Hello, draft message draft Hello, draft message draft",
+    
+  },
+  {
+    name: "Skylar Carder",
+    email: "brandon@yahoo.com",
+    mobile: "+11234567890",
+    message:
+      "Hello, draft message draft Hello, draft message draft Hello, draft message draft Hello, draft message draft",
+   
+  },
+];

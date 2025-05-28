@@ -52,12 +52,12 @@ const TicketHistorySuperAdmin = () => {
     <>
       <div className=" mobile:w-screen laptop:w-full mobile:py-8 laptop:py-10 ">
         {/*----------------------Ticket History Title----------------------*/}
-        <div className="text-2xl font-medium mb-4 mobile:px- laptop:px-2 tablet:px-">
+        <div className="text-2xl font-medium mb-4">
           <TitleWithBackButton title="Ticket History" />
         </div>
 
         {/*----------------------Main white page----------------------*/}
-        <div className="mobile:w-screen bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
+        <div className="mobile:w-screen bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto ">
           <div className="flex flex-col">
             {/*----------------------Container1----------------------*/}
             <Filter
