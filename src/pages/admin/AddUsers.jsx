@@ -15,7 +15,7 @@ const AddUsers = () => {
             <Header left='Add Users' path={'manage_users'}/>
               
             {/*----------------------------------------------------------------- This is the white container that holds the form and footer buttons -----------------------------------------*/}
-            <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-4">
+            <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto  p-4">
 
                 {/*----------------------------------------------------------------- User form component for adding user details -----------------------------------------*/}
                 <AddUsersForm/>

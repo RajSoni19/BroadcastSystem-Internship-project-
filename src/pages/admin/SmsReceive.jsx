@@ -60,7 +60,7 @@ const SmsReceive = () => {
                     {/*-----------Table displaying received SMS data-------------*/}
                     <div className="relative w-full h-auto overflow-scroll mt-4">
                         <table className="w-full font-normal  text-lg text-left text-black">
-                            <thead className="font-medium  text-lg  bg-gray text-black border-b">
+                            <thead className="font-medium  text-lg  bg-gray text-black ">
                                 <tr>
                                     {/*-----------Table headings with up/down arrow icons-------------*/}
                                     <th className="px-4 py-1 sticky left-0 z-10 bg-gray">

@@ -1,16 +1,22 @@
 import React from 'react';
 import RaiseQueryForm from '../../components/admin/RaiseQueryForm';
 import { Link } from 'react-router-dom';
+import Header from '../../components/admin/header';
 
 const RaiseQuery = () => {
   return (
     <div className='w-full font-Montserrat'>
-      {/* Code for Heading */}
-      <div className="relative h-18">
-        <p className="absolute text-2xl mt-7 font-medium text-black">
+
+
+       <div className='relative h-18'>
+
+        <p className="absolute desktop:px-1 tablet:px-3.5 mobile:px-3.5 text-2xl mt-7 font-medium text-black">
           Raise Query
-        </p>
-      </div>
+          </p>
+        
+          </div>
+      
+      
 
       <div className="bg-white shadow-md px-[1.5%] py-[6%] mb-[2%] relative rounded-[16px] border border-white">
         

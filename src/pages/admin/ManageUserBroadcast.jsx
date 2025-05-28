@@ -10,7 +10,7 @@ import DropDownViewBroadcast from '../../components/admin/models/DropDownViewBro
 import RevokePermission from '../../components/admin/models/RevokePermission';
 import UpdateBroadcastPermission from '../../components/admin/models/UpdateBroadcastPermission';
 import Header from '../../components/admin/Header';
-
+import Pagination from '../../components/common/Pagination'
 /*--------- This is the array of objects of users in the table------------*/
 const users = [
     {
@@ -64,23 +64,25 @@ const ManageUserBroadcast = () => {
         /*--- Outer container for the page----*/
         <div className="w-full   font-[Montserrat]">
             {/* Header with title and back button */}
-            <Header left='View Permission' path={'manage_users'}/>
+            <div className='tablet:px-3.5 mobile:px-3 laptop:px-1 text-[clamp(18px,2.1vw,24px)]'>
+                <Header left='View Permission' path={'manage_users'} />
+            </div>
 
             {/* White content container with shadow and rounded corners */}
             <div className="bg-white shadow-md py-[1%]   relative rounded-[16px] border border-white ">
                 {/* User info and permission dropdown row */}
-                <div className="flex items-center justify-between mb-16 w-full px-6">
-                    <p className="text-lg text-black font-medium w-full  ">
+                <div className="laptop:flex items-center justify-between mb-16 w-full px-6 tablet:flex mobile:space-y-5 ">
+                    <p className="  font-medium w-full text-[clamp(16px,2.1vw,18px)] ">
                         User Name: Paityn Culhane
                     </p>
-                    <Dropdown label="Permisssion" dropdownwidth='w-full'/>
+                    <Dropdown label="Permisssion" dropdownwidth='w-full' />
                 </div>
 
                 {/* Entity search dropdown and search bar */}
                 <div className='px-[1.5%] mb-[2%]'>
-                <EntitySearch />
+                    <EntitySearch />
                 </div>
-                
+
 
                 {/* Table displaying broadcast permissions */}
                 <div className="relative mt-4 overflow-scroll">
@@ -88,16 +90,16 @@ const ManageUserBroadcast = () => {
                         <thead className="font-medium  text-lg  bg-gray text-black border-b">
                             <tr>
                                 {/* Table headings with up/down arrow icons */}
-                               <th className="p-4  bg-gray flex gap-[15px] sticky z-10 left-0">
+                                <th className="p-4  bg-gray flex gap-[15px] sticky z-10 left-0">
 
                                     <input
                                         type="checkbox"
-                                        className="accent-primary border-2 border-primary rounded focus:ring-primary w-5 h-5"
+                                        className="accent-primary border-2 border-primary rounded focus:ring-primary "
                                         checked={allSelected}
                                         onChange={handleSelectAll}
                                     />
-                                
-                               
+
+
                                     <div className="flex items-center gap-1 ">
                                         BroadCast Permission
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
@@ -137,8 +139,8 @@ const ManageUserBroadcast = () => {
                                     className="bg-white  even:bg-tabrow"
                                 >
                                     {/* Checkbox column */}
-                                   <td className={`p-4 gap-[20px] flex sticky left-0 z-10 ${index % 2 === 0 ? "bg-white" : "bg-tabrow"
-                      }`}>
+                                    <td className={`p-4 gap-[20px] flex sticky left-0 z-10 ${index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                                        }`}>
 
                                         <input
                                             type="checkbox"
@@ -148,8 +150,8 @@ const ManageUserBroadcast = () => {
                                         />
                                         {user.Broadcast_Channel}
                                     </td>
-                                   
-                                    
+
+
                                     {/* Channel Permission column */}
                                     <td className="p-[10px]">{user.Channel_Permission}</td>
                                     {/* Start Date column */}
@@ -174,18 +176,29 @@ const ManageUserBroadcast = () => {
                                             }
                                         />
                                         {dropdownOpenIndex === index && (
+                                            <>
+                                            <div
+                                             className="fixed inset-0 z-40"
+                              onClick={() => setDropdownOpenIndex(null)}
+                                            ></div>
+                                            <div
+                              className="absolute right-0 mt-2 z-50"
+                              onClick={(e) => e.stopPropagation()}
+                            >
                                             <DropDownViewBroadcast
                                                 onRevokeClick={() => {
                                                     setShowRevokePopup(true);
                                                     setDropdownOpenIndex(null);
                                                 }}
-                                                onPermit={()=>{
+                                                onPermit={() => {
                                                     setShowPermitPopup(true);
                                                     setDropdownOpenIndex(null);
                                                 }}
                                             />
-                                        )}
-                                    </td>
+                            </div>
+                            </>
+                        )}
+                    </td>
                                 </tr>
                             ))}
                         </tbody>
@@ -196,23 +209,12 @@ const ManageUserBroadcast = () => {
                     {showPermitPopup && (
                         <UpdateBroadcastPermission onClose={() => setShowPermitPopup(false)} />
                     )}
-                    
+
 
                 </div>
 
                 {/* Footer with pagination and entry count */}
-               <div className="flex justify-between items-center mt-6 text-base font-normal text-dgrey p-4 px-8">
-                                  <div>Showing 1 to 5 of 5 entries</div>
-                                  <div className="flex items-center gap-6">
-                                      <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-                                      <button className="w-6 h-6 rounded bg-primary text-white text-base">1</button>
-                                      <button className="w-6 h-6 rounded hover:bg-gray text-base">2</button>
-                                      <button className="w-6 h-6 rounded hover:bg-gray text-base">3</button>
-                                      <span>...</span>
-                                      <button className="w-6 h-6 rounded hover:bg-gray text-base">5</button>
-                                      <img src={smallarr} className="w-4 h-4 cursor-pointer" />
-                                  </div>
-                              </div>
+               <Pagination/>
             </div>
         </div>
     );

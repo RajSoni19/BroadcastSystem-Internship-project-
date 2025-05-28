@@ -25,7 +25,7 @@ const AddUsersForm = () => {
         /*----------------------------------------------------- Form begins here -----------------------------------------------------*/
         <Form className="space-y-[calc(24px)]">
           {/*----------------------------------------------------- First Row: First and Last Name -----------------------------------------------------*/}
-          <div className="grid grid-cols-2 gap-[calc(24px)]">
+          <div className="grid  laptop:grid-cols-2 mobile:grid-cols-1 gap-[calc(24px)]">
             <div>
               <Field
                 placeholder="First Name"
@@ -51,10 +51,10 @@ const AddUsersForm = () => {
                 className="text-red text-xs"
               />
             </div>
-          </div>
+          
 
           {/*----------------------------------------------------- Second Row: Email and Mobile Number -----------------------------------------------------*/}
-          <div className="grid grid-cols-2 gap-[calc(24px)]">
+         
             <div>
               <Field
                 placeholder="Email"
@@ -97,10 +97,11 @@ const AddUsersForm = () => {
                 className="text-red text-xs"
               />
             </div>
-          </div>
+              </div>
+          
 
           {/*----------------------------------------------------- Third Row: Number, Organization Name, and Job Title -----------------------------------------------------*/}
-          <div className="grid grid-cols-3 gap-[calc(24px)]">
+          <div className="grid   laptop:grid-cols-3 mobile:grid-cols-1 gap-3.5">
             <div>
               <Field
                 placeholder="123"
@@ -124,7 +125,7 @@ const AddUsersForm = () => {
                 className="w-full border rounded px-[calc(12px)] py-[calc(8px)]"
               />
             </div>
-          </div>
+            </div>
         </Form>
       )}
     </Formik>
