@@ -12,20 +12,25 @@ const Message1 = () => {
     <>
     {/*----------- Page container with background and font styling -------------*/}
     <div className='w-full bg-gray py-9 font-[Montserrat]'>
-       <div className="bg-white shadow-md  p-4.5  relative rounded-[16px] border border-white">
+       <div className="bg-white w-full shadow-md   p-4.5  relative rounded-[16px] border border-white">
         {/*----------- Stepper header for message flow -------------*/}
         <MesasageHeaderFlow/>
 
       {/*----------- Platform selection prompt -------------*/}
-      <div className='flex justify-center mt-9 text-xl font-normal'>
+      <div className='flex justify-center mt-9 text-xl font-normal text-[clamp(16px,2.1vw,20px)]'>
         <p>Please Select Platform</p>
       </div>
       {/*----------- Platform cards (SMS, EMAIL, WHATSAPP) -------------*/}
-      <div className='flex  justify-center gap-[55px] mt-12'>
-        <MessageCard  imgs={sms} title={"Sms"} />
-        <MessageCard imgs={email} title={"Email"} border='border-2 border-blue' />
-        <MessageCard imgs={whatsapp} title={"WhatsApp"} />
-      </div>
+     
+      <div className="mobile:grid mobile:grid-cols-2  tablet:flex  justify-center mobile:gap-[16px] tablet:gap-[24px] desktop:gap-[64px] mt-12">
+     
+        <MessageCard  imgs={sms} title={"SMS"} />
+        <MessageCard imgs={email} title={"Email"} border='border-2 border-blue'  />
+ 
+    <MessageCard imgs={whatsapp} title={"WhatsApp"}  />
+  
+  </div>
+      
       {/*----------- Next button aligned to the end -------------*/}
       <div className='flex justify-end-safe mt-18 mb-10'> 
         <Link to="/admin/message-2">  
