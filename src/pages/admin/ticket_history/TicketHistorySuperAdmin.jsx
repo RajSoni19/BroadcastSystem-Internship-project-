@@ -52,7 +52,7 @@ const TicketHistorySuperAdmin = () => {
     <>
       <div className=" mobile:w-screen laptop:w-full mobile:py-8 laptop:py-10 ">
         {/*----------------------Ticket History Title----------------------*/}
-        <div className="text-2xl font-medium mb-4 mobile:px-4 laptop:px-5 tablet:px-8">
+        <div className="text-2xl font-medium mb-4 mobile:px- laptop:px-2 tablet:px-">
           <TitleWithBackButton title="Ticket History" />
         </div>
 
@@ -166,7 +166,7 @@ const TicketHistorySuperAdmin = () => {
                     <td className="p-4">{item.lastUpdate}</td>
                     <td className="px-2 py-1">
                       <button
-                        className="cursor-pointer"
+                        className="cursor-pointer w-7 h-7 object-cover"
                         onClick={() => toggleDropdown(index)}
                       >
                         <img

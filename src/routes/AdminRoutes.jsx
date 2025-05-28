@@ -12,7 +12,8 @@ import AdminLayout from '../layouts/AdminLayout';
 import BillingOverview from '../pages/admin/billing/BillingOverview';
 import BillingPricing from '../pages/admin/billing/BillingPricing';
 import BillingPaymentHistory from '../pages/admin/billing/BillingPaymentHistory';
-import ContactUs from '../pages/admin/ContactUs';
+import ContactUs from '../pages/admin/contactus/ContactUs';
+import ContactUsInquiry from '../pages/admin/contactus/ContactUsInquiry';
 import Dashboard from '../pages/admin/Dashboard';
 import ManageUser from '../pages/admin/ManageUser';
 import RaiseQuery from '../pages/admin/RaiseQuery';
@@ -110,6 +111,10 @@ const AdminRoutes = () => {
                 {/* ---------------------------------------------------------------- Contact Us Route ---------------------------------------------------------------- */}
 
                 <Route path="contact-us" element={<ContactUs />} />
+
+                {/* ---------------------------------------------------------------- Contact Us Route ---------------------------------------------------------------- */}
+
+                <Route path="contact-us-all-inquiry" element={<ContactUsInquiry />} />
 
                 {/* ----------------------------------------------------------------Manage Users Route--------------------------------------------------------------------- */}
 

@@ -18,35 +18,35 @@ const BillingPaymentHistory = () => {
 
         {/*----------------------Main white page----------------------*/}
         <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg mobile:w-screen laptop:w-full overflow-hidden flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
-          <div className="flex flex-col">
+          <div className="flex flex-col p-6">
             {/*----------------------Container1----------------------*/}
             <div className="flex mobile:flex-col tablet:flex-col laptop:flex-row gap-4 w-full">
-              <div className="flex  mobile:flex-col tablet:flex-row gap-4 w-full">
+              <div className="flex  mobile:flex-col tablet:flex-row gap-4 ">
                 {/*----------------------Start Date----------------------*/}
-                <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-[30%] ">
-                  <legend className="text-s text-gray px-1">
+                <fieldset className="relative rounded pt-1 pb-2 mobile:w-70 375:w-85 425:w-100 tablet:w-70 875:w-90 laptop:w-35 1100:w-50 1408:w-80 1732:w-130 font-Montserrat border border-bordercolor px-3">
+                  <legend className="text-s text-gray-500 px-1">
                     Start Date
                   </legend>
                   <input
                     type="date"
-                    className="w-full uppercase outline-none text-base text-grey-font "
+                    className="w-full uppercase outline-none text-base text-grey-font"
                   />
                 </fieldset>
 
                 {/*----------------------End Date----------------------*/}
-                <fieldset className="border border-bordercolor rounded px-3 pt-1 pb-2 w-[30%]">
-                  <legend className="text-s text-gray px-1">
+                <fieldset className="relative rounded pt-1 pb-2 mobile:w-70 375:w-85 425:w-100 tablet:w-70 875:w-90 laptop:w-35 1100:w-50 1408:w-80 1732:w-130 font-Montserrat border border-bordercolor px-3">
+                  <legend className="text-s text-gray-500 px-1">
                     End Date
                   </legend>
                   <input
                     type="date"
-                    className="w-full outline-none uppercase text-base text-grey-font "
+                    className="w-full outline-none uppercase text-base text-grey-font"
                   />
                 </fieldset>
               </div>
 
               {/*----------------------Apply Button----------------------*/}
-              <button className="bg-blue text-white text-center font-bold py-[1%] flex items-center rounded text-[clamp(16px,2vw,18px)] px-10 ">
+              <button className="bg-blue text-white text-center font-bold  flex items-center rounded text-[clamp(16px,2vw,18px)] px-10 ">
                 Apply Filters
               </button>
             </div>
@@ -89,12 +89,20 @@ const BillingPaymentHistory = () => {
                     key={index}
                     className="font-Montserrat even:bg-tabrow hover:bg-gray text-[clamp(16px,2.5vw,18px)] text-black"
                   >
-                    <td className={`p-4 mobile:sticky tablet:sticky left-0 z-10 ${
-                    index % 2 === 0 ? "bg-white" : "bg-tabrow"
-                  }`}>{item.userId}</td>
-                    <td className={`p-4 tablet:sticky left-0 z-10 ${
-                    index % 2 === 0 ? "bg-white" : "bg-tabrow"
-                  }`}>{item.date}</td>
+                    <td
+                      className={`p-4 mobile:sticky tablet:sticky left-0 z-10 ${
+                        index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                      }`}
+                    >
+                      {item.userId}
+                    </td>
+                    <td
+                      className={`p-4 tablet:sticky left-0 z-10 ${
+                        index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                      }`}
+                    >
+                      {item.date}
+                    </td>
                     <td className="p-4">{item.amount}</td>
                     <td className="p-4">
                       <span className="flex items-center gap-2">

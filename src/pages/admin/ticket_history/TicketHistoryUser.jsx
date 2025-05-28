@@ -156,13 +156,13 @@ const TicketHistoryUser = () => {
 
                     <td className="px-2 py-1">
                       <button
-                        className="cursor-pointer"
+                        className="cursor-pointer w-7 h-7 object-cover"
                         onClick={() => toggleDropdown(index)}
                       >
                         <img
                           src={ThreeDot}
-                          className="w-7 h-6"
-                          alt="Vector icon"
+                          className="w-full h-full"
+                          alt="Menu icon"
                         />
                       </button>
 
