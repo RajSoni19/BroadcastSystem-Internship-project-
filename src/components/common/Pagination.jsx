@@ -3,7 +3,7 @@ import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 const Pagination = () => {
   return (
-        <div className="flex font-Montserrat justify-between items-center mt-6 text-base font-normal text-dgrey pb-24 pl-6 pr-6">
+        <div className="flex font-Montserrat justify-between items-center mt-6 text-base font-normal text-dgrey pl-6 pr-6">
               <div>Showing 1 to 5 of 5 entries</div>
               <div className="flex items-center gap-6 text-base font-normal">
                 <img src={greatarr} className="w-4 h-4 cursor-pointer" />

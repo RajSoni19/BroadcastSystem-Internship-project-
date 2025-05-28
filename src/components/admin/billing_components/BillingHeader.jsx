@@ -40,8 +40,8 @@ const BillingHeader = () => {
           </div>
           
             {/* ---------------------------button ------------------------------*/}
-            <div className="flex mobile:justify-center tablet:justify-end mobile:mr-6">
-              <button className="bg-tertiary text-white px-6 py-2 1450:mt-10 text-lg rounded font-bold w-40">
+            <div className="flex mobile:justify-center items-center tablet:justify-end mobile:mr-6">
+              <button className="bg-tertiary text-white px-6 py-2 font-Montserrat 1450:mt-10 text-lg rounded font-bold w-42">
                 Apply Filters
               </button>
             </div>

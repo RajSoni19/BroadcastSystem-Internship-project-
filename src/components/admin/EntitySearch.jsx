@@ -43,7 +43,7 @@ const EntitySearch = () => {
       </div>
 
       {/* {/---------------------------------------------------------------------- Search box on the right -----------------------------------------------------------------------------/} */}
-      <div className="  flex relative ">
+      <div className="flex relative ">
         <input
           type="text"
           placeholder="Search"

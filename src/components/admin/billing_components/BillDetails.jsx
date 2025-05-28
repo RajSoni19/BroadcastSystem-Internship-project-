@@ -28,8 +28,8 @@ function BillDetails() {
         {/* --------------------------------------Three Button Navigation-------------------------- */}
 
         <div className="flex gap-4 font-Montserrat font-normal text 1370:justify-start mobile:justify-end 500:flex-row mobile:flex-col">
-          <div className="flex gap-4">
-            <Link to="/admin/billing-usage-summary">
+          <div className="flex gap-4 justify-between mobile:w-full 500:w-auto whitespace-nowrap">
+            <Link to="/admin/billing-usage-summary" className="w-full">
               <Buttons
                 content="Usage Summary"
                 className="font-medium text-lg"
@@ -37,7 +37,7 @@ function BillDetails() {
             </Link>
             <Buttons content="Pricing" className="font-medium text-lg" />
           </div>
-          <div className="flex mobile:justify-center">
+          <div className="flex mobile:justify-center mobile:w-full 500:w-auto">
             {" "}
             <Buttons
               content="Payment History"

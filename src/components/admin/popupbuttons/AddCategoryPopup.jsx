@@ -28,12 +28,12 @@ const AddCategoryPop = ({ onClose }) => {
         {/*--------------------------------------------- Add Category--------------------------------------------- */}
         <div
         
-          className="bg-white rounded-lg p-6 laptop:w-[40%] laptop:h-[30%] shadow-lg relative flex flex-col justify-between mobile:w-full mobile:h-[25%] tablet:w-[65%]"
+          className="bg-white rounded-lg p-6 laptop:w-[40%] laptop:h-[30%] shadow-lg relative flex flex-col justify-between mobile:w-full mobile:h-[30%] tablet:w-[65%]"
         >
-          <div className="flex justify-between items-center mb-6 mobile:flex-col mobile:gap-5 440:flex-row">
-            <h2 className="text-xl font-ml font-Montserrat">Add Category</h2>
+          <div className="flex justify-between items-center 440:mb-6 mobile:mb-2 mobile:gap-3 440:gap-0 440:flex-row">
+            <h2 className="text-xl font-ml font-Montserrat 440:mb-0 mobile:mb-10">Add Category</h2>
             <button
-              className="bg-tertiary text-white font-Montserrat font-bold text-lg px-4 py-2 rounded-lg mobile:w-full mobile:h-full"
+              className="bg-tertiary mobile:mt-15 440:mt-0 text-white font-Montserrat font-bold text-lg px-4 py-2 rounded-lg 440:w-auto 440:h-auto"
               onClick={() => setShowAllPopup(true)}
             >
               View Category
