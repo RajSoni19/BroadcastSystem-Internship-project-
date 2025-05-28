@@ -35,10 +35,9 @@ const AddEmailTempletesPopup = ({ onClose = () => {} }) => {
         }}
       >
         <div
-          
-          className="bg-white rounded-xl shadow-lg laptop:w-[50%] laptop:h-[60%] p-6 relative flex flex-col justify-between  mobile:w-full mobile:h-[80%]"
+          className="bg-white rounded-xl shadow-lg laptop:w-[50%] laptop:h-[60%] p-6 relative flex flex-col justify-between  mobile:w-full 410:h-[85%] mobile:h-[90%] gap-3"
         >
-          <h2 className="text-2xl font-medium font-Montserrat mb-4">
+          <h2 className="text-[clamp(20px,2.1vw,24px)] font-medium font-Montserrat mb-4">
             Add Email Template
           </h2>
           
@@ -153,7 +152,7 @@ const AddEmailTempletesPopup = ({ onClose = () => {} }) => {
           </div>
 
           {/*------------------------------------------------ Action Buttons-------------------------------------- */}
-          <div className="flex laptop:justify-end mobile:justify-center gap-3">
+          <div className="flex laptop:justify-end mobile:justify-center gap-3 410:flex-row mobile:flex-col">
             <button className="bg-tertiary text-white px-7 py-2 font-Montserrat text-lg font-bold rounded">
               Add Template
             </button>

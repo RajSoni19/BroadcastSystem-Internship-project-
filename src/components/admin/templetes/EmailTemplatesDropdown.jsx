@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import down from '../../../assets/icons/downarrow.svg';
 
-const EmailTemplatesDropdown = ({ label = 'Broadcast List', options = ['Param Wellness', 'Health First', 'Zen Life'], defaultSelected }) => {
+const EmailTemplatesDropdown = ({ label = 'Broadcast List', options = ['WhatsApp Template', 'Health First', 'Zen Life'], defaultSelected }) => {
     //--------------------------------- State for selected option -------------------------------------//
   const [selected, setSelected] = useState(defaultSelected || options[0]);
 

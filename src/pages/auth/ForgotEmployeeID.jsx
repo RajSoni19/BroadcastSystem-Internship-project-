@@ -14,10 +14,10 @@ const ForgotEmployeeID = () => {
       <div className="w-full p-8 rounded-md">
         {/* ----------------------------- Heading -------------------------------------------- */}
 
-        <h2 className="text-40 font-semibold text-center text-white mb-2">
+        <h2 className="text-[clamp(18px,3.8vw,40px)] font-semibold text-center text-white mb-2">
           Forgot Employee ID?
         </h2>
-        <p className="text-base text-center text-white mb-6 font-medium">
+        <p className="text-[clamp(14px,2.1vw,16px)] text-center text-white mb-6 font-medium">
           Enter the email address associated with your account.
         </p>
 

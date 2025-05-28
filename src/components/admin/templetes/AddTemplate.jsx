@@ -15,12 +15,12 @@ const AddTemplate = () => {
   };
 
   return (
-    <div className="relative font-Montserrat flex flex-col">
+    <div className="relative w-full font-Montserrat flex flex-col">
       {/* --------------------------------------- Add Template Button --------------------------------------- */}
-      <div className="py-[34px] w-full ">
+      <div className="w-full flex mt-5.5 tablet:justify-end">
         <button
           onClick={openPopup}
-          className="flex items-center gap-2 border cursor-pointer  bg-blue px-[24px] py-[10px] text-white text-[16px] rounded-[5px]">
+          className="flex items-center justify-center gap-2 border cursor-pointer whitespace-nowrap bg-blue px-8 py-2 text-white text-[16px] rounded-[5px] mobile:w-full tablet:w-auto">
           <img src={Plusicon} alt='plus' className="w-4 h-4" />
           Add Template
         </button>

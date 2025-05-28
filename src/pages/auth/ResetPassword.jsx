@@ -26,10 +26,10 @@ const ResetPassword = () => {
   return (
     <div className="flex font-Montserrat w-full items-center justify-center px-4">
       <div className="w-full p-8 rounded-md">
-        <h2 className="text-40 font-semibold text-center text-white mb-2">
+        <h2 className="text-[clamp(18px,3.8vw,40px)] font-semibold text-center text-white mb-2">
           Reset Password
         </h2>
-        <p className="text-base text-center text-white mb-6">
+        <p className="text-[clamp(14px,2.1vw,16px)] text-center text-white mb-6">
           Please reset your password
         </p>
 

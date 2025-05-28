@@ -15,16 +15,16 @@ const BillingOverviewPopup = ({onClose}) => {
            
             className="bg-white rounded-lg p-6 laptop:w-[30%] mobile:w-full tablet:w-[70%] mobile:gap-3 shadow-lg flex flex-col justify-between"
           >
-            <h2 className="font-Montserrat text-2xl font-medium">Recurring Charges</h2>
-            <p className="font-Montserrat text-lg font-normal">
+            <h2 className="font-Montserrat text-[clamp(20px,2.1vw,24px)] font-medium">Recurring Charges</h2>
+            <p className="font-Montserrat text-[clamp(16px,2.1vw,18px)] font-normal">
               We will be charging a sum of {" "}
-              <span className="text-tertiary font-Montserrat text-lg font-normal">
+              <span className="text-tertiary font-Montserrat text-[clamp(16px,2.1vw,18px)] font-normal">
                 $10.00 every month
               </span>{" "}
               which is mandatory. The following services will be provided in
               this.
             </p>
-            <ul className="list-disc list-inside space-y-1 font-Montserrat text-lg font-normal">
+            <ul className="list-disc list-inside space-y-1 font-Montserrat text-[clamp(16px,2.1vw,18px)] font-normal">
               <li>Setting up of the user’s account.</li>
               <li>Providing a dedicated number for messaging.</li>
               <li>Service charge for setting up the WhatsApp number.</li>
