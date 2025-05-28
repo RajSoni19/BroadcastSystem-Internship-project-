@@ -101,7 +101,6 @@ const Login = () => {
       </div>
     </div>
   );
-  2001
 };
 
 export default Login;

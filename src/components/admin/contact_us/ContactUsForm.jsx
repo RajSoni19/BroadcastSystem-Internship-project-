@@ -7,6 +7,8 @@ import { validationSchema } from "../../../Formik/validationSchema/ContactUs.val
 import usflag from "../../../assets/icons/usflag.svg";
 import down from "../../../assets/icons/caret--down.svg";
 import { useSelector } from "react-redux";
+import { useAddContactusMutation } from "../../../services/apiQueries/contactusApiQueries.js";
+import toast from "react-hot-toast";
 
 const countries = [
   { code: "+1", country: "United States", flag: "🇺🇸" },
@@ -17,14 +19,29 @@ const countries = [
   { code: "+49", country: "Germany", flag: "🇩🇪" },
 ];
 
-const handleSubmit = async (values) => {
-  console.log("Submiited", values);
-};
 
 const ContactUsForm = () => {
 
   const user  = useSelector((state) => state.auth.user)
   console.log("------------", user)
+
+  const addContactUsMutation = useAddContactusMutation(); 
+
+const handleSubmit = async (values) => {
+  console.log("Submiited", values);
+  const payload = {
+    name: values.name,
+    email: values.email,
+    contact_no: values.number,
+    message: values.message,
+  }
+  try {
+    await addContactUsMutation.mutateAsync(payload);
+    toast.success("Contact us submitted succesfully.")
+  } catch (error) {
+      toast.error(error.response?.data?.message || 'failed!');
+  }
+};
 
   return (
     <>
