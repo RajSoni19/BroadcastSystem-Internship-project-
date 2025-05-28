@@ -9,7 +9,7 @@ const EntitySearch = () => {
   const options = ['50', '100', '200'];
 
   return (
-    <div className="  flex justify-between items-center mt-[30px] mobile:px-4 tablet:px-8 laptop:px-6 mb-[32px]">
+    <div className="   flex justify-between items-center mt-[30px] mobile:px-4 tablet:px-8 laptop:px-6 mb-[32px]">
       {/* ---------------------------------------------------------------- Entity dropdown on the left----------------------------------------------------------------- */}
       <div className="relative">
         <label className="absolute -top-7  px-1 text-[clamp(16px,2.1vw,18px)] text-dgrey  font-normal font-Lato ">
@@ -17,7 +17,7 @@ const EntitySearch = () => {
         </label>
         <div
           onClick={() => setIsOpen(!isOpen)}
-          className="border border-grey rounded-md px-4 py-3 cursor-pointer  flex justify-between items-center bg-white mobile:w-[164px] 768:w-[196px]"
+          className="border border-cardborder rounded-md px-4 py-3 cursor-pointer  flex justify-between items-center bg-white mobile:w-[164px] 768:w-[196px]"
         >
           <span>{selected}</span>
           <span className="text-grey">

@@ -13,7 +13,7 @@ const Message2 = () => {
     <>
       {/*----------- Page container with background and font styling -------------*/}
        <div className='w-full bg-gray py-9 font-[Montserrat]'>
-       <div className="bg-white shadow-md  p-4.5  relative rounded-[16px] border border-white">
+       <div className="bg-white shadow-md  py-4.5 pl-4.5 relative rounded-[16px] border border-white">
           {/*----------- Stepper header for message flow -------------*/}
           <MesasageHeaderFlow
             Howsend="Email"
@@ -28,11 +28,11 @@ const Message2 = () => {
           />
 
           {/*----------- Recipient selection prompt -------------*/}
-        <div className='flex justify-center mt-9 text-xl font-normal'>
+        <div className='flex justify-center mt-9 text-[clamp()] font-normal'>
         <p>Please Select Platform</p>
       </div>
           {/*----------- Recipient cards (Department, Broadcast, Direct, All) -------------*/}
-          <div className='flex  justify-center gap-[55px] mt-12'>
+          <div className='mobile:grid mobile:grid-cols-2 1333:flex  justify-center gap-[55px] mt-12'>
             <MessageCard imgs={department} title={"Department"} />
             <MessageCard imgs={broadcast} title={"Broadcast List"} />
             <MessageCard imgs={message} title={"Direct Message"} />
