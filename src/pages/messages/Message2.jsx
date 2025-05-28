@@ -32,7 +32,7 @@ const Message2 = () => {
         <p>Please Select Platform</p>
       </div>
           {/*----------- Recipient cards (Department, Broadcast, Direct, All) -------------*/}
-          <div className='mobile:grid mobile:grid-cols-2 1333:flex  justify-center gap-[55px] mt-12'>
+          <div className='mobile:grid mobile:grid-cols-2 1333:flex  1333:items-center 1333:justify-between 1333:gap-[64px] mt-12'>
             <MessageCard imgs={department} title={"Department"} />
             <MessageCard imgs={broadcast} title={"Broadcast List"} />
             <MessageCard imgs={message} title={"Direct Message"} />

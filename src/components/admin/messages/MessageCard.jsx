@@ -8,7 +8,7 @@ const MessageCard = ({ imgs, title, imgClass = "h-[190.97px] w-[258.29px]",borde
         <div className={`overflow-hidden bg-white py-12 rounded-xl shadow-2xl   hover:scale-120 hover:text-3xl hover:font-bold  1750:w-[300px] 
           ${border}`}>
             <img className= {` mx-auto  ${imgClass}`} src={imgs} />
-            <span className='mx-auto flex justify-center  tablet:mt-7 mobile:mt-2  text-2xl font-medium'>{title}</span>  
+            <span className='mx-auto flex justify-center  tablet:mt-7 mobile:mt-2  text-[clamp(18px,2.2vw,24px)] font-medium'>{title}</span>  
         </div>
         </div>
     )
