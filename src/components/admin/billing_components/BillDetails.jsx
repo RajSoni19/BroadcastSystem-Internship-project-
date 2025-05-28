@@ -68,10 +68,10 @@ function BillDetails() {
             {({ values, errors, touched, handleChange, handleBlur }) => (
               <div>
                 <div className="relative">
-                  {/* Floating Label */}
+                  {/* -----------------------------------------Floating Label-------------------------------------- */}
                   <label
                     htmlFor="balance"
-                    className={`absolute left-3 transition-all duration-200 font-Montserrat text-black bg-white z-10 
+                    className={`absolute left-3 transition-all duration-200 flex items-center font-Montserrat text-black bg-white z-10 
       ${focused || values.balance ? "text-xs -top-2 px-1" : "top-3.5 text-lg"}`}
                   >
                     Add Account Balance

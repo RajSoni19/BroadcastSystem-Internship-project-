@@ -31,7 +31,7 @@ const BillTable = () => {
           <div className="min-w-[800px]">
             {/* --------------------------------Header---------------------------------------- */}
             <div className="grid grid-cols-[200px_1fr_1fr_1fr] px-4 py-3 font-semibold border-y border-gray-100 items-center text-[clamp(16px,2.1vw,18px)] bg-white">
-              <div className="sticky left-6 bg-white z-10 min-w-[200px]">Services</div>
+              <div className="sticky left-0 pl-6 bg-white z-10 min-w-[220px]">Services</div>
               <div className="text-right">Units</div>
               <div className="text-right">Quantity</div>
               <div className="text-right">Cost</div>
@@ -39,7 +39,7 @@ const BillTable = () => {
 
             {/* ----------------------------------All Services Total----------------------------------- */}
             <div className="grid grid-cols-[200px_1fr_1fr_1fr] px-4 py-6 font-bold border-y border-gray-100 items-center text-[clamp(18px,2.1vw,20px)]">
-              <div className="sticky left-6 bg-white z-10 min-w-[200px]">All Services Total</div>
+              <div className="sticky left-0 pl-6 bg-white z-10 min-w-[220px]">All Services Total</div>
               <div></div>
               <div></div>
               <div className="text-right">$123.00</div>
@@ -50,7 +50,7 @@ const BillTable = () => {
               className="grid grid-cols-[200px_1fr_1fr_1fr] px-4 py-6 border-y border-gray-100 items-center cursor-pointer text-[clamp(18px,2.1vw,20px)]"
               onClick={() => setShowModal(true)}
             >
-              <div className="sticky left-6 bg-white z-10 min-w-[200px] whitespace-nowrap flex items-center gap-1">
+              <div className="sticky left-0 pl-6 bg-white z-10 min-w-[220px] whitespace-nowrap flex items-center gap-1">
                 Recurring Charges
                 <img src={VectorIcon} alt="info" className="h-5 w-5 object-contain" />
               </div>
@@ -64,7 +64,7 @@ const BillTable = () => {
               className="grid grid-cols-[200px_1fr_1fr_1fr] px-4 py-6 border-y border-gray-100 items-center cursor-pointer text-[clamp(18px,2.1vw,20px)]"
               onClick={() => setShowChannels(!showChannels)}
             >
-              <div className="sticky left-6 bg-white z-10 min-w-[200px] flex items-center gap-2">
+              <div className="sticky left-0 pl-6 bg-white z-10 min-w-[220px] flex items-center gap-2">
                 Channels
                 <img src={showChannels ? UpArrow : DownArrow} alt="toggle" className="h-4 w-4" />
               </div>
@@ -77,7 +77,7 @@ const BillTable = () => {
                   className="grid grid-cols-[200px_1fr_1fr_1fr] px-4 py-6 border-y border-gray-100 items-center cursor-pointer text-[clamp(18px,2.1vw,20px)]"
                   onClick={() => setShowMessages(!showMessages)}
                 >
-                  <div className="sticky left-6 bg-white z-10 min-w-[200px] flex items-center gap-2">
+                  <div className="sticky left-0 pl-6 bg-white z-10 min-w-[220px] flex items-center gap-2">
                     Messages
                     <img src={showMessages ? UpArrow : DownArrow} alt="toggle" className="h-4 w-4" />
                   </div>
@@ -86,7 +86,7 @@ const BillTable = () => {
                 {showMessages && (
                   <>
                     <div className="grid grid-cols-[200px_1fr_1fr_1fr] px-4 py-6 border-y border-gray-100 items-center text-[clamp(18px,2.1vw,20px)]">
-                      <div className="sticky left-6 bg-white z-10 min-w-[200px]">SMS/MMS Channel</div>
+                      <div className="sticky left-0 pl-6 bg-white z-10 min-w-[220px]">SMS/MMS Channel</div>
                       <div className="flex justify-end items-center gap-1">
                         <span>Segments</span>
                         <abbr className="group relative" title="">
@@ -107,7 +107,7 @@ const BillTable = () => {
                     </div>
 
                     <div className="grid grid-cols-[200px_1fr_1fr_1fr] px-4 py-6 border-y border-gray-100 items-center text-[clamp(18px,2.1vw,20px)]">
-                      <div className="sticky left-6 bg-white z-10 min-w-[200px]">WhatsApp Channel</div>
+                      <div className="sticky left-0 pl-6 bg-white z-10 min-w-[220px] whitespace-nowrap">WhatsApp Channel</div>
                       <div className="text-right">Messages</div>
                       <div className="text-right">50</div>
                       <div className="text-right">$1.50</div>
@@ -120,7 +120,7 @@ const BillTable = () => {
                   className="grid grid-cols-[200px_1fr_1fr_1fr] px-4 py-6 border-y border-gray-100 items-center cursor-pointer text-[clamp(18px,2.1vw,20px)]"
                   onClick={() => setShowEmail(!showEmail)}
                 >
-                  <div className="sticky left-6 bg-white z-10 min-w-[200px] flex items-center gap-2">
+                  <div className="sticky left-0 pl-6 bg-white z-10 min-w-[200px] flex items-center gap-2">
                     Email
                     <img src={showEmail ? UpArrow : DownArrow} alt="toggle" className="h-4 w-4" />
                   </div>
@@ -128,7 +128,7 @@ const BillTable = () => {
 
                 {showEmail && (
                   <div className="grid grid-cols-[200px_1fr_1fr_1fr] px-4 py-6 border-y border-gray-100 items-center text-[clamp(18px,2.1vw,20px)]">
-                    <div className="sticky left-6 bg-white z-10 min-w-[200px]">Email Channel</div>
+                    <div className="sticky left-0 pl-6 bg-white z-10 min-w-[220px]">Email Channel</div>
                     <div className="text-right">Email</div>
                     <div className="text-right">2000</div>
                     <div className="text-right">$40.00</div>

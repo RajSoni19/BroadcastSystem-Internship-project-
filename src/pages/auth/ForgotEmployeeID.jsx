@@ -10,8 +10,8 @@ import { Link } from "react-router-dom";
 
 const ForgotEmployeeID = () => {
   return (
-    <div className="flex font-Montserrat w-full items-center justify-center px-4">
-      <div className="w-full p-8 rounded-md">
+    <div className="flex font-Montserrat w-full items-center justify-center mobile:px-0 tablet:px-4">
+      <div className="w-full mobile:p-0 tablet:p-8 rounded-md">
         {/* ----------------------------- Heading -------------------------------------------- */}
 
         <h2 className="text-[clamp(18px,3.8vw,40px)] font-semibold text-center text-white mb-2">
@@ -28,7 +28,7 @@ const ForgotEmployeeID = () => {
           validationSchema={validationSchema}
         >
           {() => (
-            <Form className="flex flex-col gap-6 mt-10">
+            <Form className="flex flex-col gap-10 mt-10">
               <Field
                 name="email"
                 type="email"
