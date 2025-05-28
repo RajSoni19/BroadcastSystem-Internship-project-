@@ -1,5 +1,5 @@
 import React from 'react'
-import Header from '../../components/admin/header';
+import Header from '../../components/admin/Header';
 import EntitySearch from '../../components/admin/EntitySearch'
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
@@ -26,15 +26,15 @@ const SmsSchedule = () => {
     return (
         <>
             {/* -------------------------------------------------Main container---------------------------------------------*/}
-            <div className="w-full bg-gray p-6 font-Montserrat ">
+            <div className="w-full bg-gray font-Montserrat ">
                 {/* -------------------------------------------------Header with title and back button---------------------------------------------*/}
                 <Header left='SMS Schedule' path='sms_failed'/>
 
                 {/* -------------------------------------------------White card container---------------------------------------------*/}
-                <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto p-6">
+                <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto ">
 
                     {/* -------------------------------------------------New Schedule button---------------------------------------------*/}
-                    <div className='flex justify-end'>
+                    <div className='flex justify-end mobile:mt-6 tablet:mt-8 mobile:mr-[18px] tablet:mr-8 laptop:mr-6 '>
                         <Link 
                         to={'/admin/message-1'}>
                         <button className="bg-tertiary flex gap-1.5   text-white text-lg px-5 py-2 rounded-[5px] font-bold cursor-pointer">
@@ -46,14 +46,14 @@ const SmsSchedule = () => {
 
                     {/* -------------------------------------------------Entity search bar---------------------------------------------*/}
                     <EntitySearch />
-                    <div className=" relative flex flex-col w-full mt-4">
+                    <div className=" relative flex flex-col w-full mt-4 overflow-scroll ">
                         {/* -------------------------------------------------Table for SMS schedules---------------------------------------------*/}
-                        <table className=" w-full text-sm text-left overflow-hidden text-gray-700">
-                            <thead className="  text-lg font-medium uppercase bg-gray text-gray-700 border-b">
+                        <table className=" w-full  text-left">
+                            <thead className="  text-lg font-medium uppercase bg-gray text-black  ">
                                 <tr>
                                     {/* -------------------------------------------------Table headers with sort icons---------------------------------------------*/}
-                                    <th className="p-4">
-                                        <div className="flex items-center gap-1">
+                                    <th className="p-4 sticky z-10 left-0 bg-gray">
+                                        <div className="flex items-center gap-1 ">
                                             Name
                                             <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                         </div>
@@ -99,9 +99,9 @@ const SmsSchedule = () => {
                                 {users.map((user, index) => (
                                     <tr
                                         key={index}
-                                        className={`text-left text-lg font-normal ${index % 2 === 1 ? 'bg-[#F5FAFF]' : 'bg-white'}`}
+                                        className={`text-left text-lg font-normal ${index % 2 === 0 ? 'bg-white' : 'bg-tabrow'}`}
                                     >
-                                        <td className="px-4 py-3 align-middle whitespace-nowrap">{user.Name}</td>
+                                        <td className={`px-4 py-3 align-middle whitespace-nowrap sticky left-0 z-10 ${index % 2 === 0 ? "bg-white" : "bg-tabrow"}`}>{user.Name}</td>
                                         <td className="px-4 py-3 align-middle whitespace-nowrap">{user.To}</td>
                                         <td className="px-4 py-3 align-middle whitespace-nowrap">{user.Whom}</td>
                                         <td className="px-1 py-1 align-middle">

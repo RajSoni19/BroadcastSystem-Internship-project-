@@ -7,8 +7,9 @@ import greatarr from '../../assets/icons/leftarr.svg';
 import dot from '../../assets/icons/threedots.svg';
 import Dropdown from '../../components/admin/Dropdown.jsx'
 import exportIcon from '../../assets/icons/Export.svg';
-import Header from '../../components/admin/header.jsx';
+import Header from '../../components/admin/Header.jsx';
 import ExportExcelPopupSent from '../../components/admin/models/ExportExcelPopupSent.jsx';
+import Pagination from '../../components/common/Pagination.jsx';
 // {/*-----------Array of objects for users in the sent SMS table-------------*/}
 const users = [
     {
@@ -38,26 +39,32 @@ const SmsSent = () => {
     return (
         <div className="w-full bg-gray font-[Montserrat]">
             {/*-----------Header with title and back button-------------*/}
-            <Header left='SMS Sent' />
+            <Header left='SMS Sent' path='dashboard'/>
 
             {/*-----------White content container with shadow and rounded corners-------------*/}
             <div className="bg-white shadow-md py-[1%]   relative rounded-[16px] border border-white">
                 {/*-----------Dropdown and Export Excel button row-------------*/}
-                <div className="flex items-center justify-between mb-11 px-6">
-                    <Dropdown label="Whom to Send " />
+                <div className="500:flex  mobile:items-end justify-between mb-11  w-full p-4">
+                    
+                    <div className='laptop:w-[50%] 500:w-[40%] mobile:mb-6 500:mb-0'>
+                        <Dropdown label="Whom to Send "/>
+                    </div>
 
+                        <div>
                     <button onClick={() => setShowPopup(true)}
                         className="flex items-center gap-2 border border-blue text-blue px-4 py-2 rounded-md font-medium cursor-pointer text-lg">
                         <img src={exportIcon} alt="export" className="w-4 h-4" />
                         Export Excel
                     </button>
+                    </div>
+                    
 
                 </div>
 
                 {/*-----------Entity search dropdown and search bar-------------*/}
-                <div className='px-[1.5%] mb-[2%]'>
+                
                     <EntitySearch />
-                </div>
+                
 
                 {/*-----------Table displaying sent SMS data-------------*/}
                 <div className=" relative flex flex-col w-full h-auto overflow-auto mt-4">
@@ -65,7 +72,7 @@ const SmsSent = () => {
                         <thead className="font-medium  text-lg  bg-gray text-black border-b">
                             <tr>
                                 {/*-----------Table headings with up/down arrow icons-------------*/}
-                                <th className="px-4 py-1">
+                                <th className="px-4 py-1 sticky z-10 left-0 bg-gray">
                                     <div className="flex items-center gap-1">
                                         Name
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
@@ -117,7 +124,8 @@ const SmsSent = () => {
                                     className={`text-left  ${index % 2 === 1 ? 'bg-liteblue' : 'bg-white'}`}
                                 >
                                     {/*-----------Name column-------------*/}
-                                    <td className="px-4 py-3 align-middle whitespace-nowrap">{user.Name}</td>
+                                    <td className={`px-4 py-3  sticky left-0 z-10 ${index % 2 === 0 ? "bg-white" : "bg-liteblue"
+                      }`}>{user.Name}</td>
                                     {/*-----------To column-------------*/}
                                     <td className="px-4 py-3 align-middle whitespace-nowrap">{user.To}</td>
                                     {/*-----------Whom To Send column-------------*/}
@@ -149,18 +157,7 @@ const SmsSent = () => {
                 </div>
 
                 {/*-----------Footer with pagination and entry count-------------*/}
-                <div className="flex justify-between items-center mt-6 text-base font-normal text-dgrey p-4 px-8">
-                    <div>Showing 1 to 5 of 5 entries</div>
-                    <div className="flex items-center gap-6">
-                        <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-                        <button className="w-6 h-6 rounded bg-primary text-white text-base">1</button>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-base">2</button>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-base">3</button>
-                        <span>...</span>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-base">5</button>
-                        <img src={smallarr} className="w-4 h-4 cursor-pointer" />
-                    </div>
-                </div>
+                <Pagination/>
             </div>
             {showPopup && <ExportExcelPopupSent onClose={() => setShowPopup(false)} />}
         </div>

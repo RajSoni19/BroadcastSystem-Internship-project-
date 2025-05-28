@@ -110,9 +110,8 @@ const ManageAdmin = () => {
             {/*-----------White content container with shadow and rounded corners-------------*/}
             <div className="bg-white shadow-md py-[2%]   relative rounded-[16px] border border-white">
                 {/*-----------Entity search dropdown and search bar-------------*/}
-                <div className='px-[2%] mb-[2.5%]'>
                     <EntitySearch />
-                </div>
+                
 
                 {/*-----------Table displaying admin users-------------*/}
                 <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">

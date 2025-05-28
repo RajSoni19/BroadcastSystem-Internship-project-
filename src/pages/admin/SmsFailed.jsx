@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import EntitySearch from '../../components/admin/EntitySearch';
-import Header from '../../components/admin/header.jsx';
+import Header from '../../components/admin/Header.jsx';
 import arrow from '../../assets/icons/back.svg';
 import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
@@ -9,6 +9,7 @@ import dot from '../../assets/icons/threedots.svg';
 import Dropdown from '../../components/admin/Dropdown.jsx'
 import exportIcon from '../../assets/icons/Export.svg';
 import ExportExcelPopupSent from '../../components/admin/models/ExportExcelPopupSent.jsx';
+import Pagination from '../../components/common/Pagination.jsx';
 
 // {/*-----------Array of objects for users in the failed SMS table-------------*/}
 const users = [
@@ -38,13 +39,16 @@ const SmsFailed = () => {
     return (
         <div className="w-full bg-gray font-[Montserrat]">
             {/*-----------Header with title and back button-------------*/}
-            <Header left='SMS Failed' />
+            <Header left='SMS Failed' path='dashboard' />
 
             {/*-----------White content container with shadow and rounded corners-------------*/}
             <div className="bg-white shadow-md py-[1%]   relative rounded-[16px] border border-white">
                 {/*-----------Dropdown and Export Excel button row-------------*/}
-                <div className="flex items-center justify-between mb-11 px-6">
-                    <Dropdown label="Whom to Send " />
+                <div className="500:flex  mobile:items-end justify-between mb-11  w-full p-4">
+                    
+                    <div className='laptop:w-[50%] 500:w-[40%] mobile:mb-6 500:mb-0'>
+                        <Dropdown label="Whom to Send "/>
+                    </div>
                     <button onClick={() => setShowPopup(true)}
                         className="flex items-center gap-2 border border-blue text-blue px-4 py-2 rounded-md font-medium cursor-pointer text-lg">
                         <img src={exportIcon} alt="export" className="w-4 h-4" />
@@ -53,18 +57,18 @@ const SmsFailed = () => {
                 </div>
 
                 {/*-----------Entity search dropdown and search bar-------------*/}
-                <div className='px-[1.5%] mb-[2%]'>
+                
                     <EntitySearch />
-                </div>
+                
 
                 {/*-----------Table displaying failed SMS data-------------*/}
-                <div className=" relative flex flex-col w-full h-auto overflow-auto mt-4">
+                <div className=" relative flex flex-col w-full h-auto overflow-scroll mt-4">
                     <table className="w-full font-normal  text-lg text-left text-black">
                         <thead className="font-medium  text-lg  bg-gray text-black border-b">
                             <tr>
                                 {/*-----------Table headings with up/down arrow icons-------------*/}
-                                <th className="px-4 py-1">
-                                    <div className="flex items-center gap-1">
+                                <th className="px-4 py-1 sticky z-10 left-0 bg-gray">
+                                    <div className="flex items-center gap-1  ">
                                         Name
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
@@ -115,7 +119,8 @@ const SmsFailed = () => {
                                     className={`text-left  ${index % 2 === 1 ? 'bg-liteblue' : 'bg-white'}`}
                                 >
                                     {/*-----------Name column-------------*/}
-                                    <td className="px-4 py-3 align-middle whitespace-nowrap">{user.Name}</td>
+                                    <td className={`px-4 py-3  sticky left-0 z-10 ${index % 2 === 1 ? "bg-liteblue" : "bg-white"
+                      }`}>{user.Name}</td>
                                     {/*-----------To column with color-------------*/}
                                     <td className="px-4 py-3 align-middle">
                                         <span className={`flex items-center gap-2 ${user.To.textColor}`}>
@@ -151,18 +156,7 @@ const SmsFailed = () => {
                 </div>
 
                 {/*-----------Footer with pagination and entry count-------------*/}
-                <div className="flex justify-between items-center mt-6 text-base font-normal text-dgrey p-4 px-8">
-                    <div>Showing 1 to 5 of 5 entries</div>
-                    <div className="flex items-center gap-6">
-                        <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-                        <button className="w-6 h-6 rounded bg-primary text-white text-base">1</button>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-base">2</button>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-base">3</button>
-                        <span>...</span>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-base">5</button>
-                        <img src={smallarr} className="w-4 h-4 cursor-pointer" />
-                    </div>
-                </div>
+                <Pagination/>
             </div>
             {showPopup && <ExportExcelPopupSent onClose={() => setShowPopup(false)} />}
         </div>

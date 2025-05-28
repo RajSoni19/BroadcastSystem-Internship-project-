@@ -9,10 +9,10 @@ const EntitySearch = () => {
   const options = ['50', '100', '200'];
 
   return (
-    <div className="flex justify-between items-center mt-[30px]">
+    <div className="  flex justify-between items-center mt-[30px] mobile:px-4 tablet:px-8 laptop:px-6 mb-[32px]">
       {/* ---------------------------------------------------------------- Entity dropdown on the left----------------------------------------------------------------- */}
-      <div className="relative w-screen ">
-        <label className="absolute -top-7  px-1 text-lg text-dgrey  font-normal font-Lato ">
+      <div className="relative">
+        <label className="absolute -top-7  px-1 text-[clamp(16px,2.1vw,18px)] text-dgrey  font-normal font-Lato ">
           Entities:
         </label>
         <div
@@ -43,13 +43,13 @@ const EntitySearch = () => {
       </div>
 
       {/* {/---------------------------------------------------------------------- Search box on the right -----------------------------------------------------------------------------/} */}
-      <div className="  flex relative">
+      <div className="flex relative">
         <input
           type="text"
           placeholder="Search"
-          className=" bg-gray  rounded-full px-4 py-3 text-lg font-normal  outline-none mobile:w-[189px] 640:w-[345px] tablet:w-[422px]"
+          className=" bg-gray  rounded-full px-4 py-3 text-lg font-normal  outline-none mobile:w-[189px] tablet:w-[345px] 1200:w-[422px]"
         />
-        <img src={search} className='absolute right-4 pt-3 '/>
+        <img src={search} className='absolute  pt-3 right-4 '/>
       </div>
     </div>
   );

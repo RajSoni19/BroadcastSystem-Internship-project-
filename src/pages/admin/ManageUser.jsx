@@ -11,7 +11,7 @@ import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/threedots.svg';
 import add from '../../assets/icons/addicon.svg';
 import Pagination from '../../components/common/Pagination';
-import Header from '../../components/admin/header'
+import Header from '../../components/admin/Header'
 import ManageUsersPopup from '../../components/admin/models/ManageUsersPopup';
 import EnableAdmin from '../../components/admin/models/EnableAdmin';
 import DisableAdmin from '../../components/admin/models/DisableAdmin';
@@ -118,17 +118,17 @@ const ManageUser = () => {
   return (
     <>
       {/*----------------------------------------------------------------- Outer container with gray background and padding -----------------------------------------*/}
-      <div className="w-full bg-gray laptop:p-6 font-Montserrat">
+      <div className="w-full bg-gray font-Montserrat">
 
         {/*----------------------------------------------------------------- Header with title and back button -----------------------------------------*/}
         <Header path='manage_admin' />
 
         {/*----------------------------------------------------------------- White container with scroll and shadow -----------------------------------------*/}
-        <div className="bg-white  rounded-xl shadow-md w-full laptop:p-6">
+        <div className="bg-white  rounded-xl shadow-md w-full">
 
           {/*----------------------------------------------------------------- Title and "Add User" button section -----------------------------------------*/}
-          <div className="flex items-center justify-between mb-4">
-            <p className="text-base text-black font-medium">
+          <div className="flex items-center justify-between mb-4 mobile:px-4 mobile:pt-6 tablet:px-8 tablet:pt-8">
+            <p className="text-base text-black font-medium ">
               Organization: Param Healthcare (10001)
             </p>
 

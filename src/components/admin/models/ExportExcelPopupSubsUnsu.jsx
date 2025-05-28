@@ -15,7 +15,7 @@ const ExportExcelPopupSubsUnsu = ({ onClose }) => {
       <div className="bg-white rounded-lg shadow-lg w-[40%] h-auto p-6 flex flex-col gap-5 overflow-y-auto">
         {/*---------------------------------------------------------------------Header---------------------------------------------*/}
         <div className="flex justify-between items-center mb-2">
-          <p className="text-2xl font-medium font-Montserrat">Export Subscribe/Unsubscribe Data</p>
+          <p className="text-[clamp(12px,2.1vw,24px)] font-medium font-Montserrat">Export Subscribe/Unsubscribe Data</p>
           <img src={cross} onClick={onClose} />
         </div>
 
@@ -23,10 +23,10 @@ const ExportExcelPopupSubsUnsu = ({ onClose }) => {
         <div>
           <div className='flex items-center gap-2'>
             <input type='checkbox' className='w-[24px] h-[24px]' ></input>
-            <p className='text-xl font-ml text-blue'>All Data</p>
+            <p className='text-[clamp(14px,2.1vw,20px)] font-ml text-blue'>All Data</p>
           </div>
           <div className=' text-lg font-normal mt-[24px]'>
-            <div className='flex gap-6 items-center mb-[10px]'>
+            <div className=' 1408:flex gap-6 items-center mb-[10px]'>
               <div className='flex items-center gap-2'>
                 <input type='checkbox' className='w-[24px] h-[24px]' ></input>
                 <p>First Name</p>
@@ -44,7 +44,7 @@ const ExportExcelPopupSubsUnsu = ({ onClose }) => {
                 <p>Status</p>
               </div>
             </div>
-            <div className='flex items-center gap-6'>
+            <div className='1408:flex items-center gap-6'>
               <div className='flex items-center gap-2'>
                 <input type='checkbox' className='w-[24px] h-[24px]' ></input>
                 <p>Broadcast List Name</p>
