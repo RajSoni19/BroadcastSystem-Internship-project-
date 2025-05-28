@@ -1,19 +1,26 @@
-import React from 'react'
+import React ,{useState} from 'react'
 import MesasageHeaderFlow from '../../components/admin/messages/MessageHeaderFlow'
 import MessageCard from '../../components/admin/messages/MessageCard'
-import department from '../../assets/images/department.png'
-import broadcast from '../../assets/images/broadcast.png'
-import message from '../../assets/images/direct_msg.png'
-import all from '../../assets/images/all_sms.png'
+import department from '../../assets/icons/department.svg'
+import broadcast from '../../assets/icons/broadcast.svg'
+import message from '../../assets/icons/direct_msg.svg'
+import all from '../../assets/icons/all_sms.svg'
 import { Link } from 'react-router-dom'
+import MobileHeaderFlow from '../../components/admin/messages/MobileHeaderFlow'
 
 // {/*----------- Message2 page: UI for selecting message recipients (Department, Broadcast, Direct, All) -------------*/}
 const Message2 = () => {
+  const [selected, setSelected] = useState("All")
   return (
     <>
       {/*----------- Page container with background and font styling -------------*/}
        <div className='w-full bg-gray py-9 font-[Montserrat]'>
        <div className="bg-white shadow-md  p-4.5  relative rounded-[16px] border border-white">
+
+        <MobileHeaderFlow 
+  activeStep={1} 
+  subtitles={["Email"]}
+ />
           {/*----------- Stepper header for message flow -------------*/}
           <MesasageHeaderFlow
             Howsend="Email"
@@ -33,10 +40,24 @@ const Message2 = () => {
       </div>
           {/*----------- Recipient cards (Department, Broadcast, Direct, All) -------------*/}
           <div className='flex  justify-center gap-[55px] mt-12'>
-            <MessageCard imgs={department} title={"Department"} />
-            <MessageCard imgs={broadcast} title={"Broadcast List"} />
-            <MessageCard imgs={message} title={"Direct Message"} />
-            <MessageCard imgs={all} title={"All"} border='border-2 border-blue' />
+            <MessageCard imgs={department} title={"Department"} 
+             isSelected={selected === "Department"} 
+            onClick={() => setSelected("Department")} 
+            />
+            <MessageCard imgs={broadcast} title={"Broadcast List"} 
+            
+             isSelected={selected === "Broadcast List"} 
+            onClick={() => setSelected("Broadcast List")} 
+            />
+            <MessageCard imgs={message} title={"Direct Message"} 
+            
+             isSelected={selected === "Direct Message"} 
+            onClick={() => setSelected("Direct Message")} 
+            />
+            <MessageCard imgs={all} title={"All"} 
+             isSelected={selected === "All"} 
+            onClick={() => setSelected("All")} 
+            />
           </div>
           {/*----------- Navigation buttons: Previous and Next -------------*/}
           <div className='flex justify-end-safe  mt-18 mb-10 gap-4 '>

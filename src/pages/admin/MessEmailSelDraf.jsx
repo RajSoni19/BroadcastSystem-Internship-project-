@@ -9,6 +9,7 @@ import { Link } from 'react-router-dom';
 import DeleteDraft from '../../components/admin/models/DeleteDraft';
 import DropDownDraft from '../../components/admin/models/DropDownDraft';
 import EditDraft from '../../components/admin/models/EditDraftName';
+import MobileHeaderFlow from '../../components/admin/messages/MobileHeaderFlow';
 
 const MessEmailSelDraf = () => {
   const [dropdownOpenIndex, setDropdownOpenIndex] = useState(null);
@@ -34,6 +35,11 @@ const MessEmailSelDraf = () => {
 
       <div className="w-full p-6">
         <div className="bg-white rounded-xl shadow-md w-full overflow-hidden ">
+
+             <MobileHeaderFlow 
+  activeStep={2} 
+  subtitles={["Email", "All", ""]}
+ />
           <MessageHeaderFlow Howsend={'Email'} Whomsend={'All'} />
 
           <div className="flex justify-between items-center mt-[58px] p-4">
@@ -68,7 +74,6 @@ const MessEmailSelDraf = () => {
                     <img src={udarrow} alt="Sort" className="w-3 h-3" />
                   </th>
                   <th className="p-4">Message 
-                    {/* <img src={udarrow} alt="Sort" className="w-3 h-3" /> */}
                      </th>
                   <th className="p-4 w-10"></th>
                 </tr>

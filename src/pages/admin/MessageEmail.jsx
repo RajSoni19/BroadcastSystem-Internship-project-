@@ -8,6 +8,7 @@ import MessageHeaderFlow from '../../components/admin/messages/MessageHeaderFlow
 import SearchDropdown from '../../components/admin/messages/SearchDropDown.jsx';
 import SaveDraft from '../../components/admin/models/SaveDraft'; 
 import Send from '../../components/admin/models/PlanExpire.jsx'
+import MobileHeaderFlow from '../../components/admin/messages/MobileHeaderFlow.jsx';
 // import { Link } from 'react-router-dom';
 
 const MessageEmail = () => {
@@ -29,6 +30,10 @@ const MessageEmail = () => {
   return (
     <div className='w-full mt-10 px-6 bg-white'>
       <div className='mt-[41px]'>
+        <MobileHeaderFlow 
+  activeStep={2} 
+  subtitles={["Email", "All", ""]}
+ />
         <MessageHeaderFlow
           Howsend={'Email'}
           Whomsend={'All'}

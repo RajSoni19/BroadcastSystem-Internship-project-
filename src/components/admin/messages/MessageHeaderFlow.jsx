@@ -12,7 +12,7 @@ const MessageHeaderFlow = ({
   Arrow3bg = "border-l-white"
 }) => {
   return (
-    <div className=" flex justify-center gap-1.5 mt-1  pt-1 font-Montserrat">
+    <div className="hidden md:flex sm:flex justify-center gap-1.5 mt-1  pt-1 font-Montserrat">
       
       {/*--------------------------------------Step 1: How to Send------------------------------------------*/}
       <div className={`relative laptop:w-[493px] tablet:w-[294px] laptop:h-[56px] rounded-l-md p-1  border ${howColor}`}>
