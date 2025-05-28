@@ -55,7 +55,7 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
               {tableHeaders.map((header, index) => (
                 <th
                   key={index}
-                  className={`px-2 py-2 text-lg text-black font-medium ${header.isCheckbox ? "text-center" : ""}`}
+                  className={`px-2 py-2 text-[clamp(16px,2vw,18px)] text-black font-medium ${header.isCheckbox ? "text-center" : ""}`}
                 >
                   {header.isCheckbox ? (
                     <input type="checkbox" className="mx-auto w-5 h-5" />

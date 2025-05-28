@@ -17,7 +17,7 @@ const Activity = () => {
                     
                 </div>
 
-                <div className="grid laptop:grid-cols-1 768:grid-cols-2 mobile:grid-cols-1 mobile:grid-cols-1 gap-6 ">
+                <div className="grid laptop:grid-cols-1 768:grid-cols-2  mobile:grid-cols-1 gap-6 ">
                     <div className=" w-full bg-white rounded-lg">
                         <ActivityCard title="SMS Sent/Received"
                             legends={[

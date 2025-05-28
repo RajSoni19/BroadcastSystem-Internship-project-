@@ -30,7 +30,7 @@ const ContactForm = ({ text, link }) => {
                         </div>
 
                         <Form className="mx-auto p-6 space-y-6 bg-white rounded shadow font-Montserrat  ">
-                            <div className='grid laptop:grid-cols-3 768:grid-cols-2 300:grid-cols-1  gap-4'>
+                            <div className='grid 1585:grid-cols-3 laptop:grid-cols-2 768:grid-cols-2 300:grid-cols-1  gap-4'>
                             {/* ---------------------------------------------------------------------------Name and Category -------------------------------------------- */}
                                  <div className='pb-8'>
                                     <fieldset className=' border-[1.5px]  border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>

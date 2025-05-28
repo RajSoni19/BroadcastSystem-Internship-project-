@@ -22,10 +22,10 @@ const DeletePopup = ({ onCancel, onDelete }) => {
         }
       }}
     >
-      <div className="bg-white w-[35%] p-6 rounded-lg font-Montserrat">
+      <div className="bg-white laptop:w-[50%] 1400:w-[40%] mobile:w-[85%] p-6 rounded-lg font-Montserrat">
         <div className="flex flex-col items-center">
           <img src={DustbinIcon} alt="Trash Icon" className="h-20 mb-4" />
-          <p className="text-center font-ml text-xl mb-2">
+          <p className="text-center font-ml text-[clamp(16px,2vw,20px)] mb-2">
             Broadcast lists contains some data and scheduled messages/email.
           </p>
           <div className="flex justify-center w-full mb-4">
@@ -35,7 +35,7 @@ const DeletePopup = ({ onCancel, onDelete }) => {
               onChange={() => setIsChecked(!isChecked)}
               className="pr-2 pt-1 border border-blue"
             />
-            <label className="text-lg pl-1">
+            <label className="text-[clamp(16px,2vw,20px)] pl-1">
              Are you sure you want to delete selected broadcast lists?
             </label>
           </div>
