@@ -12,10 +12,10 @@ const MessageHeaderFlow = ({
   Arrow3bg = "border-l-white"
 }) => {
   return (
-    <div className=" flex justify-center gap-1.5 mt-1  pt-1 font-Montserrat">
+    <div className="hidden md:flex sm:flex justify-center gap-1.5 mt-1  pt-1 font-Montserrat">
       
       {/*--------------------------------------Step 1: How to Send------------------------------------------*/}
-      <div className={`relative w-[493px] h-[56px] rounded-l-md p-1  border ${howColor}`}>
+      <div className={`relative laptop:w-[493px] tablet:w-[294px] laptop:h-[56px] rounded-l-md p-1  border ${howColor}`}>
         <p className="text-sm font-medium ml-1 mt-1">How to Send</p>
         <p className="text-xs ml-1">
           Select platform to send message:
@@ -25,7 +25,7 @@ const MessageHeaderFlow = ({
       </div>
 
       {/*--------------------------------------Step 2: Whom to Send------------------------------------------*/}
-      <div className={`relative  w-[493px] h-[56px] rounded-md p-1 px-6 ml-4 border-y border-r ${whomColor}`}>
+      <div className={`relative  laptop:w-[493px] tablet:w-[294px] laptop:h-[56px] rounded-md p-1 px-6 ml-4 border-y border-r ${whomColor}`}>
         <div className={`absolute -top-1 left-0 w-0 h-0 border-t-[27px] border-b-[28px] border-l-[14px] border-t-transparent border-b-transparent ${Arrow2bg} drop-shadow-sm`}></div>
         <p className="text-sm font-medium ml-1 mt-1">Whom to Send</p>
         <p className="text-xs ml-1">
@@ -36,7 +36,7 @@ const MessageHeaderFlow = ({
       </div>
 
       {/*--------------------------------------Step 3: What to Send------------------------------------------*/}
-      <div className={`relative w-[493px] h-[56px] rounded-md p-1 px-6 ml-4 mr-auto border-y border-r border shadow-sm ${whatColor}`}>
+      <div className={`relative laptop:w-[493px] tablet:w-[294px] laptop:h-[56px] rounded-md p-1 px-6 ml-4 mr-auto border-y border-r border shadow-sm ${whatColor}`}>
         <div className={`absolute -top-1 left-0 w-0 h-0 border-t-[27px] border-b-[28px] border-l-[14px] border-t-transparent border-b-transparent ${Arrow3bg} drop-shadow-sm`}></div>
         <p className="text-sm font-medium ml-1 mt-1">What to Send</p>
         <p className="text-xs ml-1">Write your message</p>

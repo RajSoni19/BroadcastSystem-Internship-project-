@@ -42,7 +42,7 @@ const UpdateBroadcastPermission = ({ onClose }) => {
         {/*-- Broadcast List Permission --*/}
         <div>
           <label className="text-lg font-medium">Broadcast List Permission</label>
-          <div className="flex gap-6 mt-3">
+          <div className="flex  mobile:flex-wrap gap-6 mt-3">
             <label className="flex items-center gap-2 text-sm">
               <input type="radio" name="broadcast_permission" defaultChecked />
               View only list name
@@ -58,7 +58,7 @@ const UpdateBroadcastPermission = ({ onClose }) => {
         {/*-- Duration --*/}
         <div>
           <label className="text-lg font-medium">Duration</label>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
+          <div className="grid mobile:grid-cols-1  tablet:grid-cols-2 gap-4 mt-2">
             <div>
               <label className="block text-xs mb-1">Start Date</label>
               <input type="datetime-local" className="w-full border border-gray-300 rounded px-3 py-2 text-sm" />
@@ -71,21 +71,21 @@ const UpdateBroadcastPermission = ({ onClose }) => {
         </div>
 
         {/* Buttons */}
-         <div className="mt-auto flex justify-end gap-4">
+         <div className="mt-auto mobile:mt-4 flex justify-end gap-4">
           <button
             onClick={() => {
               
               alert('Permission Updated!');
               onClose();
             }}
-            className="px-4 py-2 bg-blue text-white hover:bg-primary-dark rounded text-sm"
+            className="px-4 py-2 bg-blue text-white hover:bg-primary-dark rounded text-clamp:[(16px,2.1vw,18px)]"
           >
             Update
           </button>
          
           <button
             onClick={onClose}
-            className="px-4 py-2 bg-white text-blue border-blue border-2 rounded text-sm"
+            className="px-4 py-2 bg-white text-blue border-blue border-2 rounded text-clamp:[(16px,2.1vw,18px)]"
           >
             Cancel
           </button>
