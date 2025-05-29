@@ -5,7 +5,7 @@ const steps = ["How to Send", "Whom to Send", "What to Send"];
 {/*---Mobile Stepper component for message flow, only visible on mobile screens---*/}
 const MobileHeaderFlow = ({ activeStep = 0, subtitles = [] }) => {
   return (
-    <div className="flex justify-between items-start w-full px-4 py-6 md:hidden sm:hidden font-Montserrat">
+    <div className="flex justify-between items-start w-full px-4 py-6 tablet:hidden sm:hidden font-Montserrat">
       {steps.map((label, index) => (
         <div key={index} className="flex-1 flex flex-col items-center relative">
           {/*---Connecting line between steps---*/}
