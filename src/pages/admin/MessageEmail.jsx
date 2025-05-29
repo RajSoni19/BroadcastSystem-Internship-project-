@@ -8,6 +8,7 @@ import MessageHeaderFlow from '../../components/admin/messages/MessageHeaderFlow
 import SearchDropdown from '../../components/admin/messages/SearchDropDown.jsx';
 import SaveDraft from '../../components/admin/models/SaveDraft'; 
 import Send from '../../components/admin/models/PlanExpire.jsx'
+import MobileHeaderFlow from '../../components/admin/messages/MobileHeaderFlow.jsx';
 // import { Link } from 'react-router-dom';
 
 const MessageEmail = () => {
@@ -29,6 +30,10 @@ const MessageEmail = () => {
   return (
     <div className='w-full mt-10 px-6 bg-white'>
       <div className='mt-[41px]'>
+        <MobileHeaderFlow 
+  activeStep={2} 
+  subtitles={["Email", "All", ""]}
+ />
         <MessageHeaderFlow
           Howsend={'Email'}
           Whomsend={'All'}
@@ -39,7 +44,7 @@ const MessageEmail = () => {
         />
       </div>
 
-      <div className='flex w-full gap-4 mt-[48px]'>
+      <div className=' mobile:flex-none 830:flex w-full gap-4 mobile:space-y-4 800:space-y-0 mt-[48px]'>
         <SearchDropdown
           label='To'
           options={[
@@ -47,11 +52,11 @@ const MessageEmail = () => {
             "Davis Donin   - davis@yahoo.com",
             "Brandon Schleifer - brandon@gmail.com"
           ]}
-        />
+         />
         <SearchDropdown />
       </div>
 
-      <div className='mt-[32px] mb-[40px]'>
+      <div className='mt-[32px] mb-[40px] mobile:w-full 500:w-[49.5%]'>
         <Dropdown />
        </div>
       
@@ -66,7 +71,7 @@ const MessageEmail = () => {
       {/* Upload & Draft buttons */}
       <div>
         <p className='text-xl font-medium font-Montserrat'>Upload Files</p>
-        <div className='flex justify-end gap-4 flex-wrap'>
+        <div className='mobile:flex mobile:justify-center 500:flex 500:justify-end gap-4 flex-wrap'>
           <button
             onClick={() => setShowSaveDraft(true)} 
             className="bg-white text-tertiary text-lg px-6 py-2 rounded-md border border-tertiary font-medium cursor-pointer"
@@ -95,7 +100,7 @@ const MessageEmail = () => {
         </div>
       </div>
 
-      <div className="relative flex flex-col w-1/2 mt-[20px]">
+      <div className="relative flex flex-col mobile:w-full 768:w-1/2 mt-[20px]">
         <label
           htmlFor="to"
           className="absolute -top-2 left-3 text-xs text-grey bg-white px-1 z-10"

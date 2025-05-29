@@ -15,11 +15,11 @@ const Sidebar = ({ close }) => {
   };
 
   return (
-    <div className="flex items-center flex-col bg-white w-[300px] bg-[url(/src/assets/images/bgsidebar.svg)] bg-no-repeat bg-cover h-screen gap-[50px] w-[556px]">
-      <div className="pt-[40px]">
+    <div className="flex items-center flex-col bg-white w-[320px] bg-[url(/src/assets/images/bgsidebar.svg)] bg-no-repeat bg-cover h-screen gap-[50px] w-[556px] z-50">
+      <div className="pt-[40pxq]">
         <img src={Logo} alt="logo" className="flex " />
         <div
-          className="absolute top-[20px] right-[20px] cursor-pointer"
+          className="absolute top-[20px] right-[20px]  cursor-pointer"
           onClick={close}
         >
           <img src={cross} />
@@ -34,21 +34,23 @@ const Sidebar = ({ close }) => {
         </Link>
 
         <div className="relative group cursor-pointer flex flex-col " onClick={() => toggleMenu('platform')}>
-            <div>
+            <div className="" >
               <span
                 className="group-hover:text-blue-500 transition-colors duration-300 "
                 onClick={() => toggleMenu('platform')}
               >
-                platform
+                <p className=""onClick={() => toggleMenu('platform')}>Platform</p>
                 <img
                   src={Arrowg}
                   alt="arrow"
+                  onClick={() => toggleMenu('platform')}
                   className={`absolute top-1.5 right-0 w-4 h-4 transition-transform duration-500 ${
-               openMenus.platform ? "rotate-90" : ""
+               openMenus.platform ? "rotate-90" : "" 
               }`} 
                   
                 />
               </span>
+              
             </div>
             
             <div 
@@ -84,10 +86,11 @@ const Sidebar = ({ close }) => {
                 className="group-hover:text-blue-500 transition-colors duration-300 "
                 onClick={() => toggleMenu('helpPortal')}
               >
-                Help Portal
+                <p className=""onClick={() => toggleMenu('helpPortal')}>Help Portal</p>
                 <img
                   src={Arrowg}
                   alt="arrow"
+                  onClick={() => toggleMenu('helpPortal')}
                   className={`absolute top-1.5 right-0 w-4 h-4 transition-transform duration-500 ${
                openMenus.helpPortal ? "rotate-90" : ""
               }`} 

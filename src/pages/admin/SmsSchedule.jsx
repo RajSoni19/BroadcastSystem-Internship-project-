@@ -37,7 +37,7 @@ const SmsSchedule = () => {
                     <div className='flex justify-end mobile:mt-6 tablet:mt-8 mobile:mr-[18px] tablet:mr-8 laptop:mr-6 '>
                         <Link 
                         to={'/admin/message-1'}>
-                        <button className="bg-tertiary flex gap-1.5   text-white text-lg px-5 py-2 rounded-[5px] font-bold cursor-pointer">
+                        <button className="bg-tertiary flex gap-1.5   text-white text-lg px-6 py-3 rounded-[5px] font-bold cursor-pointer">
                                         <img src={add}/>
                                          New Schedule
                                       </button>

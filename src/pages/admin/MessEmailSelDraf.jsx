@@ -9,6 +9,7 @@ import { Link } from 'react-router-dom';
 import DeleteDraft from '../../components/admin/models/DeleteDraft';
 import DropDownDraft from '../../components/admin/models/DropDownDraft';
 import EditDraft from '../../components/admin/models/EditDraftName';
+import MobileHeaderFlow from '../../components/admin/messages/MobileHeaderFlow';
 
 const MessEmailSelDraf = () => {
   const [dropdownOpenIndex, setDropdownOpenIndex] = useState(null);
@@ -33,10 +34,15 @@ const MessEmailSelDraf = () => {
       )}
 
       <div className="w-full p-6">
-        <div className="bg-white rounded-xl shadow-md w-full overflow-hidden p-6">
+        <div className="bg-white rounded-xl shadow-md w-full overflow-hidden ">
+
+             <MobileHeaderFlow 
+  activeStep={2} 
+  subtitles={["Email", "All", ""]}
+ />
           <MessageHeaderFlow Howsend={'Email'} Whomsend={'All'} />
 
-          <div className="flex justify-between items-center mt-[58px]">
+          <div className="flex justify-between items-center mt-[58px] p-4">
             <Link to="/admin/mess_email">
               <div className="flex items-center gap-2 cursor-pointer">
                 <img src={arrow} alt="Back" />
@@ -44,18 +50,18 @@ const MessEmailSelDraf = () => {
               </div>
             </Link>
             <button
-              className="border border-tertiary text-tertiary text-lg px-6 py-2 rounded-md font-medium"
+              className="border border-tertiary text-tertiary text-lg px-6 py-2 rounded-md font-medium "
               onClick={() => setShowsdelete(true)}
             >
               Delete Draft Messages
             </button>
           </div>
 
-          <div className="flex justify-between items-center">
+          
             <EntitySearch />
-          </div>
+          
 
-          <div className="relative w-full overflow-auto mt-4">
+          <div className="w-full overflow-scroll mt-4">
             <table className="w-full text-sm text-left text-black border-separate border-spacing-0">
               <thead>
                 <tr className="bg-gray text-lg font-Montserrat font-medium">
@@ -63,11 +69,12 @@ const MessEmailSelDraf = () => {
                     <input type="checkbox" />
                   </th>
                   <th className="p-4">No.</th>
-                  <th className="p-4 flex items-center gap-1">
+                  <th className="p-4 flex items-center gap-1 ">
                     Draft Name
                     <img src={udarrow} alt="Sort" className="w-3 h-3" />
                   </th>
-                  <th className="p-4">Message</th>
+                  <th className="p-4">Message 
+                     </th>
                   <th className="p-4 w-10"></th>
                 </tr>
               </thead>

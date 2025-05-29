@@ -1,19 +1,21 @@
-import React from 'react'
+import React ,{useState} from 'react'
 import MesasageHeaderFlow from '../../components/admin/messages/MessageHeaderFlow'
 import MessageCard from '../../components/admin/messages/MessageCard'
-import department from '../../assets/images/department.png'
-import broadcast from '../../assets/images/broadcast.png'
-import message from '../../assets/images/direct_msg.png'
-import all from '../../assets/images/all_sms.png'
+import department from '../../assets/icons/department.svg'
+import broadcast from '../../assets/icons/broadcast.svg'
+import message from '../../assets/icons/direct_msg.svg'
+import all from '../../assets/icons/all_sms.svg'
 import { Link } from 'react-router-dom'
+import MobileHeaderFlow from '../../components/admin/messages/MobileHeaderFlow'
 
 // {/*----------- Message2 page: UI for selecting message recipients (Department, Broadcast, Direct, All) -------------*/}
 const Message2 = () => {
+  const [selected, setSelected] = useState("All")
   return (
     <>
       {/*----------- Page container with background and font styling -------------*/}
        <div className='w-full bg-gray py-9 font-[Montserrat]'>
-       <div className="bg-white shadow-md  p-4.5  relative rounded-[16px] border border-white">
+       <div className="bg-white shadow-md  py-4.5 pl-4.5 relative rounded-[16px] border border-white">
           {/*----------- Stepper header for message flow -------------*/}
           <MesasageHeaderFlow
             Howsend="Email"
@@ -28,11 +30,11 @@ const Message2 = () => {
           />
 
           {/*----------- Recipient selection prompt -------------*/}
-        <div className='flex justify-center mt-9 text-xl font-normal'>
+        <div className='flex justify-center mt-9 text-[clamp()] font-normal'>
         <p>Please Select Platform</p>
       </div>
           {/*----------- Recipient cards (Department, Broadcast, Direct, All) -------------*/}
-          <div className='flex  justify-center gap-[55px] mt-12'>
+          <div className='mobile:grid mobile:grid-cols-2 1333:flex  1333:items-center 1333:justify-between 1333:gap-[64px] mt-12'>
             <MessageCard imgs={department} title={"Department"} />
             <MessageCard imgs={broadcast} title={"Broadcast List"} />
             <MessageCard imgs={message} title={"Direct Message"} />

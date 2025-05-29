@@ -44,15 +44,15 @@ const SmsSent = () => {
             {/*-----------White content container with shadow and rounded corners-------------*/}
             <div className="bg-white shadow-md py-[1%]   relative rounded-[16px] border border-white">
                 {/*-----------Dropdown and Export Excel button row-------------*/}
-                <div className="500:flex  mobile:items-end justify-between mb-11  w-full p-4">
+                <div className="flex 500:flex-row mobile:flex-col 500:justify-between mb-11  w-full p-4">
                     
                     <div className='laptop:w-[50%] 500:w-[40%] mobile:mb-6 500:mb-0'>
                         <Dropdown label="Whom to Send "/>
                     </div>
 
-                        <div>
+                    <div className='flex 500:justify-between mobile:justify-end'>
                     <button onClick={() => setShowPopup(true)}
-                        className="flex items-center gap-2 border border-blue text-blue px-4 py-2 rounded-md font-medium cursor-pointer text-lg">
+                        className="flex  items-center gap-2 border border-blue text-blue px-4 py-2 rounded-md font-medium cursor-pointer text-lg">
                         <img src={exportIcon} alt="export" className="w-4 h-4" />
                         Export Excel
                     </button>

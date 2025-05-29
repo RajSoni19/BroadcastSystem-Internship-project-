@@ -11,11 +11,11 @@ import ThreeDot from "../../../assets/icons/threedots.svg";
 import Filter from "../../../components/common/FilterStatusAndSubmitted";
 import Pagination from "../../../components/common/Pagination";
 import { TicketHistoryUserData } from "../../../data/TicketHistoryData";
+import Infoicon from "../../../assets/icons/Infoicon2.svg";
 
 {
   /*-----------------------Table Data-----------------------*/
 }
-
 
 const TicketHistoryUser = () => {
   {
@@ -123,20 +123,33 @@ const TicketHistoryUser = () => {
                     key={index}
                     className="even:bg-tabrow hover:bg-gray text-[clamp(16px,2.5vw,18px)]text-black"
                   >
-                    <td className={`p-4 text-tertiary underline sticky left-0 z-10 ${
-                    index % 2 === 0 ? "bg-white" : "bg-tabrow"
-                  }`}>{item.ticketId}</td>
+                    <td
+                      className={`p-4 text-tertiary underline sticky left-0 z-10 ${
+                        index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                      }`}
+                    >
+                      {index === 1 && (
+                        <img
+                          src={Infoicon} 
+                          alt="Info"
+                          className="inline-block w-4 h-4 mr-2 flex"
+                        />
+                      )}
+                      {item.ticketId}
+                    </td>
+
                     <td className="p-4">{item.problemType}</td>
                     <td className="p-4">
                       <span
-                        className={`font-medium ${item.priority === "High"
+                        className={`font-medium ${
+                          item.priority === "High"
                             ? "text-reddot"
                             : item.priority === "Medium"
-                              ? "text-orangedot"
-                              : item.priority === "Low"
-                                ? "text-greendot"
-                                : "text-graydot"
-                          }`}
+                            ? "text-orangedot"
+                            : item.priority === "Low"
+                            ? "text-greendot"
+                            : "text-graydot"
+                        }`}
                       >
                         {item.priority}
                       </span>

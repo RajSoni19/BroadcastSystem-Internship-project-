@@ -34,13 +34,13 @@ const Login = () => {
   };
 
   return (
-    <div className="flex font-Montserrat w-full items-center justify-center px-4">
-      <div className="w-full p-8 rounded-md">
+    <div className="flex font-Montserrat w-full items-center justify-center tablet:px-4 mobile:px-0">
+      <div className="w-full mobile:p-0 tablet:p-8 rounded-md">
 
         {/* ---------------------------------------------------------------- Heading ---------------------------------------------------------------- */}
 
-        <h2 className="text-40 font-semibold text-center text-white mb-2">Sign In</h2>
-        <p className="text-base text-center text-white mb-6">
+        <h2 className="text-[clamp(18px,3.3vw,40px)] font-semibold text-center text-white mb-2">Sign In</h2>
+        <p className="text-[calc(14px,2.1vw,16px)] text-center text-white mb-6">
           Welcome to the Message Broadcast System, Please login to your account
         </p>
 
@@ -69,7 +69,7 @@ const Login = () => {
 
               {/* ---------------------------------------------------------------- Remember Me checkbox and Forgot links ---------------------------------------------------------------- */}
 
-              <div className="flex justify-between items-center text-white text-base">
+              <div className="flex justify-between items-center text-white text-base mobile:flex-col 1188:flex-row">
                 <label className="flex items-center font-medium">
                   <Field type="checkbox" name="remember_me" className="mr-2 w-5 h-5" />
                   Remember Me

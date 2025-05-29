@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import VectorIcon from "../../../assets/icons/threedots.svg";
 import SortIcon from "../../../assets/icons/SortIcon.svg";
 
-// ---------------------------------------------------Table headers----------------------------------------------
 const tableHeaders = [
   { label: "", isCheckbox: true },
   { label: "Template Name", sortable: true },
@@ -11,7 +10,6 @@ const tableHeaders = [
   { label: "", isIcon: true },
 ];
 
-// -------------------------------------------------Sample data-----------------------------------------------
 const tableData = [
   { name: "Wellness Promotion", text: "Hello, draft message draft", type: "Text" },
   { name: "Param Institute", text: "Hello, draft message draft", type: "Text" },
@@ -40,12 +38,14 @@ const TempTable = () => {
                 key={index}
                 className={`
                   px-2 py-2 text-lg whitespace-nowrap bg-[#F5F5F5]
-                  ${index === 0 ? "sticky left-0 z-20" : ""}
-                  ${index === 1 ? "sticky left-[30px] z-20" : ""}
+                  ${index === 0 ? "sticky left-0 z-20 w-[50px]" : ""}
+                  ${index === 1 ? "sticky left-[50px] z-20" : ""}
                 `}
               >
                 {header.isCheckbox ? (
-                  <input type="checkbox" className="mx-auto w-5 h-5" />
+                  <div className="flex justify-center items-center">
+                    <input type="checkbox" className="w-5 h-5" />
+                  </div>
                 ) : header.sortable ? (
                   <div className="flex items-center gap-2">
                     {header.label}
@@ -63,10 +63,12 @@ const TempTable = () => {
             const rowBg = index % 2 === 0 ? "bg-white" : "bg-[#F3FAFF]";
             return (
               <tr key={index} className={`text-lg relative ${rowBg}`}>
-                <td className={`px-2 py-2 sticky left-0 z-10 text-center ${rowBg}`}>
-                  <input type="checkbox" className="w-5 h-5" />
+                <td className={`px-2 py-2 sticky left-0 z-10 w-[50px] ${rowBg}`}>
+                  <div className="flex justify-center items-center">
+                    <input type="checkbox" className="w-5 h-5" />
+                  </div>
                 </td>
-                <td className={`px-2 py-2 sticky left-[30px] z-10 ${rowBg}`}>
+                <td className={`px-2 py-2 sticky left-[50px] z-10 ${rowBg}`}>
                   {row.name}
                 </td>
                 <td className={`px-4 py-2 ${rowBg}`}>
@@ -83,7 +85,6 @@ const TempTable = () => {
                   <button onClick={() => toggleDropdown(index)}>
                     <img src={VectorIcon} alt="Menu icon" className="" />
                   </button>
-                  {/* -------------------------------------------------drop down-------------------------- */}
                   {openDropdown === index && (
                     <div className="absolute right-0 mt-2 rounded-lg bg-[#ECF7FE] w-[187px] shadow-lg z-10">
                       <div className="py-2 divide-y text-sm divide-gray-200">
@@ -107,4 +108,3 @@ const TempTable = () => {
 };
 
 export default TempTable;
-

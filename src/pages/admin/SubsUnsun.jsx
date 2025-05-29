@@ -45,9 +45,27 @@ const SubsUnsun = () => {
 
                     {/*----------------------------------------------------------------- Top section with dropdowns and export button -----------------------------------------*/}
 
-                    <div className="relative w-full mb-6">
+                    <div className="flex 500:flex-row mobile:flex-col 500:justify-between mb-11  w-full p-4">
+                    
+                    <div className='laptop:w-[50%] 500:w-[40%] mobile:mb-6 500:mb-0'>
+                        <Dropdown label="Whom to Send "/>
+                        
+                    </div>
 
-                        {/* Export Button - absolute to top right */}
+                    <div className='flex 500:justify-between mobile:justify-end'>
+                    <button onClick={() => setShowPopup(true)}
+                        className="flex  items-center gap-2 border border-blue text-blue px-4 py-2 rounded-md font-medium cursor-pointer text-lg">
+                        <img src={exp} alt="export" className="w-4 h-4" />
+                        Export Excel
+                    </button>
+                    </div>
+                    
+
+                </div>
+
+                    {/* <div className="relative w-full mb-6">
+
+                        
                         <div className="absolute right-0 top-0 z-10 p-6">
                             <button
                                 onClick={() => setShowPopup(true)}
@@ -58,7 +76,7 @@ const SubsUnsun = () => {
                             </button>
                         </div>
 
-                        {/* Dropdowns - allow full width minus space for button */}
+                        
                         <div className="flex flex-col gap-4 mobile:w-full  426:w-[30%] p-6">
                             <Dropdown
                                 label="Broadcast List"
@@ -68,9 +86,7 @@ const SubsUnsun = () => {
                             />
                         </div>
 
-                    </div>
-
-
+                    </div> */}
 
                     {/*----------------------------------------------------------------- Entity search component -----------------------------------------*/}
                     <div className='mt-[174px]'>

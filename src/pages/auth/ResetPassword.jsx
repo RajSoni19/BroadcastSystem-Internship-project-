@@ -24,8 +24,8 @@ const ResetPassword = () => {
   {/* ----------------------------------------Reset Password ---------------------------------------*/}
 
   return (
-    <div className="flex font-Montserrat w-full items-center justify-center px-4">
-      <div className="w-full p-8 rounded-md">
+    <div className="flex font-Montserrat w-full items-center justify-center tablet:px-4 mobile:px-0">
+      <div className="w-full mobile:p-0 tablet:p-8 rounded-md">
         <h2 className="text-[clamp(18px,3.8vw,40px)] font-semibold text-center text-white mb-2">
           Reset Password
         </h2>
@@ -48,7 +48,7 @@ const ResetPassword = () => {
                   name="newPassword"
                   type={showNewPassword ? "text" : "password"}
                   placeholder="New Password"
-                  className="w-full px-4 py-3 bg-white rounded-md focus:border-0 focus:outline-0 focus:ring-0"
+                  className="w-full px-4 py-3 bg-white rounded-md focus:border-0 focus:outline-0 focus:ring-0 text-[clamp(14px,2.1vw,16px)]"
                 />
                 <ErrorMessage
                   name="newPassword"
@@ -72,7 +72,7 @@ const ResetPassword = () => {
                   name="confirmPassword"
                   type={showConfirmPassword ? "text" : "password"}
                   placeholder="Confirm Password"
-                  className="w-full px-4 py-3 bg-white rounded-md focus:border-0 focus:outline-0 focus:ring-0"
+                  className="w-full px-4 py-3 bg-white rounded-md focus:border-0 focus:outline-0 focus:ring-0 text-[clamp(14px,2.1vw,16px)]"
                 />
                 <ErrorMessage
                   name="confirmPassword"
@@ -95,7 +95,7 @@ const ResetPassword = () => {
 
               <button
                 type="submit"
-                className="w-full py-2 text-lg bg-white text-tertiary font-bold rounded-md hover:bg-tertiary hover:text-white transition duration-200"
+                className="w-full py-2 mt-4 text-lg bg-white text-tertiary font-bold rounded-md hover:bg-tertiary hover:text-white transition duration-200"
               >
                 Reset Password
               </button>
