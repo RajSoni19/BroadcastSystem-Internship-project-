@@ -35,7 +35,7 @@ const Message2 = () => {
           />
 
           {/*----------- Recipient selection prompt -------------*/}
-        <div className='flex justify-center mt-9 text-xl font-normal'>
+        <div className='flex justify-center mt-9 text-[clamp(16px,2.1vw,20px)] font-normal'>
         <p>Please Select Platform</p>
       </div>
           {/*----------- Recipient cards (Department, Broadcast, Direct, All) -------------*/}
