@@ -11,7 +11,7 @@ const AboutUs = () => {
   return (
     <>
       <div className="w-full flex flex-col items-center justify-center text-justify mb-[60px]">
-        <div className="laptop:w-[calc(100%-200px)] tablet:w-[calc(100%-72px)] 320:w-[calc(100%-32px)] flex flex-col justify-center gap-[40px] text-[#767676]">
+        <div className="laptop:w-[calc(100%-250px)] tablet:w-[calc(100%-72px)] 320:w-[calc(100%-32px)] flex flex-col justify-center gap-[40px] text-[#767676]">
           <div className="flex flex-col gap-[2px]">
             <div className="rounded-full laptop:w-[100px] laptop:border-[5px] tablet:w-[75px] tablet:border-[4px] 320:w-[50px] 320:border-[3px] text-tertiary">
               <hr />
