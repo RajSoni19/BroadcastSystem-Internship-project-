@@ -30,9 +30,9 @@ const SubData = [
 
 const Activity = () => {
     return (
-        <div className="pt-10 grid laptop:grid-cols-2 768:grid-cols-1 gap-6 rounded-lg font-Montserrat">
+        <div className="pt-10 grid 1250:grid-cols-3  768:grid-cols-1 gap-6  rounded-lg font-Montserrat">
             {/* --------------------------------------------------------- Activity Chart ------------------------------------------------- */}
-            <div className="bg-white flex-1 h-full rounded-lg pl-4 pb-6 pr-4 ">
+            <div className="bg-white 1250:col-span-2  h-full rounded-lg pl-4 pb-6 pr-4 ">
 
                 <h2 className="text-xl font-medium p-4 pb-16" >Activities</h2>
 
@@ -51,7 +51,7 @@ const Activity = () => {
 
                         <XAxis dataKey="month" />
                         <YAxis />
-                        <Tooltip />
+                        <Tooltip /> 
 
                         <Area
                             type="monotone"
@@ -81,7 +81,7 @@ const Activity = () => {
             </div>
 
             {/* ----------------------------------------------- Pie Chart Cards ------------------------------------- */}
-            <div className="grid laptop:grid-cols-1 768:grid-cols-2 mobile:grid-cols-1 gap-6">
+            <div className="grid 1250:grid-cols-1 768:grid-cols-2 mobile:grid-cols-1  gap-6">
                 {/* ---------------------------------------------SMS Sent/Received--------------------------------------*/}
                 <div className="w-full bg-white rounded-lg p-4">
                     <h2 className="text-xl font-medium p-4 pb-16" >SMS Sent/Received</h2>
@@ -117,8 +117,7 @@ const Activity = () => {
                                 outerRadius={100}
                                 paddingAngle={0}
                                 dataKey="value"
-                                stroke=""
-                            >
+                                stroke="" >
                                 <Cell key="Sent" fill="url(#gradSent)" />
                                 <Cell key="Received" fill="url(#gradReceived)" />
                                 <Cell key="Failed" fill="url(#gradFailed)" />
@@ -133,7 +132,6 @@ const Activity = () => {
                             { label: "Received", color: "#007B72" },
                             { label: "Failed", color: "#9F2D28" },
                             { label: "Scheduled", color: "#FF7700" },
-
                         ]} />
 
                 </div>
@@ -163,16 +161,14 @@ const Activity = () => {
                                 outerRadius={100}
                                 paddingAngle={0}
                                 dataKey="value"
-                                stroke=""
-                            >
+                                stroke="" >
                                 <Cell key="Subscribed" fill="url(#Subed)" />
                                 <Cell key="Unsubscribed" fill="url(#unsubed)" />
                             </Pie>
                             <Tooltip />
                         </PieChart>
                     </ResponsiveContainer>
-                    <ActivityCard
-                        legends={[
+                    <ActivityCard legends={[
                             { label: "Subscribe", color: "#FF7700" },
                             { label: "Unsubscribe", color: "#3221A1" },
                         ]} />

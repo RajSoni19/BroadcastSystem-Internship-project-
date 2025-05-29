@@ -35,7 +35,7 @@ const DeletePopup = ({ onCancel, onDelete }) => {
               onChange={() => setIsChecked(!isChecked)}
               className="pr-2 pt-1 border border-blue"
             />
-            <label className="text-[clamp(16px,2vw,20px)] pl-1">
+            <label className="text-[clamp(16px,2vw,18px)] pl-1">
              Are you sure you want to delete selected broadcast lists?
             </label>
           </div>
@@ -48,21 +48,21 @@ const DeletePopup = ({ onCancel, onDelete }) => {
                 onChange={(e) => setConfirmationText(e.target.value)}
                 className=" flex align-center border border-bordercolor w-full p-2 rounded outline-none"
               />
-              <p className="text-xs text-red-600 mt-1">
-                Note: Enter the keyword <strong>"DELETE"</strong> to delete the broadcast list
+              <p className="text-xs text-red mt-1">
+                Note: Enter the keyword <span className='font-ml'>"DELETE"</span> to delete the broadcast list
               </p>
             </div>
           )}
           <div className="flex justify-center gap-4 w-full">
             <button onClick={handleDelete}
               disabled={!isChecked || confirmationText !== 'DELETE'}
-              className={`px-4 py-2 rounded-lg text-white cursor-pointer
+              className={`px-4 py-2 rounded-lg text-white cursor-pointer text-lg font-bold
                 ${isChecked && confirmationText === 'DELETE' ? 'bg-blue hover:bg-blue-500' : 'bg-gray-400 cursor-not'}`}>
               Delete
             </button>
             <button
               onClick={onCancel}
-              className="px-4 py-2 border border-blue text-blue rounded-lg hover:bg-blue-50"
+              className="px-4 py-2 border text-lg font-medium border-blue text-blue rounded-lg hover:bg-blue-50"
             >
               Cancel
             </button>

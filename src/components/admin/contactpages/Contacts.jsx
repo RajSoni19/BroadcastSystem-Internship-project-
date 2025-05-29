@@ -60,7 +60,7 @@ const Contacts = () => {
         />
       )}
       <div className='w-full  font-Montserrat relative z-0'>
-      <p className='pt-10 pb-6 text-2xl'>Manage Contacts</p>
+      <p className='pt-10 pb-6 text-[clamp(18px,2.61vw,24px)] font-medium'>Manage Contacts</p>
       <div className='bg-white rounded-lg'>
         <div className='py-[34px] pl-6 flex 428:flex-row mobile:flex-col justify-end pr-6 gap-4'>
           {showDelete && (
@@ -80,7 +80,7 @@ const Contacts = () => {
           <EntitySearch />
         </div>
         <BroadcastTable openEditPopup={openPopup} setShowDelete={setShowDelete} />
-        <div className=' pr-6'>
+        <div className='pb-24 pr-6'>
           <Pagination />
         </div>
       </div>

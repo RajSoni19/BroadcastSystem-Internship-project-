@@ -44,7 +44,7 @@ const Filter = () => {
   ];
 
   return (
-    <div className="font-Montserrat flex 768:flex-row mobile:flex-col mobile:justify-start pl-11 768:justify-end gap-5 pb-[55px] relative z-100">
+    <div className="font-Montserrat flex 768:flex-row mobile:flex-col mobile:justify-start pl-11 768:justify-end gap-5 pb-[55px] relative z-30">
       <div className="flex items-center gap-2">
         <label htmlFor="filter" className="text-gray-700 font-medium">
           Filter:

@@ -17,12 +17,12 @@ const ButtonsTest1 = () => {
     return (
         <>
             
-            <div className='font-Montserrat py-[33px] flex 1637:flex-row flex-col '>
-                <div className='768:w-[15%] 428:w-full pl-11'>
-                <p className='text-2xl '>Test-1 </p>
-            </div>
+            <div className='font-Montserrat py-[33px] flex 1782:flex-row laptop:flex-col 1782:items-center '>
+                <div className='768:w-[20%] 428:w-full pl-11'>
+                <p className='text-2xl  '>Test-1 </p>
+                </div>
                 <div className=" w-full flex pl-11 1637:justify-end 1333:justify-start 768:gap-5 428:gap-4 ">
-                    <div className=' gap-5 grid  1637:grid-cols-5 1457:grid-cols-5 1250:grid-cols-4 1042:grid-cols-3 laptop:grid-cols-3 878:grid-cols-4 768:grid-cols-3 475:grid-cols-2 300:grid-cols-1 text-[clamp(16px,1vw,18px)] '>
+                    <div className=' gap-5 grid  1637:grid-cols-5 1463:grid-cols-5 1255:grid-cols-4 1047:grid-cols-3 laptop:grid-cols-3 878:grid-cols-4 768:grid-cols-3 475:grid-cols-2 300:grid-cols-1 text-[clamp(16px,1vw,18px)] '>
                         <AddButton content="Add Contacts" to="/admin/AddContact" />
 
                         <button className="border border-blue  justify-center items-center  px-2 py-2  gap-5 text-blue  rounded-[5px] flex">
