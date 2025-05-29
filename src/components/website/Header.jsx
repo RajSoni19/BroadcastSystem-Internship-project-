@@ -46,7 +46,7 @@ const Header = () => {
               <span className="group-hover:text-blue-500 transition-colors duration-300">
                 About Us
               </span>
-              <span className="absolute left-0 -bottom-1 h-[2px] bg-blue-500 transition-all duration-300 group-hover:w-full"></span>
+              <span className="absolute left-0 -bottom-1 h-[2px] bg-blue transition-all duration-300 group-hover:w-full"></span>
             </Link>
           {/* -------------------------------------------------------------platfrom------------------------------------------------------------- */}
             <div className="relative group">
