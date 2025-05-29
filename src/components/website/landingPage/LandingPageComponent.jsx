@@ -7,7 +7,7 @@ const LandingPageComponent = () => {
   return (
     <div>
       <HeroSeection/>
-      <AboutUs/>
+      {/* <AboutUs/> */}
       <Technology/>
     </div>
   )

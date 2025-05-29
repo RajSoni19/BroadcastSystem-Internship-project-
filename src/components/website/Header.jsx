@@ -23,7 +23,7 @@ const Header = () => {
   return (
     <>
       {/* ----------------- main section -------------------- */}
-      <div className="relative flex w-full justify-center items-center py-[15px] shadow-[0px_20px_50px_0px_rgba(19,23,61,0.08)] sticky top-0 bg-white z-50">
+      <div className="relative flex w-full justify-center items-center py-[15px] shadow-[0px_20px_50px_0px_rgba(19,23,61,0.08)] sticky top-0 bg-white">
         <div className="1400:w-[calc(100%-240px)] 1200:w-[calc(100%-160px)] 1100:w-[calc(100%-125px)] 700:w-[calc(100%-64px)] 320:w-[calc(100%-32px)] flex justify-between items-center">
           {/* ----------------- logo section -------------------- */}
           <div className="flex items-center gap-[20px]">
