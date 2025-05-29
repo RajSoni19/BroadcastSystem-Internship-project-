@@ -34,13 +34,13 @@ const Login = () => {
   };
 
   return (
-    <div className="flex font-Montserrat w-full items-center justify-center tablet:px-4 mobile:px-0">
+    <div className="flex font-Montserrat mobile:w-screen tablet:w-screen laptop:w-full items-center justify-center tablet:px-8 mobile:px-8 ">
       <div className="w-full mobile:p-0 tablet:p-8 rounded-md">
 
         {/* ---------------------------------------------------------------- Heading ---------------------------------------------------------------- */}
 
-        <h2 className="text-[clamp(18px,3.3vw,40px)] font-semibold text-center text-white mb-2">Sign In</h2>
-        <p className="text-[calc(14px,2.1vw,16px)] text-center text-white mb-6">
+        <h2 className="mobile:text-[18px] tablet:text-[24px] laptop:text-[40px] font-semibold text-center text-white mb-2">Sign In</h2>
+        <p className="mobile:text-[14px] tablet:text-[16px] text-center text-white mb-6">
           Welcome to the Message Broadcast System, Please login to your account
         </p>
 
@@ -69,11 +69,13 @@ const Login = () => {
 
               {/* ---------------------------------------------------------------- Remember Me checkbox and Forgot links ---------------------------------------------------------------- */}
 
-              <div className="flex justify-between items-center text-white text-base mobile:flex-col 1188:flex-row">
-                <label className="flex items-center font-medium">
-                  <Field type="checkbox" name="remember_me" className="mr-2 w-5 h-5" />
+              <div className="flex justify-between items-center text-white text-base mobile:flex-row 1188:flex-row">
+                <div className=''>
+                  <label className="flex items-center font-medium gap-2">
+                  <Field type="checkbox" name="remember_me" className=" w-5 h-5" />
                   Remember Me
                 </label>
+                </div>
                 <div className="space-x-2 font-semibold">
                   <a href="#" className="hover:underline">Forgot Employee ID?</a>
                   <span>|</span>
@@ -83,16 +85,18 @@ const Login = () => {
 
               {/* ---------------------------------------------------------------- Submit button ---------------------------------------------------------------- */}
 
-              <button type="submit" className="w-full py-2 text-lg bg-white text-tertiary font-bold rounded-md hover:bg-tertiary hover:text-white transition duration-200">
+              <div className='pt-3'>
+                <button type="submit" className="w-full py-2 text-lg bg-white text-tertiary font-bold rounded-md hover:bg-tertiary hover:text-white transition duration-200">
                 Sign In
               </button>
+              </div>
             </Form>
           )}
         </Formik>
 
         {/* ---------------------------------------------------------------- Sign Up link ---------------------------------------------------------------- */}
 
-        <p className="text-center font-medium text-base text-white mt-8">
+        <p className="text-center font-medium text-[16px] text-white mt-8">
           Don’t have an account?{' '}
           <Link to={"/auth/signup"} className="font-semibold hover:underline">
             Sign Up

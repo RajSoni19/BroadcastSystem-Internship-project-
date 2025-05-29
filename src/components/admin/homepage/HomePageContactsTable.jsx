@@ -15,7 +15,7 @@ const HomePageContactsTable = () => {
           <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray text-black font-medium font-Montserrat">
             <tr>
               {/*----------------------Table Column Name----------------------*/}
-              <th className="px-4 py-2">
+              <th className="px-4 py-2 font-medium">
                 Broadcast List Name
                 <img
                   src={udarrow}

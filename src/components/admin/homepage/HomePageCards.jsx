@@ -7,7 +7,7 @@ export const HomePageCards = ({ imageSrc, title, description }) => {
     <>
       {/*-------------------------------------------------Main Container---------------------------------------*/}
       <ul className="gap-6 mb-6">
-        <li className="w-65  bg-white rounded-[10px] border-cardborder border-1">
+        <li className="w-70  bg-white rounded-[10px] border-cardborder border-1">
           <div className="w-full flex justify-center relative">
             {/*-------------------------------------------------Card image---------------------------------------*/}
             <img src={imageSrc} alt={title} />
@@ -20,7 +20,7 @@ export const HomePageCards = ({ imageSrc, title, description }) => {
             {/*------------------------------------------------Card title---------------------------------------*/}
             <p className="text-[clamp(16px,2.5vw,18px)] font-medium">{title}</p>
             {/*------------------------------------------------Description---------------------------------------*/}
-            <p className="text-sm text-graydot">{description}</p>
+            <p className="text-sm font-normal text-graydot">{description}</p>
           </div>
         </li>
       </ul>
