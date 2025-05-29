@@ -12,6 +12,7 @@ import Pagination from '../../components/common/Pagination';
 import Header from '../../components/admin/Header';
 import Dropdown from '../../components/admin/Dropdown'
 import GrantPermissionPopup from '../../components/admin/models/GrantPermissionPopup';
+import exportIcon from '../../assets/icons/Export.svg';
 
 
 //----------------------------------------------------------------- Table data for rendering rows -----------------------------------------
@@ -52,27 +53,28 @@ const UserGrantPermission = () => {
         <div className="bg-white rounded-xl shadow-md w-full h-[calc(100vh-140px)] overflow-auto ">
 
           {/*----------------------------------------------------------------- Permission dropdown -----------------------------------------*/}
-          <div className='p-5 flex justify-items-end-safe  mobile:flex-wrap mobile:justify-end mobile:justify-items-end-safe mobile:space-y-5 tablet:flex-row desktop:flex-row'>
-            <Dropdown label='Permission' dropdownwidth='lgscreen:w-[calc(100%-850px)]  tablet:w-[calc(100%-360px)]  mobile:w-full ' />
-
-            {isAnySelected && (
-              <button
-                onClick={() => setShowPopup(true)}
-                className="flex justify-end  bg-white text-lg text-blue border border-blue px-4 py-2 rounded-md gap-1 cursor-pointer font-medium"
-              >
-                <img src={key} alt='key' />
-                Grant Permission
-              </button>
-            )}
 
 
+          <div className="flex 500:flex-row mobile:flex-col 500:justify-between mb-11  w-full p-4">
+                    
+                    <div className='laptop:w-[50%] 500:w-[40%] mobile:mb-6 500:mb-0'>
+                        <Dropdown label="Permission"/>
+                    </div>
 
-          </div>
+                    <div className='flex 500:justify-between mobile:justify-end'>
+                      {isAnySelected&&(
+                    <button onClick={() => setShowPopup(true)}
+                        className="flex  items-center gap-2 border border-blue text-blue px-4 py-2 rounded-md font-medium cursor-pointer text-lg">
+                        <img src={key} alt="export" className="w-4 h-4" />
+                        Grant Permission
+                    </button>
+                      )}
+                    </div>
 
+                </div>
           {/*----------------------------------------------------------------- Entity search component -----------------------------------------*/}
-          <div className='mt-6 px-5'>
+          
             <EntitySearch />
-          </div>
 
           {/*----------------------------------------------------------------- Table section -----------------------------------------*/}
           <div className="pt-4 w-full overflow-scroll">
