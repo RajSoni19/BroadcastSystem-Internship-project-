@@ -246,18 +246,7 @@ const ManageAdmin = () => {
                 </div>
 
                 {/*-----------Footer with pagination and entry count-------------*/}
-                <div className="flex justify-between items-center mt-6 text-base font-normal text-dgrey p-4 px-8">
-                    <div>Showing 1 to 5 of 5 entries</div>
-                    <div className="flex items-center gap-6">
-                        <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-                        <button className="w-6 h-6 rounded bg-primary text-white text-base">1</button>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-base">2</button>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-base">3</button>
-                        <span>...</span>
-                        <button className="w-6 h-6 rounded hover:bg-gray text-base">5</button>
-                        <img src={smallarr} className="w-4 h-4 cursor-pointer" />
-                    </div>
-                </div>
+                
             </div>
         </div>
     );

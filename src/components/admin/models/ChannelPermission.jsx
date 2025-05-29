@@ -54,7 +54,7 @@ const ChannelPermission = ({ onClose }) => {
         </div>
 
         {/*---------------------------------------------------------------------Action Buttons---------------------------------------------*/}
-        <div className="mt-auto mobile:justify-center flex tablet:justify-end gap-4">
+        <div className="mt-auto mobile:justify-center mobile:flex tablet:justify-end gap-4">
           <button className="px-[32px] py-[10px] bg-blue text-white hover:bg-primary-dark rounded text-lg font-bold">
             Done
           </button>

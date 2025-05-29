@@ -36,7 +36,7 @@ const Test1Table = () => {
         <div className="font-Montserrat text-lg py-[32px] overflow-y-auto">
             <div className="overflow-x-auto  rounded-lg">
                 <table className="w-full text-sm text-left relative">
-                    <thead className="bg-gray text-gray-700 sticky top-0 z-20">
+                    <thead className="bg-gray text-gray-700 sticky top-0 z-10">
                         <tr>
                             {tableHeaders.map((header, index) => (
                                 <th

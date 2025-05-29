@@ -22,7 +22,7 @@ const ExportExcelPopupSubsUnsu = ({ onClose }) => {
         {/*---------------------------------------------------------------------Checkboxes for export options---------------------------------------------*/}
         <div>
           <div className='flex items-center gap-2'>
-            <input type='checkbox' className='w-[24px] h-[24px]' ></input>
+            <input type='checkbox' className='mobile:w-[20px] mobile:h-[20px] tablet:w-[24px] tablet:h-[24px]' ></input>
             <p className='text-[clamp(14px,2.1vw,20px)] font-ml text-blue'>All Data</p>
           </div>
           <div className=' text-lg font-normal mt-[24px]'>

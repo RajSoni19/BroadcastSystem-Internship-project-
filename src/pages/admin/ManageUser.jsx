@@ -208,7 +208,7 @@ const ManageUser = () => {
                     key={index}
                     className="bg-white text-lg even:bg-tabrow font-normal"
                   >
-                    {/* Checkbox column */}
+                    {/*-------------------------------------------------------- Checkbox column-------------------------------------------------- */}
                     <td className={`p-4 gap-[20px] flex sticky left-0 z-10 ${index % 2 === 0 ? "bg-white" : "bg-tabrow"
                       }`}>
                       <input type="checkbox" className='w-5 h-5'
