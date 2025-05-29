@@ -36,7 +36,7 @@ const RequestPermision = () => {
               value="broadcast"
               checked={permissionType === "broadcast"}
               onChange={() => setPermissionType("broadcast")}
-              className="text-tertiary focus:ring-1 focus:ring-blue-500 w-6 h-6"
+              className="text-tertiary  w-6 h-6"
             />
             <span>Broadcast List Permission</span>
           </label>
@@ -47,7 +47,7 @@ const RequestPermision = () => {
               value="channel"
               checked={permissionType === "channel"}
               onChange={() => setPermissionType("channel")}
-              className="text-blue-600 focus:ring-1 focus:ring-blue-500 w-6 h-6"
+              className="text-blue-600  w-6 h-6"
             />
             <span>Channel Permission</span>
           </label>

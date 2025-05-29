@@ -9,7 +9,7 @@ import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/table_three_dot.svg';
 import Pagination from '../../components/common/Pagination';
-import Header from '../../components/admin/Header';
+import Header from '../../components/admin/header';
 import Dropdown from '../../components/admin/Dropdown'
 import GrantPermissionPopup from '../../components/admin/models/GrantPermissionPopup';
 import exportIcon from '../../assets/icons/Export.svg';
