@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import VectorIcon from '../../assets/icons/threedots.svg';
 import { Link } from "react-router-dom";
 import SortIcon from '../../assets/icons/SortIcon.svg';
+import ContactDelete from './popupbuttons/ContactDelete'; 
 
 // --------------------------------------------HEADERS----------------------------------------------------------
 const tableHeaders = [
@@ -27,9 +28,28 @@ const tableData = [
 
 const Test1Table = () => {
     const [openDropdown, setOpenDropdown] = useState(null);
+    const [showDeletePopup, setShowDeletePopup] = useState(false);
+    const [contactToDelete, setContactToDelete] = useState(null);
 
     const toggleDropdown = (index) => {
         setOpenDropdown(openDropdown === index ? null : index);
+    };
+
+    const handleDeleteClick = (index) => {
+        setContactToDelete(index);
+        setShowDeletePopup(true);
+        setOpenDropdown(null); // Close the dropdown
+    };
+
+    const handleDeleteConfirm = () => {
+       
+        setShowDeletePopup(false);
+        setContactToDelete(null);
+    };
+
+    const handleDeleteCancel = () => {
+        setShowDeletePopup(false);
+        setContactToDelete(null);
     };
 
     return (
@@ -104,7 +124,10 @@ const Test1Table = () => {
                                                 >
                                                     Edit Contact
                                                 </Link>
-                                                <button className="px-4 py-2 w-full flex justify-start text-[#D02F44] hover:bg-[#CCECFE] cursor-pointer">
+                                                <button 
+                                                    onClick={() => handleDeleteClick(index)}
+                                                    className="px-4 py-2 w-full flex justify-start text-[#D02F44] hover:bg-[#CCECFE] cursor-pointer"
+                                                >
                                                     Delete Contact
                                                 </button>
                                             </div>
@@ -116,8 +139,16 @@ const Test1Table = () => {
                     </tbody>
                 </table>
             </div>
+
+            {/* Delete Confirmation Popup */}
+            {showDeletePopup && (
+                <ContactDelete
+                    onClose={handleDeleteCancel}
+                    onConfirm={handleDeleteConfirm}
+                />
+            )}
         </div>
     );
 };
-export default Test1Table;
 
+export default Test1Table;

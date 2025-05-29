@@ -49,7 +49,7 @@ const Filter = () => {
         <label htmlFor="filter" className="text-gray-700 font-medium">
           Filter:
         </label>
-        <div className="relative laptop:w-[485px] mobile:w-[464px]  ">
+        <div className="relative 1150:w-[485px] laptop:w-[350px] mobile:w-[464px]  ">
           <button
             onClick={toggleDropdown}
             className="border border-gray-300 rounded-md px-4 py-2 w-full text-left bg-white"
@@ -78,7 +78,7 @@ const Filter = () => {
       </div>
 
       <div className='flex justify-center '>
-        <button className="border border-blue px-[24px] py-[10px]  text-blue text-base rounded-[5px]">
+        <button className="border border-blue px-[24px] py-[10px] text-blue text-base rounded-[5px]">
           Apply Filter
         </button>
       </div>

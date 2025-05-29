@@ -20,7 +20,7 @@ const RequestPermision = () => {
 
   return (
     <div className=" w-full font-Montserrat ">
-      <div className="text-2xl font-medium mb-4">
+      <div className="text-2xl font-medium pt- mb-4">
         <TitleWithBackButton title="Request  Permission" path="homepage" />
       </div>
 
