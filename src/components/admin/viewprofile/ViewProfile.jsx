@@ -52,7 +52,8 @@ const ViewProfile = () => {
           >
             {() => (
               <Form className="mx-auto p-6 space-y-6 bg-white rounded shadow font-Montserrat">
-                <div className="grid 1585:grid-cols-3 laptop:grid-cols-2 768:grid-cols-2 300:grid-cols-1 gap-4">
+                {/*--------------------------------------------------------------------------- First Name, Last name, Mobile No.----------------------------------------------------------------------*/}
+                <div className="grid 300:grid-cols-1 768:grid-cols-2 1585:grid-cols-3 gap-4">
                   <div className=''>
                     <fieldset className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
                       <legend>First Name <span className='text-red'>*</span></legend>
@@ -80,7 +81,10 @@ const ViewProfile = () => {
                     </fieldset>
                     <ErrorMessage name="mobile" component="div" className="text-red text-sm" />
                   </div>
+                </div>
 
+                {/* --------------------------------------------------------------------------Organization name, Job Title------------------------------------------------------------------------------------*/}
+                <div className="grid 300:grid-cols-1 768:grid-cols-2 gap-4">
                   <div className=''>
                     <fieldset className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
                       <legend>Organization Name <span className='text-red'>*</span></legend>
@@ -96,7 +100,10 @@ const ViewProfile = () => {
                     </fieldset>
                     <ErrorMessage name="jobTitle" component="div" className="text-red text-sm" />
                   </div>
+                </div>
 
+                {/* ---------------------------------------------------------------------------------------User ID, Email--------------------------------------------------------------------------------------------------------- */}
+                <div className="grid 300:grid-cols-1 768:grid-cols-2 gap-4">
                   <div className=''>
                     <fieldset className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
                       <legend>User ID <span className='text-red'>*</span></legend>
@@ -118,28 +125,19 @@ const ViewProfile = () => {
                   <h3 className="text-[24px] text-black font-semibold mb-6">
                     Change Password
                   </h3>
-                  <div className="grid 1585:grid-cols-3 laptop:grid-cols-2 768:grid-cols-2 300:grid-cols-1 gap-4">
-                    <div className=''>
-                      <fieldset className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
-                        {/* <legend>Old Password</legend> */}
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
                         <Field name="oldPassword" type="password" placeholder="Old Password" className="w-full text-lg outline-none" />
-                      </fieldset>
                       <ErrorMessage name="oldPassword" component="div" className="text-red text-sm" />
                     </div>
 
-                    <div className=''>
-                      <fieldset className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
-                        {/* <legend>New Password</legend> */}
+                    <div className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
                         <Field name="newPassword" type="password" placeholder="New Password" className="w-full text-lg outline-none" />
-                      </fieldset>
                       <ErrorMessage name="newPassword" component="div" className="text-red text-sm" />
                     </div>
 
-                    <div className=''>
-                      <fieldset className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
-                        {/* <legend>Confirm Password</legend> */}
+                    <div className='border-[1.5px] border-[#C4C4C4] p-2 px-3 rounded-lg text-[13px]'>
                         <Field name="confirmPassword" type="password" placeholder="Confirm Password" className="w-full text-lg outline-none" />
-                      </fieldset>
                       <ErrorMessage name="confirmPassword" component="div" className="text-red text-sm" />
                     </div>
                   </div>
