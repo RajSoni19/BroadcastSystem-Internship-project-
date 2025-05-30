@@ -50,7 +50,7 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
     <div className="font-Montserrat  text-lg py-[32px]">
       <div className="overflow-x-auto">
         <table className="w-full text-sm text-left text-[clamp(16px,1.5vw,18px)]">
-          <thead className="bg-[#F5F5F5] text-gray-700">
+          <thead className="bg-gray text-gray-700">
             <tr>
               {tableHeaders.map((header, index) => (
                 <th
@@ -58,7 +58,7 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
                   className={`px-2 py-2 text-[clamp(16px,2vw,18px)] text-black font-medium ${header.isCheckbox ? "text-center" : ""}`}
                 >
                   {header.isCheckbox ? (
-                    <input type="checkbox" className="mx-auto w-5 h-5" />
+                    <input type="checkbox" className="mx-auto w-5 h-5 mt-1.5" />
                   ) : header.sortable ? (
                     <div className="flex items-center gap-2">
                       {header.label}
@@ -89,7 +89,7 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
                     {!isInfoRow && (
                       <input
                         type="checkbox"
-                        className="w-5 h-5 border-blue "
+                        className="w-5 h-5 border-blue mt-2"
                         checked={selectedLists.includes(row.name)}
                         onChange={() => handleCheckboxChange(row.name)}
                       />
@@ -98,7 +98,7 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
                   <td className="px-2 py-2 flex items-center gap-2">
                     {isInfoRow && (
                       <div className="relative group">
-                        <img src={infoIcon} alt="Info" className="h-4 w-4" />
+                        <img src={infoIcon} alt="Info" className="h-3 w-3" />
                         <div className="absolute z-10 hidden group-hover:block text-white text-xs bg-black rounded px-2 py-1 left-6 top-0 whitespace-nowrap">
                           {tooltipText}
                         </div>
@@ -107,9 +107,9 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
                     {row.name}
                   </td>
                   <td className="px-4 py-2 text-lg ">{row.text}</td>
-                  <td className="px-2 py-2 relative">
-                    <button onClick={() => toggleDropdown(index)}>
-                      <img src={ThreedotIcon} alt="Menu icon" />
+                  <td className="-pr-30 y-2 relative">
+                    <button className="w-7" onClick={() => toggleDropdown(index)}>
+                      <img src={ThreedotIcon} alt="Menu icon"  className=""/>
                     </button>
 
                     {openDropdown === index && (

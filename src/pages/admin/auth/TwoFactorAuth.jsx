@@ -57,9 +57,9 @@ const TwoFactorAuth = () => {
               onSubmit={handleSubmit}
             >
               {({ isSubmitting }) => (
-                <Form className="w-full space-y-6 font-Montserrat font-medium">
+                <Form className="w-full space-y-6  font-Montserrat font-medium">
                   {/*------------------------------Title----------------------------*/}
-                  <div className="flex flex-col  1250:text-start mobile:text-center space-y-6">
+                  <div className="flex flex-col  1250:text-start mobile:text-center space-y-4">
                     <p className="font-medium laptop:px-0 mobile:px-5 text-[clamp(20px,2.1vw,36px)] text-black">
                       Secure your account with two-factor authentication
                     </p>
@@ -70,7 +70,7 @@ const TwoFactorAuth = () => {
                   </div>
 
                   {/*------------------------------Input field----------------------------*/}
-                  <div className=" flex flex-col laptop:items-start w-full mobile:items-center mobile:px-4 laptop:px-0 tablet:px-20 z-200 ">
+                  <div className=" flex flex-col laptop:items-start w-full mobile:items-center mobile:px-4 laptop:px-0 tablet:px-20 z-200 pt- ">
                    
                     <fieldset className=' border-[1.5px] py-1 pb-2 laptop:w-[50%] mobile:w-full border-bordercolor bg-gray  px-3 rounded-lg text-[13px]'>
                       <legend className=''>Mobile No.<span className='text-red'>*</span></legend>

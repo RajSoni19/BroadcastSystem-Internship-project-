@@ -54,13 +54,14 @@ const TicketHistoryUser = () => {
     <>
       <div className="mobile:w-screen laptop:w-full mobile:py-8 laptop:py-10">
         {/*----------------------Ticket History Title----------------------*/}
-        <div className="text-2xl font-medium mb-4 mobile:px-4 laptop:px-5 tablet:px-8">
+        <div className="mb-6">
           <TitleWithBackButton title="Ticket History" />
         </div>
 
         {/*----------------------Main white page----------------------*/}
-        <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
-          <div className="flex flex-col px-4">
+        <div className="px-5">
+          <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto ">
+          <div className="flex flex-col ">
             {/*----------------------Container1----------------------*/}
             <Filter
               selected={selected}
@@ -75,43 +76,42 @@ const TicketHistoryUser = () => {
             />
 
             {/*----------------------Container2-----------------------*/}
-            <div className="px-2 py-6">
-              <EntitySearch />
-            </div>
+      
           </div>
+          <EntitySearch />
 
           {/*----------------------Continer3 (Table)----------------------*/}
           <div className="overflow-x-auto">
-            <table className=" text-sm text-left mt-4 w-full">
-              <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray text-black font-mediumfont-Montserrat">
+            <table className=" text-sm text-left  w-full">
+              <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray text-black font-medium font-Montserrat">
                 <tr>
                   {/*----------------------Table Column Name----------------------*/}
-                  <th className={`p-4 pr-2 sticky left-0 z-10 bg-gray`}>
+                  <th className={`p-4 pr-2 sticky left-0 z-10 bg-gray font-medium`}>
                     Ticket ID
-                    <img src={udarrow} className="inline w-3 h-3 ml-1" />
+                    <img src={udarrow} className="inline w-4 h-4 ml-1" />
                   </th>
-                  <th className="p-4">
+                  <th className="p-4 font-medium">
                     Problem Type
-                    <img src={udarrow} className="inline w-3 h-3 ml-1" />
+                    <img src={udarrow} className="inline w-4 h-4 ml-1" />
                   </th>
-                  <th className="p-4">
+                  <th className="p-4 font-medium">
                     Priority
-                    <img src={udarrow} className="inline w-3 h-3 ml-1" />
+                    <img src={udarrow} className="inline w-4 h-4 ml-1" />
                   </th>
-                  <th className="p-4">
+                  <th className="p-4 font-medium">
                     Subject
-                    <img src={udarrow} className="inline w-3 h-3 ml-1" />
+                    <img src={udarrow} className="inline w-4 h-4 ml-1" />
                   </th>
-                  <th className="p-4">
-                    Status <img src={udarrow} className="inline w-3 h-3 ml-1" />
+                  <th className="p-4 font-medium">
+                    Status <img src={udarrow} className="inline w-4 h-4 ml-1" />
                   </th>
-                  <th className="p-4">
+                  <th className="p-4 font-medium">
                     Submitted
-                    <img src={udarrow} className="inline w-3 h-3 ml-1" />
+                    <img src={udarrow} className="inline w-4 h-4 ml-1" />
                   </th>
-                  <th className="p-4">
+                  <th className="p-4 font-medium">
                     Last Update
-                    <img src={udarrow} className="inline w-3 h-3 ml-1" />
+                    <img src={udarrow} className="inline w-4 h-4 ml-1" />
                   </th>
                   <th className=""></th>
                 </tr>
@@ -195,6 +195,7 @@ const TicketHistoryUser = () => {
 
           {/*----------------------White page footer section----------------------*/}
           <Pagination />
+        </div>
         </div>
       </div>
     </>

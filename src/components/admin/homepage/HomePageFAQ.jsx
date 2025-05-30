@@ -24,11 +24,11 @@ const HomePageFAQ = () => {
     <>
       {/*-------------------------------------------Main Content---------------------------------------*/}
       <div className="w-full font-Montserrat">
-        <div className="flex flex-col px-6 py-2 items-start text-lg">
+        <div className="flex flex-col px-6  items-start text-lg">
           {faqData?.map((faq) => (
             <div
               key={faq.id}
-              className="flex flex-col w-full border-b border-bordercolor py-4 gap-4"
+              className="flex flex-col w-full border-b border-bordercolor pt-6 pb-6 "
             >
               <div
                 className="flex flex-row justify-between cursor-pointer"

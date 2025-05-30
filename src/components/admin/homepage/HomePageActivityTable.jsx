@@ -18,7 +18,7 @@ const HomePageActivityTable = () => {
                 Date
                 <img
                   src={udarrow}
-                  className="inline w-3 h-3 ml-2"
+                  className="inline w-4 h-4 ml-2"
                   alt="Sort by Date"
                 />
               </th>
@@ -27,7 +27,7 @@ const HomePageActivityTable = () => {
                 Message Type
                 <img
                   src={udarrow}
-                  className="inline w-3 h-3 ml-2"
+                  className="inline w-4 h-4 ml-2"
                   alt="Sort by Message Type"
                 />
               </th>
@@ -36,7 +36,7 @@ const HomePageActivityTable = () => {
                 Contact Category
                 <img
                   src={udarrow}
-                  className="inline w-3 h-3 ml-2"
+                  className="inline w-4 h-4 ml-2"
                   alt="Sort by Contact Category"
                 />
               </th>
@@ -45,7 +45,7 @@ const HomePageActivityTable = () => {
                 Name
                 <img
                   src={udarrow}
-                  className="inline w-3 h-3 ml-2"
+                  className="inline w-4 h-4 ml-2"
                   alt="Sort by Name"
                 />
               </th>

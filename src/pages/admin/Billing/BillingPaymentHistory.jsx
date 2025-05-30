@@ -10,14 +10,15 @@ import { BillingPaymentHistoryData } from "../../../data/BillingData";
 const BillingPaymentHistory = () => {
   return (
     <>
-      <div className="py-4 w-full">
+      <div className="py-10 w-full">
         {/*----------------------Payement History Title----------------------*/}
         <div className="text-2xl font-medium mb-4">
           <TitleWithBackButton title="Payment History" />
         </div>
 
         {/*----------------------Main white page----------------------*/}
-        <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg mobile:w-screen laptop:w-full overflow-hidden flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
+        <div className="mobile:px-0 laptop:px-5">
+          <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg mobile:w-screen laptop:w-full overflow-hidden flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto">
           <div className="flex flex-col p-6">
             {/*----------------------Container1----------------------*/}
             <div className="flex mobile:flex-col tablet:flex-col laptop:flex-row gap-4 w-full">
@@ -46,20 +47,21 @@ const BillingPaymentHistory = () => {
               </div>
 
               {/*----------------------Apply Button----------------------*/}
-              <button className="bg-blue text-white text-center font-bold  flex items-center rounded text-[clamp(16px,2vw,18px)] px-10 ">
+              <button className=" text-white text-center font-bold  flex items-center rounded text-[clamp(16px,2vw,18px)] px-10 mt-2 border bg-tertiary ">
                 Apply Filters
               </button>
             </div>
 
             {/*----------------------Container2-----------------------*/}
-            <div className="mt-2 p-[1%]">
-              <EntitySearch />
-            </div>
+            
+              
+            
           </div>
+          <EntitySearch />
 
           {/*----------------------Continer3 (Table)----------------------*/}
           <div>
-            <table className="w-full text-sm text-left mt-6">
+            <table className="w-full  text-left mt-6">
               <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray text-black font-medium font-Montserrat">
                 <tr>
                   {/*----------------------Table Column Name----------------------*/}
@@ -121,6 +123,7 @@ const BillingPaymentHistory = () => {
 
           {/*----------------------White page footer section----------------------*/}
           <Pagination />
+        </div>
         </div>
       </div>
     </>

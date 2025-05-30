@@ -8,7 +8,7 @@ const TwoFactorAuthPopUp = ({onClose}) => {
       <div className='w-full h-full relative bg-black/20 flex justify-center items-center'>
 
        {/*------------------------------Main Container----------------------------*/}
-        <div className='w-[32%] h-[220px] bg-white rounded-2xl p-6 flex flex-col justify-between'> 
+        <div className='laptop:w-[40%] desktop:w-[32%] laptop:h-[220px] mobile:w-[70%] mobile:h-[270px] tablet:w-[50%] bg-white rounded-2xl p-6 flex flex-col justify-between '> 
 
           <div className='flex items-start gap-4 mb-[-80%]'> 
              {/*------------------------------Info image----------------------------*/}
@@ -25,7 +25,7 @@ const TwoFactorAuthPopUp = ({onClose}) => {
 
            {/*------------------------------Button----------------------------*/}
 
-          <div className='flex justify-center '>
+          <div className='flex justify-center  tablet:pt-0'>
             <button className='text-white bg-tertiary text-lg px-5 py-1.5 font-medium font-Montserrat rounded' onClick={onClose}>OK</button> 
           </div>
         </div>
