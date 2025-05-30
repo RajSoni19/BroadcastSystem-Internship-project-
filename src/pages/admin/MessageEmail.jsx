@@ -79,11 +79,8 @@ const MessageEmail = () => {
             Save As Draft
           </button>
 
-
-
           <Link to="/admin/sel_draft">
           <button
-            
             className="border border-tertiary text-tertiary text-lg px-6 py-2 rounded-md font-medium cursor-pointer"
           >
             

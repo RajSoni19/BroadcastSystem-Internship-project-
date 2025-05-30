@@ -3,7 +3,7 @@ import React from 'react'
 //----------------------------------------------------------------- Importing assets and components -----------------------------------------
 import arrow from '../../assets/icons/back.svg';
 import AddUsersForm from '../../components/admin/AddUsersForm';
-import Header from '../../components/admin/Header';
+import Header from '../../components/admin/header';
 
 const AddUsers = () => {
   return (

@@ -55,13 +55,13 @@ const SmsSchedule = () => {
                                     <th className="p-4 sticky z-10 left-0 bg-gray">
                                         <div className="flex items-center gap-1 ">
                                             Name
-                                            <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                            <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                         </div>
                                     </th>
                                     <th className="p-4">
                                         <div className="flex items-center gap-1">
                                             To
-                                            <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                            <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                         </div>
                                     </th>
                                     <th className="p-4 whitespace-nowrap">
@@ -70,25 +70,25 @@ const SmsSchedule = () => {
                                     <th className="p-4">
                                         <div className="flex items-center gap-1">
                                             Message
-                                            <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                            <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                         </div>
                                     </th>
                                     <th className="p-4">
                                         <div className="flex items-center gap-1">
                                             Message SID
-                                            <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                            <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                         </div>
                                     </th>
                                     <th className="p-4">
                                         <div className="flex items-center gap-1">
                                             Date/Time
-                                            <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                            <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                         </div>
                                     </th>
                                     <th className="p-4">
                                         <div className="flex items-center gap-1">
                                             Status
-                                            <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                            <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                         </div>
                                     </th>
                                     <th className='p-4'></th>

@@ -13,7 +13,7 @@ const RaiseQueryForm = () => {
     const file = e.target.files[0]; // Only the first file is selected
     if (file) {
       setSelectedFile(file);
-    }
+    }        
   };
   return (
     <Formik
