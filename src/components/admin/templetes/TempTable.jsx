@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import VectorIcon from "../../../assets/icons/threedots.svg";
 import SortIcon from "../../../assets/icons/SortIcon.svg";
+// --------------------------------------------------------------------Table Data-------------------------------------------------------------------------
 
 const tableHeaders = [
   { label: "", isCheckbox: true },
@@ -31,6 +32,7 @@ const TempTable = () => {
   return (
     <div className="font-Montserrat text-lg py-8 overflow-x-auto">
       <table className="min-w-[800px] w-full text-sm text-left border-collapse">
+        {/* ----------------------------------------------------------------------------Headers-------------------------------------------------------------------------- */}
         <thead className="bg-[#F5F5F5] text-gray-700">
           <tr>
             {tableHeaders.map((header, index) => (
@@ -38,8 +40,8 @@ const TempTable = () => {
                 key={index}
                 className={`
                   px-2 py-2 text-lg whitespace-nowrap bg-[#F5F5F5]
-                  ${index === 0 ? "sticky left-0 z-20 w-[50px]" : ""}
-                  ${index === 1 ? "sticky left-[50px] z-20" : ""}
+                  ${index === 0 ? "sticky left-0 z-10 w-[50px]" : ""}
+                  ${index === 1 ? "sticky left-[50px] z-10" : ""}
                 `}
               >
                 {header.isCheckbox ? (
@@ -59,6 +61,7 @@ const TempTable = () => {
           </tr>
         </thead>
         <tbody>
+          {/* -----------------------------------------------------------------Table Body----------------------------------------------------------------- */}
           {tableData.map((row, index) => {
             const rowBg = index % 2 === 0 ? "bg-white" : "bg-[#F3FAFF]";
             return (
@@ -85,6 +88,7 @@ const TempTable = () => {
                   <button onClick={() => toggleDropdown(index)}>
                     <img src={VectorIcon} alt="Menu icon" className="" />
                   </button>
+                  {/* -------------------------------------------------------------------------------DropDown------------------------------------------------------------------------ */}
                   {openDropdown === index && (
                     <div className="absolute right-0 mt-2 rounded-lg bg-[#ECF7FE] w-[187px] shadow-lg z-10">
                       <div className="py-2 divide-y text-sm divide-gray-200">

@@ -38,7 +38,7 @@ const Test1Table = () => {
     const handleDeleteClick = (index) => {
         setContactToDelete(index);
         setShowDeletePopup(true);
-        setOpenDropdown(null); // Close the dropdown
+        setOpenDropdown(null); 
     };
 
     const handleDeleteConfirm = () => {
@@ -56,7 +56,7 @@ const Test1Table = () => {
         <div className="font-Montserrat text-lg py-[32px] overflow-y-auto">
             <div className="overflow-x-auto  rounded-lg">
                 <table className="w-full text-sm text-left relative">
-                    <thead className="bg-gray text-gray-700 sticky top-0 z-20">
+                    <thead className="bg-gray text-gray-700 sticky top-0 z-10">
                         <tr>
                             {tableHeaders.map((header, index) => (
                                 <th
@@ -65,9 +65,9 @@ const Test1Table = () => {
                                         header.isCheckbox ? "text-center" : ""
                                     } ${
                                         index === 0 
-                                            ? "sticky left-0 bg-gray z-30 w-[60px] min-w-[60px] max-w-[60px]" 
+                                            ? "sticky left-0 bg-gray z-10 w-[60px] min-w-[60px] max-w-[60px]" 
                                             : index === 1 
-                                            ? "sticky left-[60px] bg-gray z-30 w-[200px] min-w-[200px] max-w-[200px]" 
+                                            ? "sticky left-[60px] bg-gray z-10 w-[200px] min-w-[200px] max-w-[200px]" 
                                             : ""
                                     }`}
                                     style={

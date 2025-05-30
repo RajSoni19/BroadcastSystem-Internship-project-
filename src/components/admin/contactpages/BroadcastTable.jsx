@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import ThreedotIcon from "../../../assets/icons/threedots.svg";
 import sorticon from "../../../assets/icons/SortIcon.svg";
 import infoIcon from "../../../assets/icons/Infoicon2.svg"; 
-
+// --------------------------------------------------------------------Table Data-------------------------------------------------------------------------
 const tableHeaders = [
   { label: "", isCheckbox: true },
   { label: "Broadcast List Name", sortable: true },
@@ -49,7 +49,9 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
   return (
     <div className="font-Montserrat  text-lg py-[32px]">
       <div className="overflow-x-auto">
+        {/* -----------------------------------------------------------------------------Table---------------------------------------------------------------------- */}
         <table className="w-full text-sm text-left text-[clamp(16px,1.5vw,18px)]">
+          {/* ----------------------------------------------------------------------------------Header--------------------------------------------------------------- */}
           <thead className="bg-[#F5F5F5] text-gray-700">
             <tr>
               {tableHeaders.map((header, index) => (
@@ -73,6 +75,7 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
             </tr>
           </thead>
           <tbody>
+            {/* ---------------------------------------------------------------------------Tooltip------------------------------------------------------------------------ */}
             {tableData.map((row, index) => {
               const isInfoRow =
                 row.name === "MBS Demo 1" || row.name === "MBS Demo 2";
@@ -84,6 +87,7 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
                   : "";
 
               return (
+                // -------------------------------------------------------------------------------Table body------------------------------------------------------------------
                 <tr key={index} className=" even:bg-[#F3FAFF] font-normal text-lg relative">
                   <td className="text-center px-2">
                     {!isInfoRow && (
