@@ -86,7 +86,7 @@ const RaiseQueryForm = () => {
 
           {/*--------------------Row 2: Problem Type, Priority, Subject--------------------*/}
          
-          {/* Row 2: Problem Type, Priority, Subject */}
+          {/*----------------------------------------------------- Row 2: Problem Type, Priority, Subject-------------------------------------------------- */}
          
             <div className='relative'>
               {/* Problem Type Field */}
@@ -123,7 +123,7 @@ const RaiseQueryForm = () => {
             </div>
 
             <div className="relative">
-              {/* Priority Field */}
+              {/* ----------------------------------------------------------------Priority Field------------------------------------------------------------- */}
               <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-s font-normal text-grey duration-300">
                 Priority<span className="text-red">*</span>
               </label>
@@ -154,7 +154,7 @@ const RaiseQueryForm = () => {
             </div>
 
             <div className="relative">
-              {/* Subject Field */}
+              {/*----------------------------------------------------------------------------- Subject Field-------------------------------------------------------*/}
               <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-s font-normal text-grey duration-300">
                 Subject<span className="text-red">*</span>
               </label>
@@ -172,7 +172,7 @@ const RaiseQueryForm = () => {
         
           </div>
 
-          {/* Row 3: Description and File Upload */}
+          {/*-------------------------------------------------------------- Row 3: Description and File Upload------------------------------------------------------------------------- */}
           <div className="grid laptop:grid-cols-2  tablet:mt-5 mobile:grid-cols-1 mobile:space-y-3 mobile:mt-11 mb-8 gap-[1.5%]">
             <div className='relative'>
               {/* Description Field */}
@@ -191,7 +191,7 @@ const RaiseQueryForm = () => {
             </div>
 
             <div className="flex flex-col items-center justify-center font-Montserrat font-normal border-2 border-dashed border-litegray rounded text-center text-grey min-h-[180px] relative hover:bg-gray transition-colors">
-              {/* File Upload Field */}
+              {/*------------------------------------------------------------------ File Upload Field-------------------------------------------------------- */}
               <input 
                 type="file" 
                 name="file" 
