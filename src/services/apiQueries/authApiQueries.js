@@ -1,7 +1,7 @@
 // ---------------------------------------------------------------- TanStack API Queries ----------------------------------------------------------------
 
 import { useMutation, useQuery } from '@tanstack/react-query';
-import { getAllUsersApi, loginApi, signUpApi, twoFactorAuthOtpApi } from '../apiEndpoints/auth';
+import { forgotEmployeeIDApi, forgotPasswordApi, getAllUsersApi, loginApi, signUpApi, twoFactorAuthOtpApi } from '../apiEndpoints/auth';
 import axiosInstance from '../axiosInstance';
 import { setCookie } from '../cookies';
 import { encrypt } from '../crypto';
@@ -53,11 +53,36 @@ export const useSendOtpMutation = () => {
 //---------------------------------------------------------------- Mutation: Signup  ----------------------------------------------------------------
 
 export const useSignupMutation = () => {
-
     return useMutation({
         mutationFn: async (credentials) => {
             console.log("=========== muatation signup", credentials)
             const res = await signUpApi(credentials);
+            console.log("=========== mutation response", res);
+            return res.data;
+        }
+    });
+};
+
+//---------------------------------------------------------------- Mutation: Forgot Password  ----------------------------------------------------------------
+
+export const useForgotPasswordMutation = () => {
+    return useMutation({
+        mutationFn: async (credentials) => {
+            console.log("=========== muatation forgot password", credentials)
+            const res = await forgotPasswordApi(credentials);
+            console.log("=========== mutation response", res);
+            return res.data;
+        }
+    });
+};
+
+//---------------------------------------------------------------- Mutation: Forgot Employee ID  ----------------------------------------------------------------
+
+export const useForgotEmployeeIDMutation = () => {
+    return useMutation({
+        mutationFn: async (credentials) => {
+            console.log("=========== muatation forgot employee", credentials)
+            const res = await forgotEmployeeIDApi(credentials);
             console.log("=========== mutation response", res);
             return res.data;
         }
