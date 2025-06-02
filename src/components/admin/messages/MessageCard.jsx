@@ -9,7 +9,7 @@ const MessageCard = ({ imgs, title, imgClass = "h-[190.97px] w-[258.29px]", isSe
             className={` cursor-pointer overflow-hidden bg-white py-12 rounded-xl shadow-2xl hover:scale-105 transition-transform
         laptop:h-[350px] laptop:w-[300px] tablet:h-[330px] tablet:w-[230px] mobile:w-[210px] mobile:h-[300px] ${border}`}>
             <img className={`mx-auto ${imgClass}`} src={imgs} alt={title} />
-            <span className='mx-auto flex justify-center tablet:mt-7 mobile:mt-2 text-2xl font-medium'>{title}</span>
+            <span className='mx-auto flex justify-center tablet:mt-7 mobile:mt-2 text-[clamp(18px,2.1vw,24px)]  font-medium'>{title}</span>
         </div>
     )
 }

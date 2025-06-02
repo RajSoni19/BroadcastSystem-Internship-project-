@@ -65,15 +65,15 @@ const MessEmailSelDraf = () => {
             <table className="w-full text-sm text-left text-black border-separate border-spacing-0">
               <thead>
                 <tr className="bg-gray text-lg font-Montserrat font-medium">
-                  <th className="p-4">
+                  <th className="py-4 pl-4">
                     <input type="checkbox" />
                   </th>
-                  <th className="p-4">No.</th>
-                  <th className="p-4 flex items-center gap-1 ">
+                  <th className="py-4">No.</th>
+                  <th className="py-4 flex items-center gap-1 ">
                     Draft Name
                     <img src={udarrow} alt="Sort" className="w-3 h-3" />
                   </th>
-                  <th className="p-4">Message 
+                  <th className="p-4 pl-19">Message 
                      </th>
                   <th className="p-4 w-10"></th>
                 </tr>
@@ -84,18 +84,18 @@ const MessEmailSelDraf = () => {
                     key={draft.id}
                     className={`text-lg font-normal ${index % 2 === 0 ? 'bg-tabrow' : 'bg-white'}`}
                   >
-                    <td className="p-4">
+                    <td className="pl-4">
                       <input type="checkbox" />
                     </td>
-                    <td className="p-4">{draft.id}</td>
-                    <td className="p-4">{draft.name}</td>
-                    <td className="p-4 truncate">{draft.message}</td>
+                    <td className="">{draft.id}</td>
+                    <td className="">{draft.name}</td>
+                    <td className="pl-19 truncate">{draft.message}</td>
                     <td className="p-4 relative z-10">
-                      <div className="relative">
+                      <div className="relative w-[20px] h-[20px]">
                         <img
                           src={cdot}
                           alt="Options"
-                          className="w-[20px] h-[20px] cursor-pointer"
+                          className=" cursor-pointer"
                           onClick={() =>
                             setDropdownOpenIndex(index === dropdownOpenIndex ? null : index)
                           }

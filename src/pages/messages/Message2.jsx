@@ -35,7 +35,8 @@ const Message2 = () => {
         <p>Please Select Platform</p>
       </div>
           {/*----------- Recipient cards (Department, Broadcast, Direct, All) -------------*/}
-          <div className='mobile:grid mobile:grid-cols-2 1333:flex  1333:items-center 1333:justify-between 1333:gap-[64px] mt-12'>
+          
+           <div className="mobile:grid mobile:grid-cols-2 tablet:flex tablet:items-center justify-center mobile:gap-[16px] tablet:gap-[24px] desktop:gap-[64px] mt-12">
             <MessageCard imgs={department} title={"Department"} 
             isSelected={selected === "Department"} 
             onClick={() => setSelected("Department")} 
@@ -57,7 +58,7 @@ const Message2 = () => {
             />
           </div>
           {/*----------- Navigation buttons: Previous and Next -------------*/}
-          <div className='flex justify-end-safe  mt-18 mb-10 gap-4 '>
+          <div className='flex justify-end-safe  mt-18 mb-10 gap-4  pr-6 '>
             <Link to="/admin/messages">
             <button className="text-blue border-blue border-2  text-lg font-bold w-[125px] h-[50px]">Previous </button>
             </Link>
