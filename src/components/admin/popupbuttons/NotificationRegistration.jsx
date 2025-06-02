@@ -33,7 +33,7 @@ const rechargeNotifications = [
         message: "Your current account balance is $ 10.00. Please recharge your account balance.",
         type: "recharge",
         action: "Add Balance",
-        profImage: {ProfilePic1}
+        profImage1: ProfilePic1
     }
 ];
 
@@ -44,7 +44,7 @@ const otherNotifications = [
         message: "requests access to Test Broadcast List.",
         action: "Grant Access",
         type: "access",
-        profImage: {ProfilePic1}
+        profImage: ProfilePic1
     },
     {
         id: 6,
@@ -52,35 +52,35 @@ const otherNotifications = [
         message: "requests access to WhatsApp Channel.",
         action: "Grant Access",
         type: "access",
-        profImage: {ProfilePic2}
+        profImage: ProfilePic2
     },
     {
         id: 7,
         message: "Update on your Ticket ID: 001",
         action: "View Ticket",
         type: "ticket",
-        profImage: {ProfilePic1}
+        profImage: ProfilePic1
     },
     {
         id: 8,
         user: "Martin Septimus",
         message: "requests access to SMS Channel.",
         type: "access",
-        profImage: {ProfilePic2}
+        profImage:ProfilePic2
     },
     {
         id: 9,
         user: "Ashlynn George",
         message: "requests access to Email Channel.",
         type: "access",
-        profImage: {ProfilePic1}
+        profImage: ProfilePic1
     },
     {
         id: 10,
         user: "Cooper Kenter",
         message: "requests access to WhatsApp Channel.",
         type: "access",
-        profImage: {ProfilePic2}
+        profImage: ProfilePic2
     }
 ];
 
@@ -116,11 +116,11 @@ const NotificationRegistration = ({ onClose }) => {
 // --------------------------------------------------------------Recharge Notification-----------------------------------------------------------
     const renderRechargeNotifications = () => (
         <div className="overflow-y-auto h-[calc(100vh_-_110px)]">
-            {rechargeNotifications.map((notification) => (
+            {rechargeNotifications?.map((notification) => (
                 <div key={notification.id} >
                     <div className="flex items-start gap-3">
                         <img 
-                            src={notification.profImage} 
+                            src={notification?.profImage1} 
                             alt="Profile" 
                             className="w-10 h-10 rounded-full object-cover"
                         />
@@ -139,7 +139,9 @@ const NotificationRegistration = ({ onClose }) => {
 // -------------------------------------------------------------------Other Notification-----------------------------------------------------------
     const renderOtherNotifications = () => (
         <div className="overflow-y-auto h-[calc(100vh_-_110px)]">
-            {otherNotifications.map((notification) => (
+            {otherNotifications.map((notification) => {
+                return (
+
                 <div key={notification.id} className="border rounded-lg p-4 mb-3 border-bordercolor">
                     <div className="flex items-start gap-3">
                         <img 
@@ -150,19 +152,21 @@ const NotificationRegistration = ({ onClose }) => {
                         <div className="flex-1">
                             <div className="text-base mb-2">
                                 {notification.user && (
-                                    <span className="font-medium">{notification.user} </span>
+                                    <span className="">{notification.user} </span>
                                 )}
                                 {notification.message}
                             </div>
                             {notification.action && (
-                                <button className="text-blue-500 text-sm hover:underline">
+                                <button className="text-blue-500 text-sm cursor-pointer">
                                     {notification.action}
                                 </button>
                             )}
                         </div>
                     </div>
                 </div>
-            ))}
+                )
+            }
+            )}
         </div>
     );
 
@@ -181,7 +185,7 @@ const NotificationRegistration = ({ onClose }) => {
 
     return (
         <div className="fixed inset-y-0 right-0 bg-black/30 flex justify-end z-50 w-full">
-            <div className="w-[30%] bg-white h-screen font-sans p-4">
+            <div className="w-[30%] bg-white h-screen font-Montserrat p-4">
                 <div className="flex items-center justify-between border-b pb-2 mb-2">
                     <h2 className="text-2xl font-medium">Notifications</h2>
                     <button onClick={onClose} className="text-grey-font text-xl">
