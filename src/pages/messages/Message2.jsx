@@ -15,9 +15,9 @@ const Message2 = () => {
     <>
       {/*----------- Page container with background and font styling -------------*/}
        <div className='w-full bg-gray py-9 font-[Montserrat]'>
-       <div className="bg-white shadow-md  py-4.5 pl-4.5 relative rounded-[16px] border border-white">
+       <div className="bg-white shadow-md  p-4.5 relative rounded-[16px] border border-white">
           {/*----------- Stepper header for message flow -------------*/}
-          <MobileHeaderFlow activeStep={0} subtitles={["Email"]}></MobileHeaderFlow>
+          <MobileHeaderFlow activeStep={1} subtitles={["Email"]}/>
           <MesasageHeaderFlow
             Howsend="Email"
             Whomsend="All"
@@ -57,12 +57,12 @@ const Message2 = () => {
             />
           </div>
           {/*----------- Navigation buttons: Previous and Next -------------*/}
-          <div className='flex justify-end-safe  mt-18 mb-10 gap-4 '>
+          <div className='flex justify-end  mt-18 mb-10 gap-4 mobile:pr-[17px] 500:pr-8 768:pr-6 '>
             <Link to="/admin/messages">
-            <button className="text-blue border-blue border-2  text-lg font-bold w-[125px] h-[50px]">Previous </button>
+            <button className="text-blue border-blue border-2  text-[clamp(16px,2.1vw,18px)] font-medium mobile:py-3 mobile:px-6 500:py-[13px] 500:px-10">Previous </button>
             </Link>
             <Link to='/admin/mess_email'>
-            <button className='text-white bg-blue  text-lg font-bold w-[125px] h-[50px]'>Next</button>
+            <button className='text-white bg-blue  text-[clamp(16px,2.1vw,18px)] font-bold mobile:py-3 mobile:px-6 500:py-[13px] 500:px-10'>Next</button>
             </Link>
           </div>
         </div>

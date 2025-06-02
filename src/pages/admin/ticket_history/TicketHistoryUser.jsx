@@ -75,7 +75,7 @@ const TicketHistoryUser = () => {
             />
 
             {/*----------------------Container2-----------------------*/}
-            <div className="px-2 py-6">
+            <div >
               <EntitySearch />
             </div>
           </div>

@@ -1,5 +1,6 @@
 import React from "react";
 import udarrow from "../../assets/icons/updown.svg";
+import downarrow from '../../assets/icons/downarrow.svg'
 
 const Filter = ({
   selected,
@@ -27,7 +28,7 @@ const Filter = ({
                 <span className="font-Montserrat text-grey-font">
                   {selected}
                 </span>
-                <img src={udarrow} alt="Toggle dropdown" className="w-3 h-3" />
+                <img src={downarrow} alt="Toggle dropdown" className="w-3 h-3" />
               </div>
 
               {isOpen && (
@@ -58,7 +59,7 @@ const Filter = ({
                 <span className="font-Montserrat text-grey-font">
                   {selected1}
                 </span>
-                <img src={udarrow} alt="Toggle dropdown" className="w-3 h-3" />
+                <img src={downarrow} alt="Toggle dropdown" className="w-3 h-3" />
               </div>
 
               {isOpen1 && (

@@ -18,18 +18,18 @@ const Message1 = () => {
       {/*---------Main container with white background---------*/}
       <div className="bg-white w-full shadow-md p-4.5 relative rounded-[16px] border border-white">
          {/*---------Mobile header progress stepper---------*/}
-         <MobileHeaderFlow activeStep={0} ></MobileHeaderFlow>
+         <MobileHeaderFlow activeStep={0}/>
 
          {/*---------Desktop header progress stepper---------*/}
          <MesasageHeaderFlow />
         
         {/*---------Page heading---------*/}
-        <div className='flex justify-center mt-9 text-xl font-normal text-[clamp(16px,2.1vw,20px)]'>
+        <div className='flex justify-center mt-9 font-normal text-[clamp(16px,2.1vw,20px)]'>
           <p>Please Select Platform</p>
         </div>
 
         {/*---------Platform selection cards container---------*/}
-        <div className="mobile:grid mobile:grid-cols-2 tablet:flex justify-center mobile:gap-[16px] tablet:gap-[24px] desktop:gap-[64px] mt-12">
+        <div className="mobile:grid mobile:grid-cols-2 tablet:flex justify-center mobile:gap-[16px] tablet:gap-[24px] desktop:gap-[64px] mt-16">
           {/*---------SMS platform card---------*/}
           <MessageCard 
             imgs={sms} 

@@ -34,12 +34,14 @@ const MessEmailSelDraf = () => {
       )}
 
       <div className="w-full p-6">
-        <div className="bg-white rounded-xl shadow-md w-full overflow-hidden ">
+        <div className="bg-white rounded-xl shadow-md w-full overflow-hidden">
+          <div className='mt-[41px]'>
 
              <MobileHeaderFlow 
   activeStep={2} 
   subtitles={["Email", "All", ""]}
  />
+ </div>
           <MessageHeaderFlow Howsend={'Email'} Whomsend={'All'} />
 
           <div className="flex justify-between items-center mt-[58px] p-4">
@@ -50,7 +52,7 @@ const MessEmailSelDraf = () => {
               </div>
             </Link>
             <button
-              className="border border-tertiary text-tertiary text-lg px-6 py-2 rounded-md font-medium "
+              className="border border-tertiary text-tertiary text-lg mobile:px-4  500:px-6 py-3 rounded-md font-medium "
               onClick={() => setShowsdelete(true)}
             >
               Delete Draft Messages
@@ -62,19 +64,21 @@ const MessEmailSelDraf = () => {
           
 
           <div className="w-full overflow-scroll mt-4">
-            <table className="w-full text-sm text-left text-black border-separate border-spacing-0">
+            <table className="w-full  text-left text-black">
               <thead>
-                <tr className="bg-gray text-lg font-Montserrat font-medium">
+                <tr className="bg-gray text-[clamp(16px,2.1vw,18px)] font-Montserrat font-medium">
                   <th className="p-4">
                     <input type="checkbox" />
                   </th>
                   <th className="p-4">No.</th>
-                  <th className="p-4 flex items-center gap-1 ">
+                  <th className="p-4 flex  items-center gap-1">
                     Draft Name
                     <img src={udarrow} alt="Sort" className="w-3 h-3" />
                   </th>
-                  <th className="p-4">Message 
-                     </th>
+                  <th className="p-4">
+                    Message 
+                    <img src={udarrow} alt="Sort" className="w-3 h-3" />
+                  </th>
                   <th className="p-4 w-10"></th>
                 </tr>
               </thead>
@@ -82,15 +86,15 @@ const MessEmailSelDraf = () => {
                 {drafts.map((draft, index) => (
                   <tr
                     key={draft.id}
-                    className={`text-lg font-normal ${index % 2 === 0 ? 'bg-tabrow' : 'bg-white'}`}
+                    className={`text-[clamp(16px,2.1vw,18px)] font-normal ${index % 2 === 0 ? 'bg-tabrow' : 'bg-white'}`}
                   >
                     <td className="p-4">
                       <input type="checkbox" />
                     </td>
                     <td className="p-4">{draft.id}</td>
                     <td className="p-4">{draft.name}</td>
-                    <td className="p-4 truncate">{draft.message}</td>
-                    <td className="p-4 relative z-10">
+                    <td className="p-4">{draft.message}</td>
+                    <td className="p-4  z-10">
                       <div className="relative">
                         <img
                           src={cdot}

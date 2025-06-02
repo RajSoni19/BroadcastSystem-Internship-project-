@@ -9,11 +9,11 @@ const ContactUs = () => {
 
   return (
     <>
-      <div className="p-[2%]">
+      <div className="pt-11 ">
         {/*--------------------------Main White Page Container
         ---------------------------*/}
         <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg overflow-hidden mobile:w-screen laptop:w-full  mx-auto">
-          <div className="w-full p-10">
+          <div className="w-full p-6">
             <div className="flex mobile:flex-col desktop:flex-row laptop:flex-col w-full border-gray-400 justify-center items-start gap-6">
               {/*-----------------------------------Form Container-----------------------------------*/}
               <div className="w-full">
