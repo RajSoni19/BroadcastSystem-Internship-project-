@@ -29,5 +29,22 @@ export const twoFactorAuthOtpApi = (payload) => {
 
 export const signUpApi = (payload) => {
     console.log("------------------- signup api", payload)
-    return axiosInstance.post('/auth/signup', payload)
+    // return axiosInstance.post('/auth/signup', payload)
+    return axios.post(`${import.meta.env.VITE_API_BASE_URL}/auth/signup`, payload);
+};
+
+// ----------------------------------------------------------------- For forgot password api -----------------------------------------------------------------
+
+export const forgotPasswordApi = (payload) => {
+    console.log("------------------- forgot password api", payload)
+    // return axiosInstance.post('/auth/forgot-password', payload)
+    return axios.post(`${import.meta.env.VITE_API_BASE_URL}/auth/forgot-password`, payload);
+};
+
+// ----------------------------------------------------------------- For forgot employee id api -----------------------------------------------------------------
+
+export const forgotEmployeeIDApi = (payload) => {
+    console.log("------------------- forgot employee api", payload)
+    // return axiosInstance.post('/auth/forgot-user-id', payload)
+    // return axios.post(`${import.meta.env.VITE_API_BASE_URL}/auth/forgot-user-id`, payload);
 };

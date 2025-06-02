@@ -16,7 +16,7 @@ const AddTemplate = () => {
 
   return (
     <div className="relative w-full font-Montserrat flex flex-col">
-      {/* --------------------------------------- Add Template Button --------------------------------------- */}
+      {/* ----------------------------------------------------------------------- Add Template Button --------------------------------------- */}
       <div className="w-full flex mt-5.5 tablet:justify-end">
         <button
           onClick={openPopup}
@@ -36,7 +36,7 @@ const AddTemplate = () => {
         }}
       >          <div className="bg-white rounded-lg shadow-lg w-[959px]">
             <div className="flex justify-between items-center p-4">
-              <h2 className="text-lg font-semibold">Add WhatsApp Template</h2>
+              <h2 className="text-2xl font-medium">Add WhatsApp Template</h2>
               <button onClick={closePopup}
                 className="text-gray-500 hover:text-gray-800 text-xl font-bold"
               >

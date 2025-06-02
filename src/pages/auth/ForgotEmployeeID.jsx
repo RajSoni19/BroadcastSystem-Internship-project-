@@ -5,10 +5,25 @@ import * as Yup from "yup";
 import { validationSchema } from "../../Formik/validationSchema/ForgotPassword.validation";
 import { initialValues } from "../../Formik/initialValues/ForgotPassword.initialvalues";
 import { Link } from "react-router-dom";
+import { useForgotEmployeeIDMutation } from "../../services/apiQueries/authApiQueries";
+import toast from "react-hot-toast";
 
 { /* ----------------------------- Forgot Employee Id --------------------------------------- */}
 
 const ForgotEmployeeID = () => {
+
+  const forgotEmployeeIDMutation = useForgotEmployeeIDMutation();
+
+    const handleSubmit = async (values) => {
+      console.log("----------------", values);
+    try {
+      await forgotEmployeeIDMutation.mutateAsync(values);
+      toast.success('Employee ID will be sent to mail!');
+    } catch (err) {
+      toast.error(err.response?.data?.message || 'failed!');
+    }
+  };
+
   return (
     <div className="flex font-Montserrat w-full items-center justify-center mobile:px-0 tablet:px-4">
       <div className="w-full mobile:p-0 tablet:p-8 rounded-md">
@@ -26,6 +41,7 @@ const ForgotEmployeeID = () => {
         <Formik
           initialValues={initialValues}
           validationSchema={validationSchema}
+          onSubmit={handleSubmit}
         >
           {() => (
             <Form className="flex flex-col gap-10 mt-10">

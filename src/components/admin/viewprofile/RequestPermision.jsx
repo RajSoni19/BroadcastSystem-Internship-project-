@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import BackButton from "../../../assets/icons/Back.svg";
 import { Link } from "react-router-dom";
 import TitleWithBackButton from "../../common/TitleWithBackButton";
 
@@ -20,7 +19,7 @@ const RequestPermision = () => {
 
   return (
     <div className=" w-full font-Montserrat ">
-      <div className="text-2xl font-medium mb-4">
+      <div className="text-2xl font-medium pt-10 mb-4">
         <TitleWithBackButton title="Request  Permission" path="homepage" />
       </div>
 

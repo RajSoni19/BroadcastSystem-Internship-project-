@@ -18,6 +18,7 @@ const Admin_Signup = ( {selectedRole} ) => {
     const handleSubmit = async(values) => {
         const payload = {
             role: selectedRole,
+            organizationname_user: "",
             organizationName: values.org_name,
             firstname: values.first_name,
             lastname: values.last_name,
@@ -27,7 +28,7 @@ const Admin_Signup = ( {selectedRole} ) => {
             password: values.password,
             cnfpassword: values.confirm_password,
         }
-        // console.log("Form Submitted:", payload);
+        console.log("Form Submitted:", payload);
         try {
             await signupMuataion.mutateAsync(payload);
             toast.success("Signup successfully.")
