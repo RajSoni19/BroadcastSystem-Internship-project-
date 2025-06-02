@@ -16,11 +16,14 @@ import { quickLinks } from "../../data/HomeDashboardData";
 const HomePage = () => {
   const [index, setIndex] = useState(0);
   const [carouselTransform, setCarouselTransform] = useState(0);
-  const cardsPerPage =2;
+  const cardsPerPage = 5;
+  const maxIndex = Math.ceil(Cardsdata.length / cardsPerPage) - 1;
+  const [clickedArrow, setClickedArrow] = useState(null);
 
-  useEffect(() => { 
-    const cardWidth = 260; 
+  useEffect(() => {
+    const cardWidth = 280 + 35; 
     const newTransform = -index * cardWidth;
+
     setCarouselTransform(newTransform);
 
     gsap.to(".cards-carousel", {
@@ -28,14 +31,17 @@ const HomePage = () => {
       duration: 0.7,
       ease: "power2.out",
     });
-  }, [index]); 
+  }, [index]);
 
   const slide = (direction) => {
+    setClickedArrow(direction > 0 ? "right" : "left");
+    setTimeout(() => setClickedArrow(null), 150);
     let newIndex = index + direction;
-    const maxIndex = Cardsdata.length - cardsPerPage; 
 
     if (newIndex < 0) newIndex = 0;
-    if (newIndex > maxIndex) newIndex = maxIndex;
+    if (newIndex > Cardsdata.length - cardsPerPage) {
+      newIndex = Cardsdata.length - cardsPerPage;
+    }
 
     setIndex(newIndex);
   };
@@ -43,7 +49,7 @@ const HomePage = () => {
   return (
     <>
       {/*------------------------------------------------Main Cotainer---------------------------------------*/}
-      <div className=" w-full mobile:w-screen laptop:w-full h-full tablet:py-[8%] laptop:py-[8%] mb-[5%] ">
+      <div className=" w-full mobile:w-screen laptop:w-full h-full tablet:py-[8%] laptop:py-20 mb-[5%] overflow-x-hidden ">
         {/*--------------------------------------------------Container 1---------------------------------------*/}
         <div className=" w-full flex py-2">
           <div className="bg-gradient-to-r from-[#464274] to-[#8377AF] w-full laptop:rounded-[10px] flex justify-between items-baseline">
@@ -66,7 +72,7 @@ const HomePage = () => {
           </div>
         </div>
         {/*---------------------------------------------------Container 3---------------------------------------*/}
-        <div className=" grid lgscreen:grid-cols-2 1500:grid-cols-1 1690:grid-cols-2  tablet:grid-cols-1 gap-x-normal w-full gap-6 py-[8px]">
+        <div className=" grid lgscreen:grid-cols-2 1500:grid-cols-1 1690:grid-cols-2  tablet:grid-cols-1 gap-x-normal w-full gap-6 py-[8px] ">
           {/*-------------------------------------------------------Quick Links Column---------------------------------------*/}
           <div className="bg-white laptop:rounded-[10px] ">
             <p className="text-[clamp(16px,2.34vw,20px)] font-ml font-Montserrat py-6 px-4">
@@ -74,7 +80,7 @@ const HomePage = () => {
             </p>
             <div
               className="grid mobile:grid-cols-2 tablet:grid-cols-4 
-            laptop:grid-cols-4 px-2 divide-x divide-bordercolor"
+            laptop:grid-cols-4 px-2 divide-x divide-bordercolor mb-15"
             >
               {quickLinks?.map((links, index) => (
                 <HomePageQuickLinks key={links.id} title={links.title} />
@@ -106,20 +112,25 @@ const HomePage = () => {
                 <div className="flex gap-5">
                   <img
                     src={LeftArrow}
-                    className="w-4 h-4 cursor-pointer"
+                    className={`w-4 h-4 cursor-pointer ${
+                      clickedArrow === "left" ? "brightness-50" : ""
+                    }`}
                     onClick={() => slide(-1)}
                   />
+
                   <img
                     src={LeftArrow}
-                    className="w-4 h-4 cursor-pointer rotate-180"
+                    className={`w-4 h-4 cursor-pointer rotate-180 ${
+                      clickedArrow === "right" ? "brightness-50" : ""
+                    }`}
                     onClick={() => slide(1)}
                   />
                 </div>
               </div>
             </div>
-            <div className="w-full px-6 overflow-x-scroll scrol">
+            <div className="w-full px-2 overflow-x-scroll">
               <div
-                className="flex gap-6 cards-carousel w-max" 
+                className="flex gap-6 cards-carousel w-max"
                 style={{ transform: `translateX(${carouselTransform}px)` }}
               >
                 {Cardsdata?.map((card) => (

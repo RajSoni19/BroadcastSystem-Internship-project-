@@ -11,15 +11,15 @@ const Signup = () => {
     // ---------------------------------------------------------------- JSX ----------------------------------------------------------------
     return (
         <div className="flex font-Montserrat w-full items-center justify-center px-4 flex-col">
-            <h2 className="text-40 font-semibold text-center text-white mb-2">Create Account</h2>
-            <p className="text-base text-center text-white mb-6">
+            <h2 className="mobile:text-[18px] tablet:text-[24px] laptop:text-[40px] font-semibold text-center text-white mb-2">Create Account</h2>
+            <p className="mobile:text-[14px] tablet:text-[16px] text-center text-white mb-6">
                 Get access to exclusive features by creating an account
             </p>
 
             {/* ------------------------- Role Selection ------------------------- */}
-            <label className="flex items-center gap-4 text-lg text-white font-medium justify-center mb-4">
+           <label className=" flex gap-4 text-[clamp(16px,2.5vw,18px)] text-white font-medium mb-6">
                 Select Role:
-                <label className="flex items-center gap-2">
+                <label className="flex items-center gap-2 text-[clamp(16px,2.5vw,18px)]">
                     <input
                         type="radio"
                         name="role"
@@ -30,7 +30,7 @@ const Signup = () => {
                     />
                     Admin
                 </label>
-                <label className="flex items-center gap-2">
+                <label className="flex items-center gap-2 text-[clamp(16px,2.5vw,18px)]">
                     <input
                         type="radio"
                         name="role"
