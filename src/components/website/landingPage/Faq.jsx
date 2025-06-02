@@ -12,12 +12,12 @@ const Faqs = [
   {
     question: "How do I import my contacts?",
     answer:
-      "To import your contacts, go to the 'Contacts' section in your account settings. You can upload a CSV file or connect your email account to sync your contacts automatically.",
+      "To import your contacts, go to the 'Contact Us' section in your account settings. You can upload a CSV file or connect your email account to sync your contacts automatically.",
   },
   {
     question: "How do I export my contacts?",
     answer:
-      "To export your contacts, navigate to the 'Contacts' section and select the option to export. You can choose the format you prefer, such as CSV or vCard.",
+      "To export your contacts, navigate to the 'Contact Us' section and select the option to export. You can choose the format you prefer.",
   },
   {
     question: "How can I pay for UChatGlobal?",
