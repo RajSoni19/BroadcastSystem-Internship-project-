@@ -23,8 +23,8 @@ const ContactUs = () => {
 
               {/*-----------------------------------Right image section-----------------------------------*/}
 
-              <div className="relative w-full py-6 flex justify-center items-center ">
-                <div className="absolute tablet:top-[-0.6%] laptop:top-[2%] 1500:top-[1%] right-[-3%] w-[50%] h-[50%] bg-gradient-to-br from-[#00DCF0] to-[#3221A1] z-0"></div>
+              <div className="relative w-full py-6 flex justify-center items-center desktop:w-80">
+                <div className="absolute tablet:top-[-0.6%] laptop:top-[2%] 1500:top-[1%] right-[-3%] w-[50%] h-[50%] bg-gradient-to-br from-[#00DCF0] to-[#3221A1] z-0 "></div>
                 <div className=" w-full h-full z-10 pt-[-2%]">
                   <img
                     src={Map}

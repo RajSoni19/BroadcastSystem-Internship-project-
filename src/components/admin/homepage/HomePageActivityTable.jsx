@@ -7,8 +7,8 @@ const HomePageActivityTable = () => {
   return (
     <>
       {/*-------------------------------------------------------Table Container---------------------------------------*/}
-      <div className="w-full tablet: laptop:h-[81.95%] overflow-y-auto rounded-b-[10px]">
-        <table className="w-full  text-left max-h-100 overflow-y-auto [&::-webkit-scrollbar]:w-2 [&::-webkit-scrollbar-track]:bg-blue-100 [&::-webkit-scrollbar-thumb]:bg-blue-500 [&::-webkit-scrollbar-thumb]:rounded-md ">
+      <div className="w-full tablet: laptop:h-[81.95%] overflow-y-auto rounded-b-[10px] [&::-webkit-scrollbar]:w-[5px] [&::-webkit-scrollbar]:border [&::-webkit-scrollbar-track]:bg-gray [&::-webkit-scrollbar-thumb]:bg-tertiary [&::-webkit-scrollbar-thumb]:rounded-[50px]">
+        <table className="w-full text-left max-h-100 overflow-y-auto  ">
           {/*-------------------------------------------------------Table Header---------------------------------------*/}
           <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray text-black font-ml font-Montserrat">
             <tr>
@@ -24,7 +24,7 @@ const HomePageActivityTable = () => {
               </th>
 
               <th className="px-4 py-2 font-medium ">
-                Message Type
+                MessageType
                 <img
                   src={udarrow}
                   className="inline w-4 h-4 ml-2"

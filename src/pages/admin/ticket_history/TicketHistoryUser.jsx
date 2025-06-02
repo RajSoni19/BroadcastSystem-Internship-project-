@@ -55,12 +55,13 @@ const TicketHistoryUser = () => {
       <div className="mobile:w-screen laptop:w-full mobile:py-8 laptop:py-10">
         {/*----------------------Ticket History Title----------------------*/}
         <div className="mb-6">
-          <TitleWithBackButton title="Ticket History" />
+          <TitleWithBackButton title="Ticket History" path='raise-query' />
         </div>
 
         {/*----------------------Main white page----------------------*/}
-        <div className="px-5">
-          <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto ">
+        <div className="px-5 overflow-y-auto h-[80%] drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg">
+          <div className="bg-white rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)]  
+           ">
           <div className="flex flex-col ">
             {/*----------------------Container1----------------------*/}
             <Filter
@@ -121,7 +122,7 @@ const TicketHistoryUser = () => {
                 {TicketHistoryUserData?.map((item, index) => (
                   <tr
                     key={index}
-                    className="even:bg-tabrow hover:bg-gray text-[clamp(16px,2.5vw,18px)]text-black"
+                    className="even:bg-tabrow text-[clamp(16px,2.5vw,18px)]text-black"
                   >
                     <td
                       className={`p-4 text-tertiary underline sticky left-0 z-10 ${

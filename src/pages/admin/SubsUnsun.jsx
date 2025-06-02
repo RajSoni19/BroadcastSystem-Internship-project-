@@ -41,15 +41,15 @@ const SubsUnsun = () => {
                 <Header left='SMS Subscribe/Unsubscribe' />
 
                 {/*----------------------------------------------------------------- Main white container with padding and scroll -----------------------------------------*/}
-                <div className="bg-white rounded-xl shadow-md w-full  overflow-auto ">
+                <div className="bg-white rounded-xl drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] w-full  overflow-auto ">
 
                     {/*----------------------------------------------------------------- Top section with dropdowns and export button -----------------------------------------*/}
 
 
                     
-                    <div className="flex 500:flex-row mobile:flex-col 500:justify-between w-full p-4">
+                    <div className="flex 500:flex-row mobile:flex-col 500:justify-between w-full px-6 py-8">
 
-                        <div className='laptop:w-[50%] 500:w-[40%] mobile:mb-6 500:mb-0 space-y-6'>
+                        <div className='laptop:w-[40%] 500:w-[40%] mobile:mb-6 500:mb-0 space-y-6 '>
                             <Dropdown label="Broadcast List" />
 
                             <Dropdown label="Status"/>

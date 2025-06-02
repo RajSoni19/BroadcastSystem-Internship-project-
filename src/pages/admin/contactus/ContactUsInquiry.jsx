@@ -52,7 +52,7 @@ const ContactUsInquiry = () => {
                 {/*----------------------------------------------------------------- Table header with column titles and sort icons -----------------------------------------*/}
                 <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray text-black font-medium font-Montserrat">
                   <tr>
-                    <th className="px-4 pr-2 bg-gray sticky z-10 left-0">
+                    <th className="px-4 pr-2 bg-gray sticky z-10 left-0 font-medium" >
                       <div className="flex items-center gap-4">
                         <input
                           type="checkbox"
@@ -60,7 +60,7 @@ const ContactUsInquiry = () => {
                           checked={allSelected}
                           onChange={handleSelectAll}
                         />
-                        <div className="flex items-center gap-1">
+                        <div className="flex items-center gap-1 font-medium">
                           Name
                           <img
                             src={udarrow}
@@ -71,7 +71,7 @@ const ContactUsInquiry = () => {
                       </div>
                     </th>
 
-                    <th className=" py-4 px-">
+                    <th className=" py-4 font-medium">
                       Email
                       <img
                         src={udarrow}
@@ -79,7 +79,7 @@ const ContactUsInquiry = () => {
                         alt="sort"
                       />
                     </th>
-                    <th className="py-4 pr-2">
+                    <th className="py-4 pr-2 font-medium">
                       Contact No.
                       <img
                         src={udarrow}
@@ -87,7 +87,7 @@ const ContactUsInquiry = () => {
                         alt="sort"
                       />
                     </th>
-                    <th className="py-4 pl-2">
+                    <th className="py-4 pl-2 font-medium">
                       Message
                       <img
                         src={udarrow}

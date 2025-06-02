@@ -34,7 +34,7 @@ const MessEmailSelDraf = () => {
       )}
 
       <div className="w-full p-6">
-        <div className="bg-white rounded-xl shadow-md w-full overflow-hidden">
+        <div className="bg-white rounded-xl drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] w-full overflow-hidden">
           <div className='mt-[41px]'>
 
              <MobileHeaderFlow 

@@ -21,7 +21,7 @@ const Message1 = () => {
          <MobileHeaderFlow activeStep={0}/>
 
          {/*---------Desktop header progress stepper---------*/}
-         <MesasageHeaderFlow />
+         <MesasageHeaderFlow howColor='bg-liteblue text-blue border-arrowborder' />
         
         {/*---------Page heading---------*/}
         <div className='flex justify-center mt-9 font-normal text-[clamp(16px,2.1vw,20px)]'>

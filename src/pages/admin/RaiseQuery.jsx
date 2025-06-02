@@ -18,7 +18,7 @@ const RaiseQuery = () => {
       
       
 
-      <div className="bg-white shadow-md px-[1.5%] py-[6%] mb-[2%] relative rounded-[16px] border border-white">
+      <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] px-[1.5%] py-[6%] mb-[2%] relative rounded-[16px] border border-white">
         
         {/* Code for View Ticket Button */}
         <Link to="/admin/ticket-history-user">
