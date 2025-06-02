@@ -3,20 +3,18 @@ import React from "react";
 const GettingStarted = () => {
   return (
     <>
-      <div className="w-full flex flex-col items-center justify-center">
+      <div className=" flex flex-col items-center justify-center">
         <div className="laptop:w-[calc(100%-240px)] tablet:w-[calc(100%-64px)] 320:w-[calc(100%-32px)] flex flex-col justify-center">
           <div className="gap-[82px]">
-            <div className="rounded-full laptop:w-[100px] laptop:border-[5px] tablet:w-[75px] tablet:border-[4px] 320:w-[50px] 320:border-[3px] text-tertiary">
-              <hr />
-            </div>
+            <div className="border-t-[5px] rounded-full w-[100px] border-blue mt-[30px]"></div>
             <div className="font-Montserrat laptop:font-ml laptop:text-5xl tablet:text-[clamp(24px,3vw,48px)] 320:text-[clamp(20px,3.5vw,24px)] tablet:font-bold 320:font-bold text-tertiary">
               <p>Getting Started</p>
             </div>
-            <div className="flex laptop:flex-row tablet:flex-col 320:flex-col laptop:gap-[135px] laptop:justify-between laptop:mt-[82px] tablet:mt-[27px] 320:mt-[32px]">
+            <div className="flex laptop:flex-row tablet:flex-col 320:flex-col laptop:gap-[60px] 1637:gap-[100px] laptop:justify-between laptop:mt-[82px] tablet:mt-[27px] 320:mt-[32px]">
               <div className="laptop:w-full tablet:w-full tablet:justify-center">
                 <iframe
                   className="laptop:w-full laptop:h-full tablet:w-full tablet:h-[395px] 320:w-full 320:h-[222.11px]"
-                  src="https://www.youtube.com/embed/VaGsymiKZLg?si=z0YYMH4Fk8pY_3QU"
+                  src="https://www.youtube.com/embed/VaGsymiKZLg?si=ntXpb6CbeId5b4uy"
                   frameborder="0"
                 ></iframe>
               </div>

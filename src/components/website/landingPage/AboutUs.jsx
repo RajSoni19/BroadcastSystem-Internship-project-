@@ -10,12 +10,10 @@ const AboutUs = () => {
 
   return (
     <>
-      <div className="w-full flex flex-col items-center justify-center text-justify mb-[60px]">
+      <div className="flex flex-col items-center justify-center text-justify mb-[60px]">
         <div className="laptop:w-[calc(100%-250px)] tablet:w-[calc(100%-72px)] 320:w-[calc(100%-32px)] flex flex-col justify-center gap-[40px] text-[#767676]">
           <div className="flex flex-col gap-[2px]">
-            <div className="rounded-full laptop:w-[100px] laptop:border-[5px] tablet:w-[75px] tablet:border-[4px] 320:w-[50px] 320:border-[3px] text-tertiary">
-              <hr />
-            </div>
+            <div className="border-t-[5px] rounded-full w-[100px] border-blue"></div>
             <div className="font-Montserrat laptop:font-ml laptop:text-5xl tablet:text-[clamp(24px,3vw,48px)] 320:text-[clamp(20px,3.5vw,24px)] tablet:font-bold 320:font-bold text-tertiary">
               <p>About Us</p>
             </div>
@@ -52,7 +50,7 @@ const AboutUs = () => {
 
               <div className="w-full flex flex-col justify-center gap-[40px] text-[#767676]">
                 <div className="">
-                  <div className="rounded-full laptop:w-[100px] laptop:border-[5px] tablet:w-[75px] tablet:border-[4px] 320:w-[50px] 320:border-[3px] text-tertiary mt-[40px]"></div>
+                  <div className="border-t-[5px] rounded-full mt-[30px] w-[100px] border-blue"></div>
                   <div className="font-Montserrat laptop:font-ml laptop:text-5xl tablet:text-[clamp(24px,3vw,48px)] 320:text-[clamp(20px,3.5vw,24px)] tablet:font-bold 320:font-bold text-tertiary mt-[6px]">
                     <p>UChatGlobal</p>
                   </div>
@@ -108,7 +106,7 @@ const AboutUs = () => {
             <br />
             <div className="w-full flex flex-col justify-center gap-[39.73px] text-[#767676]">
               <div>
-                <div className="rounded-full laptop:w-[100px] laptop:border-[5px] tablet:w-[75px] tablet:border-[4px] 320:w-[50px] 320:border-[3px] text-tertiary"></div>
+                <div className="border-t-[5px] rounded-full w-[100px] border-blue"></div>
                 <div className="font-Montserrat laptop:font-ml laptop:text-5xl tablet:text-[clamp(24px,3vw,48px)] 320:text-[clamp(20px,3.5vw,24px)] tablet:font-bold 320:font-bold text-tertiary">
                   <p>UChatGlobal</p>
                 </div>
