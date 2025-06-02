@@ -29,7 +29,7 @@ const MessageEmail = () => {
 
   return (
     <div className='w-full mt-10 px-6 bg-white'>
-      <div className='mt-[41px]'>
+      <div className='mt-4.5'>
         <MobileHeaderFlow 
   activeStep={2} 
   subtitles={["Email", "All", ""]}

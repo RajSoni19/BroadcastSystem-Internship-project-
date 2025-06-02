@@ -33,14 +33,15 @@ const MessEmailSelDraf = () => {
         <DeleteDraft onClose={() => setShowsdelete(false)} />
       )}
 
-      <div className="w-full p-6">
-        <div className="bg-white rounded-xl shadow-md w-full overflow-hidden ">
-
+        <div className='w-full bg-gray py-9 font-[Montserrat]'>
+        <div className="bg-white w-full shadow-md  relative rounded-[16px] border border-white">
              <MobileHeaderFlow 
   activeStep={2} 
   subtitles={["Email", "All", ""]}
- />
+ />  
+          <div className='px-5 py-4.5'>  
           <MessageHeaderFlow Howsend={'Email'} Whomsend={'All'} />
+          </div>
 
           <div className="flex justify-between items-center mt-[58px] p-4">
             <Link to="/admin/mess_email">
@@ -65,17 +66,25 @@ const MessEmailSelDraf = () => {
             <table className="w-full text-sm text-left text-black border-separate border-spacing-0">
               <thead>
                 <tr className="bg-gray text-lg font-Montserrat font-medium">
-                  <th className="py-4 pl-4">
+                  <th className=" py-4 pl-4">
                     <input type="checkbox" />
                   </th>
-                  <th className="py-4">No.</th>
-                  <th className="py-4 flex items-center gap-1 ">
+                  <th className="font-medium pl-3 py-4">No.</th>
+                  <th className="truncate font-medium pl-6 py-4 flex items-center gap-1 ">
                     Draft Name
-                    <img src={udarrow} alt="Sort" className="w-3 h-3" />
+                    <img src={udarrow} alt="Sort" className="w-[14.32px] h-[15px]" />
                   </th>
-                  <th className="p-4 pl-19">Message 
+                   
+                     
+                  <th className="font-medium tablet:pl-15 mobile:pl-15 ">
+                    <div className='relative flex gap-1'> 
+                      Message 
+                    <img src={udarrow} alt="Sort" className="w-[14.32px] h-[15px] mt-2" />
+                    </div>
                      </th>
+
                   <th className="p-4 w-10"></th>
+
                 </tr>
               </thead>
               <tbody>
@@ -87,9 +96,9 @@ const MessEmailSelDraf = () => {
                     <td className="pl-4">
                       <input type="checkbox" />
                     </td>
-                    <td className="">{draft.id}</td>
-                    <td className="">{draft.name}</td>
-                    <td className="pl-19 truncate">{draft.message}</td>
+                    <td className="pl-3">{draft.id}</td>
+                    <td className="pl-6 ">{draft.name}</td>
+                    <td className="tablet:pl-15 mobile:pl-15  ">{draft.message}</td>
                     <td className="p-4 relative z-10">
                       <div className="relative w-[20px] h-[20px]">
                         <img

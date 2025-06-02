@@ -15,7 +15,7 @@ const Message2 = () => {
     <>
       {/*----------- Page container with background and font styling -------------*/}
        <div className='w-full bg-gray py-9 font-[Montserrat]'>
-       <div className="bg-white shadow-md  py-4.5 pl-4.5 relative rounded-[16px] border border-white">
+        <div className="bg-white w-full shadow-md p-4.5 py-4.5 relative rounded-[16px] border border-white">
           {/*----------- Stepper header for message flow -------------*/}
           <MobileHeaderFlow activeStep={0} subtitles={["Email"]}></MobileHeaderFlow>
           <MesasageHeaderFlow
