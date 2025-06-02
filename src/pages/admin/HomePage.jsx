@@ -16,7 +16,7 @@ import { quickLinks } from "../../data/HomeDashboardData";
 const HomePage = () => {
   const [index, setIndex] = useState(0);
   const [carouselTransform, setCarouselTransform] = useState(0);
-  const cardsPerPage = 1;
+  const cardsPerPage = 5;
   const maxIndex = Math.ceil(Cardsdata.length / cardsPerPage) - 1;
   const [clickedArrow, setClickedArrow] = useState(null);
 
