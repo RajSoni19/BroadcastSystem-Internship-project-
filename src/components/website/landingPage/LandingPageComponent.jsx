@@ -4,12 +4,14 @@ import AboutUs from './AboutUs'
 import Technology from './Technology'
 import Pricing from './Pricing'
 import Testimonials from './Testimonials'
+import OurPlatfrom from './OurPlatform'
 
 const LandingPageComponent = () => {
   return (
     <div>
       <HeroSeection/>
-      <AboutUs/>
+      <AboutUs />
+      <OurPlatfrom />
       <Technology/>
       <Pricing />
       <Testimonials/>
