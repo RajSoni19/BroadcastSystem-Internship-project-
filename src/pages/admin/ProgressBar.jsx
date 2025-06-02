@@ -50,7 +50,7 @@ const ProgressBar = ({ percentage = 70 }) => {
 
         {/* -------------------------------------------Close Button----------------------------- */}
         <Link to="/admin/messages">
-          <button className="bg-tertiary text-white rounded border border-tertiary mobile:h-[36px] mobile:w-[100px] 440:h-[50px] 440:w-[132px] font-Montserrat text-sm 440:text-lg font-bold">
+          <button className="bg-tertiary text-white rounded border border-tertiary mobile:h-[36px] mobile:w-[100px] 440:h-[50px] 440:w-[132px] font-Montserrat text-[clamp(16px,2.5vw,18px)] 440:text-lg font-bold">
             Close
           </button>
         </Link>

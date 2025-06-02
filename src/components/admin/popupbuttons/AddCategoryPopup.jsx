@@ -26,11 +26,11 @@ const AddCategoryPop = ({ onClose }) => {
         }}
       >
         {/*--------------------------------------------- Add Category--------------------------------------------- */}
-        <div
-          className="bg-white rounded-lg p-6 laptop:w-[40%] laptop:h-[30%] shadow-lg relative flex flex-col justify-between mobile:w-full mobile:h-[30%] tablet:w-[65%]"
-        >
-          <div className="flex 440:justify-between w-full items-center 440:mb-6 mobile:flex-col-reverse mobile:gap-3 440:gap-0 440:flex-row">
-            <div className="flex mobile:justify-start w-full"><h2 className="text-xl font-ml font-Montserrat whitespace-nowrap">Add Category</h2></div>
+        <div className="bg-white rounded-lg p-6 laptop:w-[35%] laptop:h-[27%] shadow-lg relative flex flex-col justify-between mobile:w-full mobile:h-[30%] tablet:w-[65%]">
+          <div className="flex 440:justify-between w-full items-center laptop:gap-0 tablet:mb-0 440:mb-6 mobile:flex-col-reverse mobile:gap-3 440:gap-0 440:flex-row">
+            <div className="flex mobile:justify-start w-full">
+              <h2 className="text-xl font-ml font-Montserrat whitespace-nowrap">Add Category</h2>
+              </div>
             <div className="flex mobile:justify-end w-full">
               <button
               className="bg-tertiary text-white font-Montserrat font-bold text-lg px-4 py-2 rounded-lg 440:w-auto 440:h-auto"
@@ -50,10 +50,10 @@ const AddCategoryPop = ({ onClose }) => {
           {/* -----------------------------------------------text field----------------------------------------------- */}
           <input
             type="text"
-            placeholder="Category Name"
+            placeholder="Category Name" 
             value={categoryName}
             onChange={(e) => setCategoryName(e.target.value)}
-            className="w-full border border-grey-font rounded-lg px-4 py-3 mb-6 text-base font-Montserrat font-normal text-grey-font"
+            className="w-full border border-grey-font rounded-lg px-4 py-3  text-base font-Montserrat font-normal text-grey-font"
           />
           {/*----------------------------------------- Two Buttons----------------------------------------------------- */}
           <div className="flex justify-center gap-4">

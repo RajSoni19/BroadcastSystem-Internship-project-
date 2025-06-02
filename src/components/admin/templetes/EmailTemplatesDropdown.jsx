@@ -9,7 +9,7 @@ const EmailTemplatesDropdown = ({ label = 'Broadcast List', options = ['WhatsApp
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-     <div className="relative w-[100%] mt-6  text-base font-normal font-Montserrat">
+     <div className="relative w-[100%]  mt-6  text-base font-normal font-Montserrat">
       {/* ------------------------------- Floating label ----------------------------------- */}
       <label className="absolute -top-2 left-3 bg-white px-1 text-xs font-normal text-black z-10 font-Montserrat">
         {label}
@@ -18,7 +18,7 @@ const EmailTemplatesDropdown = ({ label = 'Broadcast List', options = ['WhatsApp
       {/*------------------------------- Dropdown box------------------------------------ */}
       <div
         onClick={() => setIsOpen(!isOpen)}
-        className="border border-litegray rounded-md px-4 py-2 cursor-pointer flex justify-between items-center bg-white "
+        className="border border-litegray rounded-md px-4 py-3 cursor-pointer flex justify-between items-center bg-white "
       >
         <span>{selected}</span>
         <span className="text-grey"><img src={down} alt=""/></span>

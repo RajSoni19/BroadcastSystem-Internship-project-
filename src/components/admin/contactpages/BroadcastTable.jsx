@@ -101,8 +101,8 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
                   <td className="px-2 py-2 flex items-center gap-2">
                     {isInfoRow && (
                       <div className="relative group">
-                        <img src={infoIcon} alt="Info" className="h-3 w-3" />
-                        <div className="absolute z-10 hidden group-hover:block text-white text-xs bg-black rounded px-2 py-1 left-6 top-0 whitespace-nowrap">
+                        <img src={infoIcon} alt="Info" className="h-5 w-5" />
+                        <div className="absolute z-10 hidden group-hover:block text-white text-xs bg-black rounded px-2 py-1 left-0 -top-8 whitespace-nowrap">
                           {tooltipText}
                         </div>
                       </div>
@@ -111,7 +111,7 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
                   </td>
                   <td className="px-4 py-2 text-lg ">{row.text}</td>
                   <td className="-pr-30 y-2 relative">
-                    <button className="w-7" onClick={() => toggleDropdown(index)}>
+                    <button className="w-6.5" onClick={() => toggleDropdown(index)}>
                       <img src={ThreedotIcon} alt="Menu icon"  className=""/>
                     </button>
 

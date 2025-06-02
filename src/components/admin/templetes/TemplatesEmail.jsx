@@ -21,9 +21,9 @@ const TemplatesEmail = () => {
         <div className="pt-6 pb-4 font-medium text-[clamp(20px,2.1vw,24px)] mobile:pl-8 laptop:pl-0">
           Templates
         </div>
-        <div className="bg-white  mobile:h-[calc(100%-15vh)] tablet:h-[calc(100%-16vh)] w-full pt-1 desktop:rounded-2xl overflow-scroll drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]">
+        <div className="bg-white  mobile:h-[calc(100%-15vh)] tablet:h-[calc(100%-16vh)] w-full pt-1 desktop:rounded-lg overflow-scroll drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]">
           <div className="flex flex-col gap-5">
-            <div className="w-full flex justify-between pl-5 pr-8 1585:flex-row mobile:flex-col">
+            <div className="w-full flex px-6 space-x-18 1585:flex-row mobile:flex-col">
               <div className="flex gap-5 w-full h-full items-center pb-4 font-normal text-base font-Montserrat text-black mobile:flex-col 550:flex-row">
                 {/* ----------------------------------------Droup down-1----------------------------------------- */}
                 <EmailTemplatesDropdown
@@ -40,18 +40,18 @@ const TemplatesEmail = () => {
               {/* ------------------------------------------------Two Buttons------------------------------------------------ */}
               <div className="gap-5 h-full flex justify-end 550:ml-5 1585:mt-6 mobile:flex-col 550:flex-row 550:justify-end 550:py-0 mobile:py-5">
                 <button
-                  className="flex items-center justify-center gap-3 bg-tertiary h-10 px-6 text-white font-bold text-lg rounded 1585:w-60"
+                  className="flex items-center justify-center gap-3 bg-tertiary h-10 px-6 py-6 text-white font-bold text-lg rounded 1585:w-60"
                   onClick={() => setShowPopup(true)}
                 >
-                  <img src={add} alt="Add" className="h-5 w-5" />
+                  <img src={add} alt="Add" className="h-5 w-5 -mt-1" />
                   <span>Add Category</span>
                 </button>
 
                 <button
-                  className="flex items-center justify-center gap-3 bg-tertiary px-6 h-10 text-white font-bold text-lg rounded 1585:w-60"
+                  className="flex items-center justify-center gap-3 bg-tertiary px-6 h-10 py-6 text-white font-bold text-lg rounded 1585:w-60"
                   onClick={() => setIsModalOpen(true)}
                 >
-                  <img src={add} alt="Add" className="h-5 w-5" />
+                  <img src={add} alt="Add" className="h-5 w-5 -mt-1" />
                   <span>Add Template</span>
                 </button>
               </div>

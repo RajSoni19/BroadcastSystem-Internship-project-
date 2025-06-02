@@ -1,0 +1,13 @@
+@keyframes movingObjectOne {
+  0% { left: 0px; top: 0px; }
+  25% { left: 175px; top: 0px; }
+  50% { left: 175px; top: 125px; }
+  75% { left: 0px; top: 0px; }
+}
+
+@keyframes movingObjectTwo {
+  0% { left: 0px; top: 0px; }
+  25% { left: -175px; top: 0px; }
+  50% { left: -175px; top: -120px; }
+  75% { left: 0px; top: 0px; }
+}
