@@ -69,46 +69,46 @@ const SmsSent = () => {
                 {/*-----------Table displaying sent SMS data-------------*/}
                 <div className=" relative flex flex-col w-full h-auto overflow-auto mt-4">
                     <table className="w-full font-normal  text-lg text-left text-black">
-                        <thead className="font-medium  text-lg  bg-gray text-black ">
+                        <thead className="  text-lg  bg-gray text-black ">
                             <tr>
                                 {/*-----------Table headings with up/down arrow icons-------------*/}
-                                <th className="px-4 py-1 sticky z-10 left-0 bg-gray">
+                                <th className="font-medium px-4 py-1 sticky z-10 left-0 bg-gray">
                                     <div className="flex items-center gap-1">
                                         Name
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="px-4 py-1">
+                                <th className="font-medium px-4 py-1">
                                     <div className="flex items-center gap-1">
                                         To
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="px-4 py-1 whitespace-nowrap">
+                                <th className="font-medium px-4 py-1 whitespace-nowrap">
                                     <div className="flex items-center gap-1">
                                         Whom To Send
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="px-4 py-1">
+                                <th className="font-medium px-4 py-1">
                                     <div className="flex items-center gap-1">
                                         Message
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="px-4 py-1">
+                                <th className="font-medium px-4 py-1">
                                     <div className="flex items-center gap-1">
                                         Message SID
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="px-4 py-1">
+                                <th className="font-medium px-4 py-1">
                                     <div className="flex items-center gap-1">
                                         Date/Time
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="px-4 py-1">
+                                <th className="font-medium px-4 py-1">
                                     <div className="flex items-center gap-1">
                                         Status
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />

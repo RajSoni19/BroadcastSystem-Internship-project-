@@ -17,6 +17,7 @@ const Message2 = () => {
        <div className='w-full bg-gray py-9 font-[Montserrat]'>
        <div className="bg-white shadow-md  py-4.5 pl-4.5 relative rounded-[16px] border border-white">
           {/*----------- Stepper header for message flow -------------*/}
+          <MobileHeaderFlow activeStep={0} subtitles={["Email"]}></MobileHeaderFlow>
           <MesasageHeaderFlow
             Howsend="Email"
             Whomsend="All"
@@ -30,15 +31,30 @@ const Message2 = () => {
           />
 
           {/*----------- Recipient selection prompt -------------*/}
-        <div className='flex justify-center mt-9 text-[clamp()] font-normal'>
+        <div className='flex justify-center mt-9 text-[clamp(16px,2.1vw,20px)] font-normal'>
         <p>Please Select Platform</p>
       </div>
           {/*----------- Recipient cards (Department, Broadcast, Direct, All) -------------*/}
           <div className='mobile:grid mobile:grid-cols-2 1333:flex  1333:items-center 1333:justify-between 1333:gap-[64px] mt-12'>
-            <MessageCard imgs={department} title={"Department"} />
-            <MessageCard imgs={broadcast} title={"Broadcast List"} />
-            <MessageCard imgs={message} title={"Direct Message"} />
-            <MessageCard imgs={all} title={"All"} border='border-2 border-blue' />
+            <MessageCard imgs={department} title={"Department"} 
+            isSelected={selected === "Department"} 
+            onClick={() => setSelected("Department")} 
+            
+            />
+            <MessageCard imgs={broadcast} title={"Broadcast List"} 
+            isSelected={selected === "Broadcast List"} 
+            onClick={() => setSelected("Broadcast List")} 
+            
+            />
+            <MessageCard imgs={message} title={"Direct Message"} 
+            isSelected={selected === "Direct Message"} 
+            onClick={() => setSelected("Direct Message")} 
+            
+            />
+            <MessageCard imgs={all} title={"All"} isSelected={selected === "All"} 
+            onClick={() => setSelected("All")}  
+            
+            />
           </div>
           {/*----------- Navigation buttons: Previous and Next -------------*/}
           <div className='flex justify-end-safe  mt-18 mb-10 gap-4 '>

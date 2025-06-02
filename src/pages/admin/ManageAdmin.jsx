@@ -116,10 +116,10 @@ const ManageAdmin = () => {
                 {/*-----------Table displaying admin users-------------*/}
                 <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">
                     <table className=" w-full font-normal  text-lg text-left text-black">
-                        <thead className="font-medium  text-lg uppercase bg-gray text-black">
+                        <thead className="  text-lg uppercase bg-gray text-black">
                             <tr>
                                 {/*-----------Table headings with up/down arrow icons-------------*/}
-                                <th className="p-4 flex gap-[15px] sticky z-10 left-0 bg-gray">
+                                <th className="font-medium p-4 flex gap-[15px] sticky z-10 left-0 bg-gray">
                                     <input
                                         type="checkbox"
                                         className="accent-primary border-2 border-primary rounded focus:ring-primary"
@@ -131,37 +131,37 @@ const ManageAdmin = () => {
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4 whitespace-nowrap">
+                                <th className="font-medium p-4 whitespace-nowrap">
                                     <div className="flex items-center gap-1">
                                         Organization Name
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4">
+                                <th className="font-medium p-4">
                                     <div className="flex items-center gap-1">
                                         Job Title
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4 whitespace-nowrap">
+                                <th className="font-medium p-4 whitespace-nowrap">
                                     <div className="flex items-center gap-1">
                                         Organization ID
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4">
+                                <th className="font-medium p-4">
                                     <div className="flex items-center gap-1">
                                         Balance
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4 whitespace-nowrap">
+                                <th className="font-medium p-4 whitespace-nowrap">
                                     <div className="flex items-center gap-1">
                                         No. of Users
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4">
+                                <th className="font-medium p-4">
                                     <div className="flex items-center gap-1">
                                         Status
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
