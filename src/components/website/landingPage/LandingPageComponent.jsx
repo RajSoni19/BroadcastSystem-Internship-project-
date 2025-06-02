@@ -3,6 +3,7 @@ import HeroSeection from './HeroSection'
 import AboutUs from './AboutUs'
 import Technology from './Technology'
 import GettingStarted from './GettingStarted'
+import Faq from './Faq'
 
 const LandingPageComponent = () => {
   return (
@@ -11,7 +12,8 @@ const LandingPageComponent = () => {
       {/* <AboutUs/> */}
       <Technology/>
       <AboutUs />
-      <GettingStarted/>
+      <GettingStarted />
+      <Faq/>
     </div>
   )
 }
