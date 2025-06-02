@@ -51,6 +51,7 @@ import UnauthorizedAccess from '../pages/admin/UnauthorizedAccess';
 import ProgressBar from '../pages/admin/ProgressBar';
 import MessEmailSelDraf from '../pages/admin/MessEmailSelDraf';
 import HomePage from '../pages/admin/HomePage';
+import SmsDashboard3Cards from '../components/admin/dashboard/SmsDashboard3Cards';
 
 // -------------------------------------------- AdminRoutes --------------------------------------------------------
 
@@ -174,6 +175,7 @@ const AdminRoutes = () => {
 
                 {/* ------------------------------------------------------------------------------SMS Dashboard------------------------------------------------------------------------- */}
                 <Route path='SmsDashboard' element={<SmsDashboard/> } />
+                <Route path='SmsDashboard3Cards' element ={<SmsDashboard3Cards/>} /> 
                   {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
                 <Route path="messages" element={<Message1/>} />
 

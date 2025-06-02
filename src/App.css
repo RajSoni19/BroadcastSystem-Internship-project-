@@ -40,6 +40,7 @@
     --color-midblue:#CCECFE;
     --color-popborder: #DEDBE1;
     
+    
 
     /* ---------------------------------------------------------------- Custom Font Sizes ---------------------------------------------------------------- */
 
@@ -150,10 +151,10 @@
     --breakpoint-1616: 1616px;
     --breakpoint-1637: 1637px;
     --breakpoint-1333: 1333px;
-    --breakpoint-1250: 1250px;
+    --breakpoint-1255: 1255px;
     --breakpoint-1100: 1100px;
-    --breakpoint-1457: 1458px;
-    --breakpoint-1042: 1042px;
+    --breakpoint-1463: 1463px;
+    --breakpoint-1047: 1047px;
     --breakpoint-1750: 1750px;
     --breakpoint-1650: 1650px;
     --breakpoint-1550: 1550px;
@@ -162,6 +163,7 @@
     --breakpoint-1088: 1088px;
     --breakpoint-1350: 1350px;
     --breakpoint-830: 830px;
+    --breakpoint-1782:1782px;
 
     --breakpoint-768:768px;
     --breakpoint-300:300px;

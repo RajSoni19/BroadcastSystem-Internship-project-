@@ -40,13 +40,14 @@ const ExportContact = ({ onClose }) => {
           ))}
         </div>
 
-
-        <p className="text-red-600 text-[clamp(0px,2vw,18px)] mb-4">
+          <div className='flex justify-between '>
+        <p className="text-red text-[clamp(0px,2vw,18px)] font-medium mb-4">
           Note: All fields must be selected to import the same file.
         </p>
 
         <div className="flex justify-end">
-          <button className="bg-blue-600 text-white px-6 py-2 rounded-md">Export</button>
+          <button className="bg-blue text-white px-6 py-2 text-lg font-bold  rounded-md">Export</button>
+        </div>
         </div>
       </div>
     </div>

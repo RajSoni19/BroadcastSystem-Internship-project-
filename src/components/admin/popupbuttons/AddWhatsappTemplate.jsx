@@ -7,7 +7,7 @@ const AddWhatsAppTemplate = ({ onClose }) => {
         <div className="space-y-4">
           <div>
             {/* ------------------------------------------------Select Template Type---------------------------------------------------------- */}
-            <label className="block text-sm text-gray-700 text-[20px]">
+            <label className="block  text-gray-700 text-xl">
               Template Type
             </label>
             <div className="flex space-x-[16px] mt-2 text-[18px]">

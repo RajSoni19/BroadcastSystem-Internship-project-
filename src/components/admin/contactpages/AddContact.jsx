@@ -1,10 +1,12 @@
 import React from 'react'
 import ContactForm from './ContactForm'
+import TitleWithBackButton from '../../common/TitleWithBackButton'
 
 const AddContact = () => {
   return (
     <div className='w-full'>
-        <ContactForm text="Add Contact" link='/admin/ManageContactsTest1'/>
+      
+        <ContactForm text="Add Contact" link='ManageContactsTest1'/>
     </div>
   )
 }
