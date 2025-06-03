@@ -3,7 +3,7 @@ import ImportExcel from '../../../assets/icons/ImportContact.svg'
 
 const ImportPopup = ({ onClose }) => {
     return (
-         <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50"
+         <div className="fixed inset-0 bg-black/15 flex justify-center items-center z-50"
         onClick={(e) => {
           if (e.target === e.currentTarget) {
             onClose();

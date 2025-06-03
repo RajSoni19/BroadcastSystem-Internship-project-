@@ -19,7 +19,7 @@ const TicketHistoryChatSuperAdmin = () => {
         <div className="px-5">
 
         {/*------------------Main page------------------*/}
-        <div className=" mobile:w-screen drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] py-4 rounded-lg w-full flex mobile:flex-col tablet:flex-col  laptop:flex-row  h-[calc(100% - 26vh)]; overflow-hidden">
+        <div className=" mobile:w-screen drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] py-4 rounded-lg w-full flex mobile:flex-col tablet:flex-col  laptop:flex-row  h-[calc(100% - 26vh)]; overflow-hidden no-scrollbar">
           {/*----------------------Left Section---------------------*/}
           <div className="mobile:w-screen tablet:w-screen bg-liteblue flex flex-col p-6  relative font-Montserrat  laptop:w-[70%] overflow-hidden">
             {/*----------------------2 Circle Images---------------------*/}

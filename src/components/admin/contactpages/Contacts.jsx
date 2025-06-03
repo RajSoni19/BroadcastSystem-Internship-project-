@@ -60,7 +60,7 @@ const Contacts = () => {
         />
       )}
       <div className='w-full  font-Montserrat relative z-0'>
-        <p className='pt-10 pb-6 text-[clamp(18px,2.61vw,24px)] font-medium'>Manage Contacts</p>
+        <p className='pt-10 pb-6 text-[clamp(18px,2.61vw,24px)] font-medium mobile:px-4 laptop:px-5 tablet:px-8'>Manage Contacts</p>
         <div className='bg-white -z-10 rounded-lg'>
           <div className='py-[34px] pl-6 flex 428:flex-row mobile:flex-col justify-end pr-6 gap-4'>
             {showDelete && (

@@ -50,15 +50,15 @@ const TicketHistorySuperAdmin = () => {
 
   return (
     <>
-      <div className=" mobile:w-screen laptop:w-full mobile:py-8 laptop:py-10 ">
+      <div className="mobile:w-screen laptop:w-full mobile:py-8 laptop:py-10  ">
         {/*----------------------Ticket History Title----------------------*/}
         <div className=" mb-6">
           <TitleWithBackButton title="Ticket History" />
         </div>
 
         {/*----------------------Main white page----------------------*/}
-        <div className="px-5">
-          <div className="mobile:w-screen bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)] overflow-y-auto ">
+        <div className="mobile:px-0 laptop:px-5 h-[80%] drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] overflow-y-auto no-scrollbar">
+          <div className="w-full  bg-white rounded-lg flex flex-col gap-3 ">
           <div className="flex flex-col">
             {/*----------------------Container1----------------------*/}
             <Filter
@@ -84,37 +84,37 @@ const TicketHistorySuperAdmin = () => {
               <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray text-black font-Montserrat ">
                 <tr>
                   {/*----------------------Table Column Name----------------------*/}
-                  <th className="p-4 pr-2 sticky left-0 z-10 bg-gray font-medium">
+                  <th className="p-3 pr-2 sticky left-0 z-10 bg-gray font-medium">
                     User ID
                     <img src={udarrow} className="inline w-4 h-4 ml-1" />
                   </th>
-                  <th className="p-4 font-medium">
+                  <th className="p-3 font-medium">
                     Ticket ID
                     <img src={udarrow} className="inline w-4 h-4 ml-1" />
                   </th>
-                  <th className="p-4 font-medium">
+                  <th className="p-3 font-medium">
                     Name <img src={udarrow} className="inline w-4 h-4 ml-1" />
                   </th>
-                  <th className="p-4 font-medium">
+                  <th className="p-3 font-medium">
                     Problem Type
                     <img src={udarrow} className="inline w-4 h-4 ml-1" />
                   </th>
-                  <th className="p-4 font-medium">
+                  <th className="p-3 font-medium">
                     Priority
                     <img src={udarrow} className="inline w-4 h-4 ml-1" />
                   </th>
-                  <th className="p-4 font-medium">
+                  <th className="p-1 font-medium">
                     Subject
                     <img src={udarrow} className="inline w-3 h-3 ml-1" />
                   </th>
-                  <th className="p-4 font-medium">
+                  <th className="p-3 font-medium">
                     Status <img src={udarrow} className="inline w-3 h-3 ml-1" />
                   </th>
-                  <th className="p-4 font-medium">
+                  <th className="p-3 font-medium">
                     Submitted
                     <img src={udarrow} className="inline w-3 h-3 ml-1" />
                   </th>
-                  <th className="p-4 font-medium">
+                  <th className="p-3 font-medium">
                     Last Update
                     <img src={udarrow} className="inline w-3 h-3 ml-1" />
                   </th>
@@ -128,17 +128,17 @@ const TicketHistorySuperAdmin = () => {
                     key={index}
                     className="even:bg-tabrow hover:bg-gray text-[clamp(16px,2.5vw,18px)] text-black"
                   >
-                    <td className={`p-4 text-tertiary underline sticky left-0 z-10 ${
+                    <td className={`p-3 text-tertiary underline sticky left-0 z-10 ${
                         index % 2 === 0 ? "bg-white" : "bg-tabrow"
                       }`}>{item.userId}</td>
-                    <td className="p-4"
+                    <td className="p-3"
   
                     >
                       {item.ticketId}
                     </td>
-                    <td className="p-4">{item.name}</td>
-                    <td className="p-4">{item.problemType}</td>
-                    <td className="p-4">
+                    <td className="p-3">{item.name}</td>
+                    <td className="p-3">{item.problemType}</td>
+                    <td className="p-3">
                       <span
                         className={`font-medium ${
                           item.priority === "High"
@@ -153,8 +153,8 @@ const TicketHistorySuperAdmin = () => {
                         {item.priority}
                       </span>
                     </td>
-                    <td className="p-4">{item.subject}</td>
-                    <td className="p-4">
+                    <td className="p-1">{item.subject}</td>
+                    <td className="p-3">
                       <span className="flex items-center gap-2">
                         <span
                           className={`w-3 h-3 rounded-full ${item.status.color}`}
@@ -162,8 +162,8 @@ const TicketHistorySuperAdmin = () => {
                         {item.status.label}
                       </span>
                     </td>
-                    <td className="p-4">{item.submitted}</td>
-                    <td className="p-4">{item.lastUpdate}</td>
+                    <td className="p-3">{item.submitted}</td>
+                    <td className="p-3">{item.lastUpdate}</td>
                     <td className="px-2 py-1">
                       <button
                         className="cursor-pointer w-7 h-7 object-cover"

@@ -47,16 +47,16 @@ const Filterdiv = () => {
         {/* ----------------------------------------------------------------------------------------Buttons-------------------------------------------------------- */}
         <div className="flex flex-wrap justify-end gap-5 pb-8 pt-8 ">
                 <Link to="/admin/sub_uns" >
-                <button className="border border-blue text-blue px-4 py-2 rounded-md text-sm hover:bg-blue-50 ">
+                <button className="border border-blue text-blue px-4 py-2 rounded-md text-sm hover:bg-blue-50 font-medium">
                      View Subscribe/Unsubscribe Data
                  </button>
                  </Link>
                  <Link to="/admin/sms_schedule">
-                 <button className="border border-blue text-blue px-4 py-2 rounded-md text-sm hover:bg-blue-50 ">
+                 <button className="border border-blue text-blue px-4 py-2 rounded-md text-sm hover:bg-blue-50 font-medium">
                      View Scheduled Data
                  </button>
                  </Link>
-                 <button className="bg-blue text-white px-4 py-2 rounded-md text-sm ">
+                 <button className="bg-blue text-white px-4 py-2 rounded-md text-sm font-bold ">
                      Apply Filters
                  </button>
              </div>

@@ -52,14 +52,14 @@ const TicketHistoryUser = () => {
 
   return (
     <>
-      <div className="mobile:w-screen laptop:w-full mobile:py-8 laptop:py-10">
+      <div className="mobile:w-screen laptop:w-full mobile:py-8 laptop:py-10 overflow-hidden">
         {/*----------------------Ticket History Title----------------------*/}
         <div className="mb-6">
           <TitleWithBackButton title="Ticket History" path='raise-query' />
         </div>
 
         {/*----------------------Main white page----------------------*/}
-        <div className="px-5 overflow-y-auto h-[80%] drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg">
+        <div className="mobile:px-0 laptop:px-5 overflow-y-auto h-[80%] drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg no-scrollbar">
           <div className="bg-white rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)]  
            ">
           <div className="flex flex-col ">
@@ -129,14 +129,16 @@ const TicketHistoryUser = () => {
                         index % 2 === 0 ? "bg-white" : "bg-tabrow"
                       }`}
                     >
-                      {index === 1 && (
+                      <div className="flex items-center">{index === 1 && (
                         <img
                           src={Infoicon} 
                           alt="Info"
-                          className=" w-4 h-4 mr-2 flex"
+                          className=" w-4 h-4 mr-2  flex"
                         />
                       )}
                       {item.ticketId}
+
+                      </div>
                     </td>
 
                     <td className="p-4">{item.problemType}</td>

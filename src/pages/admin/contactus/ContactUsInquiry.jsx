@@ -33,9 +33,9 @@ const ContactUsInquiry = () => {
 
   return (
     <>
-      <div className="mobile:w-screen laptop:w-full mobile:py-8 laptop:py-10w-full z-0 overflow-hidden">
+      <div className="mobile:w-screen laptop:w-full mobile:py-8 laptop:py-10 w-full z-0 overflow-hidden">
         {/*--------------------------Main White Page Container---------------------------*/}
-        <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg mobile:w-screen laptop:w-full overflow-y-auto h-[100%]">
+        <div className="bg-white rounded-lg mobile:w-screen laptop:w-full overflow-y-auto h-[100%] no-scrollbar">
           <div className="w-full flex flex-col ">
             <h1 className="text-[clamp(20px,2.8vw,24px)] p-6 font-semibold mb-1 font-Montserrat">
               Contact Us Inquiry

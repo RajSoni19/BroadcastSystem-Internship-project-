@@ -49,7 +49,7 @@ const HomePage = () => {
   return (
     <>
       {/*------------------------------------------------Main Cotainer---------------------------------------*/}
-      <div className=" w-full mobile:w-screen laptop:w-full h-full tablet:py-[8%] laptop:py-20 mb-[5%] overflow-x-hidden ">
+      <div className=" w-full mobile:w-screen laptop:w-full h-full tablet:py-[8%] laptop:py-20 mb-[5%] overflow-x-hidden no-scrollbar">
         {/*--------------------------------------------------Container 1---------------------------------------*/}
         <div className=" w-full flex py-2">
           <div className="bg-gradient-to-r from-[#464274] to-[#8377AF] w-full laptop:rounded-[10px] flex justify-between items-baseline">
@@ -128,7 +128,7 @@ const HomePage = () => {
                 </div>
               </div>
             </div>
-            <div className="w-full px-2 overflow-x-scroll">
+            <div className="w-full px-2 overflow-x-scroll no-scrollbar">
               <div
                 className="flex gap-6 cards-carousel w-max"
                 style={{ transform: `translateX(${carouselTransform}px)` }}
