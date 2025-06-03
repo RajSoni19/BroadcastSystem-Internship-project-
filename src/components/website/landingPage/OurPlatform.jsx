@@ -4,36 +4,30 @@ import sms from "../../../assets/icons/platfromsms.svg";
 import email from "../../../assets/icons/platfromemail.svg";
 import fax from "../../../assets/icons/platfromfax.svg";
 import WhatsAppDescription from "./WhatsAppDescription";
+import SmsDescription from "./SmsDescription";
+import EmailDescription from "./EmailDescription";
+import FaxDescription from "./FaxDescription";
 
 const platforms = [
   {
     name: "WhatsApp",
     image: whatsapp,
-    // title: "Connect to your customers directly via WhatsApp!",
-    // content:
-    //   "Uchatglobal’s WhatsApp solution makes it easier for you to broadcast text via WhatsApp. Reach clients on WhatsApp with unparalleled connectivity and scalability. Utilize the WhatsApp Business Platform to create any customized client engagement solution with the WhatsApp solution from chat global.",
     content: <WhatsAppDescription/>
   },
   {
     name: "SMS",
     image: sms,
-    title: "SMS broadcasting made easy",
-    content:
-      "It happens quickly. It's affordable. And it works well. You may transmit and receive crucial information practically instantaneously with a simple SMS text. UchatGlobal’s SMS solution makes it easy for you to send messages to a group of people easily. Businesses that need to interact with their clients or staff swiftly and effectively may find this to be very helpful. You may enhance your overall productivity and optimize your communication process using UchatGlobal's SMS service.",
+    content: <SmsDescription/>
   },
   {
     name: "Email",
     image: email,
-    title: "Connect to your customers directly via Email",
-    content:
-      "The cornerstone of your consumer engagement is email. Email is a powerful tool for building relationships with your customers and keeping them informed about your products or services. It allows you to personalize your message and reach a large audience at once. But not just that, you can also target a smaller group of people and send them personalized emails. You may easily communicate with your consumers via email with the help of Uchatglobal’ s Email Solution. Get uninterrupted, quick delivery of all your emails to multiple recipients.",
+    content: <EmailDescription/>
   },
   {
     name: "Fax",
     image: fax,
-    title: "Send your important documents via Fax",
-    content:
-      "Send your important documents and images to anyone on hardcopy securely."
+    content: <FaxDescription/>
   },
 ];
 
@@ -102,9 +96,6 @@ const OurPlatform = () => {
 
             {/* Right Content */}
             <div className="w-[75%] flex flex-col gap-[25px]">
-              <p className="text-blue text-4xl font-bold font-Montserrat ">
-                {platforms[activeIndex].name}
-              </p>
               <div className="text-black text-2xl font-normal font-Montserrat">
                 {platforms[activeIndex].content}
               </div>
@@ -112,6 +103,7 @@ const OurPlatform = () => {
           </div>
         )}
       </div>
+      
     </div>
   );
 };
