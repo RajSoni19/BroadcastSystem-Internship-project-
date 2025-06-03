@@ -97,12 +97,12 @@ const SmsReceive = () => {
                                         className={`text-left  ${index % 2 === 1 ? 'bg-[#F5FAFF]' : 'bg-white'}`}
                                     >
                                         {/*-----------Name column-------------*/}
-                                        <td className={`px-4 py-3  flex sticky left-0 z-10 ${index % 2 === 1 ? "bg-[#F5FAFF]" : "bg-white"
+                                        <td className={`px-4 py-3   sticky left-0 z-10 ${index % 2 === 1 ? "bg-[#F5FAFF]" : "bg-white"
                       }`}>{user.Name}</td>
                                         {/*-----------From column-------------*/}
                                         <td className="px-4 py-3 align-middle whitespace-nowrap">{user.From}</td>
                                         {/*-----------Message column with double line (message + Read more)-------------*/}
-                                        <td className="px-1 py-1 align-middle">
+                                        <td className="px-1 py-1 align-middle whitespace-nowrap">
                                             <div className="leading-tight">
                                                 <div>{user.Message}</div>
                                                 <a href="#" className="text-primary text-sm underline">Read more</a>
