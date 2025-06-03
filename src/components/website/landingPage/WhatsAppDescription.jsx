@@ -1,21 +1,19 @@
 import React from 'react'
-import supportIcon from "../../../assets/icons/support.svg";
-import encryptedIcon from "../../../assets/icons/encrypted.svg";
-import fastIcon from "../../../assets/icons/fast.svg";
+import Features from './Features';
 
 const WhatsAppDescription = () => {
     return (
-      <>
-        <div className="flex flex-col gap-[40px]">
-          <p className="text-blue text-4xl font-Montserrat font-bold">
+      <div className="flex flex-col 1850:gap-[64px] 1750:gap-[60px] 1650:gap-[55px] 1550:gap-[50px] 1450:gap-[45px] 1350:gap-[40px] 1250:gap-[35px] 1150:gap-[30px] laptop:gap-[25px] w-[calc(100%-76px)] justify-center items-center">
+        <div className="flex flex-col 1750:gap-[40px] 1650:gap-[35px] 1550:gap-[30px] 1450:gap-[25px] 1350:gap-[20px] 1250:gap-[15px] laptop:gap-[10px]">
+          <p className="text-blue text-4xl font-Montserrat font-bold text-[clamp(24px,2vw,36px)]">
             WhatsApp
           </p>
-          <div className="flex flex-col gap-[40px]">
-            <div className="flex flex-col gap-[10px]">
-              <p className="text-black text-3xl font-Montserrat font-ml">
+          <div className="flex flex-col 1750:gap-[40px] 1650:gap-[35px] 1550:gap-[30px] 1450:gap-[25px] 1350:gap-[20px] 1250:gap-[15px] laptop:gap-[10px]">
+            <div className="flex flex-col 1350:gap-[10px] 1150:gap-[8px] laptop:gap-[6px]">
+              <p className="text-black text-3xl font-Montserrat font-ml text-[clamp(20px,1.8vw,30px)]">
                 Connect to your customers directly via WhatsApp!
               </p>
-              <p className="font-Montserrat font-normal text-2xl text-black">
+              <p className="font-Montserrat font-normal text-2xl text-black text-[clamp(18px,1.5vw,24px)] leading-[32px]">
                 Uchatglobal’s WhatsApp solution makes it easier for you to
                 broadcast text via WhatsApp. Reach clients on WhatsApp with
                 unparalleled connectivity and scalability. Utilize the WhatsApp
@@ -23,11 +21,11 @@ const WhatsAppDescription = () => {
                 solution with the WhatsApp solution from chat global.
               </p>
             </div>
-            <div className="flex flex-col gap-[10px]">
-              <p className="text-black text-3xl font-Montserrat font-ml">
+            <div className="flex flex-col 1350:gap-[10px] 1150:gap-[8px] laptop:gap-[6px]">
+              <p className="text-black text-3xl font-Montserrat font-ml text-[clamp(20px,1.8vw,30px)]">
                 Sending approved templates
               </p>
-              <p className="font-Montserrat font-normal text-2xl text-black">
+              <p className="font-Montserrat font-normal text-2xl text-black text-[clamp(18px,1.5vw,24px)] leading-[32px]">
                 Users must first get their messages approved before sending
                 WhatsApp messages through Uchatglobal. Only approved message
                 templates can be sent by users. By ensuring that messages sent
@@ -38,43 +36,11 @@ const WhatsAppDescription = () => {
               </p>
             </div>
           </div>
-          <div className="grid grid-cols-3 gap-6 mt-4">
-            <div className="flex gap-4 flex-col">
-              <img
-                src={supportIcon}
-                className="w-[75px] h-[60px]"
-                alt="Support"
-              />
-              <p className="font-Montserrat text-2xl font-medium">
-                Email support 24/7
-              </p>
-              <p>Contact us anytime via email for any queries.</p>
-            </div>
-            <div className="flex gap-4 flex-col">
-              <img
-                src={encryptedIcon}
-                className="w-[75px] h-[60px]"
-                alt="Encrypted"
-              />
-              <p className="font-Montserrat text-2xl font-medium">
-                Encrypted Texts
-              </p>
-              <p>Our platform uses SSL and TLS encryption of the texts sent.</p>
-            </div>
-            <div className="flex gap-4 flex-col">
-              <img
-                src={fastIcon}
-                className="w-[75px] h-[60px]"
-                alt="Fast Delivery"
-              />
-              <p className="font-Montserrat text-2xl font-medium">
-                Fast Delivery
-              </p>
-              <p>Messages are sent in a speedy and timely manner.</p>
-            </div>
-          </div>
         </div>
-      </>
+        <div className="w-[calc(100%-76px)] justify-between items-center">
+          <Features />
+        </div>
+      </div>
     );
 }
 
