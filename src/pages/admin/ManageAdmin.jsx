@@ -167,7 +167,7 @@ const ManageAdmin = () => {
                                         <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4 bg-gray">    </th>
+                                <th className="p-4 bg-gray"></th>
                             </tr>
                         </thead>
                         <tbody>
@@ -211,9 +211,9 @@ const ManageAdmin = () => {
                                             onClick={() => {
                                                 setOpenIndex(index === openIndex ? null : index);
                                             }}
-                                            className="cursor-pointer"
+                                            className="cursor-pointer w-[20px] h-[20px]"
                                         >
-                                            <img src={cdot} alt="menu" className="w-[20px] h-[20px]" />
+                                            <img src={cdot} alt="menu"  />
                                         </div>
 
                                         {openIndex === index && (

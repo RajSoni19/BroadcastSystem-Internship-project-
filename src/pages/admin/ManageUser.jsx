@@ -153,9 +153,9 @@ const ManageUser = () => {
             <table className="w-full">
 
               {/*----------------------------------------------------------------- Table header with column titles and sort icons -----------------------------------------*/}
-              <thead className="text-lg font-Montserrat font-medium  bg-gray text-black">
+              <thead className="text-lg font-Montserrat   bg-gray text-black">
                 <tr>
-                  <th className="p-4  bg-gray flex gap-[15px] sticky z-10 left-0">
+                  <th className="p-4 font-medium bg-gray flex gap-[15px] sticky z-10 left-0">
                     <input type="checkbox" className='w-5 h-5'
                       checked={allSelected}
                       onChange={handleSelectAll} />
@@ -165,37 +165,37 @@ const ManageUser = () => {
                       <img src={udarrow} className="w-3 h-3" alt="sort" />
                     </div>
                   </th>
-                  <th className="p-4">
+                  <th className="p-4 font-medium">
                     <div className="flex items-center gap-1 whitespace-nowrap">
                       Job Title
                       <img src={udarrow} className="w-3 h-3" alt="sort" />
                     </div>
                   </th>
-                  <th className="p-4">
+                  <th className="p-4 font-medium">
                     <div className="flex items-center gap-1 whitespace-nowrap">
                       Email
                       <img src={udarrow} className="w-3 h-3" alt="sort" />
                     </div>
                   </th>
-                  <th className="p-4">
+                  <th className="p-4 font-medium">
                     <div className="flex items-center gap-1 whitespace-nowrap">
                       Mobile No.
                       <img src={udarrow} className="w-3 h-3" alt="sort" />
                     </div>
                   </th>
-                  <th className="p-4">
+                  <th className="p-4 font-medium">
                     <div className="flex items-center gap-1 whitespace-nowrap">
                       Subscribe
                       <img src={udarrow} className="w-3 h-3" alt="sort" />
                     </div>
                   </th>
-                  <th className="p-4">
+                  <th className="p-4 font-medium">
                     <div className="flex items-center gap-1 whitespace-nowrap">
                       Status
                       <img src={udarrow} className="w-3 h-3" alt="sort" />
                     </div>
                   </th>
-                  <th className="p-4">
+                  <th className="p-4 font-medium">
                     {/* Action column */}
                   </th>
                 </tr>
@@ -223,7 +223,7 @@ const ManageUser = () => {
 
                     {/* Status column with colored dot and label */}
                     <td className="p-[10px]">
-                      <span className={`flex items-center gap-2 ${user.status.textColor}`}>
+                      <span className={`flex items-center gap-2 }`}>
                         <span className={`w-4 h-4 rounded-full ${user.status.color}`}></span>
                         {user.status.label}
                       </span>

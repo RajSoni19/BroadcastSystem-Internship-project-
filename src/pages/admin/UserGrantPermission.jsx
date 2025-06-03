@@ -9,7 +9,7 @@ import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/table_three_dot.svg';
 import Pagination from '../../components/common/Pagination';
-import Header from '../../components/admin/header';
+import Header from '../../components/admin/Header';
 import Dropdown from '../../components/admin/Dropdown'
 import GrantPermissionPopup from '../../components/admin/models/GrantPermissionPopup';
 import exportIcon from '../../assets/icons/Export.svg';
@@ -81,15 +81,15 @@ const UserGrantPermission = () => {
             <table className="min-w-full divide-y divide-gray rounded-md" >
 
               {/* Table headers */}
-              <thead className="bg-gray text-lg text-black font-medium">
+              <thead className="bg-gray text-lg text-black ">
                 <tr>
-                  <th className="px-9 py-3 text-left whitespace-nowrap">
+                  <th className="px-9 py-3 text-left font-medium whitespace-nowrap">
                     <div className="flex items-center gap-2">
                       Broadcast List Name
                       <img src={udarrow} />
                     </div>
                   </th>
-                  <th className="px-4 text-left whitespace-nowrap">
+                  <th className="px-4 text-left font-medium whitespace-nowrap">
                     <div className="flex items-center gap-2">
                       Recipients
                       <img src={udarrow} />

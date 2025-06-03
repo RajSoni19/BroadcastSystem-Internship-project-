@@ -10,7 +10,7 @@ import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/table_three_dot.svg';
 import Pagination from '../../components/common/Pagination';
 import exp from '../../assets/icons/export.svg';
-import Header from '../../components/admin/header';
+import Header from '../../components/admin/Header';
 import ExportExcelPopupSubsUnsu from '../../components/admin/models/ExportExcelPopupSubsUnsu';
 
 
@@ -80,33 +80,33 @@ const SubsUnsun = () => {
                         <table className="w-full">
 
                             {/*----------------------------------------------------------------- Table headers with sort icons -----------------------------------------*/}
-                            <thead className="text-[clamp(16px,2.1vw,18px)] font-Montserrat font-medium bg-gray text-black">
+                            <thead className="text-[clamp(16px,2.1vw,18px)] font-Montserrat  bg-gray text-black">
                                 <tr>
-                                    <th className="p-4 sticky z-10 left-0 bg-gray">
+                                    <th className="p-4 sticky z-10 left-0 bg-gray font-medium">
                                         <div className="flex items-center gap-1 whitespace-nowrap  ">
                                             Name
                                             <img src={udarrow} className="w-[14.32px] h-[15px]" alt="sort" />
                                         </div>
                                     </th>
-                                    <th className="p-4">
+                                    <th className="p-4 font-medium">
                                         <div className="flex items-center gap-1 whitespace-nowrap">
                                             From
                                             <img src={udarrow} className="w-[14.32px] h-[15px]" alt="sort" />
                                         </div>
                                     </th>
-                                    <th className="p-4">
+                                    <th className="p-4 font-medium">
                                         <div className="flex items-center gap-1 whitespace-nowrap">
                                             Broadcast List
                                             <img src={udarrow} className="w-[14.32px] h-[15px]" alt="sort" />
                                         </div>
                                     </th>
-                                    <th className="p-4">
+                                    <th className="p-4 font-medium">
                                         <div className="flex items-center gap-1 whitespace-nowrap">
                                             Department Name
                                             <img src={udarrow} className="w-[14.32px] h-[15px]" alt="sort" />
                                         </div>
                                     </th>
-                                    <th className="p-4">
+                                    <th className="p-4 font-medium">
                                         <div className="flex items-center gap-1 whitespace-nowrap">
                                             Status
                                             <img src={udarrow} className="w-[14.32px] h-[15px]" alt="sort" />
