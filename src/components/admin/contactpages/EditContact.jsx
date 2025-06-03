@@ -4,7 +4,7 @@ import ContactForm from './ContactForm'
 const EditContact = () => {
   return (
     <div className='w-full'>
-        <ContactForm text="Edit Contact" link='/admin/ManageContactsTest1'/>
+        <ContactForm text="Edit Contact" link='ManageContactsTest1'/>
     </div>
   )
 }

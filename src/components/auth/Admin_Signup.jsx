@@ -18,6 +18,7 @@ const Admin_Signup = ( {selectedRole} ) => {
     const handleSubmit = async(values) => {
         const payload = {
             role: selectedRole,
+            organizationname_user: "",
             organizationName: values.org_name,
             firstname: values.first_name,
             lastname: values.last_name,
@@ -27,7 +28,7 @@ const Admin_Signup = ( {selectedRole} ) => {
             password: values.password,
             cnfpassword: values.confirm_password,
         }
-        // console.log("Form Submitted:", payload);
+        console.log("Form Submitted:", payload);
         try {
             await signupMuataion.mutateAsync(payload);
             toast.success("Signup successfully.")
@@ -39,7 +40,7 @@ const Admin_Signup = ( {selectedRole} ) => {
 
     // ---------------------------------------------------------------- JSX ----------------------------------------------------------------
     return (
-        <div className="w-full p-8 font-Montserrat rounded-lg text-white">
+        <div className="mobile:w-screen tablet:w-screen laptop:w-full  p-8 pt-0 font-Montserrat rounded-lg text-white">
 
             <Formik initialValues={AdminInitialValues} validationSchema={AdminValidationSchema} onSubmit={handleSubmit}>
                 {({ errors, touched }) => (
@@ -120,11 +121,13 @@ const Admin_Signup = ( {selectedRole} ) => {
                         </div>
 
 
-                        <button type="submit" className="w-full py-2 bg-white text-blue-600 font-bold rounded hover:bg-gray-100">
+                        <div className='pt-6'>
+                            <button type="submit" className="w-full text-[18px] py-2 bg-white text-blue-600 font-bold rounded hover:bg-gray-100">
                             Sign Up
                         </button>
+                        </div>
 
-                        <p className="text-sm text-white mt-4 text-center">
+                        <p className="mobile:text-[14px] tablet:text-[16px] text-white mt-6 text-center">
                             Already have an account?{" "}
                             <Link to="/auth/login" className="underline text-white font-semibold">
                                 Sign In

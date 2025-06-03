@@ -8,7 +8,7 @@ const TitleWithBackButton = ({ title,path }) => {
     <>
       <div className="w-full mobile:px-4 laptop:px-5 tablet:px-8">
         <ul className="flex justify-between font-Montserrat font-medium items-center">
-          <li className="text-[clamp(18px,2.61vw,24px)]">{title}</li>
+          <li className="text-[clamp(18px,2.61vw,24px)] ">{title}</li>
           <li>
             <Link to={`/admin/${path}`}>
             <button className="text-[clamp(18px,2.61vw,24px)] flex items-center mobile:gap-1 tablet:gap-2 cursor-pointer">

@@ -35,11 +35,26 @@ const Message2 = () => {
         <p>Please Select Platform</p>
       </div>
           {/*----------- Recipient cards (Department, Broadcast, Direct, All) -------------*/}
-          <div className='mobile:grid mobile:grid-cols-2 768:flex 768:justify-center mobile:gap-[16px] 768:gap-[24px] desktop:gap-[64px] mt-12'>
-            <MessageCard imgs={department} title={"Department"} />
-            <MessageCard imgs={broadcast} title={"Broadcast List"} />
-            <MessageCard imgs={message} title={"Direct Message"} />
-            <MessageCard imgs={all} title={"All"} border='border-2 border-blue'/>
+          <div className='mobile:grid mobile:grid-cols-2 1333:flex  1333:items-center 1333:justify-between 1333:gap-[64px] mt-12'>
+            <MessageCard imgs={department} title={"Department"} 
+            isSelected={selected === "Department"} 
+            onClick={() => setSelected("Department")} 
+            
+            />
+            <MessageCard imgs={broadcast} title={"Broadcast List"} 
+            isSelected={selected === "Broadcast List"} 
+            onClick={() => setSelected("Broadcast List")} 
+            
+            />
+            <MessageCard imgs={message} title={"Direct Message"} 
+            isSelected={selected === "Direct Message"} 
+            onClick={() => setSelected("Direct Message")} 
+            
+            />
+            <MessageCard imgs={all} title={"All"} isSelected={selected === "All"} 
+            onClick={() => setSelected("All")}  
+            
+            />
           </div>
           {/*----------- Navigation buttons: Previous and Next -------------*/}
           <div className='flex justify-end  mt-18 mb-10 gap-4 mobile:pr-[17px] 500:pr-8 768:pr-6 '>

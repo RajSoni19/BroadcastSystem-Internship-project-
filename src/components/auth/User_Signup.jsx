@@ -6,17 +6,21 @@ import openEye from "../../assets/icons/openEye.svg";
 import { UserInitialValues } from '../../Formik/initialValues/Auth.initialvalues';
 import { UserValidationSchema } from '../../Formik/validationSchema/Auth.ValidationSchema';
 import TooltipErrorIcon from '../../utils/TooltipErrorIcon';
+import { useSignupMutation } from '../../services/apiQueries/authApiQueries';
+import toast from 'react-hot-toast';
 
 const User_Signup = ({selectedRole}) => {
     const [showPassword, setShowPassword] = useState(false);
     const [showConfirmPassword, setShowConfirmPassword] = useState(false);
 
+    const signupMuataion = useSignupMutation();
+
     // ---------------------------------------------------------------- Form Submission Handler ----------------------------------------------------------------
-    const handleSubmit = (values) => {
+    const handleSubmit = async(values) => {
         const payload = {
             role: selectedRole,
             account_id: values.org_account_id,
-            organizationName: values.org_name,
+            // organizationName: values.org_name,
             firstname: values.first_name,
             lastname: values.last_name,
             number: values.mobile,
@@ -26,13 +30,22 @@ const User_Signup = ({selectedRole}) => {
             cnfpassword: values.confirm_password,
         }
         console.log("Form Submitted: user", payload);
+        try {
+            await signupMuataion.mutateAsync(payload);
+            toast.success("Signup successfully.")
+        } catch (error) {
+            console.log("----------- signup error", error)
+            toast.error("signup failed.")
+        }
     };
 
     // ---------------------------------------------------------------- JSX ----------------------------------------------------------------
     return (
-        <div className="w-full p-8 font-Montserrat rounded-lg text-white">
+        <div className=" mobile:w-screen tablet:w-screen laptop:w-full p-8 pt-0 font-Montserrat rounded-lg text-white">
 
-            <Formik initialValues={UserInitialValues} validationSchema={UserValidationSchema} onSubmit={handleSubmit}>
+            <Formik initialValues={UserInitialValues} 
+            // validationSchema={UserValidationSchema} 
+            onSubmit={handleSubmit}>
                 {({ errors, touched }) => (
                     <Form className="space-y-4">
                         {/* Fields */}
@@ -111,11 +124,13 @@ const User_Signup = ({selectedRole}) => {
                         </div>
 
 
-                        <button type="submit" className="w-full py-2 bg-white text-blue-600 font-bold rounded hover:bg-gray-100">
+                        <div className='pt-6'>
+                            <button type="submit" className="w-full text-[18px] py-2 bg-white text-blue-600 font-bold rounded hover:bg-gray-100">
                             Sign Up
                         </button>
+                        </div>
 
-                        <p className="text-sm text-white mt-4 text-center">
+                        <p className="text-[16px] text-white mt-6 text-center">
                             Already have an account?{" "}
                             <Link to="/auth/login" className="underline text-white font-semibold">
                                 Sign In

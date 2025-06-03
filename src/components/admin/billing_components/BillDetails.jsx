@@ -35,14 +35,15 @@ function BillDetails() {
                 className="font-medium text-lg"
               />
             </Link>
-            <Buttons content="Pricing" className="font-medium text-lg" />
+            <Link to="/admin/billing-pricing">
+            <Buttons content="Pricing" className="font-medium text-lg" /></Link>
           </div>
           <div className="flex mobile:justify-center mobile:w-full 500:w-auto">
             {" "}
-            <Buttons
+            <Link to="/admin/billing-payment-history"><Buttons
               content="Payment History"
               className="font-medium text-lg"
-            />
+            /></Link>
           </div>
         </div>
 

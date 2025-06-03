@@ -7,6 +7,7 @@ import initialValues from '../../../Formik/initialValues/AddContact.initialvalue
 import validationSchema from '../../../Formik/validationSchema/AddContact.validationschema';
 import USIcon from '../../../assets/icons/USFlagIcon.svg'
 import CaretDown from '../../../assets/icons/caret--down.svg'
+import TitleWithBackButton from '../../common/TitleWithBackButton';
 
 const ContactForm = ({ text, link }) => {
 
@@ -22,11 +23,7 @@ const ContactForm = ({ text, link }) => {
                 {({ values, setFieldValue }) => (
                     <div className='w-full pb-[126px] rounded-lg font-Montserrat'>
                         <div className='pb-6 pt-10 flex justify-between'>
-                            <p className='text-2xl '>{text}</p>
-                            <Link to={link} className='flex gap-2 text-[18px] ' >
-                                <img src={BackButton} alt="Back Button" className='w-1.5 h-3 mt-[5px] ' />
-                                Back
-                            </Link>
+                            <TitleWithBackButton title={text} path={link} />
                         </div>
 
                         <Form className="mx-auto p-6 space-y-6 bg-white rounded shadow font-Montserrat  ">
@@ -148,7 +145,7 @@ const ContactForm = ({ text, link }) => {
                                         <legend>Email <span className='text-red'>*</span></legend> 
                                     <Field name="email" type="email" placeholder="Email" className=" w-full text-lg outline-none" />
                                     </fieldset>
-                                    <ErrorMessage name="email" component="div" className="text-red-500 text-sm" />
+                                    <ErrorMessage name="email" component="div" className="text-red text-sm" />
                                 </div>
                                 <div className='pb-8'>
                                     <fieldset className=' border-[1.5px] py-3  border-[#C4C4C4]  px-3 rounded-lg text-[13px]'>

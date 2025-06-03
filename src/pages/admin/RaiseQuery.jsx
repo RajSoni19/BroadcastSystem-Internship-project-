@@ -36,4 +36,5 @@ const RaiseQuery = () => {
   );
 };
 
+
 export default RaiseQuery;

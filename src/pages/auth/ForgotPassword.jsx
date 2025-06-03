@@ -5,15 +5,29 @@ import * as Yup from "yup";
 import { validationSchema } from "../../Formik/validationSchema/ForgotPassword.validation";
 import { initialValues } from "../../Formik/initialValues/ForgotPassword.initialvalues";
 import { Link } from "react-router-dom";
+import { useForgotPasswordMutation } from "../../services/apiQueries/authApiQueries";
+import toast from "react-hot-toast";
 
 const ForgotPassword = () => {
-  const onSubmit = (values) => {};
+
+const forgotPasswordMutation = useForgotPasswordMutation();
+
+    const handleSubmit = async (values) => {
+      // console.log("----------------", values);
+    try {
+      await forgotPasswordMutation.mutateAsync(values);
+      toast.success('Mail will be sent successfully!');
+    } catch (err) {
+      toast.error(err.response?.data?.message || 'failed!');
+    }
+  };
+
   return (
     <div className="flex font-Montserrat w-full items-center justify-center mobile:px-0 tablet:px-4">
       <div className="w-full mobile:p-0 tablet:p-8 rounded-md">
         {/* ----------------------------- Heading -------------------------------------------- */}
 
-        <h2 className="text-[clamp(18px,3.8vw,40px)] font-semibold text-center text-white mb-2 mobile:mt-6 tablet-mt-0">
+        <h2 className="mobile:text-[18px] tablet:text-[24px] laptop:text-[40px] font-semibold text-center text-white mb-2 mobile:mt-6 tablet-mt-0">
           Forgot Password
         </h2>
         <p className="text-[clamp(14px,2.1vw,16px)] text-center text-white mb-6 font-medium">
@@ -25,6 +39,7 @@ const ForgotPassword = () => {
         <Formik
           initialValues={initialValues}
           validationSchema={validationSchema}
+          onSubmit={handleSubmit}
         >
           {() => (
             <Form className="flex flex-col gap-10 mt-10">

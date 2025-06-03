@@ -46,23 +46,8 @@ const MessageDetailsCard = ({
       to={linkto}
       className={` font-Montserrat ${bgcolor} w-[372px] max-w-[50%]  gap-6  rounded-lg p-4 text-white `}
       onMouseEnter={handleMouseEnter}
-      // style={{ minHeight: 120 }}
     >
-      <div
-        ref={shineRef}
-        // style={{
-        //   position: 'absolute',
-        //   top: 0,
-        //   left: '-60%',
-        //   width: '60%',
-        //   height: '100%',
-        //   background: 'linear-gradient(120deg, rgba(255,255,255,0.15) 0%, rgba(255,255,255,0.45) 50%, rgba(255,255,255,0.05) 100%)',
-        //   filter: 'blur(2px)',
-        //   zIndex: 2,
-        //   pointerEvents: 'none',
-        //   borderRadius: 'inherit',
-        // }}
-      />
+      
       <div className='flex gap-15'>
         <div className="flex flex-col justify-center  h-full pl-2 ">
           <img src={ChatIcon} alt="chaticon" className="h-[89.45px] w-[100px]" />

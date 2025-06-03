@@ -1,0 +1,26 @@
+<svg width="1918" height="1304" viewBox="0 0 1918 1304" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_1_2304" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1918" height="1304">
+<rect width="1918" height="1304" fill="#F0F0F0"/>
+</mask>
+<g mask="url(#mask0_1_2304)">
+<g filter="url(#filter0_f_1_2304)">
+<ellipse cx="973" cy="653.5" rx="447" ry="446.5" fill="url(#paint0_linear_1_2304)" fill-opacity="0.3"/>
+</g>
+<path d="M14 559.454C691.668 369.479 518.086 1412.84 936.188 852.416C1354.29 291.987 1808.4 1642.31 1932 1171.37" stroke="url(#paint1_linear_1_2304)" stroke-width="10" stroke-linecap="round"/>
+</g>
+<defs>
+<filter id="filter0_f_1_2304" x="226" y="-93" width="1494" height="1493" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="150" result="effect1_foregroundBlur_1_2304"/>
+</filter>
+<linearGradient id="paint0_linear_1_2304" x1="1035.58" y1="414.622" x2="1148.17" y2="1172.52" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CF74ED"/>
+<stop offset="1" stop-color="#CF74ED" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1_2304" x1="2022.28" y1="193.503" x2="30.5626" y2="1290.31" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CF74ED" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#CF74ED" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

@@ -8,7 +8,7 @@ const CreateList = ({ value, onChange, onCancel }) => {
       <h2 className="text-[clamp(16px,2.1vw,20px)] pb-8 pt-6  font-semibold text-center">
         Add Broadcast List Name
       </h2>
-      <input type="text" className="w-full p-2 border border-bordercolor rounded mb-4 outline-none" placeholder="Test-1" value={value} 
+      <input type="text" className="w-full p-2 border border-bordercolor text-base rounded mb-4 outline-none" placeholder="Broadcast List Name" value={value} 
       onChange={(e) => onChange(e.target.value)} />
       <div className="flex justify-center gap-4 text-[clamp(16px,2.1vw,18px)] pt-4">
         <button className="bg-blue text-white  py-2 px-6 rounded hover:bg-blue-700">

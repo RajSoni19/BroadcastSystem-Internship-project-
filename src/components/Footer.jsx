@@ -11,7 +11,7 @@ import CopyRight from "../assets/icons/CopyRightIcon.svg";
 const Footer = () => {
   return (
     <>
-      <div className=" w-full flex items-center justify-center pb-[66px] 1200:pt-[97px]">
+      <div className=" relative w-full flex items-center justify-center pb-[66px] 1200:pt-[97px]">
         {/* <div className='w-full'> */}
         <img src={Icon} alt="" className="absolute right-0  top-0 flex " />
         {/* </div> */}

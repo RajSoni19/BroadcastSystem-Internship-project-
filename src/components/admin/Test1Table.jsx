@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import VectorIcon from '../../assets/icons/threedots.svg';
 import { Link } from "react-router-dom";
 import SortIcon from '../../assets/icons/SortIcon.svg';
+import ContactDelete from './popupbuttons/ContactDelete'; 
 
 // --------------------------------------------HEADERS----------------------------------------------------------
 const tableHeaders = [
@@ -27,9 +28,28 @@ const tableData = [
 
 const Test1Table = () => {
     const [openDropdown, setOpenDropdown] = useState(null);
+    const [showDeletePopup, setShowDeletePopup] = useState(false);
+    const [contactToDelete, setContactToDelete] = useState(null);
 
     const toggleDropdown = (index) => {
         setOpenDropdown(openDropdown === index ? null : index);
+    };
+
+    const handleDeleteClick = (index) => {
+        setContactToDelete(index);
+        setShowDeletePopup(true);
+        setOpenDropdown(null); 
+    };
+
+    const handleDeleteConfirm = () => {
+       
+        setShowDeletePopup(false);
+        setContactToDelete(null);
+    };
+
+    const handleDeleteCancel = () => {
+        setShowDeletePopup(false);
+        setContactToDelete(null);
     };
 
     return (
@@ -45,9 +65,9 @@ const Test1Table = () => {
                                         header.isCheckbox ? "text-center" : ""
                                     } ${
                                         index === 0 
-                                            ? "sticky left-0 bg-gray z-30 w-[60px] min-w-[60px] max-w-[60px]" 
+                                            ? "sticky left-0 bg-gray z-10 w-[60px] min-w-[60px] max-w-[60px]" 
                                             : index === 1 
-                                            ? "sticky left-[60px] bg-gray z-30 w-[200px] min-w-[200px] max-w-[200px]" 
+                                            ? "sticky left-[60px] bg-gray z-10 w-[200px] min-w-[200px] max-w-[200px]" 
                                             : ""
                                     }`}
                                     style={
@@ -104,7 +124,10 @@ const Test1Table = () => {
                                                 >
                                                     Edit Contact
                                                 </Link>
-                                                <button className="px-4 py-2 w-full flex justify-start text-[#D02F44] hover:bg-[#CCECFE] cursor-pointer">
+                                                <button 
+                                                    onClick={() => handleDeleteClick(index)}
+                                                    className="px-4 py-2 w-full flex justify-start text-[#D02F44] hover:bg-[#CCECFE] cursor-pointer"
+                                                >
                                                     Delete Contact
                                                 </button>
                                             </div>
@@ -116,8 +139,16 @@ const Test1Table = () => {
                     </tbody>
                 </table>
             </div>
+
+            {/* Delete Confirmation Popup */}
+            {showDeletePopup && (
+                <ContactDelete
+                    onClose={handleDeleteCancel}
+                    onConfirm={handleDeleteConfirm}
+                />
+            )}
         </div>
     );
 };
-export default Test1Table;
 
+export default Test1Table;

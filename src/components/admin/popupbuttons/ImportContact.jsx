@@ -2,9 +2,6 @@ import React from 'react';
 import ImportExcel from '../../../assets/icons/ImportContact.svg'
 
 const ImportPopup = ({ onClose }) => {
-    
-    
-
     return (
          <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50"
         onClick={(e) => {
@@ -12,7 +9,7 @@ const ImportPopup = ({ onClose }) => {
             onClose();
           }
         }} >
-            <div className="bg-white w-[50%] rounded-md p-8  font-Montserrat">
+            <div className="bg-white laptop:w-[50%] 768:w-[60%] 320:w-[80%] rounded-md p-8  font-Montserrat">
                 <h2 className="text-[32px] pb-8 ">Import Contacts</h2>
         {/* -----------------------------------------------------------------------------------------Country Code div-------------------------------------------------------------- */}
                 <div>  
@@ -25,9 +22,9 @@ const ImportPopup = ({ onClose }) => {
                     </fieldset>
                 </div>
         {/* ---------------------------------------------------------------------------------------File Input Box---------------------------------------------------------------------- */}
-                <div className="flex justify-between 1836:flex-row mobile:flex-col items-center gap-5 pb-4 pt-10 text-[clamp(16px,2.1vw,20px)] ">
-                    <p className="flex 1836:justify-start mobile:justify-center ">Please download the sample excel file to upload your contacts.</p>
-                    <button className="border border-blue text-blue px-4 py-2 rounded-md w-auto ">
+                <div className="flex justify-between 1836:flex-row mobile:flex-col items-center gap-5 pb-4 pt-10  ">
+                    <p className="flex 1836:justify-start mobile:justify-center text-[clamp(16px,2.7vw,20px)]">Please download the sample excel file to upload your contacts.</p>
+                    <button className="border border-blue text-blue px-4 py-2 text-[clamp(16px,2.5vw,18px)] rounded-md w-auto ">
                         Sample Excel File
                     </button>
                 </div>
