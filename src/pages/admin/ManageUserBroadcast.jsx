@@ -167,14 +167,16 @@ const ManageUserBroadcast = () => {
                                     </td>
                                     {/* Three-dot menu column */}
                                     <td className="p-4 relative">
+                                        <div className='w-[20px] h-[20px]'>  
                                         <img
-                                            className="w-[20px] h-[20px] cursor-pointer"
+                                            className=" cursor-pointer"
                                             src={dot}
                                             alt="dots"
                                             onClick={() =>
                                                 setDropdownOpenIndex(index === dropdownOpenIndex ? null : index)
                                             }
                                         />
+                                        </div>
                                         {dropdownOpenIndex === index && (
                                             <>
                                             <div

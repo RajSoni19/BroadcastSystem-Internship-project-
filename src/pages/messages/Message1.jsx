@@ -24,12 +24,14 @@ const Message1 = () => {
          <MesasageHeaderFlow howColor='bg-liteblue text-blue border-arrowborder' />
         
         {/*---------Page heading---------*/}
-        <div className='flex justify-center mt-9 font-normal text-[clamp(16px,2.1vw,20px)]'>
+        <div className='flex justify-center mobile:mt-4 tablet:mt-9 font-normal text-[clamp(16px,2.1vw,20px)]'>
           <p>Please Select Platform</p>
         </div>
 
+        
+
         {/*---------Platform selection cards container---------*/}
-        <div className="mobile:grid mobile:grid-cols-2 tablet:flex justify-center mobile:gap-[16px] tablet:gap-[24px] desktop:gap-[64px] mt-16">
+        <div className="mobile:grid mobile:grid-cols-2 tablet:flex justify-center mobile:gap-[16px] tablet:gap-[24px] desktop:gap-[64px] mobile:mt-8 tablet:mt-16">
           {/*---------SMS platform card---------*/}
           <MessageCard 
             imgs={sms} 
@@ -54,7 +56,7 @@ const Message1 = () => {
         </div>
 
         {/*---------Navigation button container---------*/}
-        <div className='flex justify-end-safe mt-18 mb-10'>
+        <div className='flex justify-end-safe tablet:mt-18 mobile:mt-11 mb-10'>
           <Link to="/admin/message-2">
             <button className='text-white text-lg font-bold bg-blue w-[125px] h-[50px] '>Next</button>
           </Link>

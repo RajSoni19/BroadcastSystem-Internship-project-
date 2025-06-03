@@ -70,7 +70,7 @@ const MessEmailSelDraf = () => {
                     <input type="checkbox" />
                   </th>
                   <th className="font-medium pl-3 py-4">No.</th>
-                  <th className="truncate font-medium pl-6 py-4 flex items-center gap-1 ">
+                  <th className=" font-medium pl-6 py-4 flex items-center gap-1 ">
                     Draft Name
                     <img src={udarrow} alt="Sort" className="w-[14.32px] h-[15px]" />
                   </th>
