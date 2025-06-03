@@ -20,7 +20,7 @@ const ManageContactsTest1 = () => {
           <ButtonsTest1 />
           <Filter />
         </div>
-        <div className='pl-6 pr-6 '>
+        <div className=' '>
         <EntitySearch />
         </div>
         <Test1Table />

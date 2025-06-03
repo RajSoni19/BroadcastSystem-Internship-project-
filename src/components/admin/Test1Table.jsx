@@ -3,6 +3,7 @@ import VectorIcon from '../../assets/icons/threedots.svg';
 import { Link } from "react-router-dom";
 import SortIcon from '../../assets/icons/SortIcon.svg';
 import ContactDelete from './popupbuttons/ContactDelete';
+import DeletedUser from '../../assets/icons/DeletedUser.svg'
 
 // -----------------------------------------------------------------------Tooltip-----------------------------------------------------------
 const Tooltip = ({ children, text, position = "top" }) => {
@@ -31,8 +32,8 @@ const Tooltip = ({ children, text, position = "top" }) => {
     };
 
     return (
-        <div 
-            className="relative inline-block"
+        <div
+            className="relative flex gap-1"
             onMouseEnter={() => setShowTooltip(true)}
             onMouseLeave={() => setShowTooltip(false)}
         >
@@ -81,7 +82,7 @@ const Test1Table = () => {
     const handleDeleteClick = (index) => {
         setContactToDelete(index);
         setShowDeletePopup(true);
-        setOpenDropdown(null); 
+        setOpenDropdown(null);
     };
 
     const handleDeleteConfirm = () => {
@@ -103,21 +104,19 @@ const Test1Table = () => {
                             {tableHeaders.map((header, index) => (
                                 <th
                                     key={index}
-                                    className={`px-2 py-2 text-lg border-r font-medium border-gray-200 last:border-r-0 ${
-                                        header.isCheckbox ? "text-center" : ""
-                                    } ${
-                                        index === 0 
-                                            ? "sticky left-0 bg-gray z-10 w-[60px] min-w-[60px] max-w-[60px]" 
-                                            : index === 1 
-                                            ? "sticky left-[60px] bg-gray z-10 w-[200px] min-w-[200px] max-w-[200px]" 
-                                            : ""
-                                    }`}
+                                    className={`px-2 py-2 text-lg border-r font-medium border-gray-200 last:border-r-0 ${header.isCheckbox ? "text-center" : ""
+                                        } ${index === 0
+                                            ? "sticky left-0 bg-gray z-10 w-[60px] min-w-[60px] max-w-[60px]"
+                                            : index === 1
+                                                ? "sticky left-[60px] bg-gray z-10 w-[200px] min-w-[200px] max-w-[200px]"
+                                                : ""
+                                        }`}
                                     style={
-                                        index === 0 
+                                        index === 0
                                             ? { left: '0px' }
-                                            : index === 1 
-                                            ? { left: '60px' }
-                                            : {}
+                                            : index === 1
+                                                ? { left: '60px' }
+                                                : {}
                                     }
                                 >
                                     {header.isCheckbox ? (
@@ -147,20 +146,22 @@ const Test1Table = () => {
                                         row.checkbox
                                     )}
                                 </td>
-                                <td
-                                    className={`px-2 py-2 sticky left-[60px] z-10 w-[200px] ${
-                                        index % 2 === 0 ? 'bg-white' : 'bg-[#F3FAFF]'
-                                    }`}
-                                >
-                                    {row.isDeletedUser ? (
-                                        <Tooltip text="Deleted User" position="top">
-                                            <span className="text-red font-medium cursor-help">
-                                                {row.name}
-                                            </span>
-                                        </Tooltip>
-                                    ) : (
-                                        <span>{row.name}</span>
-                                    )}
+                                <td className={`px-2 py-2 sticky left-[60px] z-10 w-[200px] ${index % 2 === 0 ? 'bg-white' : 'bg-[#F3FAFF]'
+                                    }`}>
+                                    <div className="flex">
+                                        
+                                        {row.isDeletedUser ? (
+                                            
+                                            <Tooltip text="Deleted User" position="top" >
+                                                <img src={DeletedUser} alt="" />
+                                                <span className="text-red font-medium cursor-help">
+                                                    {row.name}
+                                                </span>
+                                            </Tooltip>
+                                        ) : (
+                                            <span>{row.name}</span>
+                                        )}
+                                    </div>
                                 </td>
                                 <td className="px-4 py-2 text-lg w-[150px]">
                                     {row.hasInvalidNumber ? (
@@ -183,12 +184,12 @@ const Test1Table = () => {
                                         <div className="absolute right-0 mt-2 rounded-lg bg-[#ECF7FE] w-[187px] shadow-lg z-50">
                                             <div className="py-2 text-sm ">
                                                 <Link
-                                                    to="/admin/EditContact" 
+                                                    to="/admin/EditContact"
                                                     className="block px-4 py-2 text-blue font-medium hover:bg-blue-100"
                                                 >
                                                     Edit Contact
                                                 </Link>
-                                                <button 
+                                                <button
                                                     onClick={() => handleDeleteClick(index)}
                                                     className="px-4 py-2 w-full flex justify-start text-red hover:bg-[#CCECFE] cursor-pointer"
                                                 >

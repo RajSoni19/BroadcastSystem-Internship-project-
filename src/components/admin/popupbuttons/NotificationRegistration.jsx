@@ -66,7 +66,7 @@ const otherNotifications = [
         user: "Martin Septimus",
         message: "requests access to SMS Channel.",
         type: "access",
-        profImage:ProfilePic2
+        profImage: ProfilePic2
     },
     {
         id: 9,
@@ -91,7 +91,7 @@ const NotificationRegistration = ({ onClose }) => {
     const handleTabClick = (tabName) => {
         setActiveTab(tabName);
     };
-// ----------------------------------------------------------------New Notification-----------------------------------------------------------
+    // ----------------------------------------------------------------New Notification-----------------------------------------------------------
     const renderRegistrationNotifications = () => (
         <div className="overflow-y-auto h-[calc(100vh_-_110px)]">
             {registrationNotifications.map((notification, index) => (
@@ -105,23 +105,23 @@ const NotificationRegistration = ({ onClose }) => {
                     <div className="text-base mb-2">Email: {notification.email}</div>
                     {index === 0 && (
                         <div className="flex gap-2">
-                            <button className="bg-blue-500 text-white px-4 py-1 rounded hover:bg-blue-600">Accept</button>
-                            <button className="border border-blue-500 text-blue-500 px-4 py-1 rounded hover:bg-blue-50">Reject</button>
+                            <button className="bg-blue-500 text-white px-4 py-1 rounded ">Accept</button>
+                            <button className="border border-blue-500 text-blue-500 px-4 py-1 rounded ">Reject</button>
                         </div>
                     )}
                 </div>
             ))}
         </div>
     );
-// --------------------------------------------------------------Recharge Notification-----------------------------------------------------------
+    // --------------------------------------------------------------Recharge Notification-----------------------------------------------------------
     const renderRechargeNotifications = () => (
         <div className="overflow-y-auto h-[calc(100vh_-_110px)]">
             {rechargeNotifications?.map((notification) => (
                 <div key={notification.id} >
                     <div className="flex items-start gap-3">
-                        <img 
-                            src={notification?.profImage1} 
-                            alt="Profile" 
+                        <img
+                            src={notification?.profImage1}
+                            alt="Profile"
                             className="w-10 h-10 rounded-full object-cover"
                         />
                         <div className="flex-1">
@@ -136,34 +136,34 @@ const NotificationRegistration = ({ onClose }) => {
             ))}
         </div>
     );
-// -------------------------------------------------------------------Other Notification-----------------------------------------------------------
+    // -------------------------------------------------------------------Other Notification-----------------------------------------------------------
     const renderOtherNotifications = () => (
         <div className="overflow-y-auto h-[calc(100vh_-_110px)]">
             {otherNotifications.map((notification) => {
                 return (
 
-                <div key={notification.id} className="border rounded-lg p-4 mb-3 border-bordercolor">
-                    <div className="flex items-start gap-3">
-                        <img 
-                            src={notification.profImage} 
-                            alt="Profile" 
-                            className="w-8 h-8 rounded-full object-cover "
-                        />
-                        <div className="flex-1">
-                            <div className="text-base mb-2">
-                                {notification.user && (
-                                    <span className="">{notification.user} </span>
+                    <div key={notification.id} className="border rounded-lg p-4 mb-3 border-bordercolor">
+                        <div className="flex items-start gap-3">
+                            <img
+                                src={notification.profImage}
+                                alt="Profile"
+                                className="w-8 h-8 rounded-full object-cover "
+                            />
+                            <div className="flex-1">
+                                <div className="text-base mb-2">
+                                    {notification.user && (
+                                        <span className="">{notification.user} </span>
+                                    )}
+                                    {notification.message}
+                                </div>
+                                {notification.action && (
+                                    <button className="text-blue-500 text-sm cursor-pointer">
+                                        {notification.action}
+                                    </button>
                                 )}
-                                {notification.message}
                             </div>
-                            {notification.action && (
-                                <button className="text-blue-500 text-sm cursor-pointer">
-                                    {notification.action}
-                                </button>
-                            )}
                         </div>
                     </div>
-                </div>
                 )
             }
             )}
@@ -171,7 +171,7 @@ const NotificationRegistration = ({ onClose }) => {
     );
 
     const getNotificationCount = (type) => {
-        switch(type) {
+        switch (type) {
             case 'registration':
                 return registrationNotifications.length;
             case 'recharge':
@@ -185,49 +185,48 @@ const NotificationRegistration = ({ onClose }) => {
 
     return (
         <div className="fixed inset-y-0 right-0 bg-black/30 flex justify-end z-50 w-full">
-            <div className="w-[30%] bg-white h-screen font-Montserrat p-4">
+          
+            <div className="laptop:w-[30%] 768:w-[40%] mobile:w-[85%] bg-white h-screen font-Montserrat p-4">
                 <div className="flex items-center justify-between border-b pb-2 mb-2">
                     <h2 className="text-2xl font-medium">Notifications</h2>
-                    <button onClick={onClose} className="text-grey-font text-xl">
+                    <button onClick={onClose} className="text-grey-font cursor-pointer text-xl">
                         ✕
                     </button>
+
                 </div>
-                
+
                 <div className="flex text-xs gap-4 mb-4">
-                    <span 
-                        className={`cursor-pointer pb-1 ${
-                            activeTab === 'registration' 
-                                ? 'text-blue-500 border-b-2 border-blue-500' 
+                    <span
+                        className={`cursor-pointer pb-1 ${activeTab === 'registration'
+                                ? 'text-blue-500 border-b-2 border-blue-500'
                                 : 'text-grey-font hover:text-gray-700'
-                        }`}
-                        onClick={() => handleTabClick('registration')}
+                            }`}
+                        onClick={(e) => { handleTabClick('registration'); e.preventDefault()}}
                     >
-                        New Registration 
+                        New Registration
                         <span className="bg-red-500 text-white rounded-full px-2 ml-1">
                             {getNotificationCount('registration')}
                         </span>
                     </span>
-                    
-                    <span 
-                        className={`cursor-pointer pb-1 ${
-                            activeTab === 'recharge' 
-                                ? 'text-blue-500 border-b-2 border-blue-500' 
+
+                    <span
+                        className={`cursor-pointer pb-1 ${activeTab === 'recharge'
+                                ? 'text-blue-500 border-b-2 border-blue-500'
                                 : 'text-gray-500 '
-                        }`}
+                            }`}
                         onClick={() => handleTabClick('recharge')}
                     >
                         Recharge Reminder
                     </span>
-                    
-                    <span 
-                        className={`cursor-pointer pb-1 ${
-                            activeTab === 'others' 
-                                ? 'text-blue-500 border-b-2 border-blue-500' 
+
+                    <span
+                        className={`cursor-pointer pb-1 ${activeTab === 'others'
+                                ? 'text-blue-500 border-b-2 border-blue-500'
                                 : 'text-gray-500 '
-                        }`}
+                            }`}
                         onClick={() => handleTabClick('others')}
                     >
-                        Others 
+                        Others
                         <span className="bg-red-500 text-white rounded-full px-2 ml-1">
                             {getNotificationCount('others')}
                         </span>

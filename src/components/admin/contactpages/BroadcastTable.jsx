@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import ThreedotIcon from "../../../assets/icons/threedots.svg";
 import sorticon from "../../../assets/icons/SortIcon.svg";
-import infoIcon from "../../../assets/icons/Infoicon2.svg"; 
+import infoIcon from "../../../assets/icons/Infoicon2.svg";
 // --------------------------------------------------------------------Table Data-------------------------------------------------------------------------
 const tableHeaders = [
   { label: "", isCheckbox: true },
@@ -56,7 +56,9 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
               {tableHeaders.map((header, index) => (
                 <th
                   key={index}
-                  className={`px-2 py-2 text-[clamp(16px,2vw,18px)] text-black font-medium ${header.isCheckbox ? "text-center" : ""}`}
+                  className={`px-2 py-2 text-[clamp(16px,2vw,18px)] text-black font-medium ${
+                    header.isCheckbox ? "text-center" : ""
+                  }`}
                 >
                   {header.isCheckbox ? (
                     <input type="checkbox" className="mx-auto w-5 h-5 mt-1.5" />
@@ -111,12 +113,13 @@ const BroadcastTable = ({ openEditPopup, setShowDelete }) => {
                   </td>
                   <td className="px-4 py-2 text-lg ">{row.text}</td>
                   <td className="-pr-30 y-2 relative">
-                    <button className="w-6.5" onClick={() => toggleDropdown(index)}>
-                      <img src={ThreedotIcon} alt="Menu icon"  className=""/>
-                    </button>
-
+                    {!isInfoRow && (
+                      <button className="w-6.5" onClick={() => toggleDropdown(index)}>
+                        <img src={ThreedotIcon} alt="Menu icon" className="" />
+                      </button>
+                    )}
                     {/* -------------------------------------------------------------------DROPDOWN------------------------------------------------------------------------ */}
-                    {openDropdown === index && (
+                    {openDropdown === index && !isInfoRow && (
                       <div className="absolute right-0 mt-2 rounded-lg bg-[#ECF7FE] w-[187px] shadow-lg z-10">
                         <div className="py-2 divide-y text-sm divide-gray-200">
                           <Link

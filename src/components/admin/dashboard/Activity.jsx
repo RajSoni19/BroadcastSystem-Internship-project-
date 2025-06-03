@@ -32,7 +32,7 @@ const Activity = () => {
     return (
         <div className="pt-10 grid 1250:grid-cols-3  768:grid-cols-1 gap-6  rounded-lg font-Montserrat">
             {/* --------------------------------------------------------- Activity Chart ------------------------------------------------- */}
-            <div className="bg-white 1250:col-span-2  h-full rounded-lg pl-4 pb-6 pr-4 ">
+            <div className="bg-white 1250:col-span-2  h-full rounded-lg pl-0 pb-6 pr-4 ">
 
                 <h2 className="text-xl font-medium p-4 pb-16" >Activities</h2>
 

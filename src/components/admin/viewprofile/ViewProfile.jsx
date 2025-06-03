@@ -1,5 +1,5 @@
 import { ErrorMessage, Field, Form, Formik } from "formik";
-import { useState } from "react";
+import { useState, useRef } from "react";
 import ProfileImage from "../../../assets/images/Profile.jpg";
 import { userProfileInitialValues } from "../viewprofile/initialvalues";
 import { userProfileValidation } from "../viewprofile/validationschema";
@@ -7,10 +7,12 @@ import TitleWithBackButton from "../../common/TitleWithBackButton";
 import usflag from "../../../assets/icons/usflag.svg";
 import down from "../../../assets/icons/downarrow.svg";
 import DeactivateAccount from "../popupbuttons/DeactivateAccount";
+import UploadImage from '../../../assets/icons/Uploadimage.svg'
 
 const ViewProfile = () => {
   const [showDeactivateModal, setShowDeactivateModal] = useState(false);
   const [focusedFields, setFocusedFields] = useState({});
+  const fileInputRef = useRef(null);
 
   const handleFocus = (field) => {
     setFocusedFields((prev) => ({ ...prev, [field]: true }));
@@ -33,22 +35,38 @@ const ViewProfile = () => {
     setShowDeactivateModal(false);
   };
 
+  const handleUploadClick = () => {
+    fileInputRef.current?.click();
+  };
+
+  const handleFileChange = (event) => {
+    const file = event.target.files[0];
+  };
+
   return (
     <div className="w-full font-Montserrat mobile:w-screen laptop:w-full mobile:py-8 laptop:py-10">
       <div className="text-2xl font-medium mb-4">
         <TitleWithBackButton title="View Profile" path="homepage" />
       </div>
-      <div className="px-5">
+      <div>
         <div className="w-full bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg">
           <div className="flex items-center space-x-4 p-10">
-            <img
-              src={ProfileImage}
-              alt="Profile"
-              className="h-[165px] w-[165px] rounded-full object-cover object-top"
-            />
+            {/* ---------------------------------------------------------------------Profile Image and Upload Image------------------------------------------------- */}
+              <div className="relative laptop:w-[165px] laptop:h-[165px] mobile:w-[120px] mobile:h-[120px]">
+              <img src={ProfileImage} alt="Profile" className="w-full h-full rounded-full object-cover object-top" />
+              <img src={UploadImage} alt="Upload" className="absolute bottom-0 right-0 laptop:w-12 laptop:h-12 mobile:w-10 mobile:h-10 z-10 cursor-pointer" onClick={handleUploadClick} />
+              <input
+                type="file"
+                ref={fileInputRef}
+                onChange={handleFileChange}
+                accept="image/*"
+                style={{ display: 'none' }}
+              />
+            </div>
+
             <div>
-              <h2 className="text-3xl font-semibold">Tiana Levin</h2>
-              <p className="text-grey-font text-lg">Super Admin</p>
+              <h2 className="text-[clamp(20px,2vw,32px)] font-semibold">Tiana Levin</h2>
+              <p className="text-grey-font text-[clamp(16px,2vw,18px)]">Super Admin</p>
             </div>
           </div>
 
@@ -66,12 +84,10 @@ const ViewProfile = () => {
                     <div className="relative w-full">
                       <label
                         htmlFor="firstName"
-                        className={`absolute left-3 transition-all duration-200 flex items-center font-Montserrat text-graypagination bg-white z-10 ${
-                          focusedFields.firstName || values.firstName
+                        className={`absolute left-3 transition-all duration-200 flex items-center font-Montserrat text-graypagination bg-white z-10 ${focusedFields.firstName || values.firstName
                             ? "text-xs -top-2 px-1"
                             : "top-2.5 text-lg"
-                        }`}
-                      >
+                          }`}>
                         First Name <span className="text-red">*</span>
                       </label>
                       <Field
@@ -87,13 +103,11 @@ const ViewProfile = () => {
 
                     {/* ---------------------------------------------------------------------------------Last Name-------------------------------- */}
                     <div className="relative w-full">
-                      <label
-                        htmlFor="lastname"
-                        className={`absolute left-3 transition-all duration-200 flex items-center font-Montserrat text-graypagination bg-white z-10 ${
-                          focusedFields.lastname || values.lastname
+                      <label bhtmlFor="lastname"
+                        className={`absolute left-3 transition-all duration-200 flex items-center font-Montserrat text-graypagination bg-white z-10 ${focusedFields.lastname || values.lastname
                             ? "text-xs -top-2 px-1"
                             : "top-2.5 text-lg"
-                        }`}
+                          }`}
                       >
                         Last Name <span className="text-red-500">*</span>
                       </label>
@@ -112,11 +126,10 @@ const ViewProfile = () => {
                     <div className="relative w-full">
                       <label
                         htmlFor="number"
-                        className={`absolute transition-all duration-200 flex items-center font-Montserrat text-graypagination bg-white z-10 ${
-                          focusedFields.number || values.number
+                        className={`absolute transition-all duration-200 flex items-center font-Montserrat text-graypagination bg-white z-10 ${focusedFields.number || values.number
                             ? "text-xs -top-2 px-1 left-3"
                             : "top-6 -translate-y-1/2 text-lg left-16"
-                        }`}>
+                          }`}>
                         Contact No. <span className="text-red">*</span>
                       </label>
                       <div className="flex items-center w-full h-[48px] border border-bordercolor rounded ">
@@ -147,11 +160,10 @@ const ViewProfile = () => {
                       <div className="relative w-full" key={name}>
                         <label
                           htmlFor={name}
-                          className={`absolute left-3 transition-all duration-200 flex items-center font-Montserrat text-graypagination bg-white z-10 ${
-                            focusedFields[name] || values[name]
+                          className={`absolute left-3 transition-all duration-200 flex items-center font-Montserrat text-graypagination bg-white z-10 ${focusedFields[name] || values[name]
                               ? "text-xs -top-2 px-1"
                               : "top-2.5 text-lg"
-                          }`}
+                            }`}
                         >
                           {name === "organization" ? "Organization Name" : "Job Title"} <span className="text-red">*</span>
                         </label>
@@ -174,11 +186,10 @@ const ViewProfile = () => {
                       <div className="relative w-full" key={name}>
                         <label
                           htmlFor={name}
-                          className={`absolute left-3 transition-all duration-200 flex items-center font-Montserrat text-graypagination bg-white z-10 ${
-                            focusedFields[name] || values[name]
+                          className={`absolute left-3 transition-all duration-200 flex items-center font-Montserrat text-graypagination bg-white z-10 ${focusedFields[name] || values[name]
                               ? "text-xs -top-2 px-1"
                               : "top-2.5 text-lg"
-                          }`}
+                            }`}
                         >
                           {name === "userId" ? "User ID" : "Email"} <span className="text-red">*</span>
                         </label>
@@ -203,17 +214,16 @@ const ViewProfile = () => {
                         <div className="relative w-full" key={name}>
                           <label
                             htmlFor={name}
-                            className={`absolute left-3 transition-all duration-200 flex items-center font-Montserrat text-graypagination bg-white z-10 ${
-                              focusedFields[name] || values[name]
+                            className={`absolute left-3 transition-all duration-200 flex items-center font-Montserrat text-graypagination bg-white z-10 ${focusedFields[name] || values[name]
                                 ? "text-xs -top-2 px-1"
                                 : "top-2.5 text-lg"
-                            }`}
+                              }`}
                           >
                             {name === "oldPassword"
                               ? "Old Password"
                               : name === "newPassword"
-                              ? "New Password"
-                              : "Confirm Password"} 
+                                ? "New Password"
+                                : "Confirm Password"}
                           </label>
                           <Field
                             type="password"
