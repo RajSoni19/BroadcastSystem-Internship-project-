@@ -1,5 +1,6 @@
-import React, { useState, useRef, useLayoutEffect } from "react";
+import React, { useState, useRef, useLayoutEffect, useEffect } from "react";
 import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 import whatsapp from "../../../assets/icons/platfromwhatsapp.svg";
 import sms from "../../../assets/icons/platfromsms.svg";
 import email from "../../../assets/icons/platfromemail.svg";
@@ -8,7 +9,9 @@ import WhatsAppDescription from "./WhatsAppDescription";
 import SmsDescription from "./SmsDescription";
 import EmailDescription from "./EmailDescription";
 import FaxDescription from "./FaxDescription";
-
+// ----------------------------------------------------------plugin for scroll------------------------------------------------
+gsap.registerPlugin(ScrollTrigger);
+// -------------------------------------------------------------componets call and details--------------------------------------------------
 const platforms = [
   {
     name: "WhatsApp",
@@ -31,49 +34,82 @@ const platforms = [
     content: <FaxDescription />,
   },
 ];
-
+// -------------------------------------------------------------use state--------------------------------------------------
 const OurPlatform = () => {
   const [activeIndex, setActiveIndex] = useState(null);
   const [prevIndex, setPrevIndex] = useState(null);
+  const [showContent, setShowContent] = useState(true);
   const contentRef = useRef();
 
-  useLayoutEffect(() => {
-    if (contentRef.current && prevIndex !== null) {
-      const tl = gsap.timeline();
+  const headingRef = useRef(null);
+  const cardsRef = useRef(null);
 
-      
-      tl.to(contentRef.current, {
-        x: -100,
-        opacity: 0,
-        duration: 0.3,
-        ease: "power2.in",
-        onComplete: () => {
-          
-          tl.set(contentRef.current, { x: 100 });
-          setTimeout(() => {
-            tl.to(contentRef.current, {
-              x: 0,
-              opacity: 1,
-              duration: 0.3,
-              ease: "power2.out",
-            });
-          }, 10);
+  useEffect(() => {
+    if (contentRef.current && showContent && prevIndex !== null) {
+      const direction = activeIndex > prevIndex ? 1 : -1;
+      // -------------------------------------------------------------content animation --------------------------------------------------
+      gsap.fromTo(
+        contentRef.current,
+        { x: 100 * direction, opacity: 0 },
+        { x: 0, opacity: 1, duration: 0.4, ease: "power2.out" }
+      );
+    }
+  }, [showContent]);
+
+  // -------------------------------------------------------------layout animation--------------------------------------------------
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      const tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: headingRef.current,
+          start: "top 80%",
+          toggleActions: "play none none none",
         },
       });
-    }
-  }, [activeIndex]);
 
+      tl.from(headingRef.current, {
+        y: 50,
+        opacity: 0,
+        duration: 0.8,
+        ease: "power3.out",
+      });
+
+      tl.from(
+        cardsRef.current,
+        {
+          y: 50,
+          opacity: 0,
+          duration: 0.8,
+          ease: "power3.out",
+          stagger: 0.15,
+        },
+        "+=0.3"
+      );
+    });
+
+    return () => ctx.revert();
+  }, []);
+  // -------------------------------------------------------------isactive states--------------------------------------------------
   const handleCardClick = (index) => {
     if (index !== activeIndex) {
+      setShowContent(false);
       setPrevIndex(activeIndex);
-      setActiveIndex(index);
+      setTimeout(() => {
+        setActiveIndex(index);
+        setShowContent(true);
+      });
     }
   };
 
   return (
-    <div className="w-full flex justify-center bg-[url('src/assets/images/platfrombg.png')] bg-cover bg-no-repeat py-[50px]">
+    // -------------------------------------------------------------bg--------------------------------------------------
+    <div
+      className="w-full flex justify-center bg-[url('src/assets/images/platfrombg.png')] bg-cover bg-no-repeat py-[50px]"
+      id="our-platform-section"
+    >
       <div className="w-[90%]">
-        <div className="flex flex-col gap-[10px]">
+        <div className="flex flex-col gap-[10px]" ref={headingRef}>
+        {/* -------------------------------------------------------------border and title-------------------------------------------------- */}
           <div className="border-t-[5px] w-[100px] border-blue rounded-full"></div>
           <p className="text-blue font-Montserrat text-4xl font-bold pb-12 text-[clamp(20px,2.8vw,48px)]">
             Our Platform
@@ -81,7 +117,7 @@ const OurPlatform = () => {
         </div>
 
         {activeIndex === null ? (
-          <div className="grid grid-cols-4 gap-[64px]">
+          <div className="grid grid-cols-4 gap-[64px]" ref={cardsRef}>
             {platforms.map((platform, index) => (
               <div
                 key={index}
@@ -136,11 +172,14 @@ const OurPlatform = () => {
               ))}
             </div>
 
-            
             <div className="w-[75%] flex flex-col gap-[25px] overflow-hidden">
               <div
                 ref={contentRef}
                 className="text-black text-2xl font-normal font-Montserrat"
+                style={{
+                  opacity: showContent ? 1 : 0,
+                  transition: "opacity 0.3s ease",
+                }}
               >
                 {platforms[activeIndex].content}
               </div>
