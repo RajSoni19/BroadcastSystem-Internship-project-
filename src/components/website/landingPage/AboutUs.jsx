@@ -1,6 +1,10 @@
-import React, { useState } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import CeoImage from "../../../assets/images/ceoImage.jpg";
 import AboutUsBg from "../../../assets/icons/aboutUsBg.svg";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 
 const AboutUs = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -8,17 +12,53 @@ const AboutUs = () => {
     setIsOpen(!isOpen);
   };
 
+  const titleRef = useRef(null);
+  const textRef = useRef(null);
+  const subSectionRef = useRef(null);
+
+  useEffect(() => {
+    const tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: titleRef.current,
+        start: "top 85%",
+      },
+    });
+
+    tl.fromTo(
+      titleRef.current,
+      { y: 50, opacity: 0 },
+      { y: 0, opacity: 1, duration: 1.3, ease: "power2.out" }
+    )
+      .fromTo(
+        textRef.current,
+        { y: 50, opacity: 0 },
+        { y: 0, opacity: 1, duration: 1.2, ease: "power2.out" },
+        "-=1"
+      )
+      .fromTo(
+        subSectionRef.current,
+        { y: 50, opacity: 0 },
+        { y: 0, opacity: 1, duration: 1.2, ease: "power2.out" },
+        "-=1"
+      );
+  }, []);
+
   return (
     <>
-      <div className="flex flex-col items-center justify-center text-justify mb-[60px]">
-        <div className="laptop:w-[calc(100%-250px)] tablet:w-[calc(100%-72px)] 320:w-[calc(100%-32px)] flex flex-col justify-center gap-[40px] text-[#767676]">
-          <div className="flex flex-col gap-[2px]">
-            <div className="border-t-[5px] rounded-full w-[100px] border-blue"></div>
+      <div className="w-full flex flex-col items-center justify-center text-justify mb-[60px] pt-[120px]">
+        <div className=" flex flex-col justify-center gap-[40px] text-[#767676]">
+          <div className="flex flex-col gap-[2px]" ref={titleRef}>
+            <div className="rounded-full laptop:w-[100px] laptop:border-[5px] tablet:w-[75px] tablet:border-[4px] 320:w-[50px] 320:border-[3px] text-tertiary">
+              <hr />
+            </div>
             <div className="font-Montserrat laptop:font-ml laptop:text-5xl tablet:text-[clamp(24px,3vw,48px)] 320:text-[clamp(20px,3.5vw,24px)] tablet:font-bold 320:font-bold text-tertiary">
               <p>About Us</p>
             </div>
           </div>
-          <div className="font-Montserrat laptop:font-normal laptop:text-2xl tablet:text-[clamp(18px,2.8vw,24px)] 320:text-[clamp(16px,2.8vw,18px)] tablet:font-normal 320:font-normal ">
+          <div
+            className="font-Montserrat laptop:font-normal laptop:text-2xl tablet:text-[clamp(18px,2.8vw,24px)] 320:text-[clamp(16px,2.8vw,18px)] tablet:font-normal 320:font-normal "
+            ref={textRef}
+          >
             <p>
               Our company is based in Iselin, New Jersey and since its
               establishment, in the year 2001, we as a company have strived to
@@ -48,15 +88,21 @@ const AboutUs = () => {
                 satisfaction and loyalty.
               </p>
 
-              <div className="w-full flex flex-col justify-center gap-[40px] text-[#767676]">
+              <div
+                className="w-full flex flex-col justify-center gap-[40px] text-[#767676]"
+                ref={titleRef}
+              >
                 <div className="">
-                  <div className="border-t-[5px] rounded-full mt-[30px] w-[100px] border-blue"></div>
+                  <div className="rounded-full laptop:w-[100px] laptop:border-[5px] tablet:w-[75px] tablet:border-[4px] 320:w-[50px] 320:border-[3px] text-tertiary mt-[40px]"></div>
                   <div className="font-Montserrat laptop:font-ml laptop:text-5xl tablet:text-[clamp(24px,3vw,48px)] 320:text-[clamp(20px,3.5vw,24px)] tablet:font-bold 320:font-bold text-tertiary mt-[6px]">
                     <p>UChatGlobal</p>
                   </div>
                 </div>
 
-                <div className=" font-Montserrat laptop:font-normal laptop:text-2xl tablet:text-[clamp(16px,1.6vw,24px)] 320:text-[clamp(16px,1.6vw,18px)] tablet:font-normal 320:font-normal">
+                <div
+                  className=" font-Montserrat laptop:font-normal laptop:text-2xl tablet:text-[clamp(16px,1.6vw,24px)] 320:text-[clamp(16px,1.6vw,18px)] tablet:font-normal 320:font-normal"
+                  ref={textRef}
+                >
                   <p className="w-full  ">
                     UChatGlobal, the innovative software that makes it easy for
                     users to reach out to more people in just a few clicks, was
@@ -88,6 +134,7 @@ const AboutUs = () => {
             className={`${
               isOpen ? "block" : "hidden"
             }   font-Montserrat laptop:hidden tablet:text-[clamp(18px,2.8vw,24px)] 320:text-[clamp(16px,2.8vw,18px)] tablet:font-normal 320:font-normal`}
+            ref={subSectionRef}
           >
             <p>
               Our goal is to retain a unit business attitude, which is crucial
@@ -106,7 +153,7 @@ const AboutUs = () => {
             <br />
             <div className="w-full flex flex-col justify-center gap-[39.73px] text-[#767676]">
               <div>
-                <div className="border-t-[5px] rounded-full w-[100px] border-blue"></div>
+                <div className="rounded-full laptop:w-[100px] laptop:border-[5px] tablet:w-[75px] tablet:border-[4px] 320:w-[50px] 320:border-[3px] text-tertiary"></div>
                 <div className="font-Montserrat laptop:font-ml laptop:text-5xl tablet:text-[clamp(24px,3vw,48px)] 320:text-[clamp(20px,3.5vw,24px)] tablet:font-bold 320:font-bold text-tertiary">
                   <p>UChatGlobal</p>
                 </div>

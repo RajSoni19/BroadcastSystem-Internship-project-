@@ -1,0 +1,29 @@
+<svg width="768" height="578" viewBox="0 0 768 578" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_1_21700" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="768" height="578">
+<rect width="768" height="578" fill="url(#paint0_linear_1_21700)"/>
+</mask>
+<g mask="url(#mask0_1_21700)">
+<circle cx="-0.5" cy="380.5" r="111.5" stroke="white" stroke-opacity="0.1" stroke-width="3"/>
+<circle cx="-0.499794" cy="380.5" r="101.999" stroke="white" stroke-opacity="0.1" stroke-width="3"/>
+<circle cx="-0.499878" cy="380.5" r="91.9386" stroke="white" stroke-opacity="0.1" stroke-width="3"/>
+<circle cx="-0.50016" cy="380.5" r="82.4373" stroke="white" stroke-opacity="0.1" stroke-width="3"/>
+<circle cx="726" cy="32" r="54" stroke="white" stroke-opacity="0.05" stroke-width="2"/>
+<circle cx="726" cy="32.0001" r="49.3985" stroke="white" stroke-opacity="0.05" stroke-width="2"/>
+<circle cx="726" cy="32" r="44.5263" stroke="white" stroke-opacity="0.05" stroke-width="2"/>
+<circle cx="726" cy="31.9995" r="39.9248" stroke="white" stroke-opacity="0.05" stroke-width="2"/>
+<circle cx="744.5" cy="558.5" r="76.5" stroke="white" stroke-opacity="0.05" stroke-width="3"/>
+<circle cx="744.5" cy="558.5" r="69.9812" stroke="white" stroke-opacity="0.05" stroke-width="3"/>
+<circle cx="744.5" cy="558.5" r="63.0789" stroke="white" stroke-opacity="0.05" stroke-width="3"/>
+<circle cx="744.5" cy="558.5" r="56.5601" stroke="white" stroke-opacity="0.05" stroke-width="3"/>
+<circle cx="98" cy="563" r="46" stroke="white" stroke-opacity="0.1" stroke-width="2"/>
+<circle cx="98.0001" cy="563" r="42.0802" stroke="white" stroke-opacity="0.1" stroke-width="2"/>
+<circle cx="98.0001" cy="563" r="37.9298" stroke="white" stroke-opacity="0.1" stroke-width="2"/>
+<circle cx="98.0003" cy="563" r="34.01" stroke="white" stroke-opacity="0.1" stroke-width="2"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_1_21700" x1="384" y1="-186.244" x2="384" y2="831.645" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2464E4"/>
+<stop offset="0.9875" stop-color="#CF74ED"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,12 +1,17 @@
 import React from "react";
 import BlueArrow from "../../../assets/icons/blueArrow.svg";
-import Bg from "../../../assets/icons/havingProblemBg.svg";
+import BgProblem from "../../../assets/icons/havingProblemBg.svg";
+import BgHavingProblem from "../../../assets/icons/havingProblem.svg";
 
 const HavingAnyProblem = () => {
   return (
     <>
-      <div className="bg-gradient-to-b from-[#2464E4] to-[#CF74ED] flex flex-col items-center justify-center">
-        <img src={Bg} alt="" />
+      <div className=" laptop:bg-[url(/src/assets/icons/anyProblem.svg)] laptop:bg-cover 320:bg-gradient-to-b from-[#3B82F6] relative  to-[#A855F7] flex flex-col items-center justify-center">
+        <img
+          className="laptop:hidden 320:absolute 320:bottom-0 320:left-0"
+          src={BgHavingProblem}
+          alt=""
+        />
         <div className="laptop:w-[calc(100%-240px)] tablet:w-[calc(100%-64px)] 320:w-[calc(100%-32px)] flex flex-col justify-center]">
           <div className="flex gap-[30px] laptop:flex-row tablet:flex-col 320:flex-col">
             <div className="flex flex-col w-full laptop:mt-[80px] tablet:mt-[32px] 320:mt-[32px] gap-[8px]">
@@ -20,29 +25,30 @@ const HavingAnyProblem = () => {
             </div>
 
             <div className="font-Montserrat laptop:font-normal laptop:text-base w-full mt-[80px] pr-0 flex flex-col gap-[64px]">
-              <form className="bg-[#FFFFFF] text-black flex flex-col gap-[24px] ">
-                
-                <input
-                  type="text"
-                  placeholder="Full Name"
-                  className="w-full px-4 py-3 rounded outline-none border h-[50px] "
-                />
-                <input
-                  type="email"
-                  placeholder="Email"
-                  className="w-full px-4 py-3 rounded outline-none border h-[50px]"
-                />
-                <input
-                  type="text"
-                  placeholder="Contact No."
-                  className="w-full px-4 py-3 rounded outline-none border h-[50px]"
-                />
-                <textarea
-                  placeholder="Message"
-                  className="w-full px-4 py-3 rounded outline-none border h-[200px] resize-none"
-                ></textarea>
-              </form>
-              <div className="flex laptop:justify-end tablet:justify-center 320:justify-center ">
+              <div>
+                <form className=" text-black flex flex-col gap-[24px] ">
+                  <input
+                    type="text"
+                    placeholder="Full Name"
+                    className="w-full px-4 py-3 bg-white rounded outline-none border h-[50px] "
+                  />
+                  <input
+                    type="email"
+                    placeholder="Email"
+                    className="w-full px-4 py-3 bg-white rounded outline-none border h-[50px]"
+                  />
+                  <input
+                    type="text"
+                    placeholder="Contact No."
+                    className="w-full px-4 py-3 bg-white rounded outline-none border h-[50px]"
+                  />
+                  <textarea
+                    placeholder="Message"
+                    className="w-full px-4 py-3 bg-white rounded outline-none border h-[200px] resize-none"
+                  ></textarea>
+                </form>
+              </div>
+              <div className="flex laptop:justify-end tablet:justify-end 320:justify-center ">
                 <button
                   className="bg-[#FFFFFF] laptop:font-ml laptop:text-xl text-[#2464E4] px-6 py-3 rounded mb-[80px] 
                 flex "
