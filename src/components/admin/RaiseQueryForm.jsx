@@ -166,13 +166,12 @@ const RaiseQueryForm = () => {
                 as="textarea" 
                 onChange={handleFileChange}
                 name="description" 
-                rows={6} 
-                className="text-clamp[(14px,2.1vw,18px)] font-normal w-full bg-gray border-litegray border-2 rounded px-[3%] py-[2%] focus:border-black focus:outline-none resize-none" 
+                className="text-clamp[(14px,2.1vw,18px)] font-normal w-full bg-gray border-litegray border-2 rounded px-[3%] py-[2%] focus:border-black focus:outline-none resize-none h-[180px]" 
               />
               <ErrorMessage name="description" component="div" className="text-red text-xs mt-1" />
             </div>
 
-            <div className="flex flex-col items-center justify-center font-Montserrat font-normal border-2 border-dashed border-litegray rounded text-center text-grey min-h-[180px] relative hover:bg-gray transition-colors">
+            <div className="flex flex-col items-center justify-center font-Montserrat font-normal border-2 border-dashed border-litegray rounded text-center text-grey h-[180px] relative hover:bg-gray transition-colors">
               {/*------------------------------------------------------------------ File Upload Field-------------------------------------------------------- */}
               <input 
                 type="file" 

@@ -22,6 +22,8 @@ const EmailTemplatesDropdown = ({
     } else if (option === 'Email Template') {
       navigate('/admin/templates-email');
     }
+
+    
   };
 
   return (

@@ -75,7 +75,7 @@ const ManageUserBroadcast = () => {
                     <p className="  font-medium w-full text-[clamp(16px,2.1vw,18px)] ">
                         User Name: Paityn Culhane
                     </p>
-                    <Dropdown label="Permisssion" dropdownwidth='w-full' />
+                    <Dropdown label="Permisssion" dropdownwidth='w-full' options={["Broadcast Permission" , "Channel Options"]} />
                 </div>
 
                 {/* Entity search dropdown and search bar */}

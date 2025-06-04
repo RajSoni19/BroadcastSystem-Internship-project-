@@ -13,10 +13,11 @@ const UpdateBroadcastPermission = ({ onClose }) => {
     >
       <div 
   
-      className="bg-white rounded-lg shadow-lg w-[40%] h-[75%] p-6 flex flex-col gap-5 overflow-y-auto">
+      className="bg-white rounded-lg shadow-lg tablet:w-[40%]  mobile:w-[60%]  p-6 flex flex-col gap-5 overflow">
+ 
         {/* Header */}
         <div className="flex justify-between items-center mb-2">
-          <h2 className="text-2xl font-semibold font-Montserrat">Update Permission</h2>
+          <h2 className="text-[clamp(18px,2.2vw,24px)] font-semibold font-Montserrat">Update Permission</h2>
           
         </div>
 
@@ -27,11 +28,11 @@ const UpdateBroadcastPermission = ({ onClose }) => {
           </label>
           <p className="text-sm text-tertiary mt-1">Current Channel: <strong>SMS</strong></p>
           <div className="flex gap-6 mt-4">
-            <label className="flex items-center gap-2 text-sm">
+            <label className="flex items-center gap-2 text-clamp:[(16px,2.1vw,18px)]">
               <input type="checkbox" />
               Email
             </label>
-            <label className="flex items-center gap-2 text-sm">
+            <label className="flex items-center gap-2 text-clamp:[(16px,2.1vw,18px)]">
               <input type="checkbox" />
               WhatsApp
             </label>
@@ -71,7 +72,7 @@ const UpdateBroadcastPermission = ({ onClose }) => {
         </div>
 
         {/* Buttons */}
-         <div className="mt-auto mobile:mt-4 flex justify-end gap-4">
+         <div className="flex mt-9 justify-end gap-4">
           <button
             onClick={() => {
               
