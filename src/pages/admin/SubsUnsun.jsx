@@ -38,10 +38,10 @@ const SubsUnsun = () => {
         <>
             {/*----------------------------------------------------------------- Header section with title and back button -----------------------------------------*/}
             <div className="w-full bg-gray font-Montserrat">
-                <Header left='SMS Subscribe/Unsubscribe' />
+                <Header left='SMS Subscribe/Unsubscribe' path='dashboard' />
 
                 {/*----------------------------------------------------------------- Main white container with padding and scroll -----------------------------------------*/}
-                <div className="bg-white rounded-xl drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] w-full  overflow-auto ">
+                <div className="bg-white rounded-lg drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] w-full  overflow-auto ">
 
                     {/*----------------------------------------------------------------- Top section with dropdowns and export button -----------------------------------------*/}
 
@@ -49,7 +49,7 @@ const SubsUnsun = () => {
                     
                     <div className="flex 500:flex-row mobile:flex-col 500:justify-between w-full px-6 py-8">
 
-                        <div className='laptop:w-[40%] 500:w-[40%] mobile:mb-6 500:mb-0 space-y-6 '>
+                        <div className=' 500:w-[30%] mobile:w-full mobile:mb-6 500:mb-0 space-y-6 '>
                             <Dropdown label="Broadcast List" />
 
                             <Dropdown label="Status"/>
@@ -57,9 +57,9 @@ const SubsUnsun = () => {
                     </div>
 
 
-                    <div className='mobile:flex mobile:justify-end'>
+                    <div className='mobile:flex mobile:justify-end '>
                         <button onClick={() => setShowPopup(true)}
-                            className="flex  items-center gap-2 border border-blue text-blue px-4 py-2 rounded-md font-medium cursor-pointer text-lg">
+                            className="flex  items-center gap-2 border border-blue text-blue px-4 py-2 rounded-md font-medium cursor-pointer text-lg mr-6">
                             <img src={exp} alt="export" className="w-4 h-4" />
                             Export Excel
                         </button>
@@ -157,3 +157,5 @@ const SubsUnsun = () => {
 }
 
 export default SubsUnsun;
+
+

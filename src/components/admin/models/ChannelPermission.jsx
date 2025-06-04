@@ -11,7 +11,7 @@ const ChannelPermission = ({ onClose }) => {
         }
       }}
     >
-      <div className="bg-white rounded-lg shadow-lg w-[40%] h-[75%] p-6 flex flex-col gap-5 overflow-y-auto">
+      <div className="bg-white rounded-lg shadow-lg mobile:w-[full] 500:w-[40%] h-[75%] p-6 flex flex-col gap-5 overflow-y-auto">
         {/*---------------------------------------------------------------------Header---------------------------------------------*/}
         <div className="flex justify-between items-center mb-2">
           <h2 className="text-[clamp(18px,2.2vw,24px)] font-medium font-Montserrat">Channel Permission</h2>

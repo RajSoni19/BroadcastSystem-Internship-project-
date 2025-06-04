@@ -124,7 +124,7 @@ const ManageUser = () => {
         <Header path='manage_admin' />
 
         {/*----------------------------------------------------------------- White container with scroll and shadow -----------------------------------------*/}
-        <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]  rounded-xl w-full">
+        <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] h-auto  rounded-lg w-full">
 
           {/*----------------------------------------------------------------- Title and "Add User" button section -----------------------------------------*/}
           <div className="flex items-center justify-between mb-4 mobile:px-4 mobile:pt-6 tablet:px-8 tablet:pt-8">
@@ -196,7 +196,7 @@ const ManageUser = () => {
                     </div>
                   </th>
                   <th className="p-4 font-medium">
-                    {/* Action column */}
+                    {/*--------------------------------------------- Action column --------------------------------------------*/}
                   </th>
                 </tr>
               </thead>
@@ -235,9 +235,9 @@ const ManageUser = () => {
                         onClick={() => {
                           setOpenIndex(index === openIndex ? null : index);
                         }}
-                        className="cursor-pointer"
+                        className="cursor-pointer w-[20px] h-[20px]"
                       >
-                        <img src={cdot} alt="menu" className="w-[20px] h-[20px]" />
+                        <img src={cdot} alt="menu"/>
                       </div>
 
 

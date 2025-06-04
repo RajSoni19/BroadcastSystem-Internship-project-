@@ -103,18 +103,18 @@ const ManageAdmin = () => {
     return (
         <div className="w-full bg-gray  font-[Montserrat]">
             {/*-----------Header with title and back button-------------*/}
-            <div className="relative h-18 ">
+            <div className="h-18 ">
                 <p className="text-[clamp(18px,2.1vw,24px)] absolute text-2xl mt-7 font-medium mobile:px-4 laptop:px-5 tablet:px-8">Manage Admin</p>
             </div>
 
             {/*-----------White content container with shadow and rounded corners-------------*/}
-            <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] py-[2%]   relative rounded-[16px] border border-white">
+            <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] py-[2%]   relative rounded-lg border border-white">
                 {/*-----------Entity search dropdown and search bar-------------*/}
                     <EntitySearch />
                 
 
                 {/*-----------Table displaying admin users-------------*/}
-                <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">
+                <div className="relative overflow-scroll mt-4">
                     <table className=" w-full font-normal  text-lg text-left text-black">
                         <thead className="  text-lg uppercase bg-gray text-black">
                             <tr>
@@ -122,7 +122,7 @@ const ManageAdmin = () => {
                                 <th className="font-medium p-4 flex gap-[15px] sticky z-10 left-0 bg-gray">
                                     <input
                                         type="checkbox"
-                                        className="accent-primary border-2 border-primary rounded focus:ring-primary"
+                                        className='w-5 h-5'
                                         checked={allSelected}
                                         onChange={handleSelectAll}
                                     />
@@ -181,7 +181,7 @@ const ManageAdmin = () => {
                                         }`}>
                                         <input
                                             type="checkbox"
-                                            className="accent-primary border-2 border-primary rounded focus:ring-primary"
+                                            className="w-5 h-5"
                                             checked={selected.includes(index)}
                                             onChange={() => handleSelect(index)}
                                         />

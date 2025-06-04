@@ -3,7 +3,7 @@ import React from 'react'
 //----------------------------------------------------------------- Importing assets and components -----------------------------------------
 import arrow from '../../assets/icons/back.svg';
 import AddUsersForm from '../../components/admin/AddUsersForm';
-import Header from '../../components/admin/header';
+import Header from '../../components/admin/Header';
 
 const AddUsers = () => {
   return (
@@ -15,7 +15,7 @@ const AddUsers = () => {
             <Header left='Add Users' path={'manage_users'}/>
               
             {/*----------------------------------------------------------------- This is the white container that holds the form and footer buttons -----------------------------------------*/}
-            <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-xl  w-full h-[calc(100vh-140px)] overflow-auto  p-4">
+            <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg  w-full h-[calc(100vh-140px)] overflow-auto  p-4">
 
                 {/*----------------------------------------------------------------- User form component for adding user details -----------------------------------------*/}
                 <AddUsersForm/>
