@@ -36,7 +36,7 @@ const Contacts = () => {
   return (
     <>
       {isPopupOpen && (
-        <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50"
+        <div className="fixed inset-0 bg-black/30 flex justify-center items-center z-50"
           onClick={(e) => {
             if (e.target === e.currentTarget) {
               onClose();
@@ -61,8 +61,8 @@ const Contacts = () => {
       )}
       <div className='w-full  font-Montserrat relative z-0'>
         <p className='pt-10 pb-6 text-[clamp(18px,2.61vw,24px)] font-medium'>Manage Contacts</p>
-        <div className='bg-white -z-10 rounded-lg'>
-          <div className='py-[34px] pl-6 flex 428:flex-row mobile:flex-col justify-end pr-6 gap-4'>
+        <div className='bg-white -z-10 rounded-lg h-[calc(100%-16vh)] overflow-scroll'>
+          <div className='pt-8.5 px-6 flex 428:flex-row mobile:flex-col justify-end gap-4'>
             {showDelete && (
               <button
                 className='border border-blue text-blue cursor-pointer px-4 py-2 flex gap-2 justify-center items-center rounded-lg hover:bg-blue-50'
@@ -76,11 +76,11 @@ const Contacts = () => {
             <AddButton content="Create List" onClick={() => openPopup()} />
           </div>
 
-          <div className=''>
+          <div className='pt-4 '>
             <EntitySearch />
           </div>
           <BroadcastTable openEditPopup={openPopup} setShowDelete={setShowDelete} />
-          <div className='pb-24 pr-6'>
+          <div className='pb pr-6'>
             <Pagination />
           </div>
         </div>

@@ -11,6 +11,9 @@ import ThreeDot from "../../../assets/icons/threedots.svg";
 import Filter from "../../../components/common/FilterStatusAndSubmitted";
 import Pagination from "../../../components/common/Pagination";
 import { TicketHistorySuperAdminData } from "../../../data/TicketHistoryData";
+import TicketHistoryChatSuperAdmin from "../../admin/ticket_history/TicketHistoryChatSuperAdmin"
+import { Link } from "react-router-dom";
+
 
 const TicketHistorySuperAdmin = () => {
   {
@@ -128,13 +131,16 @@ const TicketHistorySuperAdmin = () => {
                     key={index}
                     className="even:bg-tabrow hover:bg-gray text-[clamp(16px,2.5vw,18px)] text-black"
                   >
-                    <td className={`p-4 text-tertiary underline sticky left-0 z-10 ${
+                    
+                    <td className={`p-4  sticky left-0 z-10 ${
                         index % 2 === 0 ? "bg-white" : "bg-tabrow"
-                      }`}>{item.userId}</td>
-                    <td className="p-4"
-  
-                    >
+                      }`}> 
+                      
+                      {item.userId}  </td>
+                    <td className="p-4 underline cursor-pointer text-tertiary  "   >
+                      <Link to={TicketHistoryChatSuperAdmin} >
                       {item.ticketId}
+                    </Link>
                     </td>
                     <td className="p-4">{item.name}</td>
                     <td className="p-4">{item.problemType}</td>

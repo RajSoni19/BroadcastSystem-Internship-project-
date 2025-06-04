@@ -15,12 +15,12 @@ const ManageContactsTest1 = () => {
       <div className='flex justify-between pt-10 pb-6 '>
         <TitleWithBackButton title="Manage Contact" path="contacts" />
       </div>
-      <div className='bg-white rounded-lg '>
+      <div className='bg-white rounded-lg h-[calc(100%-16vh)] overflow-scroll'>
         <div className='pr-6'>
           <ButtonsTest1 />
           <Filter />
         </div>
-        <div className='pl-6 pr-6 '>
+        <div className=' '>
         <EntitySearch />
         </div>
         <Test1Table />

@@ -31,15 +31,15 @@ const TempTable = () => {
 
   return (
     <div className="font-Montserrat text-lg py-8 overflow-x-auto">
-      <table className="min-w-[800px] w-full text-sm text-left border-collapse">
+      <table className="min-w-[800px] w-full  text-left border-collapse">
         {/* ----------------------------------------------------------------------------Headers-------------------------------------------------------------------------- */}
-        <thead className="bg-[#F5F5F5] text-gray-700">
+        <thead className="bg-[#F5F5F5] text-[clamp(16px,2.5vw,18px)] text-gray-700">
           <tr>
             {tableHeaders.map((header, index) => (
               <th
                 key={index}
                 className={`
-                  px-2 py-2 text-lg whitespace-nowrap bg-[#F5F5F5]
+                  px-2 py-2 text-lg font-medium whitespace-nowrap bg-[#F5F5F5]
                   ${index === 0 ? "sticky left-0 z-10 w-[50px]" : ""}
                   ${index === 1 ? "sticky left-[50px] z-10" : ""}
                 `}
@@ -65,7 +65,7 @@ const TempTable = () => {
           {tableData.map((row, index) => {
             const rowBg = index % 2 === 0 ? "bg-white" : "bg-[#F3FAFF]";
             return (
-              <tr key={index} className={`text-lg relative ${rowBg}`}>
+              <tr key={index} className={`text-lg relative text-[clamp(16px,2.5vw,18px)] ${rowBg}`}>
                 <td className={`px-2 py-2 sticky left-0 z-10 w-[50px] ${rowBg}`}>
                   <div className="flex justify-center items-center">
                     <input type="checkbox" className="w-5 h-5" />

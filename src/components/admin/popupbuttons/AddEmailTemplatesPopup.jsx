@@ -44,13 +44,13 @@ const AddEmailTempletesPopup = ({ onClose = () => {} }) => {
 
           {/* --------------------------Template Name------------------------------ */}
 
-          <fieldset className="border border-gray-300 rounded px-2 py-1 w-full font-Montserrat">
-            <legend className="text-sm font-semibold text-grey-font px-1">
+          <fieldset className="border border-bordercolor rounded px-2 py-1 w-full font-Montserrat">
+            <legend className="text-sm  text-grey-font px-1">
               Template Name
             </legend>
             <input
               type="text"
-              className="w-full px-2 py-1 outline-none placeholder-grey-font font-Montserrat font-normal text-base"
+              className="w-full px-2 py-1 outline-none placeholder font-Montserrat font-normal text-base"
               placeholder="Name"
               value={templateName}
               onChange={(e) => setTemplateName(e.target.value)}
@@ -58,8 +58,8 @@ const AddEmailTempletesPopup = ({ onClose = () => {} }) => {
           </fieldset>
 
           {/* -----------------------------------Template Category Dropdown------------------------------------------ */}
-          <fieldset className="mb-4 border border-gray-300 p-3 rounded relative">
-            <legend className="font-semibold text-sm text-grey-font px-1">
+          <fieldset className="mb-4 border border-bordercolor p-3 rounded relative">
+            <legend className=" font-Montserrat text-sm text-grey-font px-1">
               Template Category
             </legend>
 
@@ -125,8 +125,8 @@ const AddEmailTempletesPopup = ({ onClose = () => {} }) => {
                   <img src={upload} alt="" />
                 </span>
 
-                <p className="text-sm text-grey-font">.html</p>
-                <p className="text-xl font-ml font-Montserrat text-grey-font">
+                <p className="text-[clamp(14px,2.5vw,16px)]   text-grey-font">.html</p>
+                <p className="text-xl font-ml font-Montserrat text-black">
                   Drag & Drop or{" "}
                   <span className="text-tertiary font-Montserrat font-ml text-xl">
                     Browse
@@ -140,8 +140,8 @@ const AddEmailTempletesPopup = ({ onClose = () => {} }) => {
                   {" "}
                   <img src={upload} alt="" />
                 </span>
-                <p className="text-sm text-grey-font">.jpg, .png</p>
-                <p className="text-xl font-ml text-grey-font">
+                <p className="text-[clamp(14px,2.5vw,16px)] text-grey-font">.jpg, .png</p>
+                <p className="text-xl font-ml text-black">
                   Drag & Drop or{" "}
                   <span className="text-tertiary font-Montserrat font-ml text-xl">
                     Browse

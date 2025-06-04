@@ -22,7 +22,7 @@ const DeletePopup = ({ onCancel, onDelete }) => {
         }
       }}
     >
-      <div className="bg-white laptop:w-[50%] 1400:w-[40%] mobile:w-[85%] p-6 rounded-lg font-Montserrat">
+      <div className="bg-white laptop:w-[32%]  mobile:w-[85%] p-6 rounded-lg font-Montserrat"> 
         <div className="flex flex-col items-center">
           <img src={DustbinIcon} alt="Trash Icon" className="h-20 mb-4" />
           <p className="text-center font-ml text-[clamp(16px,2vw,20px)] mb-2">
@@ -62,7 +62,7 @@ const DeletePopup = ({ onCancel, onDelete }) => {
             </button>
             <button
               onClick={onCancel}
-              className="px-4 py-2 border text-lg font-medium border-blue text-blue rounded-lg hover:bg-blue-50"
+              className="px-4 py-2 border text-lg font-bold border-blue text-blue rounded-lg hover:bg-blue-50"
             >
               Cancel
             </button>

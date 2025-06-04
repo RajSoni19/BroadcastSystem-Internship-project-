@@ -22,7 +22,7 @@ const RequestPermision = () => {
       <div className="text-2xl font-medium pt-10 mb-4">
         <TitleWithBackButton title="Request  Permission" path="homepage" />
       </div>
-
+      <div className="px-5">
       <div className="p-6 h-[776px] bg-white shadow-sm drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg w-full flex flex-col">
         <h2 className="text-[clamp(18px,2.61vw,24px)] font-medium mb-4 text-black">
           Permission Type
@@ -136,6 +136,7 @@ const RequestPermision = () => {
           </div>
         )}
       </div>
+    </div>
     </div>
   );
 };

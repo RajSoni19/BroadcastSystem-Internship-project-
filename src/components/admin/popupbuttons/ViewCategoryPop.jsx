@@ -51,7 +51,7 @@ const ViewCategoryPop = ({ categories: initialCategories, onClose }) => {
           <h2 className="text-xl font-ml font-Montserrat mb-6">All Category</h2>
 
           {/* -----------------------------------------------List----------------------------------------- */}
-          <div className="divide-y divid-[#F1F2F4]">
+          <div className="divide-y divide-bordercolor">
             {categories.map((cat, index) => (
               <div
                 key={index}

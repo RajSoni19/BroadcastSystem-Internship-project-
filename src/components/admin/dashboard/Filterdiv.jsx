@@ -6,11 +6,11 @@ const Filterdiv = () => {
     return (
         <>
         {/* --------------------------------------------------------------------------------Filter Dashboard------------------------------------------------------------------ */}
-        <div className='bg-white  rounded-lg font-Montserrat text-[clamp(12px,1.5vw,20px)] pr-6 pl-6'>
-            <p className=' pt-6'>Filter</p>
-            <div className="grid laptop:grid-cols-3 pt-8 space-x-5 428:grid-cols-2 mobile:grid-cols-1 ">
-                <div className='w-auto'>
-                    <fieldset className=' border-[1.5px] border-bordercolor  h-[50px]  px-3 pb-2 rounded-lg text-[13px]'>
+        <div className='bg-white  rounded-lg font-Montserrat pr-6 pl-6'>
+            <p className=' pt-6  text-[clamp(16px,2vw,20px)] font-medium '>Filter</p>
+            <div className="grid laptop:grid-cols-3 pt-8 laptop:gap-5 mobile:gap-8 428:grid-cols-2 mobile:grid-cols-1 ">
+                <div className='w-full'>
+                    <fieldset className=' border-[1.5px] border-bordercolor  h-[50px]  px-3 pb-2 rounded text-[13px]'>
                         <legend className=''>Dashboard Type</legend>
                         <select name="" id="" className='outline-none w-full text-black  flex justify-center text-[16px]'>
                             <option value="Whatsapp Template" className='w-3' >SMS Dashboard</option>
@@ -20,7 +20,7 @@ const Filterdiv = () => {
                         </select>
                     </fieldset>
                 </div>
-                <div className="w-auto">
+                <div className="w-full">
                     <fieldset className="border border-litegray rounded px-3 pb-2 ">
                         <legend className="text-xs text-grey-font">
                             Start Date
@@ -32,7 +32,7 @@ const Filterdiv = () => {
                         />
                     </fieldset>
                 </div>
-                 <div className="w-auto">
+                 <div className="w-full">
                     <fieldset className="border border-litegray rounded px-3 pb-2 ">
                         <legend className="text-xs text-grey-font">
                             End Date

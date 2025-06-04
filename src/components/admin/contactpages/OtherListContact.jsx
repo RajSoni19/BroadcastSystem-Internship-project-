@@ -76,8 +76,8 @@ const OtherListContact = () => {
                 </div>
                 
                 {/* -------------------------------------------------------------------------------Department Selection------------------------------------------------------------------*/}
-                <div className='bg-white rouneded-lg '>
-                    <div className='pl-6 pr-6 pt-8 pb-8'>
+                <div className='bg-white rounded-lg h-[calc(100%-16vh)] overflow-scroll '>
+                    <div className='pl-6 pr-6 pt-8 pb-8 '>
                         <div className='flex justify-between items-center'>
                             <fieldset className=' border-[1.5px] border-[#C4C4C4] 1200:w-[737px] h-[50px] px-3 rounded-lg  text-[13px]'>
                                 <legend className=''>Department</legend>
@@ -112,12 +112,12 @@ const OtherListContact = () => {
                     <div className="font-Montserrat text-lg py-[32px]">
                         <div className="overflow-x-auto border border-gray-200 rounded-lg">
                             <table className="w-full text-sm text-left relative">
-                                <thead className="bg-[#F5F5F5] text-gray-700 sticky top-0 z-20">
+                                <thead className="bg-[#F5F5F5]  text-gray-700 sticky top-0 z-20">
                                     <tr>
                                         {tableHeaders.map((header, index) => (
                                             <th
                                                 key={index}
-                                                className={`px-2 py-2 text-lg border-r border-gray-200 last:border-r-0 ${
+                                                className={`px-2 py-2 text-lg border-r font-medium border-gray-200 last:border-r-0 ${
                                                     header.isCheckbox ? "text-center" : ""
                                                 } ${
                                                     index === 0 
