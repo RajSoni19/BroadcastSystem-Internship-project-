@@ -1,17 +1,18 @@
-import react from 'react';
+import React from 'react';
 
 const steps = ["How to Send", "Whom to Send", "What to Send"];
 
-{/*---Mobile Stepper component for message flow, only visible on mobile screens---*/}
+/*---Mobile Stepper component for message flow, only visible on mobile screens---*/
 const MobileHeaderFlow = ({ activeStep = 0, subtitles = [] }) => {
   return (
-    <div className="flex justify-between items-start w-full px-4 py-6 sm:hidden  font-Montserrat">
+    <div className="flex justify-center items-start w-full px-4 py-6 sm:hidden font-Montserrat gap-x-8">
       {steps.map((label, index) => (
-        <div key={index} className="flex-1 flex flex-col items-center relative">
+        <div key={index} className="flex flex-col items-center relative min-w-[80px]">
+          
           {/*---Connecting line between steps---*/}
           {index !== steps.length - 1 && (
             <div
-              className={`absolute top-[7px] left-[55%] w-[90%] h-0.5 z-0 
+              className={`absolute top-[7px] left-[55%] w-[100px] h-0.5 z-0 
                 ${index < activeStep ? 'bg-blue' : 'bg-litegray'}
               `}
             ></div>

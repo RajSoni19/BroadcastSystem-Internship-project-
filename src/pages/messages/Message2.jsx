@@ -15,9 +15,9 @@ const Message2 = () => {
     <>
       {/*----------- Page container with background and font styling -------------*/}
        <div className='w-full bg-gray py-9 font-[Montserrat]'>
-       <div className="bg-white shadow-md  p-4.5 relative rounded-[16px] border border-white">
+        <div className="bg-white w-full shadow-md p-4.5 py-4.5 relative rounded-[16px] border border-white">
           {/*----------- Stepper header for message flow -------------*/}
-          <MobileHeaderFlow activeStep={1} subtitles={["Email"]}/>
+          <MobileHeaderFlow activeStep={1} subtitles={["Email"]}></MobileHeaderFlow>
           <MesasageHeaderFlow
             Howsend="Email"
             Whomsend="All"
@@ -31,11 +31,12 @@ const Message2 = () => {
           />
 
           {/*----------- Recipient selection prompt -------------*/}
-        <div className='flex justify-center mt-9 text-[clamp(16px,2.1vw,20px)] font-normal'>
+        <div className='flex justify-center mobile:mt-4 tablet:mt-9 text-[clamp(16px,2.1vw,20px)] font-normal'>
         <p>Please Select Platform</p>
       </div>
           {/*----------- Recipient cards (Department, Broadcast, Direct, All) -------------*/}
-          <div className='mobile:grid mobile:grid-cols-2 1333:flex  1333:items-center 1333:justify-between 1333:gap-[64px] mt-12'>
+          
+           <div className="mobile:grid mobile:grid-cols-2 tablet:flex tablet:items-center justify-center mobile:gap-[16px] tablet:gap-[24px] desktop:gap-[64px] mobile:mt-8 tablet:mt-16">
             <MessageCard imgs={department} title={"Department"} 
             isSelected={selected === "Department"} 
             onClick={() => setSelected("Department")} 
@@ -57,7 +58,7 @@ const Message2 = () => {
             />
           </div>
           {/*----------- Navigation buttons: Previous and Next -------------*/}
-          <div className='flex justify-end  mt-18 mb-10 gap-4 mobile:pr-[17px] 500:pr-8 768:pr-6 '>
+          <div className='flex justify-end-safe  tablet:mt-18 mobile:mt-11 mb-10 gap-4   '>
             <Link to="/admin/messages">
             <button className="text-blue border-blue border-2  text-[clamp(16px,2.1vw,18px)] font-medium mobile:py-3 mobile:px-6 500:py-[13px] 500:px-10">Previous </button>
             </Link>

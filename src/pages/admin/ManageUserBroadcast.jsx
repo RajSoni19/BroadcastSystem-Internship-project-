@@ -87,10 +87,10 @@ const ManageUserBroadcast = () => {
                 {/* Table displaying broadcast permissions */}
                 <div className="relative mt-4 overflow-scroll">
                     <table className="w-full font-normal  text-lg text-left text-black">
-                        <thead className="font-medium  text-lg  bg-gray text-black border-b">
+                        <thead className="  text-lg  bg-gray text-black border-b">
                             <tr>
                                 {/* Table headings with up/down arrow icons */}
-                                <th className="p-4  bg-gray flex gap-[15px] sticky z-10 left-0">
+                                <th className="font-medium p-4  bg-gray flex gap-[15px] sticky z-10 left-0">
 
                                     <input
                                         type="checkbox"
@@ -105,31 +105,31 @@ const ManageUserBroadcast = () => {
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4">
+                                <th className="font-medium  p-4">
                                     <div className="flex items-center gap-1 whitespace-nowrap ">
                                         Channel Permission
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4">
+                                <th className="font-medium p-4">
                                     <div className="flex items-center gap-1 whitespace-nowrap">
                                         Start Date
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4">
+                                <th className="font-medium p-4">
                                     <div className="flex items-center gap-1 whitespace-nowrap">
                                         End Date
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4">
+                                <th className="font-medium p-4">
                                     <div className="flex items-center gap-1 whitespace-nowrap">
                                         Access Status
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
-                                <th className="p-4 bg-gray"> </th>
+                                <th className="font-medium p-4 bg-gray"> </th>
                             </tr>
                         </thead>
                         <tbody>
@@ -167,14 +167,16 @@ const ManageUserBroadcast = () => {
                                     </td>
                                     {/* Three-dot menu column */}
                                     <td className="p-4 relative">
+                                        <div className='w-[20px] h-[20px]'>  
                                         <img
-                                            className="w-[20px] h-[20px] cursor-pointer"
+                                            className=" cursor-pointer"
                                             src={dot}
                                             alt="dots"
                                             onClick={() =>
                                                 setDropdownOpenIndex(index === dropdownOpenIndex ? null : index)
                                             }
                                         />
+                                        </div>
                                         {dropdownOpenIndex === index && (
                                             <>
                                             <div

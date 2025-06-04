@@ -33,16 +33,15 @@ const MessEmailSelDraf = () => {
         <DeleteDraft onClose={() => setShowsdelete(false)} />
       )}
 
-      <div className="w-full p-6">
-        <div className="bg-white rounded-xl shadow-md w-full overflow-hidden">
-          <div className='mt-[41px]'>
-
+        <div className='w-full bg-gray py-9 font-[Montserrat]'>
+        <div className="bg-white w-full shadow-md  relative rounded-[16px] border border-white">
              <MobileHeaderFlow 
   activeStep={2} 
   subtitles={["Email", "All", ""]}
- />
- </div>
+ />  
+          <div className='px-5 py-4.5'>  
           <MessageHeaderFlow Howsend={'Email'} Whomsend={'All'} />
+          </div>
 
           <div className="flex justify-between items-center mt-[58px] p-4">
             <Link to="/admin/mess_email">
@@ -67,19 +66,25 @@ const MessEmailSelDraf = () => {
             <table className="w-full  text-left text-black">
               <thead>
                 <tr className="bg-gray text-[clamp(16px,2.1vw,18px)] font-Montserrat font-medium">
-                  <th className="p-4">
+                  <th className="py-4 pl-4">
                     <input type="checkbox" />
                   </th>
-                  <th className="p-4">No.</th>
-                  <th className="p-4 flex  items-center gap-1">
+                  <th className="font-medium pl-3 py-4">No.</th>
+                  <th className="font-medium pl-6 py-4 flex items-center gap-1">
                     Draft Name
-                    <img src={udarrow} alt="Sort" className="w-3 h-3" />
+                    <img src={udarrow} alt="Sort" className="w-[14.32px] h-[15px]" />
                   </th>
-                  <th className="p-4">
-                    Message 
-                    <img src={udarrow} alt="Sort" className="w-3 h-3" />
-                  </th>
+                   
+                     
+                  <th className="font-medium tablet:pl-15 mobile:pl-15 ">
+                    <div className='relative flex gap-1'> 
+                      Message 
+                    <img src={udarrow} alt="Sort" className="w-[14.32px] h-[15px] mt-2" />
+                    </div>
+                     </th>
+
                   <th className="p-4 w-10"></th>
+
                 </tr>
               </thead>
               <tbody>
@@ -88,18 +93,18 @@ const MessEmailSelDraf = () => {
                     key={draft.id}
                     className={`text-[clamp(16px,2.1vw,18px)] font-normal ${index % 2 === 0 ? 'bg-tabrow' : 'bg-white'}`}
                   >
-                    <td className="p-4">
+                    <td className="pl-4">
                       <input type="checkbox" />
                     </td>
-                    <td className="p-4">{draft.id}</td>
-                    <td className="p-4">{draft.name}</td>
-                    <td className="p-4">{draft.message}</td>
-                    <td className="p-4  z-10">
-                      <div className="relative">
+                    <td className="pl-3">{draft.id}</td>
+                    <td className="pl-6 ">{draft.name}</td>
+                    <td className="tablet:pl-15 mobile:pl-15  ">{draft.message}</td>
+                    <td className="p-4 relative z-10">
+                      <div className="relative w-[20px] h-[20px]">
                         <img
                           src={cdot}
                           alt="Options"
-                          className="w-[20px] h-[20px] cursor-pointer"
+                          className=" cursor-pointer"
                           onClick={() =>
                             setDropdownOpenIndex(index === dropdownOpenIndex ? null : index)
                           }
