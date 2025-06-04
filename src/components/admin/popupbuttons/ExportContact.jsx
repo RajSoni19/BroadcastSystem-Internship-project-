@@ -12,14 +12,14 @@ const fields = [
 const ExportContact = ({ onClose }) => {
 
   return (
-    <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50"
+    <div className="fixed inset-0 bg-black/30 flex justify-center items-center z-50"
       onClick={(e) => {
         if (e.target === e.currentTarget) {
           onClose();
         }
       }}
     >
-      <div className="bg-white w-[60%] rounded-lg p-8 shadow-xl font-Montserrat" >
+      <div className="bg-white laptop:w-[60%] mobile:h-[80%] mobile:overflow-scroll laptop:h-fit laptop:overflow-hidden mobile:w-[80%] rounded-lg p-8 shadow-xl font-Montserrat" >
         <div className="flex justify-between items-start mb-6">
           <h2 className="text-2xl font-semibold">Export Contact Information</h2>
           <button onClick={onClose} className="text-gray-400 hover:text-black text-2xl font-bold">
@@ -41,12 +41,12 @@ const ExportContact = ({ onClose }) => {
         </div>
 
           <div className='flex justify-between '>
-        <p className="text-red text-[clamp(0px,2vw,18px)] font-medium mb-4">
+        <p className="text-red text-[clamp(0px,2vw,18px)] mobile:hidden laptop:block font-medium mb-4">
           Note: All fields must be selected to import the same file.
         </p>
 
         <div className="flex justify-end">
-          <button className="bg-blue text-white px-6 py-2 text-lg font-bold  rounded-md">Export</button>
+          <button className="bg-blue text-white px-6 py-2 text-[clamp(16px,2vw,18px)] font-bold  rounded-md">Export</button>
         </div>
         </div>
       </div>

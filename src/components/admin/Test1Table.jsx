@@ -154,7 +154,7 @@ const Test1Table = () => {
                                             
                                             <Tooltip text="Deleted User" position="top" >
                                                 <img src={DeletedUser} alt="" />
-                                                <span className="text-red font-medium cursor-help">
+                                                <span className="text-red font-normal text-lg">
                                                     {row.name}
                                                 </span>
                                             </Tooltip>
@@ -163,10 +163,10 @@ const Test1Table = () => {
                                         )}
                                     </div>
                                 </td>
-                                <td className="px-4 py-2 text-lg w-[150px]">
+                                <td className="px-4 py-2 text-lg w-[100px]">
                                     {row.hasInvalidNumber ? (
                                         <Tooltip text="Invalid Number" position="top">
-                                            <span className="text-red font-medium cursor-help">
+                                            <span className="text-red font-normal ">
                                                 {row.text}
                                             </span>
                                         </Tooltip>

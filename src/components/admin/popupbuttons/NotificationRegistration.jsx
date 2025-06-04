@@ -1,6 +1,7 @@
 import ProfilePic1 from "../../../assets/icons/ProfilePic1.svg";
 import ProfilePic2 from "../../../assets/icons/ProfilePic2.svg";
 import { useState } from "react";
+import closeicon from '../../../assets/icons/close.svg'
 
 // ---------------------------------------------------------Data-------------------------------------------------------
 const registrationNotifications = [
@@ -184,35 +185,36 @@ const NotificationRegistration = ({ onClose }) => {
     };
 
     return (
-        <div className="fixed inset-y-0 right-0 bg-black/30 flex justify-end z-50 w-full">
-          
+        <div className="fixed inset-y-0 right-0 bg-black/30 flex justify-end  z-50 w-full" onClick={(e) => {
+            {/*---------------------------------------------------------------------close modal when clicking outside---------------------------------------------*/ }
+            if (e.target === e.currentTarget) {
+                onClose();
+            }
+        }}>
+
             <div className="laptop:w-[30%] 768:w-[40%] mobile:w-[85%] bg-white h-screen font-Montserrat p-4">
                 <div className="flex items-center justify-between border-b pb-2 mb-2">
                     <h2 className="text-2xl font-medium">Notifications</h2>
-                    <button onClick={onClose} className="text-grey-font cursor-pointer text-xl">
-                        ✕
-                    </button>
-
+                    <img src={closeicon} onClick={onClose} className="cursor-pointer" />
                 </div>
 
                 <div className="flex text-xs gap-4 mb-4">
                     <span
                         className={`cursor-pointer pb-1 ${activeTab === 'registration'
-                                ? 'text-blue-500 border-b-2 border-blue-500'
-                                : 'text-grey-font hover:text-gray-700'
+                            ? 'text-blue border-b-2 border-blue'
+                            : 'text-grey-font '
                             }`}
-                        onClick={(e) => { handleTabClick('registration'); e.preventDefault()}}
-                    >
+                        onClick={(e) => { handleTabClick('registration'); e.preventDefault() }}>
                         New Registration
-                        <span className="bg-red-500 text-white rounded-full px-2 ml-1">
+                        <span className="bg-red text-white rounded-full px-2 ml-1">
                             {getNotificationCount('registration')}
                         </span>
                     </span>
 
                     <span
                         className={`cursor-pointer pb-1 ${activeTab === 'recharge'
-                                ? 'text-blue-500 border-b-2 border-blue-500'
-                                : 'text-gray-500 '
+                            ? 'text-blue border-b-2 border-blue'
+                            : 'text-gray-500 '
                             }`}
                         onClick={() => handleTabClick('recharge')}
                     >
@@ -221,13 +223,13 @@ const NotificationRegistration = ({ onClose }) => {
 
                     <span
                         className={`cursor-pointer pb-1 ${activeTab === 'others'
-                                ? 'text-blue-500 border-b-2 border-blue-500'
-                                : 'text-gray-500 '
+                            ? 'text-blue-500 border-b-2 border-blue'
+                            : 'text-grey-font '
                             }`}
                         onClick={() => handleTabClick('others')}
                     >
                         Others
-                        <span className="bg-red-500 text-white rounded-full px-2 ml-1">
+                        <span className="bg-red text-white rounded-full px-2 ml-1">
                             {getNotificationCount('others')}
                         </span>
                     </span>

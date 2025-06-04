@@ -8,14 +8,14 @@ const Filterdiv = () => {
         {/* --------------------------------------------------------------------------------Filter Dashboard------------------------------------------------------------------ */}
         <div className='bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]  rounded-lg font-Montserrat text-[clamp(12px,1.5vw,20px)] pr-6 pl-6'>
             <p className=' pt-6'>Filter</p>
-            <div className="grid laptop:grid-cols-3 pt-8 space-x-5 428:grid-cols-2 mobile:grid-cols-1 ">
-                <div className='w-auto'>
+            <div className="grid laptop:grid-cols-3 pt-8 gap-5 428:grid-cols-2 mobile:grid-cols-1 ">
+                <div className='w-full'>
                     <fieldset className=' border-[1.5px] border-bordercolor  h-[50px]  px-3 pb-2 rounded-lg text-[13px]'>
                         <legend className=''>Dashboard Type</legend>
                         <select name="" id="" className='outline-none w-full text-black  flex justify-center text-[16px]'>
                             <option value="Whatsapp Template" className='w-3' >SMS Dashboard</option>
                             <option value="1" className='w-3'>Email Dashboard</option>
-                            <option value="1" className='w-3'>Option</option>
+                            <option value="1" className='w-3'>Option </option>
 
                         </select>
                     </fieldset>

@@ -29,7 +29,7 @@ const TopBarComponent = ({ onToggleSidebar }) => {
           <ProfileDropdown />
         </div>
       )}
-      <div className="drop-shadow-xl w-full bg-white flex items-center justify-between px-4 lg:px-8 relative">
+      <div className="drop-shadow-xl w-full bg-white flex items-center justify-between px-4 lg:px-8 relative " >
         {/* ---------------------------------------------------------------- Left Side: Hamburger + Balance Section ---------------------------------------------------------------- */}
         <div className="flex items-center gap-4">
           {/* -------- Hamburger Icon (Only for Tablet & Mobile) -------- */}
@@ -54,35 +54,29 @@ const TopBarComponent = ({ onToggleSidebar }) => {
         </div>
 
         {/* ---------------------------------------------------------------- Right Profile Section ---------------------------------------------------------------- */}
-        <div className="flex items-center gap-4 relative">
+        <div className="flex items-center gap-4 relative" >
           {/* -------- Notification Icon -------- */}
           <div ref={notifRef}>
-            <img
-              src={bellicon}
-              className="h-[30px] w-[30px] cursor-pointer"
-              alt="Notifications"
-              onClick={() => setShowNotifications((prev) => !prev)}
-            />
+
+            <img src={bellicon} className="h-[30px] w-[30px] cursor-pointer " alt="Notifications" onClick={() => setShowNotifications((prev) => !prev)} />
 
           </div>
 
           {/* -------- Profile Image -------- */}
-          <div ref={profileRef}>
-            <img
-              src={ProfileImage}
-              className="h-[50px] w-[50px] rounded-full object-cover object-top cursor-pointer"
-              alt="Profile"
-              onClick={() => setDropdownOpen((prev) => !prev)}
-            />
-
+          <div ref={profileRef} onClick={() => setDropdownOpen((prev) => !prev)} className='flex cursor-pointer gap-4'>
+            <div className='flex justify-center items-center'>
+              <img src={ProfileImage} className="h-[50px] w-[50px] rounded-full object-cover flex  items-center object-top cursor-pointer" alt="Profile" />
+            </div>
+            {/* -------- User Info (Hidden on small screens) -------- */}
+            <div className="text-left flex-col gap-0.5 hidden lg:flex">
+              <p className="font-semibold font-Montserrat text-lg">Tiana Levin</p>
+              <p className="text-gray-500 font-Montserrat text-sm">Super Admin</p>
+              <p className="text-gray-400 font-Montserrat text-sm">ID: 1234</p>
+            </div>
           </div>
 
-          {/* -------- User Info (Hidden on small screens) -------- */}
-          <div className="text-left flex-col gap-0.5 hidden lg:flex">
-            <p className="font-semibold font-Montserrat text-lg">Tiana Levin</p>
-            <p className="text-gray-500 font-Montserrat text-sm">Super Admin</p>
-            <p className="text-gray-400 font-Montserrat text-sm">ID: 1234</p>
-          </div>
+
+
         </div>
       </div>
     </>

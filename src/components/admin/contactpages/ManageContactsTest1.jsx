@@ -10,12 +10,12 @@ import TitleWithBackButton from '../../common/TitleWithBackButton'
 
 const ManageContactsTest1 = () => {
   return (
-    <div className='  pb-[54px] w-full font-Montserrat'>
+    <div className=' pb-[54px] w-full h-full font-Montserrat'>
 
       <div className='flex justify-between pt-10 pb-6 '>
         <TitleWithBackButton title="Manage Contact" path="contacts" />
       </div>
-      <div className='bg-white rounded-lg h-[calc(100%-16vh)] overflow-scroll'>
+      <div className='bg-white rounded-lg h-[85%] overflow-scroll'>
         <div className='pr-6'>
           <ButtonsTest1 />
           <Filter />

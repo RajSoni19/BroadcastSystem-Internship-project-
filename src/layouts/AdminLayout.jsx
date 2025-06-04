@@ -7,7 +7,7 @@ import TopBarComponent from '../components/admin/TopBarComponent';
 
 // ---------------------------------------------------------------- Admin Layout Component ----------------------------------------------------------------
 
-const AdminLayout = () => {
+const AdminLayout = (onClose) => {
 
     const [isSidebarOpen, setIsSidebarOpen] = useState(false);
 

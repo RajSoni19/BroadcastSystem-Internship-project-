@@ -30,7 +30,7 @@ const MessageEmail = () => {
   };
 
   return (
-    <div className='w-full mt-10 px-6 bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]'>
+    <div className='w-full mt-10 px-6 rounded-lg bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]'>
       <div className='mt-[41px]'>
         <MobileHeaderFlow 
   activeStep={2} 
