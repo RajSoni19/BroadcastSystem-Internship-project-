@@ -11,11 +11,11 @@ import CopyRight from "../assets/icons/CopyRightIcon.svg";
 const Footer = () => {
   return (
     <>
-      <div className=" relative w-full flex items-center justify-center pb-[66px] 1200:pt-[97px]">
+      <div className=" relative flex items-center justify-center pb-[66px] 1200:pt-[97px]">
         {/* <div className='w-full'> */}
-        <img src={Icon} alt="" className="absolute right-0  top-0 flex " />
+        <img src={Icon} alt="" className="absolute right-0  top-0 flex 320:hidden " />
         {/* </div> */}
-        <div className="1500:w-[calc(100%-240px)] 1200:w-[calc(100%-120px)] 320:w-[calc(100%-32px)] flex flex-col gap-40px">
+        <div className="1500:w-[calc(100%-240px)] 1200:w-[calc(100%-120px)] flex flex-col gap-40px">
           <div className="1200:hidden 320:flex 320:flex-col 320:gap-[24px] items-center justify-center ">
             <div className=" flex items-center justify-center">
               <img className="w-[96px] h-[100px] " src={Logo} alt="logo" />

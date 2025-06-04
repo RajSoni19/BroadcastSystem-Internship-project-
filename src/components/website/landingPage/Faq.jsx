@@ -32,33 +32,26 @@ const Faq = () => {
   };
   return (
     <>
-      <div className="relative w-full flex flex-col items-center justify-center">
-        {/* <div className="bg- bg-cover bg-center h-[659px] w-[659px]"></div> */}
-        <div className="absolute left-0 top-[240px]">
-          <img
-            src={FaqBg}
-            alt=""
-            className=" h-[659px] w-[659px] left-0  top-0 flex "
-          />
+      <div className="relative 1750:w-[calc(100%-284px)] 1450:w-[calc(100%-274px)] 1350:w-[calc(100%-264px)] 1250:w-[calc(100%-254px)] 1200:w-[calc(100%-244px)] 1150:w-[calc(100%-234px)] flex flex-col pt-[120px] ">
+        <div className="absolute left-0 top-[240px] 320:hidden tablet:hidden laptop:block">
+          <img src={FaqBg} alt="" className=" left-0  top-0 flex" />
         </div>
-        <div className="laptop:w-[calc(100%-240px)] tablet:w-[calc(100%-64px)] 320:w-[calc(100%-32px)] flex flex-col justify-center pr-[285px]">
+        <div className="flex flex-col">
           {/* <div>
             <img
               src={FaqBg}
               alt=""
-              className=" h-[659px] w-[659px] left-0  top-0 flex "
+            //   className=" h-[659px] w-[659px] left-0  top-0 flex "
             />
           </div> */}
           <div className="mt-[77px]">
-            <div className="rounded-full laptop:w-[100px] laptop:border-[5px] tablet:w-[75px] tablet:border-[4px] 320:w-[50px] 320:border-[3px] text-tertiary">
-              <hr />
-            </div>
-            <div className="font-Montserrat laptop:font-bold laptop:text-5xl tablet:text-[clamp(24px,3vw,48px)] 320:text-[clamp(20px,3.5vw,24px)] tablet:font-bold 320:font-bold text-tertiary">
+            <div className="border-t-[5px] rounded-full w-[100px] border-blue"></div>
+            <div className="font-Montserrat laptop:font-bold laptop:text-5xl tablet:text-[clamp(24px,5vw,48px)] 320:text-[clamp(20px,5vw,24px)] tablet:font-bold 320:font-bold text-tertiary">
               <p>Frequently Asked Questions</p>
             </div>
           </div>
-          <div className=" font-Montserrat laptop:font-medium text-4xl mt-[17px] tablet:text-[clamp(18px,3vw,36px)] tablet:font-normal 320:font-normal 320:text-[clamp(18px,3vw,18px)] text-[#232323]">
-            <p>
+          <div className=" font-Montserrat laptop:font-medium mt-[17px] tablet:text-[clamp(18px,vw,36px)] tablet:font-normal 320:font-normal 320:text-[clamp(18px,3vw,18px)] text-[#232323]">
+            <p className="laptop:text-4xl tablet:text-[clamp(18px,3.8vw,36px)] 320:text-[clamp(18px,3vw,18px)]">
               Can’t able to find answer you’re looking for? Reach out to {""}
               <a
                 className="text-tertiary underline"
@@ -68,27 +61,32 @@ const Faq = () => {
               </a>
             </p>
           </div>
-          <div className="font-Montserrat text-[#232323] flex flex-col gap-[24px] laptop:mt-[100px] tablet:mt-[35px] 320:mt-[24px] laptop:pl-[283px] laptop: tablet:pl-0 320:pl-0">
-            {Faqs.map((faq, index) => (
-              <div key={index} className="flex flex-col gap-2">
+          <div className="laptop:w-full flex laptop:justify-end laptop:items-center">
+            <div className=" laptop:w-[calc(100%-326px)] 320:w-full  font-Montserrat text-[#232323] flex flex-col gap-[30px] laptop:mt-[100px] tablet:mt-[35px] 320:mt-[24px] ">
+              {Faqs.map((faq, index) => (
                 <div
-                  onClick={() => toggleFaq(index)}
-                  className="cursor-pointer font-medium laptop:text-[36px] tablet:text-[clamp(18px,3vw,36px)] 320:text-[clamp(18px,3vw,18px)] flex justify-between items-start"
+                  key={index}
+                  className="border-b border-[#C4C4C4] py-4 flex flex-col gap-[3px]"
                 >
-                  <p>{faq.question}</p>
-                  <img
-                    className="h-[30px] w-[30px]"
-                    src={openIndex === index ? MinusIcon : PlusIcon}
-                    alt="Toggle"
-                  />
+                  <div
+                    onClick={() => toggleFaq(index)}
+                    className="cursor-pointer font-medium laptop:text-[28px] tablet:text-[clamp(18px,3vw,30px)] 320:text-[clamp(18px,3vw,18px)] flex justify-between items-center"
+                  >
+                    <p>{faq.question}</p>
+                    <img
+                      className="h-[30px] w-[30px] flex shrink-0"
+                      src={openIndex === index ? MinusIcon : PlusIcon}
+                      alt="Toggle"
+                    />
+                  </div>
+                  {openIndex === index && (
+                    <p className="font-normal text-2xl 320:text-[clamp(16px,3vw,24px)] tablet:text-[clamp(16px,3vw,24px)] max-w-[90%]">
+                      {faq.answer}
+                    </p>
+                  )}
                 </div>
-                {openIndex === index && (
-                  <p className="font-normal text-2xl 320:text-[clamp(16px,3vw,24px)] tablet:text-[clamp(16px,3vw,24px)] max-w-[90%]">
-                    {faq.answer}
-                  </p>
-                )}
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
       </div>
