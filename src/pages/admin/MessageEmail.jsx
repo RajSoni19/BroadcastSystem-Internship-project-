@@ -9,7 +9,9 @@ import SearchDropdown from '../../components/admin/messages/SearchDropDown.jsx';
 import SaveDraft from '../../components/admin/models/SaveDraft'; 
 import Send from '../../components/admin/models/PlanExpire.jsx'
 import MobileHeaderFlow from '../../components/admin/messages/MobileHeaderFlow.jsx';
-// import { Link } from 'react-router-dom';
+import ReactCustomTextEditor from 'react-custom-text-editor';
+// import "react-custom-text-editor/app-style";
+import "react-custom-text-editor/index-style";
 
 const MessageEmail = () => {
   const navigate = useNavigate();
@@ -65,16 +67,24 @@ const MessageEmail = () => {
       </div>
 
       <div>
-        <p className='mt-[40px]'>Email:</p>
+        <p className='mt-[40px] text-lg'>Email:</p>
+      </div>
+
+      <div>
+        <ReactCustomTextEditor
+                placeholder="Start typing here..."
+        />
       </div>
 
       {/* Upload & Draft buttons */}
       <div>
-        <p className='text-xl font-medium font-Montserrat'>Upload Files</p>
-        <div className='mobile:flex mobile:justify-center 500:flex 500:justify-end gap-4 flex-wrap'>
+        <p className='text-xl font-medium mt-[62px] font-Montserrat'>Uploaded Files</p>
+      </div>
+      
+        <div className='mobile:flex gap-4 mobile:justify-center tablet:justify-end '>
           <button
             onClick={() => setShowSaveDraft(true)} 
-            className="bg-white text-tertiary text-lg px-6 py-2 rounded-md border border-tertiary font-medium cursor-pointer"
+            className="bg-white text-tertiary  px-6 py-2 text-lg rounded-md border border-tertiary font-medium cursor-pointer"
           >
             Save As Draft
           </button>
@@ -88,7 +98,7 @@ const MessageEmail = () => {
           </button>
           </Link>
         </div>
-      </div>
+      
 
       <div>
         <div className='flex gap-[8px] '>

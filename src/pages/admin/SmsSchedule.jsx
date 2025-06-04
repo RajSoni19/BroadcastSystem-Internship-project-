@@ -46,52 +46,52 @@ const SmsSchedule = () => {
 
                     {/* -------------------------------------------------Entity search bar---------------------------------------------*/}
                     <EntitySearch />
-                    <div className=" relative flex flex-col w-full mt-4 overflow-scroll ">
+                    <div className=" relative flex flex-col w-full mt-4 mobile:overflow-scroll 500:overflow-hidden">
                         {/* -------------------------------------------------Table for SMS schedules---------------------------------------------*/}
                         <table className=" w-full  text-left">
-                            <thead className="  text-lg font-medium uppercase bg-gray text-black  ">
+                            <thead className="  text-lg  uppercase bg-gray text-black  ">
                                 <tr>
                                     {/* -------------------------------------------------Table headers with sort icons---------------------------------------------*/}
-                                    <th className="p-4 sticky z-10 left-0 bg-gray">
+                                    <th className="p-4 sticky z-10  font-medium left-0 bg-gray">
                                         <div className="flex items-center gap-1 ">
                                             Name
                                             <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                         </div>
                                     </th>
-                                    <th className="p-4">
+                                    <th className="p-4 font-medium">
                                         <div className="flex items-center gap-1">
                                             To
                                             <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                         </div>
                                     </th>
-                                    <th className="p-4 whitespace-nowrap">
+                                    <th className="p-4 whitespace-nowrap font-medium">
                                         {/* -------------------------------------------------Empty header for spacing or future use---------------------------------------------*/}
                                     </th>
-                                    <th className="p-4">
+                                    <th className="p-4 font-medium">
                                         <div className="flex items-center gap-1">
                                             Message
                                             <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                         </div>
                                     </th>
-                                    <th className="p-4">
+                                    <th className="p-4 font-medium">
                                         <div className="flex items-center gap-1">
                                             Message SID
                                             <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                         </div>
                                     </th>
-                                    <th className="p-4">
+                                    <th className="p-4 font-medium">
                                         <div className="flex items-center gap-1">
                                             Date/Time
                                             <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                         </div>
                                     </th>
-                                    <th className="p-4">
+                                    <th className="p-4 font-medium">
                                         <div className="flex items-center gap-1">
                                             Status
                                             <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                         </div>
                                     </th>
-                                    <th className='p-4'></th>
+                                    <th className='p-4 font-medium'></th>
                                 </tr>
                             </thead>
                             <tbody>
@@ -120,7 +120,9 @@ const SmsSchedule = () => {
                                                 {user.Status.label}
                                             </span>
                                         </td>
-                                        <td className="px-4 py-3 align-middle"></td>
+                                        <td className="px-4 py-3 align-middle">
+                                            
+                                        </td>
                                     </tr>
 
                                 ))}
