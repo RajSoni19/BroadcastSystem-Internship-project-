@@ -38,9 +38,9 @@ const MessEmailSelDraf = () => {
           <div className='mt-[41px]'>
 
              <MobileHeaderFlow 
-  activeStep={2} 
-  subtitles={["Email", "All", ""]}
- />  
+              activeStep={2} 
+              subtitles={["Email", "All", ""]}
+            />  
           <div className='px-5 py-4.5'>  
           <MessageHeaderFlow Howsend={'Email'} Whomsend={'All'} />
           </div>
@@ -145,7 +145,8 @@ const MessEmailSelDraf = () => {
 
           <Pagination />
         </div>
-      </div>
+        </div>
+        </div>
     </>
   );
 };
