@@ -1,10 +1,11 @@
 import React, { useState, useRef, useEffect } from "react";
 import UpArrow from "../../../assets/icons/uparrow.svg";
 import DownArrow from "../../../assets/icons/downarrow.svg";
-import VectorIcon from "../../../assets/icons/note.svg";
+import VectorIcon from "../../../assets/icons/note.svg"; 
+import RecurringChanges from '../models/RecurringCharges';
 
 
-const BillTable = () => {
+const BillTable = ({onRecurringClick}) => {
   const [showChannels, setShowChannels] = useState(false);
   const [showMessages, setShowMessages] = useState(false);
   const [showEmail, setShowEmail] = useState(false);
@@ -14,7 +15,6 @@ const BillTable = () => {
   useEffect(() => {
     const handleClickOutside = (event) => {
       if (modalRef.current && !modalRef.current.contains(event.target)) {
-        setShowModal(false);
       }
     };
     document.addEventListener("mousedown", handleClickOutside);
@@ -25,6 +25,8 @@ const BillTable = () => {
 
   return (
     <>
+
+      {showModal && <RecurringChanges onClose={() => setShowModal(false)} />}
       
       <div className="bg-white text-black font-Montserrat mt-8">
         <div className="w-full overflow-x-auto">
@@ -47,12 +49,12 @@ const BillTable = () => {
 
             {/* -------------------------------------Recurring Charges---------------------------------------- */}
             <div
-              className="grid grid-cols-[200px_1fr_1fr_1fr] px-4 py-6 border-y border-gray-100 items-center cursor-pointer text-[clamp(18px,2.1vw,20px)]"
-              onClick={() => setShowModal(true)}
-            >
+              className="grid grid-cols-[240px_1fr_1fr_1fr] px-4 py-6 border-y border-bordercolor items-center cursor-pointer text-[clamp(18px,2.1vw,20px)]">
               <div className="sticky left-0 pl-6 bg-white z-10 min-w-[220px] whitespace-nowrap flex items-center gap-1">
-                Recurring Charges
-                <img src={VectorIcon} alt="info" className="h-5 w-5 object-contain" />
+                Recurring Charge
+                <div className="h-5 w-25 mt-0.5" onClick={(e) => { e.stopPropagation(); setShowModal(true); }}>
+                  <img src={VectorIcon} alt="info" className="h-5 w-25 object-contain cursor-pointer" />
+                </div>
               </div>
               <div></div>
               <div></div>
@@ -69,7 +71,7 @@ const BillTable = () => {
                 <img src={showChannels ? UpArrow : DownArrow} alt="toggle" className="h-4 w-4" />
               </div>
             </div>
-                
+              
             {showChannels && (
               <>
                 {/* ---------------------------------------------Messages -------------------------------------------*/}
@@ -115,7 +117,7 @@ const BillTable = () => {
                   </>
                 )}
 
-                {/* --------------------------------------Email------------------------------------------- */}
+                {/* --------------------------------------Email-------------------------------------------*/}
                 <div
                   className="grid grid-cols-[200px_1fr_1fr_1fr] px-4 py-6 border-y border-gray-100 items-center cursor-pointer text-[clamp(18px,2.1vw,20px)]"
                   onClick={() => setShowEmail(!showEmail)}

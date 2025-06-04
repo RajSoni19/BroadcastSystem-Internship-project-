@@ -33,8 +33,10 @@ const MessEmailSelDraf = () => {
         <DeleteDraft onClose={() => setShowsdelete(false)} />
       )}
 
-        <div className='w-full bg-gray py-9 font-[Montserrat]'>
-        <div className="bg-white w-full shadow-md  relative rounded-[16px] border border-white">
+      <div className="w-full p-6">
+        <div className="bg-white rounded-xl drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] w-full overflow-hidden">
+          <div className='mt-[41px]'>
+
              <MobileHeaderFlow 
   activeStep={2} 
   subtitles={["Email", "All", ""]}

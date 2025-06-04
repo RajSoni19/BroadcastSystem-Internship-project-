@@ -60,9 +60,10 @@ const Contacts = () => {
         />
       )}
       <div className='w-full  font-Montserrat relative z-0'>
-        <p className='pt-10 pb-6 text-[clamp(18px,2.61vw,24px)] font-medium'>Manage Contacts</p>
-        <div className='bg-white -z-10 rounded-lg h-[calc(100%-16vh)] overflow-scroll'>
-          <div className='pt-8.5 px-6 flex 428:flex-row mobile:flex-col justify-end gap-4'>
+        <p className='pt-10 pb-6 text-[clamp(18px,2.61vw,24px)] font-medium mobile:px-4 laptop:px-5 tablet:px-8'>Manage Contacts</p>
+        <div className='laptop:px-5'>
+          <div className='bg-white -z-10 rounded-lg'>
+          <div className='py-[34px] pl-6 flex 428:flex-row mobile:flex-col justify-end pr-6 gap-4'>
             {showDelete && (
               <button
                 className='border border-blue text-blue cursor-pointer px-4 py-2 flex gap-2 justify-center items-center rounded-lg hover:bg-blue-50'
@@ -83,6 +84,7 @@ const Contacts = () => {
           <div className='pb pr-6'>
             <Pagination />
           </div>
+        </div>
         </div>
 
 

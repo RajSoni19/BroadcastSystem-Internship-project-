@@ -76,8 +76,8 @@ const OtherListContact = () => {
                 </div>
                 
                 {/* -------------------------------------------------------------------------------Department Selection------------------------------------------------------------------*/}
-                <div className='bg-white rounded-lg h-[calc(100%-16vh)] overflow-scroll '>
-                    <div className='pl-6 pr-6 pt-8 pb-8 '>
+                <div className='bg-white rouneded-lg drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]'>
+                    <div className='pl-6 pr-6 pt-8 pb-8'>
                         <div className='flex justify-between items-center'>
                             <fieldset className=' border-[1.5px] border-[#C4C4C4] 1200:w-[737px] h-[50px] px-3 rounded-lg  text-[13px]'>
                                 <legend className=''>Department</legend>

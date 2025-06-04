@@ -15,14 +15,14 @@ const BillingPricing = () => {
         <div className="flex flex-col  justify-start text-2xl font-family-montserrat gap- font-medium ">  
   
             <div className="mobile:px-[1%] tablet:px-[1%] laptop:px-[0%]">
-              <TitleWithBackButton title="Pricing"/>
+              <TitleWithBackButton title="Pricing" path="billing"/>
 
             </div>
          
           
         {/*--------------------------Main White Page Container---------------------------*/}
         <div className="laptop:px-5">
-          <div className="mobile:w-screen laptop:w-full bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg mobile:p-8 laptop:p-5 flex mobile:flex-col mobile:justify-center  tablet:flex-col laptop:flex-row gap-6 h-[calc(100% - 26vh)] overflow-y-auto mt-6 ">
+          <div className="mobile:w-screen laptop:w-full bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg mobile:p-8 laptop:p-5 flex mobile:flex-col mobile:justify-center  tablet:flex-col laptop:flex-row gap-6 h-[calc(100% - 26vh)] overflow-y-auto mt-6 no-scrollbar">
           
           <div className=" laptop:w-[50%] border border-bordercolor rounded  tablet:px-6 tablet:py-8 mobile:px-4 mobile:py-6 laptop:p-8 flex flex-col gap-6">
 

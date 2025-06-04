@@ -80,7 +80,7 @@ const ContactUsForm = () => {
             <Form className="flex flex-col gap-4">
               {/*--------------------Name----------------------------*/}
               <div className="flex mobile:flex-col tablet:flex-row tablet:gap-4 laptop:flex-col">
-                <div className="relative w-full item ">
+                <div className="relative  laptop:w-full mobile:w-full tablet:w-[50%]">
                   <label
                     htmlFor="name"
                     className={`absolute left-3 transition-all duration-200 flex items-center font-Montserrat text-graypagination bg-gray z-10 ${
@@ -142,14 +142,14 @@ const ContactUsForm = () => {
                   htmlFor="number"
                   className={`absolute transition-all duration-200 flex items-center font-Montserrat text-graypagination bg-gray z-10 ${
                     focusedFields.number || values.number
-                      ? "text-xs -top-2 px-1 left-3" // Floating state: top-2, left-3 (standard)
-                      : "top-6 -translate-y-1/2 text-lg left-16" // Placeholder state: centered, moved right
+                      ? "text-xs -top-2 px-1 left-3" 
+                      : "top-6 -translate-y-1/2 text-lg left-16" 
                   }`}
                 >
                   Contact No. <span className="text-red-500">*</span>
                 </label>
-                <div className="flex items-center w-full h-[48px] border border-bordercolor rounded bg-gray">
-                  <div className="flex items-center px-1 bg-gray gap-3 cursor-pointer justify-between h-full">
+                <div className="flex items-center w-full h-[48px] border border-bordercolor rounded bg-gray pl-3">
+                  <div className="flex items-center bg-gray gap-2 cursor-pointer justify-between h-full">
                     <img src={usflag} alt="US Flag" />
                     {/*-----------------------------------Dropdown Arrow-----------------------------------*/}
                     <img src={down} alt="Dropdown Arrow" />

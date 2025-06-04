@@ -11,13 +11,15 @@ const TicketHistoryChatSuperAdmin = () => {
   return (
     <>
       {/*------------------Title------------------*/}
-      <div className="p-4  ">
+      <div className="mobile:py-8 laptop:py-10">
         <div className="mobile:px-[1%] tablet:px-[1%] laptop:px-[0%]">
           <TitleWithBackButton title="Ticket History Chat" />
         </div>
 
+        <div className="px-5">
+
         {/*------------------Main page------------------*/}
-        <div className=" mobile:w-screen drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] py-4 rounded-lg w-full flex mobile:flex-col tablet:flex-col  laptop:flex-row  laptop:gap-4 h-[calc(100% - 26vh)]; overflow-hidden">
+        <div className=" mobile:w-screen drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] py-4 rounded-lg w-full flex mobile:flex-col tablet:flex-col  laptop:flex-row  h-[calc(100% - 26vh)]; overflow-hidden no-scrollbar">
           {/*----------------------Left Section---------------------*/}
           <div className="mobile:w-screen tablet:w-screen bg-liteblue flex flex-col p-6  relative font-Montserrat  laptop:w-[70%] overflow-hidden">
             {/*----------------------2 Circle Images---------------------*/}
@@ -103,7 +105,7 @@ const TicketHistoryChatSuperAdmin = () => {
           {/*----------------------Right Section---------------------*/}
 
           <div className="bg-white w-full z-50 mobile:w-screen tablet:w-screen laptop:w-full">
-            <div className="bg-white w-full p-6 flex flex-col justify-between h-full">
+            <div className="bg-white w-full p-8 flex flex-col justify-between h-full">
               {/*----------------------Cotainer 1---------------------*/}
               <div className="container1 border-1 border-bordercolor rounded p-6 flex flex-col gap-4 mb-4">
                 {/*--------------------User Message--------------------*/}
@@ -182,6 +184,7 @@ const TicketHistoryChatSuperAdmin = () => {
               </div>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </>

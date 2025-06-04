@@ -23,7 +23,7 @@ const Dropdown = ({
       {/*------------------------------------------------- Dropdown box------------------------------------------------------- */}
       <div
         onClick={() => setIsOpen(!isOpen)}
-        className={`border border-grey rounded-md px-4 py-2 cursor-pointer flex justify-between items-center bg-white `}
+        className={`border border-bordercolor rounded-md px-4 py-2 cursor-pointer flex justify-between items-center bg-white `}
       >
         <span>{selected}</span>
         <span className="text-grey"><img src={down} alt=""/></span>

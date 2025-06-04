@@ -42,11 +42,11 @@ const SmsSent = () => {
             <Header left='SMS Sent' path='dashboard'/>
 
             {/*-----------White content container with shadow and rounded corners-------------*/}
-            <div className="bg-white shadow-md py-[1%]   relative rounded-[16px] border border-white">
+            <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] py-[1%]   relative rounded-[16px] border border-white">
                 {/*-----------Dropdown and Export Excel button row-------------*/}
                 <div className="flex 500:flex-row mobile:flex-col 500:justify-between mb-11  w-full p-4">
                     
-                    <div className='laptop:w-[50%] 500:w-[40%] mobile:mb-6 500:mb-0'>
+                    <div className='laptop:w-[50%] 500:w-[40%] mobile:mb-6 500:mb-0 px-2'>
                         <Dropdown label="Whom to Send "/>
                     </div>
 

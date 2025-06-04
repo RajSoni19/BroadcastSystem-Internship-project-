@@ -50,7 +50,7 @@ const UserGrantPermission = () => {
 
 
         {/*----------------------------------------------------------------- White content container -----------------------------------------*/}
-        <div className="bg-white rounded-xl shadow-md w-full h-auto overflow-auto ">
+        <div className="bg-white rounded-xl drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] w-full h-auto overflow-auto ">
 
           {/*----------------------------------------------------------------- Permission dropdown -----------------------------------------*/}
 

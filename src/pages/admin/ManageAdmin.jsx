@@ -104,11 +104,11 @@ const ManageAdmin = () => {
         <div className="w-full bg-gray  font-[Montserrat]">
             {/*-----------Header with title and back button-------------*/}
             <div className="relative h-18 ">
-                <p className="absolute text-2xl mt-7 font-medium">Manage Admin</p>
+                <p className="text-[clamp(18px,2.1vw,24px)] absolute text-2xl mt-7 font-medium mobile:px-4 laptop:px-5 tablet:px-8">Manage Admin</p>
             </div>
 
             {/*-----------White content container with shadow and rounded corners-------------*/}
-            <div className="bg-white shadow-md py-[2%]   relative rounded-[16px] border border-white">
+            <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] py-[2%]   relative rounded-[16px] border border-white">
                 {/*-----------Entity search dropdown and search bar-------------*/}
                     <EntitySearch />
                 

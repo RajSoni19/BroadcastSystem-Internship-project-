@@ -4,48 +4,44 @@ import back from "../../../assets/icons/back.svg";
 const BillingHeader = () => {
   return (
     <>
-      <div className="w-full h-full">
+      <div className="w-full h-full p-6">
         {/*---------------------------------usage summary and back button----------------------------------------------- */}
 
         {/* ------------------------------start date,end date,button------------------------------ */}
-        <div className="flex gap-8 1450:flex-row mobile:flex-col">
-          
+        <div className="flex mobile:flex-col tablet:flex-col laptop:flex-row gap-4 w-full">
+              <div className="flex  mobile:flex-col tablet:flex-row gap-4 ">
+                {/*----------------------Start Date----------------------*/}
+                <fieldset className=" relative rounded pt-1 pb-2 mobile:w-77 375:w-85 425:w-100 tablet:w-70 875:w-90 laptop:w-35 1100:w-50 1408:w-80 1732:w-130 font-Montserrat border border-bordercolor px-3">
+                  <legend className="text-s text-gray-500 px-1">
+                    Start Date
+                  </legend>
+                  <input
+                    type="date"
+                    className="w-full uppercase outline-none text-base text-grey-font"
+                    placeholder="YYYY-MM-DD"
+                  />
+                </fieldset>
 
-{/* ---------------------------start date ------------------------------*/}
-          <div className="mt-8 flex gap-8 mx-6 mobile:flex-col tablet:flex-row">
-            <div className="mobile:w-[100%] mobile:h-full 1450:w-100">
-              <fieldset className="border border-gray-300 rounded px-3 pt-1 pb-2 text-grey-font font-Montserrat">
-                <legend className="text-xs px-1 font-Montserrat">
-                  Start Date
-                </legend>
-                <input
-                  type="date"
-                  className="w-full outline-none text-sm grey-font font-Montserrat"
-                  placeholder="YYYY-MM-DD"
-                />
-              </fieldset>
-            </div>
+                {/*----------------------End Date----------------------*/}
+                <fieldset className="relative rounded pt-1 pb-2 mobile:w-77 375:w-85 425:w-100 tablet:w-70 875:w-90 laptop:w-35 1100:w-50 1408:w-80 1732:w-130 font-Montserrat border border-bordercolor px-3">
+                  <legend className="text-s text-gray-500 px-1">
+                    End Date
+                  </legend>
+                  <input
+                    type="date"
+                    className="w-full outline-none uppercase text-base text-grey-font"
+                  />
+                </fieldset>
+              </div>
 
-            {/* ---------------------------end date ------------------------------*/}
-            <div className="mobile:w-[100%] mobile:h-full 1450:w-100">
-              <fieldset className="border  border-gray-300 rounded px-3 pt-1 pb-2 text-grey-font font-Montserrat">
-                <legend className="text-xs text-gray-500 px-1 font-Montserrat">End Date</legend>
-                <input
-                  type="date"
-                  className="w-full outline-none text-sm font-Montserrat"
-                  placeholder="YYYY-MM-DD"
-                />
-              </fieldset>
-            </div>
-          </div>
-          
-            {/* ---------------------------button ------------------------------*/}
-            <div className="flex mobile:justify-center items-center tablet:justify-end mobile:mr-6">
-              <button className="bg-tertiary text-white px-6 py-2 font-Montserrat 1450:mt-10 text-lg rounded font-bold w-42">
+              {/*----------------------Apply Button----------------------*/}
+              <div className="flex justify-center">
+                <button className=" text-white text-center font-bold  flex items-center moible:justify-center mobile:py-2 laptop:py-0 rounded text-[clamp(16px,2vw,18px)] px-8 mt-2 bg-tertiary ">
                 Apply Filters
               </button>
+
+              </div>
             </div>
-          </div>
         </div>
   
     </>

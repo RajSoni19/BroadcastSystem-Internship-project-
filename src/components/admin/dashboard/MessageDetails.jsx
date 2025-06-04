@@ -5,9 +5,9 @@ import { Link } from 'react-router-dom'
 
 const MessageDetails = () => {
   return (
-    <div className=' pt-10 w-full overflow-hidden overflow-x-scroll laptop:px-0 mobile:px-4 z-0 '>
+    <div className=' pt-10 w-full overflow-hidden overflow-x-scroll no-scrollbar mobile:px-4 tablet:px-8'>
 
-      <div className='flex w-full  gap-4'>
+      <div className='flex w-full  gap-4 '>
 
         <MessageDetailsCard linkto=''  />
 
