@@ -5,7 +5,7 @@ import udarrow from '../../assets/icons/updown.svg';
 import smallarr from '../../assets/icons/rightarr.svg';
 import greatarr from '../../assets/icons/leftarr.svg';
 import exportIcon from '../../assets/icons/Export.svg';
-import Header from '../../components/admin/Header.jsx';
+import Header from '../../components/admin/header.jsx';
 import Pagination from '../../components/common/Pagination.jsx';
 
 /*-----------Array of objects representing received SMS users-------------*/

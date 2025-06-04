@@ -26,7 +26,7 @@ const users = [
         Channel_Permission: 'Email',
         Start_Date: '2022-05-30',
         End_Date: '2022-05-30',
-        Access_Status: { label: 'Disable', color: 'bg-red', textColor: 'text-grey' },
+        Access_Status: { label: 'Granted', color: 'bg-green', textColor: 'text-grey' },
     },
 ];
 
@@ -76,8 +76,11 @@ const ManageChannelPermission = () => {
                     <p className="  font-medium w-full text-[clamp(16px,2.1vw,18px)] ">
                         User Name: Paityn Culhane
                     </p>
-                    <Dropdown label="Permisssion" dropdownwidth='w-full' options={["Broadcast Permission" , "Channel Options"]} />
-                    {/* <EmailTemplateDropdown /> */}
+                     <EmailTemplatesDropdown
+                  label="Broadcast Permission"
+                  options={["Broadcast Permission", "Channel Permission"]}
+                />
+
                 </div>
 
                 {/* Entity search dropdown and search bar */}
@@ -89,10 +92,10 @@ const ManageChannelPermission = () => {
                 {/* Table displaying broadcast permissions */}
                 <div className="relative mt-4 overflow-scroll">
                     <table className="w-full font-normal  text-lg text-left text-black">
-                        <thead className="  text-lg  bg-gray text-black border-b">
+                        <thead className="  text-lg  bg-gray text-black ">
                             <tr>
                                 {/* Table headings with up/down arrow icons */}
-                                <th className="font-medium p-4  bg-gray flex gap-[15px] sticky z-10 left-0">
+                                <th className="font-medium p-4  bg-gray flex gap-[30px] sticky z-10 left-0">
 
                                     <input
                                         type="checkbox"
@@ -100,16 +103,16 @@ const ManageChannelPermission = () => {
                                         checked={allSelected}
                                         onChange={handleSelectAll}
                                     />
+                                        
 
-
-                                    
-                                </th>
-                                <th className="font-medium  p-4">
-                                    <div className="flex items-center gap-1 whitespace-nowrap ">
+                                          <div className="flex items-center gap-1 whitespace-nowrap ">
                                         Channel Permission
                                         <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
+                                       
+                                    
                                 </th>
+                            
                                 <th className="font-medium p-4">
                                     <div className="flex items-center gap-1 whitespace-nowrap">
                                         Start Date
@@ -138,7 +141,7 @@ const ManageChannelPermission = () => {
                                     className="bg-white  even:bg-tabrow"
                                 >
                                     {/* Checkbox column */}
-                                    <td className={`p-4 gap-[20px] flex sticky left-0 z-10 ${index % 2 === 0 ? "bg-white" : "bg-tabrow"
+                                    <td className={`p-4 gap-[30px] flex sticky left-0 z-10 ${index % 2 === 0 ? "bg-white" : "bg-tabrow"
                                         }`}>
 
                                         <input
@@ -147,12 +150,11 @@ const ManageChannelPermission = () => {
                                             checked={selected.includes(index)}
                                             onChange={() => handleSelect(index)}
                                         />
-                                        {user.Broadcast_Channel}
+                                        {user.Channel_Permission}
                                     </td>
 
 
-                                    {/* Channel Permission column */}
-                                    <td className="p-[10px]">{user.Channel_Permission}</td>
+                                    
                                     {/* Start Date column */}
                                     <td className="p-[10px]">{user.Start_Date}</td>
                                     {/* End Date column */}

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { UNSAFE_getPatchRoutesOnNavigationFunction, useNavigate } from 'react-router-dom';
 import down from '../../../assets/icons/downarrow.svg';
 
 const EmailTemplatesDropdown = ({
@@ -19,11 +19,19 @@ const EmailTemplatesDropdown = ({
 
     if (option === 'WhatsApp Template') {
       navigate('/admin/templates');
-    } else if (option === 'Email Template') {
+    } 
+     if (option === 'Email Template') {
       navigate('/admin/templates-email');
     }
+   
+    if(option === 'Broadcast Permission'){
+    navigate('/admin/manage_userbroadcast');
+    }
 
-    
+    if(option === 'Channel Permission'){
+      navigate('/admin/manage-channelpermit');
+    }
+
   };
 
   return (
@@ -40,22 +48,17 @@ const EmailTemplatesDropdown = ({
         <span className="text-grey">
           <img src={down} alt="down arrow" />
         </span>
-      </div>
-
-      {isOpen && (
+      </div>      {isOpen && (
         <ul className="absolute z-20 w-full bg-white border border-gray-300 rounded-md mt-1 shadow-md">
-          <li
-            onClick={() => handleOptionClick('WhatsApp Template')}
-            className="px-4 py-2 hover:bg-gray-100 cursor-pointer"
-          >
-            WhatsApp Template
-          </li>
-          <li
-            onClick={() => handleOptionClick('Email Template')}
-            className="px-4 py-2 hover:bg-gray-100 cursor-pointer"
-          >
-            Email Template
-          </li>
+          {options.map((option) => (
+            <li
+              key={option}
+              onClick={() => handleOptionClick(option)}
+              className="px-4 py-2 hover:bg-gray-100 cursor-pointer"
+            >
+              {option}
+            </li>
+          ))}
         </ul>
       )}
     </div>
