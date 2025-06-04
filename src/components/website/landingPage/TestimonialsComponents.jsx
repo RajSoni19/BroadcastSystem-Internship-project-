@@ -25,7 +25,12 @@ const testimonialsData = [
 
 const TestimonialsComponents = () => {
   const [activeIndex, setActiveIndex] = useState(0);
+  const [direction, setDirection] = useState("right");
+
   const messageRef = useRef(null);
+  const imageRef = useRef(null);
+  const messageinfo = useRef(null);
+
 
   const animateMessage = () => {
     gsap.fromTo(
@@ -35,7 +40,34 @@ const TestimonialsComponents = () => {
     );
   };
 
+  const animateinfo = () => {
+    gsap.fromTo(
+      messageinfo.current,
+      { opacity: 0, y: 70 },
+      { opacity: 1, y: 0, duration: 0.8, ease: "power2.out" }
+    );
+  };
+
+  const animateImage = () => {
+    gsap.fromTo(
+      imageRef.current,
+      {
+        x: direction === "right" ? 200 : -200,
+        opacity: 0,
+        scale: 0.9,
+      },
+      {
+        x: 0,
+        opacity: 1,
+        scale: 1.5,
+        duration: 1,
+        ease: "power3.out",
+      }
+    );
+  };
+
   const handlePrev = () => {
+    setDirection("left");
     setActiveIndex(
       (prevIndex) =>
         (prevIndex - 1 + testimonialsData.length) % testimonialsData.length
@@ -43,24 +75,28 @@ const TestimonialsComponents = () => {
   };
 
   const handleNext = () => {
+    setDirection("right");
     setActiveIndex((prevIndex) => (prevIndex + 1) % testimonialsData.length);
   };
 
   useEffect(() => {
     animateMessage();
-  }, [activeIndex]);
+    animateImage();
+    animateinfo();
+  }, [activeIndex, direction]);
 
   return (
     <div className="w-full flex justify-center py-10">
       <div className="w-[calc(100%-200px)] max-w-[1000px] text-center relative">
-        <div className="flex justify-center items-center gap-20 mb-6">
+        <div className="flex justify-center items-center gap-20 pb-6">
           <img
             src={TerrySiphon}
             className="w-16 h-16 rounded-full opacity-50"
             alt="Left profile"
           />
-          <div>
+          <div className="w-[150px] h-[150px]">
             <img
+              ref={imageRef}
               src={testimonialsData[activeIndex].image}
               alt={testimonialsData[activeIndex].name}
               className="rounded-full w-full h-full object-cover"
@@ -76,21 +112,23 @@ const TestimonialsComponents = () => {
           />
         </div>
 
-        <div className="flex justify-center mt-6 flex-col gap-[54px]">
-          <div className="flex gap-[320px]">
-            <img src={symbol1} alt="Quote" className="w-[84px] h-[74px] mr-3" />
-            <h2 className="text-[28px] font-Montserrat font-medium">
-              {testimonialsData[activeIndex].name}
-              <p className="text-2xl text-grey-font font-Montserrat font-medium">
+        <div className="flex justify-center pt-6 flex-col gap-[54px]">
+          <div className="flex 1550:gap-[325px] 1250:gap-[325px] 1150:gap-[319px] 1088:gap-[305px] laptop:gap-[280px] ">
+            <img src={symbol1} alt="Quote" className="w-[84px] h-[74px]" />
+            <div className="" ref={messageinfo}>
+              <h2 className="font-Montserrat font-medium text-[clamp(20px,1.8vw,28px)]">
+                {testimonialsData[activeIndex].name}
+              </h2>
+              <p className="text-2xl text-grey-font font-Montserrat font-medium text-[clamp(16px,1.5vw,24px)]">
                 {testimonialsData[activeIndex].country}
               </p>
-            </h2>
+            </div>
           </div>
 
           <div className="flex justify-center gap-[127px] items-center relative">
             <button
               onClick={handlePrev}
-              className="absolute left-[-128px] bottom-[71px]"
+              className="absolute 1750:left-[-128px] 1650:left-[-128px] 1550:left-[-128px] 1450:left-[-88px] 1350:left-[-68px] 1250:left-[-48px] 1150:left-[-28px] laptop:left-[-25px] 1550:bottom-[71px] 1450:bottom-[40px] 1350:bottom-[30px] 1250:bottom-[20px] 1150:bottom-[10px] laptop:bottom-[9px] cursor-pointer"
             >
               <img src={textless} alt="Previous" />
             </button>
@@ -98,7 +136,7 @@ const TestimonialsComponents = () => {
             <div className="w-full flex justify-start px-6">
               <p
                 ref={messageRef}
-                className="font-Montserrat text-grey-font text-[32px] text-left leading-relaxed"
+                className="font-Montserrat text-grey-font text-left leading-relaxed text-[clamp(16px,1.7vw,32px)]"
               >
                 {testimonialsData[activeIndex].message}
               </p>
@@ -106,7 +144,7 @@ const TestimonialsComponents = () => {
 
             <button
               onClick={handleNext}
-              className="absolute right-[-126px] bottom-[71px]"
+              className="absolute 1750:right-[-126px] 1650:right-[-86px] 1550:right-[-56px] 1450:right-[-46px] 1350:right-[-36px] 1250:right-[-16px] 1150:right-[-6px] laptop:right-[-5px] 1550:bottom-[71px] 1450:bottom-[40px] 1350:bottom-[30px] 1250:bottom-[20px] 1150:bottom-[18px] laptop:bottom-[19px] cursor-pointer"
             >
               <img src={textgrate} alt="Next" />
             </button>
