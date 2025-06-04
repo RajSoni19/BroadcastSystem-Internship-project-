@@ -7,7 +7,7 @@ const HomePageActivityTable = () => {
   return (
     <>
       {/*-------------------------------------------------------Table Container---------------------------------------*/}
-      <div className="w-full tablet: laptop:h-[81.95%] overflow-y-auto rounded-b-[10px] [&::-webkit-scrollbar]:w-[5px] [&::-webkit-scrollbar]:border [&::-webkit-scrollbar-track]:bg-gray [&::-webkit-scrollbar-thumb]:bg-tertiary [&::-webkit-scrollbar-thumb]:rounded-[50px]">
+      <div className="w-full laptop:h-[81.95%] overflow-y-auto rounded-b-lg [&::-webkit-scrollbar]:w-[5px]  [&::-webkit-scrollbar-track]:bg-gray [&::-webkit-scrollbar-thumb]:bg-tertiary [&::-webkit-scrollbar-thumb]:rounded-[50px]">
         <table className="w-full text-left max-h-100 overflow-y-auto  ">
           {/*-------------------------------------------------------Table Header---------------------------------------*/}
           <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray text-black font-ml font-Montserrat">

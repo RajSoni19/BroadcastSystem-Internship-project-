@@ -49,22 +49,22 @@ const HomePage = () => {
   return (
     <>
       {/*------------------------------------------------Main Cotainer---------------------------------------*/}
-      <div className=" w-full mobile:w-screen laptop:w-full h-full tablet:py-[8%] laptop:py-20 mb-[5%] overflow-x-hidden no-scrollbar">
+      <div className=" w-full mobile:w-screen laptop:w-full h-full tablet:pt-[8%] laptop:pt-20 mb-[5%] overflow-x-hidden no-scrollbar">
         {/*--------------------------------------------------Container 1---------------------------------------*/}
-        <div className=" w-full flex py-2">
-          <div className="bg-gradient-to-r from-[#464274] to-[#8377AF] w-full laptop:rounded-[10px] flex justify-between items-baseline">
+        <div className=" w-full flex py-2 ">
+          <div className="bg-gradient-to-r from-[#464274] to-[#8377AF] w-full laptop:rounded-lg flex justify-between items-baseline">
             <HomePageHeader />
           </div>
         </div>
         {/*---------------------------------------------Container 2---------------------------------------*/}
-        <div className=" w-full flex mobile:flex-col tablet:flex-col gap-normal py-3 laptop:flex-row">
-          <div className="bg-white tablet:w-[full] laptop:w-[70%] laptop:rounded-[10px] flex flex-col">
+        <div className=" w-full flex mobile:flex-col h-[60%] tablet:flex-col gap-normal py-3 laptop:flex-row">
+          <div className="bg-white tablet:w-[full] laptop:w-[70%] laptop:rounded-lg flex flex-col">
             <div className="font-Montserrat text-[clamp(18px,2.34vw,20px)] font-ml py-6 px-4">
               Recent Activities
             </div>
             <HomePageActivityTable />
           </div>
-          <div className="bg-white tablet:w-[full] laptop:w-[30%] laptop:rounded-[10px] flex flex-col">
+          <div className="bg-white tablet:w-[full] laptop:w-[30%] laptop:rounded-lg flex flex-col">
             <div className="font-Montserrat text-[clamp(18px,2.34vw,20px)] font-ml py-6 px-4">
               Contact
             </div>
@@ -74,7 +74,7 @@ const HomePage = () => {
         {/*---------------------------------------------------Container 3---------------------------------------*/}
         <div className=" grid lgscreen:grid-cols-2 1500:grid-cols-1 1690:grid-cols-2  tablet:grid-cols-1 gap-x-normal w-full gap-6 py-[8px] ">
           {/*-------------------------------------------------------Quick Links Column---------------------------------------*/}
-          <div className="bg-white laptop:rounded-[10px] ">
+          <div className="bg-white laptop:rounded-lg ">
             <p className="text-[clamp(16px,2.34vw,20px)] font-ml font-Montserrat py-6 px-4">
               Quick Links
             </p>
@@ -89,7 +89,7 @@ const HomePage = () => {
           </div>
           {/*---------------------------------------------------FAQ---------------------------------------*/}
 
-          <div className=" bg-white laptop:rounded-[10px]">
+          <div className=" bg-white laptop:rounded-lg">
             <div className="flex justify-between py-6 px-4 ">
               <p className="text-[clamp(16px,2.34vw,20px)] font-ml font-Montserrat">
                 FAQ
@@ -103,7 +103,7 @@ const HomePage = () => {
         </div>
         {/*-------------------------------------------------------Container 4 Section----------------------------------------*/}
         <div className=" w-full flex py-3">
-          <div className="bg-white font-ml w-full rounded-[10px] flex flex-col p-4 py-5 ">
+          <div className="bg-white font-ml w-full rounded-lg flex flex-col p-4 py-5 ">
             <div className="flex justify-between">
               <p className="mb-8 font-Montserrat font-ml text-[clamp(16px,2.34vw,20px)] ">
                 Tutorials

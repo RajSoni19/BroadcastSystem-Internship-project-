@@ -85,11 +85,11 @@ const Admin_Signup = ( {selectedRole} ) => {
 
                             <div className="absolute top-2 right-3 flex items-center gap-1">
                                 <span
-                                    className={`text-black mt-2 cursor-pointer ${errors.password && touched.password ? "mr-1" : ""
+                                    className={`text-black mt-1 cursor-pointer ${errors.password && touched.password ? "mr-10" : ""
                                         }`}
                                     onClick={() => setShowPassword(!showPassword)}
                                 >
-                                    {showPassword ? <img src={closeEye} /> : <img src={openEye} />}
+                                    {showPassword ? <img src={openEye} /> : <img src={closeEye} />}
                                 </span>
                                 <TooltipErrorIcon name="password" />
                             </div>
@@ -110,11 +110,11 @@ const Admin_Signup = ( {selectedRole} ) => {
 
                             <div className="absolute top-2 right-3 flex items-center gap-1">
                                 <span
-                                    className={`text-black mt-2 cursor-pointer ${errors.confirm_password && touched.confirm_password ? "mr-10" : ""
+                                    className={`text-black mt-1 cursor-pointer ${errors.confirm_password && touched.confirm_password ? "mr-10" : ""
                                         }`}
                                     onClick={() => setShowConfirmPassword(!showConfirmPassword)}
                                 >
-                                    {showConfirmPassword ? <img src={closeEye} /> : <img src={openEye} />}
+                                    {showConfirmPassword ? <img src={openEye} /> : <img src={closeEye} />}
                                 </span>
                                 <TooltipErrorIcon name="confirm_password" />
                             </div>

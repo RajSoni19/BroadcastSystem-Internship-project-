@@ -27,6 +27,36 @@ export const activityData = [
     name: "Cheyenne Geidt",
   },
   {
+    date: "2022-02-15",
+    messageType: "WhatsApp",
+    contactCategory: "Direct Message",
+    name: "Cheyenne Geidt",
+  },
+  {
+    date: "2022-02-15",
+    messageType: "WhatsApp",
+    contactCategory: "Direct Message",
+    name: "Cheyenne Geidt",
+  },
+  {
+    date: "2022-02-15",
+    messageType: "WhatsApp",
+    contactCategory: "Direct Message",
+    name: "Cheyenne Geidt",
+  },
+  {
+    date: "2022-02-15",
+    messageType: "WhatsApp",
+    contactCategory: "Direct Message",
+    name: "Cheyenne Geidt",
+  },
+  {
+    date: "2022-02-15",
+    messageType: "WhatsApp",
+    contactCategory: "Direct Message",
+    name: "Cheyenne Geidt",
+  },
+  {
     date: "2022-03-22",
     messageType: "SMS",
     contactCategory: "All",

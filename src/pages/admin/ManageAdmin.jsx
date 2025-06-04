@@ -104,7 +104,7 @@ const ManageAdmin = () => {
         <div className="w-full bg-gray  font-[Montserrat]">
             {/*-----------Header with title and back button-------------*/}
             <div className="relative h-18 ">
-                <p className="text-[clamp(18px,2.1vw,24px)] absolute text-2xl mt-7 font-medium mobile:px-4 laptop:px-5 tablet:px-8">Manage Admin</p>
+                <p className="text-[clamp(18px,2.1vw,24px)] absolute text-2xl mt-7 font-medium mobile:px-4 laptop:px-0 tablet:px-8">Manage Admin</p>
             </div>
 
             {/*-----------White content container with shadow and rounded corners-------------*/}

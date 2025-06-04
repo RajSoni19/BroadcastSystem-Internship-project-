@@ -6,8 +6,8 @@ export const HomePageCards = ({ imageSrc, title, description }) => {
   return (
     <>
       {/*-------------------------------------------------Main Container---------------------------------------*/}
-      <ul className="gap-6 mb-6">
-        <li className="w-70  bg-white rounded-[10px] border-cardborder border-1">
+      <ul className="gap-6 ">
+        <li className="w-70  bg-white rounded-[10px border-cardborder border-1">
           <div className="w-full flex justify-center relative">
             {/*-------------------------------------------------Card image---------------------------------------*/}
             <img src={imageSrc} alt={title} />

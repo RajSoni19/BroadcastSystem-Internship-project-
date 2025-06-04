@@ -17,7 +17,7 @@ const BillingPaymentHistory = () => {
         </div>
 
         {/*----------------------Main white page----------------------*/}
-        <div className="mobile:px-0 laptop:px-5 no-scrollbar w-full h-full drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]">
+        <div className="mobile:px-0 laptop:px-0 no-scrollbar w-full h-full drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]">
           <div className="bg-white  rounded-lg mobile:w-screen laptop:w-full overflow-hidden flex flex-col gap-3  overflow-y-auto no-scrollar">
           <div className="flex flex-col p-6">
             {/*----------------------Container1----------------------*/}

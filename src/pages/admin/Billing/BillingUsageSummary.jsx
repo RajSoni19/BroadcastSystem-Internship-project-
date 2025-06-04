@@ -16,7 +16,7 @@ const BillingUsageSummary = () => {
         <div className="w-full"><TitleWithBackButton title="Usage Summary" path="homepage"/></div>
         
         {/* ------------------------------------billing header component--------------------------- */}
-        <div className="laptop:px-5 h-full">
+        <div className="laptop:px-0 h-full">
           <div className="h-[calc(100%-15vh)] w-full bg-white mt-5 laptop:rounded-lg drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] no-scrollbar">
             <div>
               <BillingHeader />
