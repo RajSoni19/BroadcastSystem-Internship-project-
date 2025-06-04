@@ -57,9 +57,9 @@ const HomePage = () => {
           </div>
         </div>
         {/*---------------------------------------------Container 2---------------------------------------*/}
-        <div className=" w-full flex mobile:flex-col h-[60%] tablet:flex-col gap-normal py-3 laptop:flex-row">
+        <div className=" w-full flex mobile:flex-col  tablet:flex-col gap-normal py-3 laptop:flex-row">
           <div className="bg-white tablet:w-[full] laptop:w-[70%] laptop:rounded-lg flex flex-col">
-            <div className="font-Montserrat text-[clamp(18px,2.34vw,20px)] font-ml py-6 px-4">
+            <div className="font-Montserrat text-[clamp(18px,2.34vw,20px)] font-ml py-6 px-4 ">
               Recent Activities
             </div>
             <HomePageActivityTable />
