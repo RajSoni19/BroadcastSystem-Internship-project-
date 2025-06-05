@@ -50,7 +50,7 @@ const OurplatfromLaptop = () => {
   return (
     <div className="justify-center items-center flex flex-col ">
       <div className="flex flex-row gap-[250px] justify-center items-center relative py-[24px] w-[calc(100%-48px)]">
-        <img src={textless} alt="" className="cursor-pointer" onClick={handlePrev} />
+        {/* <img src={textless} alt="" className="cursor-pointer" onClick={handlePrev} /> */}
 
         <div className="flex flex-col gap-[16px] justify-center items-center">
           <img
@@ -67,7 +67,7 @@ const OurplatfromLaptop = () => {
             <img src={roundscroll} alt="" />
           </div>
         </div>
-        <img src={textgrate} alt="" className="cursor-pointer" onClick={handleNext}/>
+        {/* <img src={textgrate} alt="" className="cursor-pointer" onClick={handleNext}/> */}
       </div>
           <div>{platformslaptop[activeIndex].content}</div>
           

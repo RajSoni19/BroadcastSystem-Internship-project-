@@ -8,12 +8,11 @@ gsap.registerPlugin(ScrollTrigger);
 
 const AboutUs = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const handleReadMore = () => setIsOpen(!isOpen);
-
   const aboutTitleRef = useRef(null);
   const aboutContentRef = useRef(null);
   const subSectionRef = useRef(null);
 
+  // Animate title & first content on scroll
   useEffect(() => {
     const tl = gsap.timeline({
       scrollTrigger: {
@@ -34,9 +33,46 @@ const AboutUs = () => {
     );
   }, []);
 
+  // Smooth animation for read more/less
+  const handleReadMore = () => {
+    const el = subSectionRef.current;
+
+    if (isOpen) {
+      gsap.to(el, {
+        height: 0,
+        opacity: 0,
+        duration: 0.6,
+        ease: "power2.inOut",
+        onComplete: () => {
+          setIsOpen(false);
+        },
+      });
+    } else {
+      setIsOpen(true); // First show the block (important!)
+      requestAnimationFrame(() => {
+        const fullHeight = el.scrollHeight;
+        gsap.fromTo(
+          el,
+          { height: 0, opacity: 0 },
+          {
+            height: fullHeight,
+            opacity: 1,
+            duration: 0.6,
+            ease: "power2.inOut",
+            onComplete: () => {
+              el.style.height = "auto"; // Allow natural resizing
+            },
+          }
+        );
+      });
+    }
+  };
+
   return (
     <>
       <div className="w-full flex flex-col items-center justify-center text-justify mb-[60px] pt-[120px]">
+      <div className="laptop:w-[calc(100%-240px)] tablet:w-[calc(100%-64px)] 320:w-[calc(100%-32px)]">
+
         <div className="flex flex-col justify-center gap-[40px] text-[#767676]">
           <div className="flex flex-col gap-[2px]" ref={aboutTitleRef}>
             <div className="border-t-[5px] rounded-full w-[100px] border-tertiary"></div>
@@ -63,7 +99,7 @@ const AboutUs = () => {
               solutions—a combination we take great satisfaction in maintaining.
             </p>
 
-            {/* this show on laptop  */}
+            {/* laptop visible part */}
             <div className="font-Montserrat laptop:font-normal laptop:text-2xl 320:hidden tablet:hidden laptop:block mt-[20px]">
               <p>
                 Our goal is to retain a unit business attitude, which is crucial
@@ -79,7 +115,6 @@ const AboutUs = () => {
                 attention and support to each of our clients, ensuring their
                 satisfaction and loyalty.
               </p>
-
               <div className="w-full flex flex-col justify-center gap-[40px] text-[#767676] mt-[40px]">
                 <div>
                   <div className="border-t-[5px] rounded-full w-[100px] border-tertiary"></div>
@@ -108,6 +143,7 @@ const AboutUs = () => {
               </div>
             </div>
 
+            {/* read more / less button for tablet & 320 */}
             <p
               onClick={handleReadMore}
               className="laptop:hidden font-Montserrat text-tertiary tablet:text-[18px] 320:text-[clamp(16px,2.9vw,18px)] cursor-pointer mt-4"
@@ -116,11 +152,13 @@ const AboutUs = () => {
             </p>
           </div>
 
+          {/* hidden section for mobile/tablet (animated) */}
           <div
+            ref={subSectionRef}
             className={`${
               isOpen ? "block" : "hidden"
-            } font-Montserrat laptop:hidden tablet:text-[clamp(18px,2.8vw,24px)] 320:text-[clamp(16px,2.8vw,18px)] tablet:font-normal 320:font-normal`}
-            ref={subSectionRef}
+            } overflow-hidden font-Montserrat laptop:hidden tablet:text-[clamp(18px,2.8vw,24px)] 320:text-[clamp(16px,2.8vw,18px)] tablet:font-normal 320:font-normal`}
+            style={{ height: 0 }}
           >
             <p>
               Our goal is to retain a unit business attitude, which is crucial
@@ -164,7 +202,8 @@ const AboutUs = () => {
             </div>
           </div>
         </div>
-      </div>
+        </div>
+        </div>
     </>
   );
 };

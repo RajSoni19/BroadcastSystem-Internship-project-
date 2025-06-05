@@ -24,7 +24,8 @@ const LandingPageComponent = () => {
         <Pricing />
         <Testimonials />
       </div>
-    </div>
+      </div>
+      // </div>
   );
 };
 
