@@ -114,7 +114,7 @@ const ManageAdmin = () => {
                 
 
                 {/*-----------Table displaying admin users-------------*/}
-                <div className="relative flex flex-col w-full h-auto overflow-auto mt-4">
+                <div className="relative overflow-scroll mt-4">
                     <table className=" w-full font-normal  text-lg text-left text-black">
                         <thead className="  text-lg uppercase bg-gray text-black">
                             <tr>
@@ -122,7 +122,7 @@ const ManageAdmin = () => {
                                 <th className="font-medium p-4 flex gap-[15px] sticky z-10 left-0 bg-gray">
                                     <input
                                         type="checkbox"
-                                        className="accent-primary border-2 border-primary rounded focus:ring-primary"
+                                        className='w-5 h-5'
                                         checked={allSelected}
                                         onChange={handleSelectAll}
                                     />
@@ -181,7 +181,7 @@ const ManageAdmin = () => {
                                         }`}>
                                         <input
                                             type="checkbox"
-                                            className="accent-primary border-2 border-primary rounded focus:ring-primary"
+                                            className="w-5 h-5"
                                             checked={selected.includes(index)}
                                             onChange={() => handleSelect(index)}
                                         />

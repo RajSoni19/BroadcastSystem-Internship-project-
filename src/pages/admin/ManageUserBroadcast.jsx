@@ -9,7 +9,7 @@ import Dropdown from '../../components/admin/Dropdown';
 import DropDownViewBroadcast from '../../components/admin/models/DropDownViewBroadcast'
 import RevokePermission from '../../components/admin/models/RevokePermission';
 import UpdateBroadcastPermission from '../../components/admin/models/UpdateBroadcastPermission';
-import Header from '../../components/admin/header';
+import Header from '../../components/admin/Header';
 import Pagination from '../../components/common/Pagination'
 /*--------- This is the array of objects of users in the table------------*/
 const users = [
@@ -69,7 +69,7 @@ const ManageUserBroadcast = () => {
             </div>
 
             {/* White content container with shadow and rounded corners */}
-            <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] py-[1%]   relative rounded-[16px] border border-white ">
+            <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] py-[1%]   relative rounded-lg border border-white ">
                 {/* User info and permission dropdown row */}
                 <div className="laptop:flex items-center justify-between mb-16 w-full px-6 tablet:flex mobile:space-y-5 ">
                     <p className="  font-medium w-full text-[clamp(16px,2.1vw,18px)] ">
@@ -94,7 +94,7 @@ const ManageUserBroadcast = () => {
 
                                     <input
                                         type="checkbox"
-                                        className="accent-primary border-2 border-primary rounded focus:ring-primary "
+                                        className="w-5 h-5"
                                         checked={allSelected}
                                         onChange={handleSelectAll}
                                     />
@@ -144,7 +144,7 @@ const ManageUserBroadcast = () => {
 
                                         <input
                                             type="checkbox"
-                                            className="accent-primary border-2 border-primary rounded focus:ring-primary"
+                                            className="w-5 h-5 "
                                             checked={selected.includes(index)}
                                             onChange={() => handleSelect(index)}
                                         />
