@@ -67,7 +67,7 @@ const MessageEmail = () => {
       </div>
 
       <div>
-        <p className='mt-[40px] text-lg'>Email:</p>
+        <p className='mt-[40px] font-Montserrat text-lg'>Email:</p>
       </div>
 
       <div>

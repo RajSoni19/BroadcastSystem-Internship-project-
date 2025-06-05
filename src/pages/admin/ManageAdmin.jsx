@@ -8,6 +8,7 @@ import cdot from '../../assets/icons/threedots.svg';
 import ManageAdminPopup from '../../components/admin/models/ManageAdminPopup';
 import EnableAdmin from '../../components/admin/models/EnableAdmin';
 import DisableAdmin from '../../components/admin/models/DisableAdmin';
+import Pagination from '../../components/common/Pagination';
 
 // This are the array of objects of users in the table 
 const users = [
@@ -246,6 +247,7 @@ const ManageAdmin = () => {
                 </div>
 
                 {/*-----------Footer with pagination and entry count-------------*/}
+                <Pagination/>
                 
             </div>
         </div>

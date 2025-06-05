@@ -59,7 +59,7 @@ const TicketHistoryUser = () => {
         </div>
 
         {/*----------------------Main white page----------------------*/}
-        <div className="mobile:px-0 laptop:px-0 overflow-y-auto h-[80%] drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg no-scrollbar">
+        <div className="mobile:px-0 laptop:px-0 overflow-y-auto h-[90%] drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg no-scrollbar">
           <div className="bg-white rounded-lg w-full flex flex-col gap-3 h-[calc(100% - 26vh)]  
            ">
           <div className="flex flex-col ">
