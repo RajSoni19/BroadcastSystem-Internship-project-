@@ -8,7 +8,7 @@ const HavingAnyProblem = () => {
     <>
       <div className=" laptop:bg-[url(/src/assets/icons/anyProblem.svg)] laptop:bg-cover 320:bg-gradient-to-b from-[#3B82F6] relative  to-[#A855F7] flex flex-col items-center justify-center">
         <img
-          className="laptop:hidden 320:absolute 320:bottom-0 320:left-0"
+          className="laptop:hidden 320:absolute 320:bottom-0 320:left-0 320:h-[578px] 320:w-[768px]"
           src={BgHavingProblem}
           alt=""
         />
