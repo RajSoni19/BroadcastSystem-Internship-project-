@@ -26,7 +26,7 @@ const AddCategoryPop = ({ onClose }) => {
         }}
       >
         {/*--------------------------------------------- Add Category--------------------------------------------- */}
-        <div className="bg-white rounded-lg p-6 laptop:w-[35%] laptop:h-[27%] shadow-lg relative flex flex-col justify-between mobile:w-full mobile:h-[30%] tablet:w-[65%]">
+        <div className="bg-white rounded-lg p-6 laptop:w-[35%] laptop:h-[28%] shadow-lg relative flex flex-col justify-between mobile:w-full mobile:h-[30%] tablet:w-[65%]">
           <div className="flex 440:justify-between w-full items-center laptop:gap-0 tablet:mb-0 440:mb-6 mobile:flex-col-reverse mobile:gap-3 440:gap-0 440:flex-row">
             <div className="flex mobile:justify-start w-full">
               <h2 className="text-xl font-ml font-Montserrat whitespace-nowrap">Add Category</h2>

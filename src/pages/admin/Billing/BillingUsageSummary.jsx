@@ -5,8 +5,7 @@ import BillTable from "../../../components/admin/billing_components/BillTable";
 import { Link } from "react-router-dom";
 import BillingOverviewPopup from "../../../components/admin/popupbuttons/BillingOverviewPopup";
 import TitleWithBackButton from "../../../components/common/TitleWithBackButton";
-const BillingUsageSummary = () => {
-  const [showModal, setShowModal] = useState(false);
+const BillingUsageSummary = ({setShowModal, showModal}) => {
   return (
     <>
       {showModal && (
@@ -23,7 +22,7 @@ const BillingUsageSummary = () => {
             </div>
             {/* ------------------------------------------billing table------------------------------- */}
             <div>
-              <BillTable  />
+              <BillTable />
             </div>
           </div>
         </div>

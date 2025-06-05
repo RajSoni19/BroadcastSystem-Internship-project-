@@ -1,33 +1,20 @@
-import React, { useState, useRef, useEffect } from "react";
+import React, { useState} from "react";
 import UpArrow from "../../../assets/icons/uparrow.svg";
 import DownArrow from "../../../assets/icons/downarrow.svg";
 import VectorIcon from "../../../assets/icons/note.svg"; 
 import RecurringChanges from '../models/RecurringCharges';
+import BillingOverviewPopup from "../popupbuttons/BillingOverviewPopup";
 
 
-const BillTable = ({onRecurringClick}) => {
+const BillTable = () => {
   const [showChannels, setShowChannels] = useState(false);
   const [showMessages, setShowMessages] = useState(false);
   const [showEmail, setShowEmail] = useState(false);
   const [showModal, setShowModal] = useState(false);
-  const modalRef = useRef(null);
-
-  useEffect(() => {
-    const handleClickOutside = (event) => {
-      if (modalRef.current && !modalRef.current.contains(event.target)) {
-      }
-    };
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, []);
 
   return (
     <>
-
       {showModal && <RecurringChanges onClose={() => setShowModal(false)} />}
-      
       <div className="bg-white text-black font-Montserrat mt-8">
         <div className="w-full overflow-x-auto">
           <div className="min-w-[800px]">
@@ -52,7 +39,7 @@ const BillTable = ({onRecurringClick}) => {
               className="grid grid-cols-[240px_1fr_1fr_1fr] px-4 py-6 border-y border-bordercolor items-center cursor-pointer text-[clamp(18px,2.1vw,20px)]">
               <div className="sticky left-0 pl-6 bg-white z-10 min-w-[220px] whitespace-nowrap flex items-center gap-1">
                 Recurring Charge
-                <div className="h-5 w-25 mt-0.5" onClick={(e) => { e.stopPropagation(); setShowModal(true); }}>
+                <div className="h-5 w-25 mt-0.5" onClick={(e) => { setShowModal(true); }}>
                   <img src={VectorIcon} alt="info" className="h-5 w-25 object-contain cursor-pointer" />
                 </div>
               </div>
