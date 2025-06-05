@@ -69,7 +69,7 @@ const forgotPasswordMutation = useForgotPasswordMutation();
 
         <p className="text-center font-medium text-base text-white mt-8">
           Back To{" "}
-          <Link to={'#'} className="font-extrabold hover:underline">Sign Up</Link>
+          <Link to="/auth/login" className="font-extrabold hover:underline">Sign In</Link>
         </p>
       </div>
       

@@ -15,7 +15,7 @@ export const getAllUsersApi = () => {
 //     return axios.post('/auth/login', payload);
 // };
 export const loginApi = (payload) => {
-    return axios.post(`${import.meta.env.VITE_API_BASE_URL}/auth/login`, payload);
+    return axiosInstance.post("/auth/login", payload);
 };
 
 // ----------------------------------------------------------------- For two step verification otp send api -----------------------------------------------------------------
@@ -37,14 +37,14 @@ export const signUpApi = (payload) => {
 
 export const forgotPasswordApi = (payload) => {
     console.log("------------------- forgot password api", payload)
-    // return axiosInstance.post('/auth/forgot-password', payload)
-    return axios.post(`${import.meta.env.VITE_API_BASE_URL}/auth/forgot-password`, payload);
+    return axiosInstance.post('/auth/forgot-password', payload)
+    // return axios.post(`${import.meta.env.VITE_API_BASE_URL}/auth/forgot-password`, payload);
 };
 
 // ----------------------------------------------------------------- For forgot employee id api -----------------------------------------------------------------
 
 export const forgotEmployeeIDApi = (payload) => {
     console.log("------------------- forgot employee api", payload)
-    // return axiosInstance.post('/auth/forgot-user-id', payload)
+    return axiosInstance.post('/auth/forgot-user-id', payload)
     // return axios.post(`${import.meta.env.VITE_API_BASE_URL}/auth/forgot-user-id`, payload);
 };

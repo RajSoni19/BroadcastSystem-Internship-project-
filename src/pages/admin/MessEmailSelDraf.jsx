@@ -146,6 +146,7 @@ const MessEmailSelDraf = () => {
           <Pagination />
         </div>
       </div>
+      </div>
     </>
   );
 };

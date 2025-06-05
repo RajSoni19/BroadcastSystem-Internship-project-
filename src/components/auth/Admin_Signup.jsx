@@ -18,12 +18,11 @@ const Admin_Signup = ( {selectedRole} ) => {
     const handleSubmit = async(values) => {
         const payload = {
             role: selectedRole,
-            organizationname_user: "",
-            organizationName: values.org_name,
-            firstname: values.first_name,
-            lastname: values.last_name,
+            organization_name: values.org_name,
+            first_name: values.first_name,
+            last_name: values.last_name,
             number: values.mobile,
-            jobtitle: values.job_title,
+            job_title: values.job_title,
             email: values.email,
             password: values.password,
             cnfpassword: values.confirm_password,

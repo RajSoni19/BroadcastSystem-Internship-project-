@@ -6,13 +6,15 @@ import axiosInstance from "../axiosInstance"
 // export const getAllUsersApi = () => {
 //     return axiosInstance.get('/auth/getAllusers')
 // }
-// ----------------------------------------------------------------- For Add contact us api -----------------------------------------------------------------
+// ----------------------------------------------------------------- For Add raise query api -----------------------------------------------------------------
 
-// export const loginApi = (payload) => {
-//     return axios.post('/auth/login', payload);
-// };
 export const addRaiseQueryApi = (payload) => {
-    // return axios.post(`${import.meta.env.VITE_API_BASE_URL}/contact_us/contact/`, payload);
-    // return axiosInstance.post('/contact_us/contact/', payload)
+    return axiosInstance.post('/raise_query/submit-ticket/', payload)
 };
+// ----------------------------------------------------------------- For Get all submit ticket by user api -----------------------------------------------------------------
 
+export const getTicketHistoryApi = (payload = {}) => {
+//   const endpoint = `/contactus/get${params.toString() ? `?${params.toString()}` : ''}`;
+const endpoint = '/raise_query/submit-ticket/'
+  return axiosInstance.get(endpoint);
+};

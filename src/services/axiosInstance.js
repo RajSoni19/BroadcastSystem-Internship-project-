@@ -26,6 +26,12 @@ axiosInstance.interceptors.request.use(
                 config.headers.Authorization = `Bearer ${token}`;
             }
         }
+         // Automatically detect if FormData is being sent
+        if (config.data instanceof FormData) {
+            // Remove manually set content-type so browser sets the correct boundary
+            delete config.headers['Content-Type'];
+        }
+        
         return config;
     },
     (error) => {
@@ -33,7 +39,6 @@ axiosInstance.interceptors.request.use(
         return Promise.reject(error);
     }
 );
-
 // ---------------------------------------------------------------- Response Interceptor (Global Success/Error Handling) ----------------------------------------------------------------
 
 axiosInstance.interceptors.response.use(

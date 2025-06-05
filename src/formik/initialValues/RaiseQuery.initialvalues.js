@@ -3,7 +3,7 @@
 export const invalues = (user) => ({
     name: user?.first_name || '',
     email: user?.email || '',
-    userId: user?.userID || '',
+    userId: user?.user_id || '',
     problemType: '',
     priority: '',
     subject: '',

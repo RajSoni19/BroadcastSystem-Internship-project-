@@ -31,7 +31,7 @@ export const useLoginMutation = () => {
                 setCookie(TOKEN_KEY, encrypted);
             }
 
-            return res.data;
+            return res;
         },
     });
 };

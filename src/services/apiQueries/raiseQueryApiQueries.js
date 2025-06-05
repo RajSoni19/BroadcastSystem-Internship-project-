@@ -1,5 +1,5 @@
 import { useMutation } from "@tanstack/react-query";
-import { addRaiseQueryApi } from "../apiEndpoints/raiseQuery";
+import { addRaiseQueryApi, getTicketHistoryApi } from "../apiEndpoints/raiseQuery";
 
 //---------------------------------------------------------------- Mutation: Add raise query  ----------------------------------------------------------------
 
@@ -13,3 +13,13 @@ export const useAddRaiseQueryMutation = () => {
         },
     });
 };
+
+export const useGetTicketHistoryQuery = () => {
+    return useQuery({
+        queryKey: ['tickethistory'],
+        queryFn: async () => {
+            const res = await getTicketHistoryApi()
+            return res.data
+        }
+    })
+}

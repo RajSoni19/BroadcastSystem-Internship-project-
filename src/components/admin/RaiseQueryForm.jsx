@@ -4,30 +4,50 @@ import { invalues } from "../../formik/initialValues/RaiseQuery.initialvalues";
 import { validation } from "../../formik/validationSchema/RaiseQuery.validation";
 import upload from "../../assets/icons/Uploadimg.svg";
 import { useSelector } from "react-redux";
+import { useAddRaiseQueryMutation } from "../../services/apiQueries/raiseQueryApiQueries";
+import toast from "react-hot-toast";
 
 const RaiseQueryForm = () => {
   const user = useSelector((state) => state.auth.user);
   const [selectedFile, setSelectedFile] = useState();
+// ---------------------------------------------------------------------- Submit ticket Mutation -----------------------------------------------------------------
+
+  const addRaiseQuryMutation = useAddRaiseQueryMutation();
+
+// ---------------------------------------------------------------------- File choose  -----------------------------------------------------------------
 
   const handleFileChange = (e) => {
-    const file = e.target.files[0]; // Only the first file is selected
+    const file = e.target.files[0]; 
     if (file) {
       setSelectedFile(file);
-    }        
+    }
   };
+// ---------------------------------------------------------------------- Submit ticket integration -----------------------------------------------------------------
+  const handleSubmit = async (values) => {
+    const formData = new FormData();
+    formData.append("subject", values.subject);
+    formData.append("problem_type", values.problemType);
+    formData.append("comment", values.description);
+    formData.append("priority", values.priority);
+    formData.append("status", "new");
+    formData.append("attached_file", selectedFile);
+    try {
+      await addRaiseQuryMutation.mutateAsync(formData);
+      toast.success("Ticket submitted successfully.");
+    } catch (error) {
+      toast.error(error?.message || "Submit ticket failed.");
+    }
+  };
+
+// ---------------------------------------------------------------------- Main code -----------------------------------------------------------------
+
   return (
     <Formik
+      enableReinitialize
       initialValues={invalues(user)}
       validationSchema={validation}
       onSubmit={(values) => {
-        const payload = {
-          Subject: values.subject,
-          ProblemType: values.problemType,
-          AttachedFile: values.file,
-          Comment: values.description,
-          Priority: values.priority,
-        };
-        console.log(payload);
+        handleSubmit(values);
       }}
     >
       {({ setFieldValue }) => (
@@ -44,7 +64,11 @@ const RaiseQueryForm = () => {
                 placeholder="Tiana Levin"
                 className="bg-gray w-full text-base font-normal border-litegray border-2 rounded px-[3%] py-[2%] focus:border-black focus:outline-none"
               />
-              <ErrorMessage name="name" component="div" className="text-red text-xs mt-1" />
+              <ErrorMessage
+                name="name"
+                component="div"
+                className="text-red text-xs mt-1"
+              />
             </div>
 
             {/* Email */}
@@ -58,7 +82,11 @@ const RaiseQueryForm = () => {
                 placeholder="tiana@gmail.com"
                 className="text-base font-normal bg-gray w-full border-litegray border-2 rounded px-[3%] py-[2%] focus:border-black focus:outline-none"
               />
-              <ErrorMessage name="email" component="div" className="text-red text-xs mt-1" />
+              <ErrorMessage
+                name="email"
+                component="div"
+                className="text-red text-xs mt-1"
+              />
             </div>
 
             {/* User ID */}
@@ -71,14 +99,18 @@ const RaiseQueryForm = () => {
                 placeholder="1234"
                 className="text-base font-normal bg-gray w-full border-litegray border-2 rounded px-[3%] py-[2%] focus:border-black focus:outline-none"
               />
-              <ErrorMessage name="userId" component="div" className="text-red text-xs mt-1" />
+              <ErrorMessage
+                name="userId"
+                component="div"
+                className="text-red text-xs mt-1"
+              />
             </div>
 
-          {/*--------------------Row 2: Problem Type, Priority, Subject--------------------*/}
-         
-          {/*----------------------------------------------------- Row 2: Problem Type, Priority, Subject-------------------------------------------------- */}
-         
-            <div className='relative'>
+            {/*--------------------Row 2: Problem Type, Priority, Subject--------------------*/}
+
+            {/*----------------------------------------------------- Row 2: Problem Type, Priority, Subject-------------------------------------------------- */}
+
+            <div className="relative">
               {/* Problem Type Field */}
               <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2 text-s font-normal text-grey duration-300">
                 Problem Type<span className="text-red">*</span>
@@ -88,7 +120,6 @@ const RaiseQueryForm = () => {
                 name="problemType"
                 className="text-base font-normal w-full border-litegray border-2 rounded px-[3%] py-[2.5%] bg-white focus:border-black focus:outline-none"
               >
-              
                 <option value=""></option>
                 <option className="bg-liteblue" value="general">
                   General Question
@@ -105,9 +136,12 @@ const RaiseQueryForm = () => {
                 <option className="bg-liteblue" value="payment">
                   Payment Issue
                 </option>
-
               </Field>
-              <ErrorMessage name="problemType" component="div" className="text-red text-xs mt-1" />
+              <ErrorMessage
+                name="problemType"
+                component="div"
+                className="text-red text-xs mt-1"
+              />
             </div>
 
             {/* Priority */}
@@ -121,7 +155,7 @@ const RaiseQueryForm = () => {
                 name="priority"
                 className="text-base font-normal w-full border-litegray border-2 rounded px-[3%] py-[2.5%] bg-white focus:border-black focus:outline-none"
               >
- <option value=""></option>
+                <option value=""></option>
                 <option className="bg-liteblue" value="high">
                   High Priority
                 </option>
@@ -134,9 +168,12 @@ const RaiseQueryForm = () => {
                 <option className="bg-liteblue" value="general">
                   General Priority
                 </option>
-
               </Field>
-              <ErrorMessage name="priority" component="div" className="text-red text-xs mt-1" />
+              <ErrorMessage
+                name="priority"
+                component="div"
+                className="text-red text-xs mt-1"
+              />
             </div>
 
             {/* Subject */}
@@ -150,36 +187,43 @@ const RaiseQueryForm = () => {
                 placeholder="Subject"
                 className="text-base font-normal w-full bg-gray border-litegray border-2 rounded px-[3%] py-[2%] focus:border-black focus:outline-none"
               />
-              <ErrorMessage name="subject" component="div" className="text-red text-xs mt-1" />
+              <ErrorMessage
+                name="subject"
+                component="div"
+                className="text-red text-xs mt-1"
+              />
             </div>
-            </div>
+          </div>
 
           {/*-------------------------------------------------------------- Row 3: Description and File Upload------------------------------------------------------------------------- */}
           <div className="grid laptop:grid-cols-2  tablet:mt-5 mobile:grid-cols-1 mobile:space-y-3 mobile:mt-11 mb-8 gap-[1.5%]">
-            <div className='relative'>
+            <div className="relative">
               {/* Description Field */}
               {/* <label className="absolute start-1 top-2 z-10 origin-[0] -translate-y-4 scale-75 transform bg-white px-2  text-clamp[(14px,2.1vw,18px)] font-normal text-grey duration-300">
                 Describe The Problem<span className="text-red">*</span>
               </label> */}
-              <Field 
-                placeholder="Describe The Problem" 
-                as="textarea" 
-                onChange={handleFileChange}
-                name="description" 
-                rows={6} 
-                className="text-clamp[(14px,2.1vw,18px)] font-normal w-full bg-gray border-litegray border-2 rounded px-[3%] py-[2%] focus:border-black focus:outline-none resize-none" 
+              <Field
+                placeholder="Describe The Problem"
+                as="textarea"
+                // onChange={handleFileChange}
+                name="description"
+                rows={6}
+                className="text-clamp[(14px,2.1vw,18px)] font-normal w-full bg-gray border-litegray border-2 rounded px-[3%] py-[2%] focus:border-black focus:outline-none resize-none"
               />
-              <ErrorMessage name="description" component="div" className="text-red text-xs mt-1" />
+              <ErrorMessage
+                name="description"
+                component="div"
+                className="text-red text-xs mt-1"
+              />
             </div>
 
             <div className="flex flex-col items-center justify-center font-Montserrat font-normal border-2 border-dashed border-litegray rounded text-center text-grey min-h-[180px] relative hover:bg-gray transition-colors">
               {/*------------------------------------------------------------------ File Upload Field-------------------------------------------------------- */}
-              <input 
-                type="file" 
-                name="file" 
-                id="file-upload" 
-                className="absolute inset-0 opacity-0 cursor-pointer w-full h-full z-10" 
-             
+              <input
+                type="file"
+                name="file"
+                id="file-upload"
+                className="absolute inset-0 opacity-0 cursor-pointer w-full h-full z-10"
                 multiple
                 accept=".jpg,.jpeg,.png,.bmp,.gif,.doc,.docx,.xls,.xlsx,.csv,.zip,.txt,.pdf,.mp3,.mp4"
                 onChange={(e) => {
@@ -188,15 +232,22 @@ const RaiseQueryForm = () => {
                   setSelectedFile(file);
                 }}
               />
-              <img src={upload} alt="Upload" className="mb-2 h-[40px] w-[60px]" />
+              <img
+                src={upload}
+                alt="Upload"
+                className="mb-2 h-[40px] w-[60px]"
+              />
               <span className="block text-base font-normal mb-[1%] mt-[1.5%] text-grey">
-                .jpg, .png, .bmp, .gif, .doc, .docx, .xls, .xlsx, .csv, .zip, .txt, .pdf, .mp3, .mp4
+                .jpg, .png, .bmp, .gif, .doc, .docx, .xls, .xlsx, .csv, .zip,
+                .txt, .pdf, .mp3, .mp4
               </span>
               <span className="font-ml text-xl text-black">
-                Drag & Drop or <span className="text-blue font-ml text-xl cursor-pointer hover:opacity-80">Browse</span>
+                Drag & Drop or{" "}
+                <span className="text-blue font-ml text-xl cursor-pointer hover:opacity-80">
+                  Browse
+                </span>
               </span>
 
-              
               {selectedFile && (
                 <span className="mt-1 text-xs text-gray-600 truncate max-w-full">
                   {selectedFile.name}

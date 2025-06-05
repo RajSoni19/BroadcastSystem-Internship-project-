@@ -7,7 +7,7 @@ import { LoginInitialValues } from '../../Formik/initialValues/Auth.initialvalue
 import closeEye from "../../assets/icons/closeEye.svg";
 import openEye from "../../assets/icons/openEye.svg";
 import { useLoginMutation } from '../../services/apiQueries/authApiQueries';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 
 const Login = () => {
 
@@ -15,7 +15,7 @@ const Login = () => {
 
   const [showPassword, setShowPassword] = useState(false);
   const loginMutation = useLoginMutation();
-
+  const navigate = useNavigate();
   // ---------------------------------------------------------------- password visibility ----------------------------------------------------------------
 
   const togglePasswordVisibility = () => {
@@ -25,9 +25,17 @@ const Login = () => {
   // ---------------------------------------------------------------- handle submit ----------------------------------------------------------------
 
   const handleSubmit = async (values) => {
+    const payload = {
+      user_id: values?.userID,
+      user_name: values?.username,
+      password: values?.password,
+    }
     try {
-      await loginMutation.mutateAsync(values);
+      await loginMutation.mutateAsync(payload);
       toast.success('Login successful!');
+      if (loginMutation?.data?.status === 200) {
+        navigate("/admin/dashboard")
+      }
     } catch (err) {
       toast.error(err.response?.data?.message || 'Login failed!');
     }
@@ -77,9 +85,9 @@ const Login = () => {
                 </label>
                 </div>
                 <div className="space-x-2 font-semibold">
-                  <a href="#" className="hover:underline">Forgot Employee ID?</a>
+                  <Link to="/auth/forgotemployeeid" className="hover:underline">Forgot Employee ID?</Link>
                   <span>|</span>
-                  <a href="#" className="hover:underline">Forgot Password?</a>
+                  <Link to="/auth/forgotpassword" className="hover:underline">Forgot Password?</Link>
                 </div>
               </div>
 

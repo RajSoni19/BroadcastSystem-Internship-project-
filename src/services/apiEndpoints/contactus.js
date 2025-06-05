@@ -8,11 +8,7 @@ import axiosInstance from "../axiosInstance"
 // }
 // ----------------------------------------------------------------- For Add contact us api -----------------------------------------------------------------
 
-// export const loginApi = (payload) => {
-//     return axios.post('/auth/login', payload);
-// };
 export const addContactUsApi = (payload) => {
-    return axios.post(`${import.meta.env.VITE_API_BASE_URL}/contact_us/contact/`, payload);
-    // return axiosInstance.post('/contact_us/contact/', payload)
+    // return axios.post(`${import.meta.env.VITE_API_BASE_URL}/contact_us/contact/`, payload);
+    return axiosInstance.post('/contact_us/contact-us/', payload)
 };
-
