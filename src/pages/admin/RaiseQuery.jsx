@@ -8,13 +8,15 @@ const RaiseQuery = () => {
     <div className='w-full font-Montserrat'>
 
 
-       <div className='relative h-18'>
+       <div className='relative h-20'>
 
-        <p className="absolute desktop:px-1 tablet:px-3.5 mobile:px-3.5 text-2xl mt-7 font-medium text-black">
+        <p className="absolute desktop:px-1 tablet:px-3.5 mobile:px-3.5 text-2xl mt-[24px]  font-medium text-black">
           Raise Query
           </p>
         
-          </div>
+         <header left="Raise Query"></header>
+         </div>
+          
       
       
 

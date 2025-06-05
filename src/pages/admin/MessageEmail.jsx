@@ -10,7 +10,7 @@ import SaveDraft from '../../components/admin/models/SaveDraft';
 import Send from '../../components/admin/models/PlanExpire.jsx'
 import MobileHeaderFlow from '../../components/admin/messages/MobileHeaderFlow.jsx';
 import ReactCustomTextEditor from 'react-custom-text-editor';
-import "react-custom-text-editor/app-style";
+// import "react-custom-text-editor/app-style";
 import "react-custom-text-editor/index-style";
 
 const MessageEmail = () => {
