@@ -9,6 +9,7 @@ const initialState = {
 };
 
 // ---------------------------------------------------------------- Slice For Get All ticket history Data ----------------------------------------------------------------
+
 const ticketHistorySlice = createSlice({
     name: 'tickethistory',
     initialState,
@@ -22,5 +23,4 @@ const ticketHistorySlice = createSlice({
 
 
 export const {setTicketHistory} = ticketHistorySlice.actions;
-
 export default ticketHistorySlice.reducer;

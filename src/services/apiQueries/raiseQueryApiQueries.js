@@ -14,6 +14,8 @@ export const useAddRaiseQueryMutation = () => {
     });
 };
 
+//---------------------------------------------------------------- Mutation: Get submit ticket history  ----------------------------------------------------------------
+
 export const useGetTicketHistoryQuery = () => {
     return useQuery({
         queryKey: ['tickethistory'],
