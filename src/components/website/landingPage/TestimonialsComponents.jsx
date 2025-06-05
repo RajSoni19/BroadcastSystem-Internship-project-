@@ -87,7 +87,7 @@ const TestimonialsComponents = () => {
 
   return (
     <div className="w-full flex justify-center py-10">
-      <div className="w-[calc(100%-200px)] max-w-[1000px] text-center relative">
+      <div className="laptop:w-[calc(100%-200px)] 768:w-[calc(100%-180px)] max-w-[1000px] text-center relative">
         <div className="flex justify-center items-center gap-20 pb-6">
           <img
             src={TerrySiphon}
@@ -128,9 +128,13 @@ const TestimonialsComponents = () => {
           <div className="flex justify-center gap-[127px] items-center relative">
             <button
               onClick={handlePrev}
-              className="absolute 1750:left-[-128px] 1650:left-[-128px] 1550:left-[-128px] 1450:left-[-88px] 1350:left-[-68px] 1250:left-[-48px] 1150:left-[-28px] laptop:left-[-25px] 1550:bottom-[71px] 1450:bottom-[40px] 1350:bottom-[30px] 1250:bottom-[20px] 1150:bottom-[10px] laptop:bottom-[9px] cursor-pointer"
+              className="absolute 1750:left-[-128px] 1650:left-[-128px] 1550:left-[-128px] 1450:left-[-88px] 1350:left-[-68px] 1250:left-[-48px] 1150:left-[-28px] laptop:left-[-25px] 768:left-[-18px] 1550:bottom-[71px] 1450:bottom-[40px] 1350:bottom-[30px] 1250:bottom-[20px] 1150:bottom-[10px] laptop:bottom-[9px] 768:bottom-[5px] cursor-pointer"
             >
-              <img src={textless} alt="Previous" />
+              <img
+                src={textless}
+                alt="Previous"
+                className="cursor-pointer tablet:w-[28px] 768:h-[56px] 320:w-[10px] 320:h-[20px]"
+              />
             </button>
 
             <div className="w-full flex justify-start px-6">
@@ -144,9 +148,13 @@ const TestimonialsComponents = () => {
 
             <button
               onClick={handleNext}
-              className="absolute 1750:right-[-126px] 1650:right-[-86px] 1550:right-[-56px] 1450:right-[-46px] 1350:right-[-36px] 1250:right-[-16px] 1150:right-[-6px] laptop:right-[-5px] 1550:bottom-[71px] 1450:bottom-[40px] 1350:bottom-[30px] 1250:bottom-[20px] 1150:bottom-[18px] laptop:bottom-[19px] cursor-pointer"
+              className="absolute 1750:right-[-126px] 1650:right-[-86px] 1550:right-[-56px] 1450:right-[-46px] 1350:right-[-36px] 1250:right-[-16px] 1150:right-[-6px] laptop:right-[-5px] 768:right-[-16px] 1550:bottom-[71px] 1450:bottom-[40px] 1350:bottom-[30px] 1250:bottom-[20px] 1150:bottom-[18px] laptop:bottom-[19px] 768:bottom-[14px] cursor-pointer"
             >
-              <img src={textgrate} alt="Next" />
+              <img
+                src={textgrate}
+                alt="Next"
+                className="cursor-pointer 768:w-[28px] 768:h-[56px] 320:w-[10px] 320:h-[20px]"
+              />
             </button>
           </div>
         </div>
