@@ -7,7 +7,7 @@ const Pagination = () => {
               <div className='text-[clamp(14px,2.1vw,16px)]' >Showing 1 to 5 of 5 entries</div>
               <div className="flex items-center mobile:gap-2 tablet:gap-22px 1100:gap-32 text-base font-normal">
                 <img src={greatarr} className="w-4 h-4 cursor-pointer" />
-                <button className="w-6 h-6 rounded bg-tertiary text-white ">1</button>
+                <button className="w-6 h-6 rounded !bg-tertiary text-white ">1</button>
                 <button className="w-6 h-6 rounded hover:bg-gray  text-tertiary">2</button>
                 <button className="w-6 h-6 rounded hover:bg-gray  text-tertiary">3</button>
                 <span>...</span>

@@ -26,10 +26,7 @@ const TemplatesEmail = () => {
             <div className="w-full flex px-6 space-x-18 1585:flex-row mobile:flex-col">
               <div className="flex gap-5 w-full h-full items-center pb-4 font-normal text-base font-Montserrat text-black mobile:flex-col 550:flex-row">
                 {/* ----------------------------------------Droup down-1----------------------------------------- */}
-                <EmailTemplatesDropdown
-                  label="Templatesets"
-                  options={["Email Template", "B", "C", "D"]}
-                />
+                <EmailTemplatesDropdown options={['Email Template','WhatsApp Template']} />
 
                 {/* ------------------------------------------------droup down-2---------------------------------------- */}
                 <EmailTemplatesDropdown
@@ -73,4 +70,4 @@ const TemplatesEmail = () => {
 
 export default TemplatesEmail;
 
-// {showPopup && <AddCategoryPop onClose={() => setShowPopup(false)} />}
+

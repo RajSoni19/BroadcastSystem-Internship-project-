@@ -60,14 +60,14 @@ const Contacts = () => {
           onDelete={handleDeleteConfirm}
         />
       )}
-      <div className='w-full  font-Montserrat relative z-0'>
+      <div className='w-full font-Montserrat overflow-hidden relative z-0'>
         <p className='pt-10 pb-6 text-[clamp(18px,2.61vw,24px)] font-medium mobile:px-4 laptop:px-0 tablet:px-8'>Manage Contacts</p>
-        <div className='laptop:px-0'>
-          <div className='bg-white -z-10 rounded-lg'>
+        <div className='laptop:px-0 h-full '>
+          <div className='bg-white overflow-scroll   h-[85%] -z-10 rounded-lg'>
           <div className='py-[34px] pl-6 flex 428:flex-row mobile:flex-col justify-end pr-6 gap-4'>
             {showDelete && (
               <button
-                className='border border-blue text-blue cursor-pointer px-4 py-2 flex gap-2 justify-center items-center rounded-lg hover:bg-blue-50'
+                className='!border border-blue text-blue cursor-pointer px-4 py-2 flex gap-2 justify-center items-center rounded-lg hover:bg-blue-50'
                 onClick={() => setIsDeletePopupOpen(true)}
               >
                 <img src={DeletIcon} alt="Delete" className='h-5 w-[16.97px]' />
@@ -78,11 +78,10 @@ const Contacts = () => {
               <AddButton content="Create List" onClick={() => openPopup()} />
             </div>
 
-            <div className='pt-4 '>
               <EntitySearch />
-            </div>
+            
             <BroadcastTable openEditPopup={openPopup} setShowDelete={setShowDelete} />
-            <div className='pb pr-6'>
+            <div className='pb-14'>
               <Pagination />
             </div>
           </div>

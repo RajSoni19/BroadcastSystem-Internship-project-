@@ -15,7 +15,7 @@ const ManageContactsTest1 = () => {
       <div className='flex justify-between pt-10 pb-6 '>
         <TitleWithBackButton title="Manage Contact" path="contacts" />
       </div>
-      <div className='bg-white rounded-lg h-[85%] overflow-scroll'>
+      <div className='bg-white rounded-lg h-[90%] overflow-scroll'>
         <div className='pr-6'>
           <ButtonsTest1 />
           <Filter />
@@ -24,12 +24,8 @@ const ManageContactsTest1 = () => {
         <EntitySearch />
         </div>
         <Test1Table />
-        <div className=' pb-24 pr-6 '>
         <Pagination/>
-        </div>
       </div>
-
-
     </div>
   )
 }
