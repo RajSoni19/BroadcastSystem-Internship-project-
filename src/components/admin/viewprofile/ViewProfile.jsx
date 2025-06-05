@@ -39,26 +39,32 @@ const ViewProfile = () => {
     fileInputRef.current?.click();
   };
 
-  const handleFileChange = (event) => {
+   const onChangeFile = (event) => {
     const file = event.target.files[0];
-  };
+    if (file) {
+      const imageUrl = URL.createObjectURL(file); //inbuild function of node.js
+      setSelectedImage(imageUrl); // Update profile image preview}};
+      }
+      };
+const [selectedImage, setSelectedImage] = useState();
 
-  return (
+      return (
     <div className="w-full font-Montserrat mobile:w-screen laptop:w-full mobile:py-8 laptop:py-10">
       <div className="text-2xl font-medium mb-4">
         <TitleWithBackButton title="View Profile" path="homepage" />
       </div>
       <div>
+        <div className="">
         <div className="w-full bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg">
           <div className="flex items-center space-x-4 p-10">
             {/* ---------------------------------------------------------------------Profile Image and Upload Image------------------------------------------------- */}
               <div className="relative laptop:w-[165px] laptop:h-[165px] mobile:w-[120px] mobile:h-[120px]">
-              <img src={ProfileImage} alt="Profile" className="w-full h-full rounded-full object-cover object-top" />
+              <img src={selectedImage || ProfileImage} alt="Profile" className="w-full h-full rounded-full object-cover object-top" />
               <img src={UploadImage} alt="Upload" className="absolute bottom-0 right-0 laptop:w-12 laptop:h-12 mobile:w-10 mobile:h-10 z-10 cursor-pointer" onClick={handleUploadClick} />
               <input
                 type="file"
                 ref={fileInputRef}
-                onChange={handleFileChange}
+                onChange={onChangeFile}
                 accept="image/*"
                 style={{ display: 'none' }}
               />
@@ -260,6 +266,7 @@ const ViewProfile = () => {
               );
             }}
           </Formik>
+        </div>
         </div>
       </div>
 

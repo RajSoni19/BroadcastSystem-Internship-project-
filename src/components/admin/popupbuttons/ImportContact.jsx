@@ -9,8 +9,8 @@ const ImportPopup = ({ onClose }) => {
             onClose();
           }
         }} >
-            <div className="bg-white laptop:w-[50%] 768:w-[60%] 320:w-[80%] rounded-md p-8  font-Montserrat">
-                <h2 className="text-[32px] pb-8 ">Import Contacts</h2>
+            <div className="bg-white laptop:w-[50%] 768:w-[60%] 320:w-[80%] laptop:h-fit mobile:h-[80%] mobile:overflow-scroll laptop:overflow-hidden rounded-md p-8  font-Montserrat">
+                <h2 className="text-[clamp(20px,2vw,32px)] font-medium pb-8 ">Import Contacts</h2>
         {/* -----------------------------------------------------------------------------------------Country Code div-------------------------------------------------------------- */}
                 <div>  
                     <fieldset className=' border-[1.5px] border-bordercolor px-3 rounded-lg text-[13px]  '>

@@ -11,7 +11,7 @@ import TitleWithBackButton from "../../common/TitleWithBackButton";
 
 const ContactForm = ({ text, link }) => {
   return (
-    <div>
+    <div className=" h-[80%]">
       <Formik
         initialValues={initialValues}
         validationSchema={validationSchema}
@@ -25,7 +25,7 @@ const ContactForm = ({ text, link }) => {
               <TitleWithBackButton title={text} path={link} />
             </div>
 
-            <Form className="mx-auto p-6 space-y-6 bg-white rounded shadow font-Montserrat  ">
+            <Form className="mx-auto p-6 space-y-6 bg-white overflow-scroll h-[80%] rounded-lg shadow font-Montserrat  ">
               <div className="grid 1585:grid-cols-3 laptop:grid-cols-2 768:grid-cols-2 300:grid-cols-1  gap-4">
                 {/* ---------------------------------------------------------------------------Name and Category -------------------------------------------- */}
                 <div className="pb-8">
@@ -316,7 +316,7 @@ const ContactForm = ({ text, link }) => {
 
                 <div className="pb-8">
                   <fieldset className=" border-[1.5px]  bg-gray-100 border-[#C4C4C4]  px-3 rounded-lg text-[13px]">
-                    <legend className="">Broadcast List</legend>
+                    <legend >Broadcast List</legend>
                     <div className="flex items-center rounded  w-full   outline-none">
                       <Field
                         name="broadcastList"

@@ -84,7 +84,7 @@ const TwoFactorAuth = () => {
                   </div>
 
                   {/*------------------------------Button----------------------------*/}
-                  <div className="flex laptop:pl-[0%] mobile:justify-start mobile:px-7.5 tablet:pl-[20%] pt-4">
+                  <div className="flex  mobile:justify-start mobile:px-7.5 tablet:pl-[20%] pt-4">
                     <button
                       type="submit"
                       className="bg-tertiary text-white px-2 py-2 rounded font-bold font-Montserrat text-lg"
@@ -100,7 +100,7 @@ const TwoFactorAuth = () => {
         </div>
 
         {/*------------------------------Large image----------------------------*/}
-        <div className="flex  absolute laptop:right-15 laptop:left-290 laptop:bottom-5 768:right-20 mobile:bottom-25 mobile:left-25 mobile:pr-4 tablet:pr-4 tablet:left-75 1250:w-[560px] 830:w-[450px] 550:w-[338px] mobile:w-auto z-0  ">
+        <div className="flex absolute laptop:left-300 laptop:bottom-5 768:right-20 mobile:bottom-25 mobile:left-25 mobile:pr-4 tablet:pr-4 tablet:left-75 1250:w-[560px] 830:w-[450px] 550:w-[338px] mobile:w-auto z-0  ">
           <img src={img} alt="" className="" />
         </div>
 

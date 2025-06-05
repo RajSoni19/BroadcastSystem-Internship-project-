@@ -14,7 +14,7 @@ const Message1 = () => {
   const [selected, setSelected] = useState("Email") 
 
   return (
-    <div className='w-full bg-gray px-5 py-9 font-[Montserrat]'>
+    <div className='w-full bg-gray py-9 font-[Montserrat]'>
       {/*---------Main container with white background---------*/}
       <div className="bg-white w-full shadow-md p-4.5 relative rounded-[16px] border border-white">
          {/*---------Mobile header progress stepper---------*/}

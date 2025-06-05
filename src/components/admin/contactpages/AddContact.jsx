@@ -4,7 +4,7 @@ import TitleWithBackButton from '../../common/TitleWithBackButton'
 
 const AddContact = () => {
   return (
-    <div className='w-full'>
+    <div className='w-full h-full'>
       
         <ContactForm text="Add Contact" link='ManageContactsTest1'/>
     </div>
