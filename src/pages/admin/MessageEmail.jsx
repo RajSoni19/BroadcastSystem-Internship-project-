@@ -30,8 +30,8 @@ const MessageEmail = () => {
   };
 
   return (
-    <div className='w-full mt-10 px-6 rounded-lg bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]'>
-      <div className='mt-[41px]'>
+    <div className='w-full mt-10 px-6 py-4.5 rounded-lg  bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]'>
+   
         <MobileHeaderFlow 
   activeStep={2} 
   subtitles={["Email", "All", ""]}
@@ -44,7 +44,7 @@ const MessageEmail = () => {
           Arrow1bg='border-l-blue'
           Arrow2bg='border-l-blue'
         />
-      </div>
+
 
       <div className=' mobile:flex-none 830:flex w-full gap-4 mobile:space-y-4 800:space-y-0 mt-[48px]'>
         <SearchDropdown

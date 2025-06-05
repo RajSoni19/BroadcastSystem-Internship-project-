@@ -34,9 +34,16 @@ const MessEmailSelDraf = () => {
         <DeleteDraft onClose={() => setShowsdelete(false)} />
       )}
 
-      <div className="w-full p-6">
-        <div className="bg-white rounded-xl drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] w-full overflow-hidden">
-          <div className='mt-[41px]'>
+      <div className="w-full  p-5">
+        <div className="bg-white py-4.5 rounded-lg drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] w-full overflow-hidden">
+
+   <MobileHeaderFlow 
+      activeStep={2} 
+      subtitles={["Email", "All", ""]}
+   />  
+   <div className='px-5 '>  
+      <MessageHeaderFlow Howsend={'Email'} Whomsend={'All'} />
+   </div>
 
              <MobileHeaderFlow 
               activeStep={2} 
@@ -145,7 +152,6 @@ const MessEmailSelDraf = () => {
           </div>
 
           <Pagination />
-        </div>
         </div>
         </div>
     </>

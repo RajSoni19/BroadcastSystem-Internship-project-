@@ -52,6 +52,7 @@ import ProgressBar from '../pages/admin/ProgressBar';
 import MessEmailSelDraf from '../pages/admin/MessEmailSelDraf';
 import HomePage from '../pages/admin/HomePage';
 import SmsDashboard3Cards from '../components/admin/dashboard/SmsDashboard3Cards';
+import ManageChannelPermission from '../pages/messages/ManageChannelPermission';
 
 // -------------------------------------------- AdminRoutes --------------------------------------------------------
 
@@ -198,7 +199,8 @@ const AdminRoutes = () => {
                 <Route path='homepage' element={<HomePage />} />
                 
                  
-                  {/* -----------------------------------------------------------------------------------Mesasage 1-----------------------------------------------------------*/}
+                  {/* -----------------------------------------------------------------------------------Manage Channel permission-----------------------------------------------------------*/}
+                  <Route path="manage-channelpermit" element={<ManageChannelPermission/>}/>
                
             </Route>
         </Routes>

@@ -11,6 +11,7 @@ import RevokePermission from '../../components/admin/models/RevokePermission';
 import UpdateBroadcastPermission from '../../components/admin/models/UpdateBroadcastPermission';
 import Header from '../../components/admin/Header';
 import Pagination from '../../components/common/Pagination'
+import EmailTemplatesDropdown from '../../components/admin/templetes/EmailTemplatesDropdown';
 /*--------- This is the array of objects of users in the table------------*/
 const users = [
     {
@@ -75,7 +76,11 @@ const ManageUserBroadcast = () => {
                     <p className="  font-medium w-full text-[clamp(16px,2.1vw,18px)] ">
                         User Name: Paityn Culhane
                     </p>
-                    <Dropdown label="Permisssion" dropdownwidth='w-full' />
+                  
+                    <EmailTemplatesDropdown
+                  label="Broadcast Permission"
+                  options={["Broadcast Permission", "Channel Permission"]}
+                />
                 </div>
 
                 {/* Entity search dropdown and search bar */}

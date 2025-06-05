@@ -11,7 +11,7 @@ const GrantPermissionPopup = ({ onClose }) => {
         }
       }}
     >
-      <div className="bg-white rounded-lg shadow-lg w-[40%] h-[75%] p-6 flex flex-col gap-5 overflow-y-auto">
+      <div className="bg-white rounded-lg shadow-lg tablet:w-[40%] tablet:h-[75%] mobile:w-[60%] mobile:h-[70%] p-6 flex flex-col gap-5  overflow-y-auto">
         {/*---------------------------------------------------------------------Header---------------------------------------------*/}
         <div className="flex justify-between items-center mb-2">
           <h2 className="text-2xl font-medium font-Montserrat">Grant Permission</h2>
@@ -25,15 +25,15 @@ const GrantPermissionPopup = ({ onClose }) => {
           <div className="flex gap-6 mt-4">
             <label className="flex items-center gap-2">
               <input type="checkbox" className='w-[24px] h-[24px] border border-blue' />
-              <p className='text-lg font-normal'>SMS</p>
+              <p className='text-clamp:[(16px,2.1vw,18px)] font-normal'>SMS</p>
             </label>
             <label className="flex items-center gap-2">
               <input type="checkbox" className='w-[24px] h-[24px] border border-blue' />
-              <p className='text-lg font-normal'>Email</p>
+              <p className='text-clamp:[(16px,2.1vw,18px)] font-normal'>Email</p>
             </label>
             <label className="flex items-center gap-2">
               <input type="checkbox" className='w-[24px] h-[24px] border border-blue' />
-              <p className='text-lg font-normal'>Whatsapp</p>
+              <p className='text-clamp:[(16px,2.1vw,18px)] font-normal'>Whatsapp</p>
             </label>
           </div>
           <hr className="mt-[32px] border-bordercolor" />
@@ -42,7 +42,7 @@ const GrantPermissionPopup = ({ onClose }) => {
         {/*---------------------------------------------------------------------Broadcast List Permission Section---------------------------------------------*/}
         <div className='mt-[32px]'>
           <label className="text-xl font-normal">Broadcast List Permission</label>
-          <div className="flex gap-6 mt-3">
+          <div className="flex mobile:flex-wrap gap-6 mt-3">
             <label className="flex items-center gap-2 text-lg font-normal">
               <input type="radio" name="broadcast_permission"  className='w-6 h-6' />
               View only list name
@@ -57,8 +57,8 @@ const GrantPermissionPopup = ({ onClose }) => {
 
         {/*---------------------------------------------------------------------Duration Section---------------------------------------------*/}
         <div>
-          <label className="text-xl font-normal">Duration</label>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
+          <label className="text-lg font-medium">Duration</label>
+          <div className="grid mobile:grid-cols-1  tablet:grid-cols-2 gap-4 mt-2">
             <div>
               <label className="block text-xs mb-1">Start Date</label>
               <input type="datetime-local" className="w-full border border-gray-300 rounded px-3 py-2 text-sm" />
@@ -71,7 +71,7 @@ const GrantPermissionPopup = ({ onClose }) => {
         </div>
 
         {/*---------------------------------------------------------------------Action Buttons---------------------------------------------*/}
-        <div className="mt-auto flex justify-end gap-4">
+        <div className="mt-auto flex justify-end gap-4 text-clamp:[(16px,2.1vw,18px)]">
           <button
             className="px-[32px] py-[10px] bg-blue text-white hover:bg-primary-dark rounded text-lg font-bold"
           >

@@ -217,7 +217,7 @@ const RaiseQueryForm = () => {
               />
             </div>
 
-            <div className="flex flex-col items-center justify-center font-Montserrat font-normal border-2 border-dashed border-litegray rounded text-center text-grey min-h-[180px] relative hover:bg-gray transition-colors">
+            <div className="flex flex-col items-center justify-center font-Montserrat font-normal border-2 border-dashed border-litegray rounded text-center text-grey h-[180px] relative hover:bg-gray transition-colors">
               {/*------------------------------------------------------------------ File Upload Field-------------------------------------------------------- */}
               <input
                 type="file"
