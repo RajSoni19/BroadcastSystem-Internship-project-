@@ -6,7 +6,7 @@ import { broadcastListData } from "../../../data/HomeDashboardData";
 const HomePageContactsTable = () => {
   return (
     <>
-      <div className="w-full h-[81.95%] overflow-y-auto rounded-b-[10px] [&::-webkit-scrollbar]:w-[5px] [&::-webkit-scrollbar]:border [&::-webkit-scrollbar-track]:bg-gray [&::-webkit-scrollbar-thumb]:bg-tertiary [&::-webkit-scrollbar-thumb]:rounded-[50px]">
+      <div className="w-full overflow-y-auto  rounded-b-lg [&::-webkit-scrollbar]:w-[5px]  [&::-webkit-scrollbar-track]:bg-gray [&::-webkit-scrollbar-thumb]:bg-tertiary [&::-webkit-scrollbar-thumb]:rounded-[50px]">
         <table className="w-full text-left">
           <thead className="text-[clamp(16px,2.5vw,18px)] bg-gray text-black font-medium font-Montserrat">
             <tr>

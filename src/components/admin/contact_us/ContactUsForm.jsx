@@ -149,7 +149,7 @@ const ContactUsForm = () => {
                   Contact No. <span className="text-red-500">*</span>
                 </label>
                 <div className="flex items-center w-full h-[48px] border border-bordercolor rounded bg-gray pl-3">
-                  <div className="flex items-center bg-gray gap-2 cursor-pointer justify-between h-full">
+                  <div className="flex items-center bg-gray gap-0.5 cursor-pointer justify-between h-full">
                     <img src={usflag} alt="US Flag" />
                     {/*-----------------------------------Dropdown Arrow-----------------------------------*/}
                     <img src={down} alt="Dropdown Arrow" />

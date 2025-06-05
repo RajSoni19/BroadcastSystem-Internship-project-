@@ -49,7 +49,7 @@ const TwoFactorAuth = () => {
         </div>
 
         {/*-------------------------Content-----------------*/}
-        <div className="w-full flex justify-center 1250:mt-[-43%] tablet:mt-[-120%] mobile:mt-[-195%] laptop:mt-[-100%] ">
+        <div className="w-full flex justify-center 1250:mt-[-43%] tablet:mt-[-120%] mobile:mt-[-195%] laptop:mt-[-50%] ">
           <div className="flex flex-col gap-2">
             <Formik
               initialValues={initialValues}
@@ -59,7 +59,7 @@ const TwoFactorAuth = () => {
               {({ isSubmitting }) => (
                 <Form className="w-full space-y-6  font-Montserrat font-medium">
                   {/*------------------------------Title----------------------------*/}
-                  <div className="flex flex-col  1250:text-start mobile:text-center space-y-4">
+                  <div className="flex flex-col  laptop:text-start mobile:text-center space-y-4">
                     <p className="font-medium laptop:px-0 mobile:px-5 text-[clamp(20px,2.1vw,36px)] text-black">
                       Secure your account with two-factor authentication
                     </p>
@@ -100,12 +100,12 @@ const TwoFactorAuth = () => {
         </div>
 
         {/*------------------------------Large image----------------------------*/}
-        <div className="flex absolute laptop:left-300 laptop:bottom-5 768:right-20 mobile:bottom-25 mobile:left-25 mobile:pr-4 tablet:pr-4 tablet:left-75 1250:w-[560px] 830:w-[450px] 550:w-[338px] mobile:w-auto z-0  ">
+        <div className="flex  absolute laptop:right-15 laptop:left-130 1250:left-160 desktop:left-310 laptop:bottom-5 768:right-20 mobile:bottom-25 mobile:left-25 mobile:pr-4 tablet:pr-4 tablet:left-75 1250:w-[560px] 830:w-[450px] 550:w-[338px] mobile:w-auto z-0  ">
           <img src={img} alt="" className="" />
         </div>
 
         {/*------------------------------Cricle small image----------------------------*/}
-        <div className=" justify-center mt-[31.5%] ml-[40%] ">
+        <div className=" justify-center mobile:mt-[31.5%] mobile:ml-[40%] tablet:mt-[110%]  laptop:mt-[55%] desktop:mt-[31.5%] ">
           <img src={circlesmall} className="w-[9%] h-[7%] rotate-270" />
         </div>
       </div>
