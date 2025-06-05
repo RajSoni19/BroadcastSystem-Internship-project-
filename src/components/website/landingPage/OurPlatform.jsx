@@ -9,6 +9,7 @@ import WhatsAppDescription from "./WhatsAppDescription";
 import SmsDescription from "./SmsDescription";
 import EmailDescription from "./EmailDescription";
 import FaxDescription from "./FaxDescription";
+import OurplatfromLaptop from "./OurplatfromLaptop";
 // ----------------------------------------------------------plugin for scroll------------------------------------------------
 gsap.registerPlugin(ScrollTrigger);
 // -------------------------------------------------------------componets call and details--------------------------------------------------
@@ -114,7 +115,11 @@ const OurPlatform = () => {
           <p className="text-blue font-Montserrat text-4xl font-bold pb-12 text-[clamp(20px,2.8vw,48px)]">
             Our Platform
           </p>
+          <div className="320:block laptop:hidden">
+            <OurplatfromLaptop/>
+          </div>
         </div>
+        <div className="laptop:block 320:hidden">
 
         {activeIndex === null ? (
           <div className="grid grid-cols-4 gap-[64px]" ref={cardsRef}>
@@ -186,6 +191,7 @@ const OurPlatform = () => {
             </div>
           </div>
         )}
+        </div>
       </div>
     </div>
   );

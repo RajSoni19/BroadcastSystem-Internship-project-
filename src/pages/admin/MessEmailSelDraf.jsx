@@ -36,15 +36,15 @@ const MessEmailSelDraf = () => {
 
       <div className="w-full p-6">
         <div className="bg-white rounded-xl drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] w-full overflow-hidden">
-<div className='mt-[41px]'>
-   <MobileHeaderFlow 
-      activeStep={2} 
-      subtitles={["Email", "All", ""]}
-   />  
-   <div className='px-5 py-4.5'>  
-      <MessageHeaderFlow Howsend={'Email'} Whomsend={'All'} />
-   </div>
-</div>
+          <div className='mt-[41px]'>
+
+             <MobileHeaderFlow 
+              activeStep={2} 
+              subtitles={["Email", "All", ""]}
+            />  
+          <div className='px-5 py-4.5'>  
+          <MessageHeaderFlow Howsend={'Email'} Whomsend={'All'} />
+          </div>
 
           <div className="flex justify-between items-center mt-[58px] p-4">
             <Link to="/admin/mess_email">
@@ -146,8 +146,8 @@ const MessEmailSelDraf = () => {
 
           <Pagination />
         </div>
-      </div>
-      </div>
+        </div>
+        </div>
     </>
   );
 };

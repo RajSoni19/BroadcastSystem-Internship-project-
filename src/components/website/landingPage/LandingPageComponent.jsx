@@ -12,7 +12,9 @@ import HavingAnyProblem from "./HavingAnyProblem";
 const LandingPageComponent = () => {
   return (
     <div className="w-full flex flex-col items-center">
-      <div className="laptop:w-[calc(100%-240px)] tablet:w-[calc(100%-64px)] 320:w-[calc(100%-32px)]">
+      {/* <div className="laptop:w-[calc(100%-240px)] tablet:w-[calc(100%-64px)] 320:w-[calc(100%-32px)]"> */}
+      <div className="">
+
         <HeroSeection />
         <AboutUs />
         <OurPlatfrom />
