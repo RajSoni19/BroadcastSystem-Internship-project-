@@ -137,7 +137,6 @@ const RequestPermision = () => {
         )}
       </div>
     </div>
-    </div>
   );
 };
 
