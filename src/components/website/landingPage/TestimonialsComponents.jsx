@@ -112,9 +112,9 @@ const TestimonialsComponents = () => {
           />
         </div>
 
-        <div className="flex justify-center pt-6 flex-col gap-[54px]">
-          <div className="flex 1550:gap-[325px] 1250:gap-[325px] 1150:gap-[319px] 1088:gap-[305px] laptop:gap-[280px] ">
-            <img src={symbol1} alt="Quote" className="w-[84px] h-[74px]" />
+        <div className="flex justify-center pt-6 flex-col 1250::gap-[54px] laptop:gap-[45px] 768:gap-[35px] 320:gap-[25px]">
+          <div className="flex 1550:gap-[325px] 1250:gap-[325px] 1150:gap-[319px] 1088:gap-[305px] laptop:gap-[280px] 878:gap-[210px] 800:gap-[160px] 768:gap-[140px] 700:gap-[130px] teblet:gap-[120px] 550:gap-[110px] 320:gap-[90px] 320:px-6">
+            <img src={symbol1} alt="Quote" className="1250:w-[84px] 1250:h-[74px] laptop:w-[74px] laptop:h-[64px] 768:w-[64px] 768:h-[54px] 320:w-[46px] 320:h-[40px]" />
             <div className="" ref={messageinfo}>
               <h2 className="font-Montserrat font-medium text-[clamp(20px,1.8vw,28px)]">
                 {testimonialsData[activeIndex].name}
@@ -133,14 +133,14 @@ const TestimonialsComponents = () => {
               <img
                 src={textless}
                 alt="Previous"
-                className="cursor-pointer tablet:w-[28px] 768:h-[56px] 320:w-[10px] 320:h-[20px]"
+                className="cursor-pointer 320:hidden laptop:block"
               />
             </button>
 
             <div className="w-full flex justify-start px-6">
               <p
                 ref={messageRef}
-                className="font-Montserrat text-grey-font text-left leading-relaxed text-[clamp(16px,1.7vw,32px)]"
+                className="font-Montserrat text-grey-font laptop:text-left leading-relaxed text-[clamp(16px,1.7vw,32px)] 320:text-center"
               >
                 {testimonialsData[activeIndex].message}
               </p>
@@ -148,12 +148,12 @@ const TestimonialsComponents = () => {
 
             <button
               onClick={handleNext}
-              className="absolute 1750:right-[-126px] 1650:right-[-86px] 1550:right-[-56px] 1450:right-[-46px] 1350:right-[-36px] 1250:right-[-16px] 1150:right-[-6px] laptop:right-[-5px] 768:right-[-16px] 1550:bottom-[71px] 1450:bottom-[40px] 1350:bottom-[30px] 1250:bottom-[20px] 1150:bottom-[18px] laptop:bottom-[19px] 768:bottom-[14px] cursor-pointer"
+              className="absolute 1750:right-[-126px] 1650:right-[-86px] 1550:right-[-56px] 1450:right-[-46px] 1350:right-[-36px] 1250:right-[-16px] 1150:right-[-6px] laptop:right-[-5px] 768:right-[-16px] 1550:bottom-[71px] 1450:bottom-[40px] 1350:bottom-[30px] 1250:bottom-[20px] 1150:bottom-[18px] laptop:bottom-[19px] cursor-pointer"
             >
               <img
                 src={textgrate}
                 alt="Next"
-                className="cursor-pointer 768:w-[28px] 768:h-[56px] 320:w-[10px] 320:h-[20px]"
+                className="cursor-pointer 320:hidden laptop:block"
               />
             </button>
           </div>
