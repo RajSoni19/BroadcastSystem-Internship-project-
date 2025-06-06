@@ -68,7 +68,7 @@ const OtherListContact = () => {
     return (
         <>
             {/* --------------------------------------------------------------------------------Header And Back Button-------------------------------------------------- */}
-            <div className='font-Montserrat w-full '>
+            <div className='font-Montserrat w-full h-full '>
                 <div className='flex justify-between  pt-10 pb-6'>
                    
 

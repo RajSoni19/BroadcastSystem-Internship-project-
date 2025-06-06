@@ -16,7 +16,6 @@ const ButtonsTest1 = () => {
 
     return (
         <>
-            
             <div className='font-Montserrat py-[33px] flex 1782:flex-row mobile:flex-col 1782:items-center '>
                 <div className='768:w-[20%] 428:w-full pl-11'>
                 <p className='text-2xl  '>Test-1 </p>

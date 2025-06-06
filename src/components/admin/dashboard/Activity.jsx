@@ -114,7 +114,7 @@ const Activity = () => {
                                 cx="50%"
                                 cy="50%"
                                 innerRadius={0}
-                                outerRadius={100}
+                                outerRadius={100} 
                                 paddingAngle={0}
                                 dataKey="value"
                                 stroke="" >
@@ -148,7 +148,7 @@ const Activity = () => {
                                     <stop offset="100%" stopColor="#3221A1" />
                                 </linearGradient>
                                 <linearGradient id="unsubed" x1="0" y1="0" x2="1" y2="1">
-                                    <stop offset="0%" stopColor="#F9F871" />
+                                    <stop offset="%" stopColor="#F9F871" />
                                     <stop offset="100%" stopColor="#FF7700" />
                                 </linearGradient>
 

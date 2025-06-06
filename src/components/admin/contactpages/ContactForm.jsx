@@ -11,7 +11,7 @@ import TitleWithBackButton from "../../common/TitleWithBackButton";
 
 const ContactForm = ({ text, link }) => {
   return (
-    <div className=" h-[80%]">
+    <div className=" h-[85%]">
       <Formik
         initialValues={initialValues}
         validationSchema={validationSchema}
@@ -20,12 +20,12 @@ const ContactForm = ({ text, link }) => {
         }}
       >
         {({ values, setFieldValue }) => (
-          <div className="w-full pb-[126px] rounded-lg font-Montserrat">
+          <div className="w-full pb-[126px] h-full rounded-lg font-Montserrat">
             <div className="pb-6 pt-10 flex justify-between">
               <TitleWithBackButton title={text} path={link} />
             </div>
 
-            <Form className="mx-auto p-6 space-y-6 bg-white overflow-scroll h-[80%] rounded-lg shadow font-Montserrat  ">
+            <Form className="mx-auto p-6 space-y-6 bg-white overflow-scroll h-[120%] rounded-lg shadow font-Montserrat  ">
               <div className="grid 1585:grid-cols-3 laptop:grid-cols-2 768:grid-cols-2 300:grid-cols-1  gap-4">
                 {/* ---------------------------------------------------------------------------Name and Category -------------------------------------------- */}
                 <div className="pb-8">
