@@ -60,7 +60,7 @@ const TicketHistorySuperAdmin = () => {
         </div>
 
         {/*----------------------Main white page----------------------*/}
-        <div className="mobile:px-0 laptop:px-0 h-[80%] drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] overflow-y-auto no-scrollbar">
+        <div className="mobile:px-0 laptop:px-0 h-[80%] shadow-xl overflow-y-auto no-scrollbar">
           <div className="w-full  bg-white rounded-lg flex flex-col gap-3 ">
           <div className="flex flex-col">
             {/*----------------------Container1----------------------*/}

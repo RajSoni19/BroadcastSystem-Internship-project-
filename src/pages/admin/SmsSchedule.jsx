@@ -31,7 +31,7 @@ const SmsSchedule = () => {
                 <Header left='SMS Schedule' path='sms_failed'/>
 
                 {/* -------------------------------------------------White card container---------------------------------------------*/}
-                <div className="bg-white rounded-lg drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] w-full h-[calc(100vh-140px)] overflow-auto">
+                <div className="bg-white rounded-lg shadow-xl w-full h-[calc(100vh-140px)] overflow-auto">
 
                     {/* -------------------------------------------------New Schedule button---------------------------------------------*/}
                     <div className='flex justify-end mobile:mt-6 tablet:mt-8 mobile:mr-[18px] tablet:mr-8 laptop:mr-6 '>

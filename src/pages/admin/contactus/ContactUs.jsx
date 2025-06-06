@@ -12,7 +12,7 @@ const ContactUs = () => {
       <div className="py-11">
         {/*--------------------------Main White Page Container
         ---------------------------*/}
-        <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg overflow-hidden mobile:w-screen laptop:w-full  no-scrollbar">
+        <div className="bg-white shadow-xl rounded-lg overflow-hidden mobile:w-screen laptop:w-full  no-scrollbar">
           <div className="w-full p-6">
             <div className="flex mobile:flex-col desktop:flex-row laptop:flex-col w-full justify-center items-start gap-6">
               {/*-----------------------------------Form Container-----------------------------------*/}

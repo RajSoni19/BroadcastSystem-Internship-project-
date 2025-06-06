@@ -6,7 +6,7 @@ const Filterdiv = () => {
     return (
         <>
         {/* --------------------------------------------------------------------------------Filter Dashboard------------------------------------------------------------------ */}
-        <div className='bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]  rounded-lg font-Montserrat text-[clamp(12px,1.5vw,20px)] pr-6 pl-6'>
+        <div className='bg-white shadow-xl  rounded-lg font-Montserrat text-[clamp(12px,1.5vw,20px)] pr-6 pl-6'>
             <p className=' pt-6'>Filter</p>
             <div className="grid laptop:grid-cols-3 pt-8 gap-5 428:grid-cols-2 mobile:grid-cols-1 ">
                 <div className='w-full'>

@@ -21,7 +21,7 @@ const TemplatesEmail = () => {
         <div className="pt-6 pb-4 font-medium text-[clamp(20px,2.1vw,24px)] mobile:pl-8 laptop:pl-0">
           Templates
         </div>
-        <div className="bg-white  mobile:h-[calc(100%-15vh)] tablet:h-[calc(100%-16vh)] w-full pt-1 desktop:rounded-lg overflow-scroll drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]">
+        <div className="bg-white  mobile:h-[calc(100%-15vh)] tablet:h-[calc(100%-16vh)] w-full pt-1 desktop:rounded-lg overflow-scroll shadow-xl">
           <div className="flex flex-col gap-5">
             <div className="w-full flex px-6 space-x-18 1585:flex-row mobile:flex-col">
               <div className="flex gap-5 w-full h-full items-center pb-4 font-normal text-base font-Montserrat text-black mobile:flex-col 550:flex-row">

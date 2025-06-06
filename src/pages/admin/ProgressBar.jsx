@@ -8,7 +8,7 @@ const ProgressBar = ({ percentage = 70 }) => {
   const offset = circumference * (1 - percentage / 100);
 
   return (
-    <div className="bg-white mt-10 h-[calc(100vh-18vh)] w-full laptop:rounded-2xl flex items-center justify-center px-4 drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]">
+    <div className="bg-white mt-10 h-[calc(100vh-18vh)] w-full laptop:rounded-2xl flex items-center justify-center px-4 shadow-xl">
       <div className="flex flex-col items-center justify-center gap-16 py-10">
         {/* ------------------------------Progress Circle------------------------------ */}
         <div className="relative mobile:h-[250px] mobile:w-[250px] 440:h-[346px] 440:w-[346apx] tablet:h-[400px] tablet:w-[400px] flex items-center justify-center">

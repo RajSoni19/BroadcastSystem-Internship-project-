@@ -124,7 +124,7 @@ const ManageUser = () => {
         <Header path='manage_admin' />
 
         {/*----------------------------------------------------------------- White container with scroll and shadow -----------------------------------------*/}
-        <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] h-auto  rounded-lg w-full">
+        <div className="bg-white shadow-xl h-auto  rounded-lg w-full">
 
           {/*----------------------------------------------------------------- Title and "Add User" button section -----------------------------------------*/}
           <div className="flex items-center justify-between mb-4 mobile:px-4 mobile:pt-6 tablet:px-8 tablet:pt-8">

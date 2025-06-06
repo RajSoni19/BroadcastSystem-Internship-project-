@@ -70,7 +70,7 @@ const ManageChannelPermission = () => {
             </div>
 
             {/* White content container with shadow and rounded corners */}
-            <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] py-[1%]   relative rounded-[16px] border border-white ">
+            <div className="bg-white shadow-xl py-[1%]   relative rounded-[16px] border border-white ">
                 {/* User info and permission dropdown row */}
                 <div className="laptop:flex items-center justify-between mb-16 w-full px-6 tablet:flex mobile:space-y-5 ">
                     <p className="  font-medium w-full text-[clamp(16px,2.1vw,18px)] ">
