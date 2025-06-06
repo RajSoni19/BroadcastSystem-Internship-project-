@@ -181,13 +181,15 @@
     --breakpoint-2350: 2350px;
     --breakpoint-2450: 2450px;
     --breakpoint-2560: 2560px;
-
+    --breakpoint-800: 800px;
     --breakpoint-768:768px;
     --breakpoint-300:300px;
     --breakpoint-1836: 1836px;
-    
+    --breakpoint-1000: 1000px;
+    --breakpoint-950: 950px;
     --breakpoint-878: 878px;
     --breakpoint-1850:1850;
+    --breakpoint-900: 900px;
     
     /*-----------------------------------------------------------------Pagination-------------------------------------------------------------------------------------*/
 

@@ -108,62 +108,31 @@ const OurPlatform = () => {
       className="w-full flex justify-center bg-[url('src/assets/images/platfrombg.png')] bg-cover bg-no-repeat py-[50px]"
       id="our-platform-section"
     >
-      <div className="w-[90%]">
+      <div className="768:w-[calc(100%-64px)] 320:w-[calc(100%-32px)]">
         <div className="flex flex-col gap-[10px]" ref={headingRef}>
-        {/* -------------------------------------------------------------border and title-------------------------------------------------- */}
+          {/* -------------------------------------------------------------border and title-------------------------------------------------- */}
           <div className="border-t-[5px] w-[100px] border-blue rounded-full"></div>
           <p className="text-blue font-Montserrat text-4xl font-bold pb-12 text-[clamp(20px,2.8vw,48px)]">
             Our Platform
           </p>
           <div className="320:block laptop:hidden">
-            <OurplatfromLaptop/>
+            <OurplatfromLaptop />
           </div>
         </div>
         <div className="laptop:block 320:hidden">
-
-        {activeIndex === null ? (
-          <div className="grid grid-cols-4 gap-[64px]" ref={cardsRef}>
-            {platforms.map((platform, index) => (
-              <div
-                key={index}
-                onClick={() => handleCardClick(index)}
-                className={`cursor-pointer border rounded-xl p-6 flex flex-col items-center gap-[32px] shadow-md transition-transform duration-300
+          {activeIndex === null ? (
+            <div className="grid grid-cols-4 gap-[64px]" ref={cardsRef}>
+              {platforms.map((platform, index) => (
+                <div
+                  key={index}
+                  onClick={() => handleCardClick(index)}
+                  className={`cursor-pointer border rounded-xl p-6 flex flex-col items-center gap-[32px] shadow-md transition-transform duration-300
                   ${
                     activeIndex === index
                       ? "border-blue ring-2 ring-blue-300 scale-105"
                       : "border-gray-200"
                   }
                   hover:shadow-xl hover:scale-105 hover:border-blue`}
-              >
-                <img
-                  src={platform.image}
-                  alt={platform.name}
-                  className="h-full w-full object-contain"
-                />
-                <p className="font-Montserrat text-2xl font-medium text-black">
-                  {platform.name}
-                </p>
-              </div>
-            ))}
-          </div>
-        ) : (
-          <div className="flex 1750:gap-[114px] 1650:gap-[104px] 1550:gap-[94px] 1450:gap-[84px] 1350:gap-[74px] 1250:gap-[64px] 1150:gap-[54px] laptop:gap-[44px]">
-            <div className="flex flex-col gap-[24px] w-[10%]">
-              {platforms.map((platform, index) => (
-                <div
-                  key={index}
-                  onClick={() => handleCardClick(index)}
-                  className={`cursor-pointer border rounded-xl p-6 flex flex-col items-center gap-[32px] shadow-md transition-transform duration-300
-                    ${
-                      activeIndex === index
-                        ? "border-blue ring-2 ring-blue-300 scale-140 my-9"
-                        : "border-gray-200"
-                    }
-                    ${
-                      !(activeIndex === index)
-                        ? "hover:shadow-xl hover:scale-105 hover:border-blue"
-                        : " "
-                    }`}
                 >
                   <img
                     src={platform.image}
@@ -176,21 +145,51 @@ const OurPlatform = () => {
                 </div>
               ))}
             </div>
+          ) : (
+            <div className="flex 1750:gap-[114px] 1650:gap-[104px] 1550:gap-[94px] 1450:gap-[84px] 1350:gap-[74px] 1250:gap-[64px] 1150:gap-[54px] laptop:gap-[44px]">
+              <div className="flex flex-col gap-[24px] w-[10%]">
+                {platforms.map((platform, index) => (
+                  <div
+                    key={index}
+                    onClick={() => handleCardClick(index)}
+                    className={`cursor-pointer border rounded-xl p-6 flex flex-col items-center gap-[32px] shadow-md transition-transform duration-300
+                    ${
+                      activeIndex === index
+                        ? "border-blue ring-2 ring-blue-300 scale-140 my-9"
+                        : "border-gray-200"
+                    }
+                    ${
+                      !(activeIndex === index)
+                        ? "hover:shadow-xl hover:scale-105 hover:border-blue"
+                        : " "
+                    }`}
+                  >
+                    <img
+                      src={platform.image}
+                      alt={platform.name}
+                      className="h-full w-full object-contain"
+                    />
+                    <p className="font-Montserrat text-2xl font-medium text-black">
+                      {platform.name}
+                    </p>
+                  </div>
+                ))}
+              </div>
 
-            <div className="w-[75%] flex flex-col gap-[25px] overflow-hidden">
-              <div
-                ref={contentRef}
-                className="text-black text-2xl font-normal font-Montserrat"
-                style={{
-                  opacity: showContent ? 1 : 0,
-                  transition: "opacity 0.3s ease",
-                }}
-              >
-                {platforms[activeIndex].content}
+              <div className="w-full flex flex-col gap-[25px] overflow-hidden">
+                <div
+                  ref={contentRef}
+                  className="text-black text-2xl font-normal font-Montserrat"
+                  style={{
+                    opacity: showContent ? 1 : 0,
+                    transition: "opacity 0.3s ease",
+                  }}
+                >
+                  {platforms[activeIndex].content}
+                </div>
               </div>
             </div>
-          </div>
-        )}
+          )}
         </div>
       </div>
     </div>
