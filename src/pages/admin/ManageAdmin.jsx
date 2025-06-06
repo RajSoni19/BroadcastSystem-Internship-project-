@@ -111,8 +111,8 @@ const ManageAdmin = () => {
             {/*-----------White content container with shadow and rounded corners-------------*/}
             <div className="bg-white shadow py-[2%]   relative rounded-lg border border-white">
                 {/*-----------Entity search dropdown and search bar-------------*/}
-                    <EntitySearch />
-                
+                <EntitySearch />
+
 
                 {/*-----------Table displaying admin users-------------*/}
                 <div className="relative overflow-scroll mt-4">
@@ -129,43 +129,43 @@ const ManageAdmin = () => {
                                     />
                                     <div className=" flex items-center gap-1">
                                         Admin Name
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="font-medium p-4 whitespace-nowrap">
                                     <div className="flex items-center gap-1">
                                         Organization Name
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px]3 inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="font-medium p-4">
                                     <div className="flex items-center gap-1">
                                         Job Title
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="font-medium p-4 whitespace-nowrap">
                                     <div className="flex items-center gap-1">
                                         Organization ID
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="font-medium p-4">
                                     <div className="flex items-center gap-1">
                                         Balance
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="font-medium p-4 whitespace-nowrap">
                                     <div className="flex items-center gap-1">
                                         No. of Users
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="font-medium p-4">
                                     <div className="flex items-center gap-1">
                                         Status
-                                        <img src={udarrow} className="w-3 h-3 inline-block align-middle" />
+                                        <img src={udarrow} className="w-[14.32px] h-[15px] inline-block align-middle" />
                                     </div>
                                 </th>
                                 <th className="p-4 bg-gray"></th>
@@ -207,33 +207,36 @@ const ManageAdmin = () => {
                                         </span>
                                     </td>
                                     {/*-----------Three-dot menu column-------------*/}
-                                    <td className='p-4 '>
-                                        <div
-                                            onClick={() => {
-                                                setOpenIndex(index === openIndex ? null : index);
-                                            }}
-                                            className="cursor-pointer w-[20px] h-[20px]"
-                                        >
-                                            <img src={cdot} alt="menu"  />
+                                    <td className='p-4'>
+                                        <div className="relative inline-block">
+                                            <div
+                                                onClick={() => {
+                                                    setOpenIndex(index === openIndex ? null : index);
+                                                }}
+                                                className="cursor-pointer w-[20px] h-[20px]"
+                                            >
+                                                <img src={cdot} alt="menu" />
+                                            </div>
+
+                                            {openIndex === index && (
+                                                <div className="absolute right-0 z-50">
+                                                    <ManageAdminPopup
+                                                        isOpen={true}
+                                                        onClose={() => setOpenIndex(null)}
+                                                        onEnableAdmin={() => {
+                                                            setOpenIndex(null);
+                                                            setShowEnablePopup(true);
+                                                        }}
+                                                        onDisableAdmin={() => {
+                                                            setOpenIndex(null);
+                                                            setshowDisablePopup(true);
+                                                        }}
+                                                    />
+                                                </div>
+                                            )}
                                         </div>
-
-                                        {openIndex === index && (
-                                            <ManageAdminPopup
-                                                isOpen={true}
-                                                onClose={() => setOpenIndex(null)}
-                                                onEnableAdmin={() => {
-                                                    setOpenIndex(null);
-                                                    setShowEnablePopup(true);
-                                                }}
-                                                onDisableAdmin={() => {
-                                                    setOpenIndex(null);
-                                                    setshowDisablePopup(true);
-                                                }}
-                                            />
-
-                                        )}
-
                                     </td>
+
                                 </tr>
                             ))}
                         </tbody>

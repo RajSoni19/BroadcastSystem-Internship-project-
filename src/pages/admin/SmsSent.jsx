@@ -7,7 +7,7 @@ import greatarr from '../../assets/icons/leftarr.svg';
 import dot from '../../assets/icons/threedots.svg';
 import Dropdown from '../../components/admin/Dropdown.jsx'
 import exportIcon from '../../assets/icons/Export.svg';
-import Header from '../../components/admin/Header.jsx';
+import Header from '../../components/admin/header.jsx';
 import ExportExcelPopupSent from '../../components/admin/models/ExportExcelPopupSent.jsx';
 import Pagination from '../../components/common/Pagination.jsx';
 // {/*-----------Array of objects for users in the sent SMS table-------------*/}

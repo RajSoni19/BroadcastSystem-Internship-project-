@@ -11,7 +11,7 @@ import greatarr from '../../assets/icons/leftarr.svg';
 import cdot from '../../assets/icons/threedots.svg';
 import add from '../../assets/icons/addicon.svg';
 import Pagination from '../../components/common/Pagination';
-import Header from '../../components/admin/Header'
+import Header from '../../components/admin/header'
 import ManageUsersPopup from '../../components/admin/models/ManageUsersPopup';
 import EnableAdmin from '../../components/admin/models/EnableAdmin';
 import DisableAdmin from '../../components/admin/models/DisableAdmin';
@@ -162,37 +162,37 @@ const ManageUser = () => {
 
                     <div className="flex items-center gap-1 ">
                       Name
-                      <img src={udarrow} className="w-3 h-3" alt="sort" />
+                      <img src={udarrow} className="w-[14.32px] h-[15px]" alt="sort" />
                     </div>
                   </th>
                   <th className="p-4 font-medium">
                     <div className="flex items-center gap-1 whitespace-nowrap">
                       Job Title
-                      <img src={udarrow} className="w-3 h-3" alt="sort" />
+                      <img src={udarrow} className="w-[14.32px] h-[15px]" alt="sort" />
                     </div>
                   </th>
                   <th className="p-4 font-medium">
                     <div className="flex items-center gap-1 whitespace-nowrap">
                       Email
-                      <img src={udarrow} className="w-3 h-3" alt="sort" />
+                      <img src={udarrow} className="w-[14.32px] h-[15px]" alt="sort" />
                     </div>
                   </th>
                   <th className="p-4 font-medium">
                     <div className="flex items-center gap-1 whitespace-nowrap">
                       Mobile No.
-                      <img src={udarrow} className="w-3 h-3" alt="sort" />
+                      <img src={udarrow} className="w-[14.32px] h-[15px]" alt="sort" />
                     </div>
                   </th>
                   <th className="p-4 font-medium">
                     <div className="flex items-center gap-1 whitespace-nowrap">
                       Subscribe
-                      <img src={udarrow} className="w-3 h-3" alt="sort" />
+                      <img src={udarrow} className="w-[14.32px] h-[15px]" alt="sort" />
                     </div>
                   </th>
                   <th className="p-4 font-medium">
                     <div className="flex items-center gap-1 whitespace-nowrap">
                       Status
-                      <img src={udarrow} className="w-3 h-3" alt="sort" />
+                      <img src={udarrow} className="w-[14.32px] h-[15px]" alt="sort" />
                     </div>
                   </th>
                   <th className="p-4 font-medium">

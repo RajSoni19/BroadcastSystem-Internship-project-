@@ -41,15 +41,10 @@ const MessEmailSelDraf = () => {
       activeStep={2} 
       subtitles={["Email", "All", ""]}
    />  
-   <div className='px-5 '>  
-      <MessageHeaderFlow Howsend={'Email'} Whomsend={'All'} />
-   </div>
+ 
 
-             <MobileHeaderFlow 
-              activeStep={2} 
-              subtitles={["Email", "All", ""]}
-            />  
-          <div className='px-5 py-4.5'>  
+           
+           <div className='px-5'>
           <MessageHeaderFlow Howsend={'Email'} Whomsend={'All'} />
           </div>
 
