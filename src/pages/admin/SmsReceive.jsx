@@ -35,7 +35,7 @@ const SmsReceive = () => {
     return (
         <>
             {/*-----------Outer container for the page-------------*/}
-            <div className="w-full bg-gray font-[Montserrat]">
+            <div className="w-full bg-gray font-Montserrat">
                 
                 <Header left='SMS Receive' path='dashboard' />
 

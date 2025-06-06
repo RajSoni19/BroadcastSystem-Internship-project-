@@ -37,7 +37,7 @@ const users = [
 const SmsFailed = () => {
     const [showPopup, setShowPopup] = useState(false);
     return (
-        <div className="w-full bg-gray font-[Montserrat]">
+        <div className="w-full bg-gray font-Montserrat">
             {/*-----------Header with title and back button-------------*/}
             <Header left='SMS Failed' path='dashboard' />
 

@@ -63,7 +63,7 @@ const ManageChannelPermission = () => {
 
     return (
         /*--- Outer container for the page----*/
-        <div className="w-full   font-[Montserrat]">
+        <div className="w-full   font-Montserrat">
             {/* Header with title and back button */}
             <div className='tablet:px-3.5 mobile:px-3 laptop:px-1 text-[clamp(18px,2.1vw,24px)]'>
                 <Header left='View Permission' path={'manage_users'} />

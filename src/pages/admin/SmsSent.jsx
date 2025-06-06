@@ -37,7 +37,7 @@ const SmsSent = () => {
     const [showPopup, setShowPopup] = useState(false);
 
     return (
-        <div className="w-full bg-gray font-[Montserrat]">
+        <div className="w-full bg-gray font-Montserrat">
             {/*-----------Header with title and back button-------------*/}
             <Header left='SMS Sent' path='dashboard'/>
 

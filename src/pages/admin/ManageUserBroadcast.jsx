@@ -9,7 +9,7 @@ import Dropdown from '../../components/admin/Dropdown';
 import DropDownViewBroadcast from '../../components/admin/models/DropDownViewBroadcast'
 import RevokePermission from '../../components/admin/models/RevokePermission';
 import UpdateBroadcastPermission from '../../components/admin/models/UpdateBroadcastPermission';
-import Header from '../../components/admin/Header';
+import Header from '../../components/admin/header';
 import Pagination from '../../components/common/Pagination'
 import EmailTemplatesDropdown from '../../components/admin/templetes/EmailTemplatesDropdown';
 /*--------- This is the array of objects of users in the table------------*/
@@ -63,7 +63,7 @@ const ManageUserBroadcast = () => {
 
     return (
         /*--- Outer container for the page----*/
-        <div className="w-full   font-[Montserrat]">
+        <div className="w-full   font-Montserrat">
             {/* Header with title and back button */}
             <div className='tablet:px-3.5 mobile:px-3 laptop:px-1 text-[clamp(18px,2.1vw,24px)]'>
                 <Header left='View Permission' path={'manage_users'} />

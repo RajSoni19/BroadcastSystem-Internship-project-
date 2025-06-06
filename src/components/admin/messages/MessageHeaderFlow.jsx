@@ -13,7 +13,7 @@ const MessageHeaderFlow = ({
 
 }) => {
   return (
-    <div className="hidden sm:flex justify-center gap-4 mt-2 pt-2 font-[Montserrat]">
+    <div className="hidden sm:flex justify-center gap-4 mt-2 pt-2 font-Montserrat">
 
       {/*--------------------------------------Step 1: How to Send------------------------------------------*/}
       <div className={`relative w-[min(30vw,493px)] min-h-[54px] p-2 pr-6 rounded-md border border-r-transparent ${howColor}`}>
