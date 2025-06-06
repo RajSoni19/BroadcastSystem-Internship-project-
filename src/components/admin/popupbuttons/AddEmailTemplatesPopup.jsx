@@ -35,7 +35,7 @@ const AddEmailTempletesPopup = ({ onClose = () => {} }) => {
         }}
       >
         <div
-          className="bg-white rounded-xl shadow-lg laptop:w-[50%] laptop:h-[60%] p-6 relative flex flex-col justify-between  mobile:w-full 410:h-[85%] mobile:h-[90%] gap-3"
+          className="bg-white rounded-xl shadow-lg laptop:w-[50%] p-6 relative flex flex-col justify-between  mobile:w-full gap-3"
         >
           <h2 className="text-[clamp(20px,2.1vw,24px)] font-medium font-Montserrat mb-4">
             Add Email Template
