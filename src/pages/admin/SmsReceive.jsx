@@ -40,7 +40,7 @@ const SmsReceive = () => {
                 <Header left='SMS Receive' path='dashboard' />
 
                 {/*-----------White content container with shadow and rounded corners-------------*/}
-                <div className="bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)]  relative rounded-lg border border-white">
+                <div className="bg-white shadow-xl  relative rounded-lg border border-white">
                     {/*-----------Export Excel button aligned to the right-------------*/}
                     <div className="flex justify-end-safe mobile:mt-6 tablet:mt-8 mobile:mr-[18px] tablet:mr-8 laptop:mr-6">
 

@@ -24,7 +24,7 @@ function BillDetails() {
       {showModal && (
         <BillingOverviewPopup onClose={() => setShowModal(false)} />
       )}
-      <div className="w-full h-full rounded-l-lg bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] py-8 px-6 flex flex-col laptop:gap-10 mobile:gap-6 no-scrollbar">
+      <div className="w-full h-full rounded-l-lg bg-white shadow-xl py-8 px-6 flex flex-col laptop:gap-10 mobile:gap-6 no-scrollbar">
         {/* --------------------------------------Three Button Navigation-------------------------- */}
 
         <div className="flex gap-4 font-Montserrat font-normal text 1370:justify-start mobile:justify-end 500:flex-row mobile:flex-col">

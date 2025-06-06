@@ -41,7 +41,7 @@ const SubsUnsun = () => {
                 <Header left='SMS Subscribe/Unsubscribe' path='dashboard' />
 
                 {/*----------------------------------------------------------------- Main white container with padding and scroll -----------------------------------------*/}
-                <div className="bg-white rounded-lg drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] w-full  overflow-auto ">
+                <div className="bg-white rounded-lg shadow-xl w-full  overflow-auto ">
 
                     {/*----------------------------------------------------------------- Top section with dropdowns and export button -----------------------------------------*/}
 

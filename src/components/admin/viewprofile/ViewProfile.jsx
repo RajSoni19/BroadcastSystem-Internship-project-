@@ -55,7 +55,7 @@ const [selectedImage, setSelectedImage] = useState();
       </div>
       <div>
         <div className="">
-        <div className="w-full bg-white drop-shadow-[0_30px_50px_rgba(19,23,61,0.08)] rounded-lg">
+        <div className="w-full bg-white shadow-xl rounded-lg">
           <div className="flex items-center space-x-4 p-10">
             {/* ---------------------------------------------------------------------Profile Image and Upload Image------------------------------------------------- */}
               <div className="relative laptop:w-[165px] laptop:h-[165px] mobile:w-[120px] mobile:h-[120px]">
