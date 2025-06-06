@@ -69,7 +69,7 @@ export const TicketHistoryUserData = [
     problemType: "Login Issue",
     priority: "High",
     subject: "Billing and Pricing",
-    status: { label: "New", color: "bg-reddot" },
+    status: { label: "New", color: "bg-red" },
     submitted: "2023-03-20 10:20 AM",
     lastUpdate: "2023-03-23 12:30 PM",
   },

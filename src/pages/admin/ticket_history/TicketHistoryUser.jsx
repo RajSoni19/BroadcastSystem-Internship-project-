@@ -12,29 +12,30 @@ import Filter from "../../../components/common/FilterStatusAndSubmitted";
 import Pagination from "../../../components/common/Pagination";
 import { TicketHistoryUserData } from "../../../data/TicketHistoryData";
 import Infoicon from "../../../assets/icons/Infoicon2.svg";
+import { useGetTicketHistoryQuery } from "../../../services/apiQueries/raiseQueryApiQueries";
 
-{
-  /*-----------------------Table Data-----------------------*/
-}
 
 const TicketHistoryUser = () => {
-  {
-    /*-----------------------Three dot button drop down-----------------------*/
-  }
+const IMG_URL = "http://127.0.0.1:8000";
+
+  const {data: tickethistory} = useGetTicketHistoryQuery();
+  console.log("---------------", tickethistory?.pagination);
+// ------------------------------------------ Three dot button drop down ---------------------------------------------------
+
   const [openDropdown, setOpenDropdown] = useState(null);
   const toggleDropdown = (index) => {
     setOpenDropdown(openDropdown === index ? null : index);
   };
 
-  {
-    /*-----------------------Sttus button useState-----------------------*/
-  }
+
+// ----------------------------------------- Sttus button useState ---------------------------------------------------
+
   const [selected, setSelected] = useState("All");
   const [isOpen, setIsOpen] = useState(false);
   const options = ["All", "New", "Open", "In-Progress", "Pending", "Closed"];
-  {
-    /*-----------------------Sybmitted button useState-----------------------*/
-  }
+
+//---------------------------------------- Sybmitted button useState -------------------------------------------------
+
   const [selected1, setSelected1] = useState("All");
   const [isOpen1, setIsOpen1] = useState(false);
   const optionsSubmitted = [
@@ -45,10 +46,7 @@ const TicketHistoryUser = () => {
     "Last 90 days",
     "Last 6 months",
   ];
-  const filteredData =
-    selected === "All"
-      ? TicketHistoryUserData
-      : TicketHistoryUserData.filter((item) => item.status.label === selected);
+
 
   return (
     <>
@@ -119,7 +117,7 @@ const TicketHistoryUser = () => {
               </thead>
               {/*----------------------Table Body----------------------*/}
               <tbody className="font-Montserrat text-[clamp(16px,2.5vw,18px)]">
-                {TicketHistoryUserData?.map((item, index) => (
+                {tickethistory?.data?.map((item, index) => (
                   <tr
                     key={index}
                     className="even:bg-tabrow text-[clamp(16px,2.5vw,18px)]text-black"
@@ -136,12 +134,12 @@ const TicketHistoryUser = () => {
                           className=" w-4 h-4 mr-2  flex"
                         />
                       )}
-                      {item.ticketId}
+                      {item.ticket_id}
 
                       </div>
                     </td>
 
-                    <td className="p-4">{item.problemType}</td>
+                    <td className="p-4">{item.problem_type}</td>
                     <td className="p-4">
                       <span
                         className={`font-medium ${
@@ -162,13 +160,13 @@ const TicketHistoryUser = () => {
                     <td className="p-4">
                       <span className="flex items-center gap-2">
                         <span
-                          className={`w-3 h-3 rounded-full ${item.status.color}`}
+                          className={`w-3 h-3 rounded-full ${item.status === "new" ? "bg-reddot" : item.status === "open" ? "bg-greendot" : item.status === "in-progress" ? "bg-bluedot" : item.status === "pending" ? "bg-orangedot" : "bg-graydot" }`}
                         ></span>
-                        {item.status.label}
+                        {item.status}
                       </span>
                     </td>
-                    <td className="p-4">{item.submitted}</td>
-                    <td className="p-4">{item.lastUpdate}</td>
+                    <td className="p-4">{item.submitted_date}</td>
+                    <td className="p-4">{item.updated_date}</td>
 
                     <td className="px-2 py-1">
                       <button
@@ -184,9 +182,9 @@ const TicketHistoryUser = () => {
 
                       {openDropdown === index && (
                         <div className="absolute right-2  z-10 w-46 bg-tabrow ">
-                          <button className="w-full text-left text-sm px-4 py-2  font-Montserrat hover:bg-liteblue hover:w-43">
+                          <a href={`${IMG_URL}${item.attached_file}`} className="w-full text-left text-sm px-4 py-2  font-Montserrat hover:bg-liteblue hover:w-43">
                             View Attachments
-                          </button>
+                          </a>
                         </div>
                       )}
                     </td>
@@ -197,7 +195,10 @@ const TicketHistoryUser = () => {
           </div>
 
           {/*----------------------White page footer section----------------------*/}
-          <Pagination />
+          <Pagination paginationData={tickethistory?.pagination}   onPageChange={(newPage) => {
+    // fetch new data for `newPage`
+    console.log("Go to page:", newPage);
+  }} />
         </div>
         </div>
       </div>

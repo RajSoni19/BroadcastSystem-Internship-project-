@@ -1,12 +1,14 @@
 // ---------------------------------------------------------------- TanStack API Queries ----------------------------------------------------------------
 
 import { useMutation, useQuery } from '@tanstack/react-query';
-import { forgotEmployeeIDApi, forgotPasswordApi, getAllUsersApi, loginApi, signUpApi, twoFactorAuthOtpApi } from '../apiEndpoints/auth';
+import { forgotEmployeeIDApi, forgotPasswordApi, getAllUsersApi,  loginApi, signUpApi, twoFactorAuthOtpApi } from '../apiEndpoints/auth';
 import axiosInstance from '../axiosInstance';
 import { setCookie } from '../cookies';
 import { encrypt } from '../crypto';
 import { useDispatch } from 'react-redux';
 import { setUser } from '../../store/slices/authSlice';
+import toast from 'react-hot-toast';
+import { useNavigate } from 'react-router-dom';
 
 const TOKEN_KEY = 'auth_token';
 
@@ -53,12 +55,20 @@ export const useSendOtpMutation = () => {
 //---------------------------------------------------------------- Mutation: Signup  ----------------------------------------------------------------
 
 export const useSignupMutation = () => {
+    const navigate = useNavigate();
     return useMutation({
         mutationFn: async (credentials) => {
             console.log("=========== muatation signup", credentials)
             const res = await signUpApi(credentials);
             console.log("=========== mutation response", res);
             return res.data;
+        },
+        onSuccess: () => {
+      toast.success("Signup successfully.");
+      navigate("/auth/login")
+        },
+        onError: () => {
+      toast.error("signup failed." || error?.message);
         }
     });
 };

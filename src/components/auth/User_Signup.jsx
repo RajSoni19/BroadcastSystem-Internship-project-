@@ -7,7 +7,7 @@ import { UserInitialValues } from "../../Formik/initialValues/Auth.initialvalues
 import { UserValidationSchema } from "../../Formik/validationSchema/Auth.ValidationSchema";
 import TooltipErrorIcon from "../../utils/TooltipErrorIcon";
 import { useSignupMutation } from "../../services/apiQueries/authApiQueries";
-import toast from "react-hot-toast";
+import axios from "axios";
 
 const User_Signup = ({ selectedRole }) => {
   const [showPassword, setShowPassword] = useState(false);
@@ -20,51 +20,21 @@ const User_Signup = ({ selectedRole }) => {
     const payload = {
       role: selectedRole,
       account_id: values.org_account_id,
-      // organizationName: values.org_name,
-      firstname: values.first_name,
-      lastname: values.last_name,
+      first_name: values.first_name,
+      last_name: values.last_name,
       number: values.mobile,
-      jobtitle: values.job_title,
+      job_title: values.job_title,
       email: values.email,
       password: values.password,
       cnfpassword: values.confirm_password,
     };
     console.log("Form Submitted: user", payload);
     try {
-      await signupMuataion.mutateAsync(payload);
-      toast.success("Signup successfully.");
+      await signupMuataion.mutate(payload);
     } catch (error) {
       console.log("----------- signup error", error);
-      toast.error("signup failed.");
     }
   };
-
-  // <Form className="space-y-4">
-  //                     {/* Fields */}
-  //                     {[
-  //                         { name: "org_account_id", placeholder: "Organization Account ID" },
-  //                         { name: "org_name", placeholder: "Organization Name" },
-  //                         { name: "first_name", placeholder: "First Name" },
-  //                         { name: "last_name", placeholder: "Last Name" },
-  //                         { name: "mobile", placeholder: "Mobile No." },
-  //                         { name: "email", placeholder: "Email" },
-  //                         { name: "job_title", placeholder: "Job Title" },
-  //                     ].map(({ name, placeholder }) => (
-  //                         <div className="relative">
-
-  //                             <div key={name} className="flex items-center bg-white rounded">
-  //                                 <Field
-  //                                     name={name}
-  //                                     placeholder={placeholder}
-  //                                     className={`w-full focus:border-0 focus:outline-0 focus:ring-0 p-2 rounded border ${errors[name] && touched[name]
-  //                                         ? "border-red-500  text-black"
-  //                                         : "border-gray-300 text-black"
-  //                                         }`}
-  //                                 />
-  //                                 <TooltipErrorIcon name={name} />
-  //                             </div>
-  //                         </div>
-  //                     ))}
 
   // ---------------------------------------------------------------- JSX ----------------------------------------------------------------
   return (
@@ -74,7 +44,7 @@ const User_Signup = ({ selectedRole }) => {
         validationSchema={UserValidationSchema}
         onSubmit={handleSubmit}
       >
-        {({ errors, touched }) => (
+        {({ errors, touched, values, setFieldValue, setFieldTouched }) => (
           <Form className="space-y-4">
             {/*----------------------------Organization Account ID------------------------------*/}
             <div className="relative">
@@ -82,6 +52,26 @@ const User_Signup = ({ selectedRole }) => {
                 <Field
                   name="org_account_id"
                   placeholder="Organization Account ID"
+                  onBlur={async (e) => {
+                    const fieldValue = e.target.value;
+                    setFieldTouched("org_account_id", true);
+                    if (fieldValue) {
+                      try {
+                        const res = await axios.get(
+                          `${
+                            import.meta.env.VITE_API_BASE_URL
+                          }/auth/organization/${fieldValue}`
+                        );
+
+                        // Example: Auto-fill the org_name field
+                        if (res.data && res.data.organization_name) {
+                          setFieldValue("org_name", res.data.organization_name);
+                        }
+                      } catch (error) {
+                        console.error("API error:", error);
+                      }
+                    }
+                  }}
                   className={`w-full focus:border-0 focus:outline-0 focus:ring-0 p-2 rounded border ${
                     errors.org_account_id && touched.org_account_id
                       ? "border-red-500 text-black"
@@ -105,7 +95,6 @@ const User_Signup = ({ selectedRole }) => {
                       : "border-gray-300 text-black"
                   }`}
                 />
-                
               </div>
             </div>
 
