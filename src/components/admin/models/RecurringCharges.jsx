@@ -18,9 +18,9 @@ const RecurringChanges = ({ onClose }) => {
           
             <div className='font-Montserrat text-[clamp(20px,2.5vw,24px)] font-medium mb-2'>Recurring Charges</div>
         
-            <div className='font-Montserrat text-[clamp(16px,2.5vw,20px)] text-black '>
+            <div className='font-Montserrat text-[clamp(16px,2.5vw,18px)] text-lg text-black'>
               We will be charging a sum of <span className='text-tertiary'>$10.00 every month</span> which is mandatory. The following services will be provided in this.
-              <ul className='list-disc pl-5 mt-2 space-y-1'>
+              <ul className='list-disc mt-2 space-y-1 pl-6'>
                 <li>Setting up of the user's account.</li>
                 <li>Providing a dedicated number for messaging.</li>
                 <li>Service charge for setting up the WhatsApp number.</li>
@@ -34,7 +34,7 @@ const RecurringChanges = ({ onClose }) => {
 
         <div className='flex justify-center mt-8'> 
           <button 
-            className='text-white bg-tertiary hover:bg-blue-600 text-[clamp(16px,2.5vw,20px)] px-6 py-2 font-medium font-Montserrat rounded-md' 
+            className='text-white bg-tertiary text-[clamp(16px,2.5vw,18px)] px-6 py-2 font-bold font-Montserrat rounded-md' 
             onClick={onClose}
           >
             Close

@@ -18,7 +18,7 @@ const TemplatesEmail = () => {
       )}
       <div className="h-full w-full font-Montserrat">
         {/* -------------------------------Main Header-------------------------------- */}
-        <div className="pt-6 pb-4 font-medium text-[clamp(20px,2.1vw,24px)] mobile:pl-8 laptop:pl-0">
+        <div className="pt-10 pb-4 font-medium text-[clamp(20px,2.1vw,24px)] mobile:pl-8 laptop:pl-0">
           Templates
         </div>
         <div className="bg-white  mobile:h-[calc(100%-15vh)] tablet:h-[calc(100%-16vh)] w-full pt-1 desktop:rounded-lg overflow-scroll shadow-xl">

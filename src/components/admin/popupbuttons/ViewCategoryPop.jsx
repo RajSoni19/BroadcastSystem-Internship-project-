@@ -25,20 +25,17 @@ const ViewCategoryPop = ({ categories: initialCategories, onClose }) => {
     setEditingIndex(null);
   };
 
-  
   return (
     <>
-       <div className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50 mobile:px-6"
+      <div
+        className="fixed inset-0 bg-black/15 bg-opacity-30 flex justify-center items-center z-50 mobile:px-6"
         onClick={(e) => {
           if (e.target === e.currentTarget) {
             onClose();
           }
         }}
       >
-        <div
-        
-          className="bg-white rounded-lg p-6 laptop:w-[45%] mobile:w-full tablet:w-[60%] overflow-y-scroll relative shadow-xl"
-        >
+        <div className="bg-white rounded-lg p-6 laptop:w-[45%] mobile:w-full tablet:w-[60%] overflow-y-scroll relative shadow-xl">
           {/* ---------------------------------------Close Button-------------------------------------- */}
           <button
             onClick={onClose}
