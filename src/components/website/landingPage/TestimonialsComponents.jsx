@@ -87,7 +87,7 @@ const TestimonialsComponents = () => {
 
   return (
     <div className="w-full flex justify-center py-10">
-      <div className="laptop:w-[calc(100%-200px)] 768:w-[calc(100%-180px)] max-w-[1000px] text-center relative">
+      <div className="laptop:w-[calc(100%-200px)] 768:w-[calc(100%-64px)] 320:w-[calc(100%-32px)] max-w-[1000px] text-center relative">
         <div className="flex justify-center items-center gap-20 pb-6">
           <img
             src={TerrySiphon}
@@ -113,7 +113,7 @@ const TestimonialsComponents = () => {
         </div>
 
         <div className="flex justify-center pt-6 flex-col 1250::gap-[54px] laptop:gap-[45px] 768:gap-[35px] 320:gap-[25px]">
-          <div className="flex 1550:gap-[325px] 1250:gap-[325px] 1150:gap-[319px] 1088:gap-[305px] laptop:gap-[280px] 878:gap-[210px] 800:gap-[160px] 768:gap-[140px] 700:gap-[130px] teblet:gap-[120px] 550:gap-[110px] 320:gap-[90px] 320:px-6">
+          <div className="flex 1550:gap-[325px] 1250:gap-[325px] 1150:gap-[319px] 1088:gap-[305px] laptop:gap-[280px] 1000:gap-[320px]  800:gap-[160px] 768:gap-[140px] 700:gap-[130px] teblet:gap-[120px] 550:gap-[110px] 320:gap-[90px] 320:px-6">
             <img src={symbol1} alt="Quote" className="1250:w-[84px] 1250:h-[74px] laptop:w-[74px] laptop:h-[64px] 768:w-[64px] 768:h-[54px] 320:w-[46px] 320:h-[40px]" />
             <div className="" ref={messageinfo}>
               <h2 className="font-Montserrat font-medium text-[clamp(20px,1.8vw,28px)]">
