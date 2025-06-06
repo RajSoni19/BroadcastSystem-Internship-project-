@@ -248,6 +248,7 @@ const ManageAdmin = () => {
 
                 {/*-----------Footer with pagination and entry count-------------*/}
                 <Pagination/>
+                
             </div>
         </div>
     );

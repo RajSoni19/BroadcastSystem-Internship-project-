@@ -13,7 +13,7 @@ const BillingUsageSummary = () => {
         <BillingOverviewPopup onClose={() => setShowModal(false)} />
       )}
       <div className="h-full w-full py-10">
-        <div className="w-full"><TitleWithBackButton title="Usage Summary" path="homepage"/></div>
+        <div className="w-full"><TitleWithBackButton title="Usage Summary" path="homep"/></div>
         
         {/* ------------------------------------billing header component--------------------------- */}
         <div className="laptop:px-0 h-full">
